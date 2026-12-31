@@ -20,14 +20,14 @@ node scripts/collect-data.mjs
 node scripts/collect-data.mjs --fetch --checked-on YYYY-MM-DD
 ```
 
-取得候補は.cache/collection/candidate-snapshots.json、HTTP状態・SHA-256・確認日はreceipt.json。生HTMLキャッシュは.cache内だけに保存し、Gitへ登録しない。条件付きGET、同一ホスト2秒間隔、15秒タイムアウト、最大5MB、リダイレクト停止を使用。実行環境にネットワーク接続が必要。
+取得候補は.cache/collection/candidate-snapshots.json、HTTP状態・SHA-256・確認日はreceipt.json。生HTMLキャッシュは.cache内だけに保存し、Gitへ登録しない。取得できたソースだけを候補化し、失敗したソースの現行入力は保持する。条件付きGET、同一ホスト2秒間隔、15秒タイムアウト、最大5MB、リダイレクト停止を使用。実行環境にネットワーク接続が必要。
 
 ## 正規化・統合・差分
 
 ```sh
 cp data/generals.json .cache/before-generals.json
 # 取得候補の地域・列・件数・原資料日時を確認してから入力を置き換える
-cp .cache/collection/candidate-snapshots.json data/bulk/snapshots.json
+node scripts/import-snapshots.mjs .cache/collection/candidate-snapshots.json
 node scripts/build-data.mjs
 node scripts/diff-data.mjs .cache/before-generals.json data/generals.json .cache/changes.json
 node scripts/validate.mjs

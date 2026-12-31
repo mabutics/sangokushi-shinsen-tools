@@ -43,3 +43,21 @@ jobs:
             data/validation-report.json
             .cache/collection/candidate-snapshots.json
             .cache/collection/receipt.json
+
+  collection-probe:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/data/bulk-ingestion'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node scripts/collect-data.mjs --fetch --checked-on 2026-12-31
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-source-collection
+          path: |
+            .cache/collection/candidate-snapshots.json
+            .cache/collection/receipt.json

@@ -26,16 +26,19 @@ async function get(url){
  await writeFile(bodyPath,body);await writeFile(metaPath,JSON.stringify({url,etag:r.headers.get('etag'),lastModified:r.headers.get('last-modified'),sha256,checkedOn},null,2));
  receipts.push({url,status:r.status,checkedOn,sha256});return body;
 }
-const snapshots=[];
+const snapshots=[],sourceErrors=[];
 try{
  for(const source of catalog.filter(s=>s.collection==='enabled')){
+  try{
   const days=(Date.parse(checkedOn)-Date.parse(source.policyCheckedOn))/86400000;if(!Number.isFinite(days)||days<0||days>90)throw new Error('取得条件の再確認が必要: '+source.id);
   const origin=new URL(source.url).origin;if(!robots.has(origin))robots.set(origin,await get(origin+'/robots.txt'));
   const decision=robotsAllowed(robots.get(origin),source.url,ua);if(!decision.allowed)throw new Error('robots/用途指定により停止: '+source.id+' '+decision.reason);
   const html=await get(source.url);const rows=extract(html,source);
   snapshots.push({id:source.id,format:source.format,...(source.rarity!==undefined?{rarity:source.rarity}:{}),url:source.url,checkedOn,updatedOn:null,region:source.region,rows});
+  }catch(e){sourceErrors.push({sourceId:source.id,url:source.url,error:e.message});}
  }
  await writeFile(new URL('candidate-snapshots.json',cache),JSON.stringify(snapshots,null,2)+'\n');
- await writeFile(new URL('receipt.json',cache),JSON.stringify({checkedOn,status:'candidate',receipts},null,2)+'\n');
- console.log('取得成功。'+snapshots.length+'一覧を.cache/collection/candidate-snapshots.jsonへ出力。項目差分・適用地域・欠損・不一致を確認し、data/bulk/snapshots.jsonへ反映してbuild:dataを実行する。本番へ自動反映しない。');
+ await writeFile(new URL('receipt.json',cache),JSON.stringify({checkedOn,status:sourceErrors.length?(snapshots.length?'partial':'failed'):'candidate',receipts,sourceErrors},null,2)+'\n');
+ if(sourceErrors.length){console.error(JSON.stringify(sourceErrors,null,2));process.exitCode=1;}
+ console.log('取得候補 '+snapshots.length+'一覧を.cache/collection/candidate-snapshots.jsonへ出力。項目差分・適用地域・欠損・不一致を確認し、import-snapshots.mjsで成功したソースのみ統合してbuild:dataを実行する。本番へ自動反映しない。');
 }catch(e){await writeFile(new URL('receipt.json',cache),JSON.stringify({checkedOn,status:'failed',error:e.message,receipts},null,2)+'\n');throw e;}

@@ -49,8 +49,11 @@ snapshots.push(JSON.parse(await readFile(new URL('bulk/game.json',root),'utf8'))
 snapshots.push(JSON.parse(await readFile(new URL('bulk/game-low.json',root),'utf8')));
 for(const file of ['yang','musou'])snapshots.push(JSON.parse(await readFile(new URL('bulk/'+file+'.json',root),'utf8')));
 const merged=mergeBulk({generals,tactics,sources,roster:candidates,snapshots});
+import {applyTacticsVideo} from '../pipeline/tactics-video.mjs';
+const audit=applyTacticsVideo(merged,JSON.parse(await readFile(new URL('bulk/tactics-video.json',root),'utf8')));
+await writeFile(new URL('tactics-audit.json',root),JSON.stringify(audit,null,2)+'\n');
 generals.splice(0,generals.length,...merged.generals);tactics.splice(0,tactics.length,...merged.tactics);sources.splice(0,sources.length,...merged.sources);candidates.splice(0,candidates.length,...merged.roster);
-meta.checkedOn=snapshots.at(-1).checkedOn;meta.version='1.3.6';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
+meta.checkedOn=snapshots.at(-1).checkedOn;meta.version='1.4.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
 meta.formula.status+=' 初期値または成長値が欠損する能力は、Lv.50に限り資料掲載値を表示する。他Lvへの逆算・補間は行わない。';
 await writeFile(new URL('coverage.json',root),JSON.stringify(merged.coverage,null,2)+'\n');
 await writeFile(new URL('conflicts.json',root),JSON.stringify(merged.conflicts,null,2)+'\n');

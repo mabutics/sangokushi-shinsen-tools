@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "version": "1.3.6",
+  "version": "1.4.0",
   "status": "beta",
   "checkedOn": "2027-01-01",
   "region": "JP",
@@ -37,11 +37,14 @@
     "statsComplete": 263,
     "metadataComplete": 263,
     "inherentLinked": 263,
-    "inheritedLinked": 19,
+    "inheritedLinked": 239,
     "fullyVerified": 0,
     "playerUsable": 263,
     "playerUsabilityUnknown": 0,
     "conflicts": 63,
-    "checkedOn": "2027-01-01"
+    "checkedOn": "2027-01-01",
+    "inheritanceNone": 14,
+    "inheritanceUnknown": 10,
+    "tacticsVideo": 250
   }
 }

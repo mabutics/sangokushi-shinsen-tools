@@ -10,10 +10,13 @@
   "statsComplete": 263,
   "metadataComplete": 263,
   "inherentLinked": 263,
-  "inheritedLinked": 19,
+  "inheritedLinked": 239,
   "fullyVerified": 0,
   "playerUsable": 263,
   "playerUsabilityUnknown": 0,
   "conflicts": 63,
-  "checkedOn": "2027-01-01"
+  "checkedOn": "2027-01-01",
+  "inheritanceNone": 14,
+  "inheritanceUnknown": 10,
+  "tacticsVideo": 250
 }

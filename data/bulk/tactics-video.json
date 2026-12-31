@@ -1,0 +1,1757 @@
+{
+  "id": "jp-tactics-20270101",
+  "region": "JP",
+  "checkedOn": "2027-01-01",
+  "rows": [
+    {
+      "generalId": "g-0015",
+      "name": "張遼",
+      "second": 0,
+      "native": "遼来遼来",
+      "inherited": "勇猛果断"
+    },
+    {
+      "generalId": "g-jp-5-53-50-95a2-7fbd",
+      "name": "SP関羽",
+      "second": 0,
+      "native": "樊城水攻",
+      "inherited": "忠勇義烈"
+    },
+    {
+      "generalId": "g-0006",
+      "name": "劉備",
+      "second": 0,
+      "native": "仁徳載世",
+      "inherited": "義心昭烈"
+    },
+    {
+      "generalId": "g-jp-5-9f90-7d71",
+      "name": "龐統",
+      "second": 0,
+      "native": "連環計",
+      "inherited": "乗敵不虞"
+    },
+    {
+      "generalId": "g-jp-5-99ac-8d85",
+      "name": "馬超",
+      "second": 0,
+      "native": "縦横疾駆",
+      "inherited": "万夫不当"
+    },
+    {
+      "generalId": "g-0002",
+      "name": "諸葛亮",
+      "second": 0.5,
+      "native": "神機妙算",
+      "inherited": "舌戦群儒"
+    },
+    {
+      "generalId": "g-0010",
+      "name": "関羽",
+      "second": 1.5,
+      "native": "雷名天下",
+      "inherited": "千軍一掃"
+    },
+    {
+      "generalId": "g-jp-5-53-50-5b6b-5805",
+      "name": "SP孫堅",
+      "second": 2,
+      "native": "敵兵掃討",
+      "inherited": "赴湯踏火"
+    },
+    {
+      "generalId": "g-jp-5-53-50-5442-8499",
+      "name": "SP呂蒙",
+      "second": 2,
+      "native": "遡江揺櫓",
+      "inherited": "益其金鼓"
+    },
+    {
+      "generalId": "g-jp-5-5b6b-5c1a-9999",
+      "name": "孫尚香",
+      "second": 2,
+      "native": "弓腰姫",
+      "inherited": "結盟"
+    },
+    {
+      "generalId": "g-jp-5-5f35-7d18",
+      "name": "張紘",
+      "second": 4,
+      "native": "和気生財",
+      "inherited": "智計"
+    },
+    {
+      "generalId": "g-jp-5-5f35-662d",
+      "name": "張昭",
+      "second": 4,
+      "native": "経世済民",
+      "inherited": "兵鋒"
+    },
+    {
+      "generalId": "g-0012",
+      "name": "陸遜",
+      "second": 4.5,
+      "native": "火焼連営",
+      "inherited": "燎原之火"
+    },
+    {
+      "generalId": "g-jp-5-53-50-99ac-8d85",
+      "name": "SP馬超",
+      "second": 4.5,
+      "native": "威武併昭",
+      "inherited": "万軍奪帥"
+    },
+    {
+      "generalId": "g-jp-5-53-50-8881-7d39",
+      "name": "SP袁紹",
+      "second": 5,
+      "native": "高櫓連営",
+      "inherited": "箕形陣"
+    },
+    {
+      "generalId": "g-jp-5-5b5f-7372",
+      "name": "孟獲",
+      "second": 7,
+      "native": "南蛮巨魁",
+      "inherited": "兵鋒"
+    },
+    {
+      "generalId": "g-jp-5-4e8e-5409",
+      "name": "于吉",
+      "second": 7,
+      "native": "雨乞之術",
+      "inherited": "杯中蛇影"
+    },
+    {
+      "generalId": "g-0003",
+      "name": "呂布",
+      "second": 7.5,
+      "native": "天下無双",
+      "inherited": "一騎当千"
+    },
+    {
+      "generalId": "g-jp-5-53-50-66f9-64cd",
+      "name": "SP曹操",
+      "second": 8,
+      "native": "天意靖乱",
+      "inherited": "雄図待時"
+    },
+    {
+      "generalId": "g-jp-5-8463-5353",
+      "name": "董卓",
+      "second": 9.5,
+      "native": "酒池肉林",
+      "inherited": "暴戻恣睢"
+    },
+    {
+      "generalId": "g-jp-5-53-50-697d-9032",
+      "name": "SP楽進",
+      "second": 9.5,
+      "native": "先鋒共闘",
+      "inherited": "止戈為武"
+    },
+    {
+      "generalId": "g-jp-5-53-50-5178-97cb",
+      "name": "SP典韋",
+      "second": 10,
+      "native": "献身守護",
+      "inherited": "募兵奮戦"
+    },
+    {
+      "generalId": "g-jp-5-53-50-8a31-891a",
+      "name": "SP許褚",
+      "second": 12,
+      "native": "虎侯",
+      "inherited": "万軍奪帥"
+    },
+    {
+      "generalId": "g-jp-5-53-50-5289-66c4",
+      "name": "SP劉曄",
+      "second": 12.5,
+      "native": "計定謀決",
+      "inherited": "因利制権"
+    },
+    {
+      "generalId": "g-jp-5-53-50-66f9-771f",
+      "name": "SP曹真",
+      "second": 13,
+      "native": "淵然難測",
+      "inherited": "上兵破謀"
+    },
+    {
+      "generalId": "g-jp-5-53-50-9f90-5fb3",
+      "name": "SP龐徳",
+      "second": 13,
+      "native": "死戦不退",
+      "inherited": "忠勇義烈"
+    },
+    {
+      "generalId": "g-jp-5-53-50-90ed-5609",
+      "name": "SP郭嘉",
+      "second": 14.5,
+      "native": "経天緯地",
+      "inherited": "一致百慮"
+    },
+    {
+      "generalId": "g-jp-5-99ac-921e",
+      "name": "馬鈞",
+      "second": 15,
+      "native": "妙技巧匠",
+      "inherited": "職人趣向"
+    },
+    {
+      "generalId": "g-jp-5-738b-7570",
+      "name": "王異",
+      "second": 15,
+      "native": "弱能制強",
+      "inherited": "至善極地"
+    },
+    {
+      "generalId": "g-jp-5-9673-7fa3",
+      "name": "陳羣",
+      "second": 17,
+      "native": "清流雅望",
+      "inherited": "鈍兵挫鋭"
+    },
+    {
+      "generalId": "g-jp-5-66f9-690d",
+      "name": "曹植",
+      "second": 17,
+      "native": "七歩成詩",
+      "inherited": "守而必固"
+    },
+    {
+      "generalId": "g-jp-5-8a31-891a",
+      "name": "許褚",
+      "second": 17.5,
+      "native": "虎痴",
+      "inherited": "万夫不当"
+    },
+    {
+      "generalId": "g-jp-5-5f35-90c3",
+      "name": "張郃",
+      "second": 17.5,
+      "native": "大戟士",
+      "inherited": "大戟士"
+    },
+    {
+      "generalId": "g-jp-5-90dd-662d",
+      "name": "郝昭",
+      "second": 19.5,
+      "native": "湯池鉄城",
+      "inherited": "横戈躍馬"
+    },
+    {
+      "generalId": "g-jp-5-66f9-4ec1",
+      "name": "曹仁",
+      "second": 19.5,
+      "native": "金城湯池",
+      "inherited": "八門金鎖の陣"
+    },
+    {
+      "generalId": "g-jp-5-7504-6c0f",
+      "name": "甄氏",
+      "second": 20,
+      "native": "花容月貌",
+      "inherited": "魅惑"
+    },
+    {
+      "generalId": "g-jp-5-7a0b-6631",
+      "name": "程昱",
+      "second": 21.5,
+      "native": "十面埋伏",
+      "inherited": "守而必固"
+    },
+    {
+      "generalId": "g-jp-5-8340-5f67",
+      "name": "荀彧",
+      "second": 21.5,
+      "native": "王佐之才",
+      "inherited": "四面楚歌"
+    },
+    {
+      "generalId": "g-jp-5-8340-6538",
+      "name": "荀攸",
+      "second": 22,
+      "native": "十二奇策",
+      "inherited": "奇策妙計"
+    },
+    {
+      "generalId": "g-jp-5-5178-97cb",
+      "name": "典韋",
+      "second": 22.5,
+      "native": "古の悪来",
+      "inherited": "折衝禦侮"
+    },
+    {
+      "generalId": "g-jp-5-5f90-6643",
+      "name": "徐晃",
+      "second": 24,
+      "native": "長駆直入",
+      "inherited": "合軍集衆"
+    },
+    {
+      "generalId": "g-jp-5-590f-4faf-60c7",
+      "name": "夏侯惇",
+      "second": 24.5,
+      "native": "剛毅不屈",
+      "inherited": "絶地反撃"
+    },
+    {
+      "generalId": "g-jp-5-937e-4f1a",
+      "name": "鍾会",
+      "second": 24.5,
+      "native": "精練策数",
+      "inherited": "文武両道"
+    },
+    {
+      "generalId": "g-jp-5-53-50-9ec4-5fe0",
+      "name": "SP黄忠",
+      "second": 25,
+      "native": "定軍討将",
+      "inherited": "魚鱗陣"
+    },
+    {
+      "generalId": "g-jp-5-53-50-6cd5-6b63",
+      "name": "SP法正",
+      "second": 25.5,
+      "native": "虚実奇略",
+      "inherited": "魚鱗陣"
+    },
+    {
+      "generalId": "g-jp-5-53-50-8af8-845b-4eae",
+      "name": "SP諸葛亮",
+      "second": 26.5,
+      "native": "錦嚢妙計",
+      "inherited": "焔逐風飛"
+    },
+    {
+      "generalId": "g-jp-5-4f0a-7c4d",
+      "name": "伊籍",
+      "second": 27,
+      "native": "能弁機敏",
+      "inherited": "機変制勝"
+    },
+    {
+      "generalId": "g-jp-5-53b3-9854",
+      "name": "厳顔",
+      "second": 27,
+      "native": "誓守無降",
+      "inherited": "奮戦力闘"
+    },
+    {
+      "generalId": "g-jp-5-5f35-82de",
+      "name": "張苞",
+      "second": 29,
+      "native": "槍舞如風",
+      "inherited": "士争先赴"
+    },
+    {
+      "generalId": "g-jp-5-95a2-8208",
+      "name": "関興",
+      "second": 29,
+      "native": "刀出如霆",
+      "inherited": "士争先赴"
+    },
+    {
+      "generalId": "g-jp-5-99ac-5cb1",
+      "name": "馬岱",
+      "second": 29.5,
+      "native": "秘策誅逆",
+      "inherited": "移花接木"
+    },
+    {
+      "generalId": "g-jp-5-95a2-9280-5c4f",
+      "name": "関銀屏",
+      "second": 29.5,
+      "native": "将門虎女",
+      "inherited": "箕形陣"
+    },
+    {
+      "generalId": "g-jp-5-99ac-96f2-9a04",
+      "name": "馬雲騄",
+      "second": 31.5,
+      "native": "鴛鴦鳳姿",
+      "inherited": "乗敵不虞"
+    },
+    {
+      "generalId": "g-jp-5-9673-5230",
+      "name": "陳到",
+      "second": 31.5,
+      "native": "白耳兵",
+      "inherited": "白耳兵"
+    },
+    {
+      "generalId": "g-jp-5-59dc-7dad",
+      "name": "姜維",
+      "second": 32,
+      "native": "義胆雄心",
+      "inherited": "形機軍略"
+    },
+    {
+      "generalId": "g-jp-5-9b4f-5ef6",
+      "name": "魏延",
+      "second": 32,
+      "native": "奇兵近道",
+      "inherited": "威謀必至"
+    },
+    {
+      "generalId": "g-jp-5-9ec4-5fe0",
+      "name": "黄忠",
+      "second": 32.5,
+      "native": "百歩穿楊",
+      "inherited": "万矢斉射"
+    },
+    {
+      "generalId": "g-0004",
+      "name": "趙雲",
+      "second": 34,
+      "native": "一身是胆",
+      "inherited": "千軍一掃"
+    },
+    {
+      "generalId": "g-0007",
+      "name": "張飛",
+      "second": 34,
+      "native": "燕人咆哮",
+      "inherited": "瞋目大喝"
+    },
+    {
+      "generalId": "g-jp-5-53-50-6b69-7df4-5e2b",
+      "name": "SP歩練師",
+      "second": 34.5,
+      "native": "賢淑の徳",
+      "inherited": "深計遠略"
+    },
+    {
+      "generalId": "g-jp-5-53-50-5468-745c",
+      "name": "SP周瑜",
+      "second": 34.5,
+      "native": "江天長焔",
+      "inherited": "焔逐風飛"
+    },
+    {
+      "generalId": "g-jp-5-99ac-5fe0",
+      "name": "馬忠",
+      "second": 36,
+      "native": "暗箭難防",
+      "inherited": "才気煥発"
+    },
+    {
+      "generalId": "g-jp-5-51cc-7d71",
+      "name": "凌統",
+      "second": 36.5,
+      "native": "国士将風",
+      "inherited": "横戈躍馬"
+    },
+    {
+      "generalId": "g-jp-5-9b6f-7c9b",
+      "name": "魯粛",
+      "second": 36.5,
+      "native": "済貧施恵",
+      "inherited": "奇計良謀"
+    },
+    {
+      "generalId": "g-0005",
+      "name": "孫権",
+      "second": 37,
+      "native": "坐断東南",
+      "inherited": "臥薪嘗胆"
+    },
+    {
+      "generalId": "g-jp-5-7518-5be7",
+      "name": "甘寧",
+      "second": 37,
+      "native": "錦帆百翎",
+      "inherited": "百騎劫営"
+    },
+    {
+      "generalId": "g-jp-5-5468-6cf0",
+      "name": "周泰",
+      "second": 41.5,
+      "native": "肉身鉄壁",
+      "inherited": "奮戦力闘"
+    },
+    {
+      "generalId": "g-jp-5-5442-8499",
+      "name": "呂蒙",
+      "second": 41.5,
+      "native": "白衣渡江",
+      "inherited": "刮目相待"
+    },
+    {
+      "generalId": "g-0013",
+      "name": "太史慈",
+      "second": 41.5,
+      "native": "神射",
+      "inherited": "折衝禦侮"
+    },
+    {
+      "generalId": "g-jp-5-5b6b-5805",
+      "name": "孫堅",
+      "second": 43.5,
+      "native": "江東猛虎",
+      "inherited": "鈍兵挫鋭"
+    },
+    {
+      "generalId": "g-jp-5-9678-6297",
+      "name": "陸抗",
+      "second": 43.5,
+      "native": "籌策帷幕",
+      "inherited": "乗勝長駆"
+    },
+    {
+      "generalId": "g-0011",
+      "name": "周瑜",
+      "second": 44,
+      "native": "神火計",
+      "inherited": "風助火勢"
+    },
+    {
+      "generalId": "g-jp-5-53-50-5f35-5b9d",
+      "name": "SP張宝",
+      "second": 44,
+      "native": "飛沙走石",
+      "inherited": "疾風豪雨"
+    },
+    {
+      "generalId": "g-jp-5-9eb9-7fa9",
+      "name": "麹義",
+      "second": 44.5,
+      "native": "先駆死士",
+      "inherited": "先駆死士"
+    },
+    {
+      "generalId": "g-jp-5-8a31-6538",
+      "name": "許攸",
+      "second": 46.5,
+      "native": "傲睨王侯",
+      "inherited": "即断即決"
+    },
+    {
+      "generalId": "g-jp-5-6736-601d-5927-738b",
+      "name": "朶思大王",
+      "second": 46.5,
+      "native": "毒泉拒蜀",
+      "inherited": "機変制勝"
+    },
+    {
+      "generalId": "g-jp-5-6cae-6388",
+      "name": "沮授",
+      "second": 47,
+      "native": "統監震軍",
+      "inherited": "威謀必至"
+    },
+    {
+      "generalId": "g-jp-5-8881-8853",
+      "name": "袁術",
+      "second": 47,
+      "native": "符命自立",
+      "inherited": "形機軍略"
+    },
+    {
+      "generalId": "g-jp-5-7530-8c4a",
+      "name": "田豊",
+      "second": 48.5,
+      "native": "権謀術策",
+      "inherited": "兵無常勢"
+    },
+    {
+      "generalId": "g-jp-5-5442-73b2-7dba",
+      "name": "呂玲綺",
+      "second": 49,
+      "native": "獅子奮迅",
+      "inherited": "絶地反撃"
+    },
+    {
+      "generalId": "g-jp-5-795d-878d",
+      "name": "祝融",
+      "second": 49.5,
+      "native": "火神英風",
+      "inherited": "兵無常勢"
+    },
+    {
+      "generalId": "g-jp-5-5140-7a81-9aa8",
+      "name": "兀突骨",
+      "second": 51.5,
+      "native": "藤甲兵",
+      "inherited": "藤甲兵"
+    },
+    {
+      "generalId": "g-jp-5-516c-5b6b-74da",
+      "name": "公孫瓚",
+      "second": 52,
+      "native": "白馬義従",
+      "inherited": "白馬義従"
+    },
+    {
+      "generalId": "g-jp-5-5f35-89d2",
+      "name": "張角",
+      "second": 52.5,
+      "native": "五雷轟天",
+      "inherited": "黄天太平"
+    },
+    {
+      "generalId": "g-jp-5-53-50-76e7-690d",
+      "name": "SP盧植",
+      "second": 54.5,
+      "native": "国の柱石",
+      "inherited": "雁行陣"
+    },
+    {
+      "generalId": "g-jp-5-53-50-8c82-8749",
+      "name": "SP貂蝉",
+      "second": 54.5,
+      "native": "舞癒",
+      "inherited": "韜心惑敵"
+    },
+    {
+      "generalId": "g-jp-5-53-50-8463-5353",
+      "name": "SP董卓",
+      "second": 56.5,
+      "native": "相国奪療",
+      "inherited": "剛柔一体"
+    },
+    {
+      "generalId": "g-jp-5-53-50-7687-752b-5d69",
+      "name": "SP皇甫嵩",
+      "second": 57,
+      "native": "扶危定傾",
+      "inherited": "整軍経武"
+    },
+    {
+      "generalId": "g-0009",
+      "name": "SP朱儁",
+      "second": 57.5,
+      "native": "囲師必闕",
+      "inherited": "速乗其利"
+    },
+    {
+      "generalId": "g-jp-5-8521-9095",
+      "name": "蔡邕",
+      "second": 58,
+      "native": "暁知良木",
+      "inherited": "経術政要"
+    },
+    {
+      "generalId": "g-jp-5-8881-7d39",
+      "name": "袁紹",
+      "second": 60,
+      "native": "累世立名",
+      "inherited": "合軍集衆"
+    },
+    {
+      "generalId": "g-jp-5-6e80-5bf5",
+      "name": "満寵",
+      "second": 60,
+      "native": "鎮扼防拒",
+      "inherited": "破軍威勝"
+    },
+    {
+      "generalId": "g-jp-5-738b-53cc",
+      "name": "王双",
+      "second": 61,
+      "native": "四境震駭",
+      "inherited": "破軍威勝"
+    },
+    {
+      "generalId": "g-jp-5-738b-5143-59eb",
+      "name": "王元姫",
+      "second": 62,
+      "native": "垂心万物",
+      "inherited": "速乗其利"
+    },
+    {
+      "generalId": "g-jp-5-66f9-7d14",
+      "name": "曹純",
+      "second": 62.5,
+      "native": "虎豹騎",
+      "inherited": "虎豹騎"
+    },
+    {
+      "generalId": "g-jp-5-4e8e-7981",
+      "name": "于禁",
+      "second": 64.5,
+      "native": "確乎不抜",
+      "inherited": "克敵制勝"
+    },
+    {
+      "generalId": "g-jp-5-697d-9032",
+      "name": "楽進",
+      "second": 64.5,
+      "native": "臨戦先駆",
+      "inherited": "鋒矢陣"
+    },
+    {
+      "generalId": "g-jp-5-9127-827e",
+      "name": "鄧艾",
+      "second": 65,
+      "native": "暗渡陳倉",
+      "inherited": "文武両道"
+    },
+    {
+      "generalId": "g-0014",
+      "name": "夏侯淵",
+      "second": 65.5,
+      "native": "疾風二連",
+      "inherited": "万矢斉射"
+    },
+    {
+      "generalId": "g-jp-5-9f90-5fb3",
+      "name": "龐徳",
+      "second": 67,
+      "native": "掲棺決戦",
+      "inherited": "暫避其鋒"
+    },
+    {
+      "generalId": "g-jp-5-90ed-5609",
+      "name": "郭嘉",
+      "second": 67.5,
+      "native": "十勝十敗",
+      "inherited": "沈砂決水"
+    },
+    {
+      "generalId": "g-jp-5-848b-742c",
+      "name": "蒋琬",
+      "second": 67.5,
+      "native": "平明之治",
+      "inherited": "奇計良謀"
+    },
+    {
+      "generalId": "g-jp-5-738b-5e73",
+      "name": "王平",
+      "second": 68,
+      "native": "無當飛軍",
+      "inherited": "無當飛軍"
+    },
+    {
+      "generalId": "g-jp-5-5f90-5eb6",
+      "name": "徐庶",
+      "second": 68.5,
+      "native": "知者不惑",
+      "inherited": "暫避其鋒"
+    },
+    {
+      "generalId": "g-jp-5-9ec4-84cb",
+      "name": "黄蓋",
+      "second": 70,
+      "native": "苦肉計",
+      "inherited": "風助火勢"
+    },
+    {
+      "generalId": "g-jp-5-7a0b-666e",
+      "name": "程普",
+      "second": 70,
+      "native": "勇烈持重",
+      "inherited": "克敵制勝"
+    },
+    {
+      "generalId": "g-jp-5-5b6b-7b56",
+      "name": "孫策",
+      "second": 70.5,
+      "native": "江東小覇王",
+      "inherited": "破陣砕堅"
+    },
+    {
+      "generalId": "g-jp-5-53-50-5f35-6881",
+      "name": "SP張梁",
+      "second": 72.5,
+      "native": "集石成金",
+      "inherited": "疾風豪雨"
+    },
+    {
+      "generalId": "g-jp-5-9ad8-89a7",
+      "name": "高覧",
+      "second": 72.5,
+      "native": "進軍撃営",
+      "inherited": "乗勝長駆"
+    },
+    {
+      "generalId": "g-jp-5-6728-9e7f-5927-738b",
+      "name": "木鹿大王",
+      "second": 73,
+      "native": "象兵",
+      "inherited": "象兵"
+    },
+    {
+      "generalId": "g-jp-5-674e-5112",
+      "name": "李儒",
+      "second": 73,
+      "native": "鴆毒",
+      "inherited": "四面楚歌"
+    },
+    {
+      "generalId": "g-jp-5-9ad8-9806",
+      "name": "高順",
+      "second": 75,
+      "native": "陥陣営",
+      "inherited": "陥陣営"
+    },
+    {
+      "generalId": "g-jp-5-99ac-9a30",
+      "name": "馬騰",
+      "second": 75.5,
+      "native": "西涼鉄騎",
+      "inherited": "西涼鉄騎"
+    },
+    {
+      "generalId": "g-jp-5-6587-919c",
+      "name": "文醜",
+      "second": 75.5,
+      "native": "登鋒陥陣",
+      "inherited": "破陣砕堅"
+    },
+    {
+      "generalId": "g-jp-5-83ef-96c4",
+      "name": "華雄",
+      "second": 75.5,
+      "native": "搦戦群雄",
+      "inherited": "誘敵深入"
+    },
+    {
+      "generalId": "g-jp-5-9854-826f",
+      "name": "顔良",
+      "second": 76,
+      "native": "勇冠三軍",
+      "inherited": "意気衝天"
+    },
+    {
+      "generalId": "g-jp-5-5de6-6148",
+      "name": "左慈",
+      "second": 78,
+      "native": "金丹秘術",
+      "inherited": "杯中蛇影"
+    },
+    {
+      "generalId": "g-jp-5-5f35-8b72",
+      "name": "張譲",
+      "second": 78.5,
+      "native": "銅臭政治",
+      "inherited": "竭力佐謀"
+    },
+    {
+      "generalId": "g-jp-5-83ef-4f57",
+      "name": "華佗",
+      "second": 78.5,
+      "native": "青嚢",
+      "inherited": "刮骨療毒"
+    },
+    {
+      "generalId": "g-jp-5-66f9-4e15",
+      "name": "曹丕",
+      "second": 79.5,
+      "native": "戮力上国",
+      "inherited": "意気衝天"
+    },
+    {
+      "generalId": "g-jp-5-53-50-9ec4-6708-82f1",
+      "name": "SP黄月英",
+      "second": 81,
+      "native": "蘭心蕙質",
+      "inherited": "功不唐捐"
+    },
+    {
+      "generalId": "g-jp-5-5f35-6c0f",
+      "name": "張氏",
+      "second": 81,
+      "native": "奮矛英姿",
+      "inherited": "勇猛果断"
+    },
+    {
+      "generalId": "g-jp-5-9ec4-6708-82f1",
+      "name": "黄月英",
+      "second": 81.5,
+      "native": "工神",
+      "inherited": "鋒矢陣"
+    },
+    {
+      "generalId": "g-jp-5-6cd5-6b63",
+      "name": "法正",
+      "second": 81.5,
+      "native": "以逸待労",
+      "inherited": "沈砂決水"
+    },
+    {
+      "generalId": "g-jp-5-8af8-845b-606a",
+      "name": "諸葛恪",
+      "second": 83.5,
+      "native": "揮兵謀勝",
+      "inherited": "因利制権"
+    },
+    {
+      "generalId": "g-jp-5-5927-55ac",
+      "name": "大喬",
+      "second": 83.5,
+      "native": "国色",
+      "inherited": "魅惑"
+    },
+    {
+      "generalId": "g-jp-5-9673-5bae",
+      "name": "陳宮",
+      "second": 83.5,
+      "native": "百計多謀",
+      "inherited": "智計"
+    },
+    {
+      "generalId": "g-jp-5-53f8-99ac-5fbd",
+      "name": "司馬徽",
+      "second": 84,
+      "native": "水鏡先生",
+      "inherited": "誘敵深入"
+    },
+    {
+      "generalId": "g-jp-5-4f55-6c0f",
+      "name": "何氏",
+      "second": 86,
+      "native": "帷幄専権",
+      "inherited": "智計破謀"
+    },
+    {
+      "generalId": "g-jp-5-8c82-8749",
+      "name": "貂蝉",
+      "second": 86,
+      "native": "羞花閉月",
+      "inherited": "傾国傾城"
+    },
+    {
+      "generalId": "g-jp-5-5f35-6625-83ef",
+      "name": "張春華",
+      "second": 86.5,
+      "native": "機知頓才",
+      "inherited": "奇策妙計"
+    },
+    {
+      "generalId": "g-jp-5-5c0f-55ac",
+      "name": "小喬",
+      "second": 86.5,
+      "native": "天香",
+      "inherited": "昏迷乱擾"
+    },
+    {
+      "generalId": "g-jp-5-9112-6c0f",
+      "name": "鄒氏",
+      "second": 87,
+      "native": "妍姿艶質",
+      "inherited": "一致百慮"
+    },
+    {
+      "generalId": "g-jp-5-8463-767d",
+      "name": "董白",
+      "second": 88.5,
+      "native": "雲聚影従",
+      "inherited": "益其金鼓"
+    },
+    {
+      "generalId": "g-jp-5-8521-7430",
+      "name": "蔡琰",
+      "second": 88.5,
+      "native": "胡笳余音",
+      "inherited": "昏迷乱擾"
+    },
+    {
+      "generalId": "g-jp-4-694a-8129",
+      "name": "楊脩",
+      "second": 89,
+      "native": "有智高才",
+      "inherited": "有智高才"
+    },
+    {
+      "generalId": "g-jp-4-5289-66c4",
+      "name": "劉曄",
+      "second": 89,
+      "native": "料事如神",
+      "inherited": "料事如神"
+    },
+    {
+      "generalId": "g-jp-4-9ec4-6a29",
+      "name": "黄権",
+      "second": 90.5,
+      "native": "機略縦横",
+      "inherited": "機略縦横"
+    },
+    {
+      "generalId": "g-jp-4-7cdc-7afa",
+      "name": "糜竺",
+      "second": 92,
+      "native": "随機応変",
+      "inherited": "随機応変"
+    },
+    {
+      "generalId": "g-jp-4-8463-5141",
+      "name": "董允",
+      "second": 92,
+      "native": "取磨寸鉄",
+      "inherited": "声東撃西"
+    },
+    {
+      "generalId": "g-jp-4-9673-6b66",
+      "name": "陳武",
+      "second": 92.5,
+      "native": "廬江上甲",
+      "inherited": "廬江上甲"
+    },
+    {
+      "generalId": "g-jp-4-6731-6853",
+      "name": "朱桓",
+      "second": 92.5,
+      "native": "千里馳援",
+      "inherited": "千里馳援"
+    },
+    {
+      "generalId": "g-jp-4-97d3-5f53",
+      "name": "韓当",
+      "second": 93.5,
+      "native": "左右開弓",
+      "inherited": "左右開弓"
+    },
+    {
+      "generalId": "g-jp-4-6b69-7df4-5e2b",
+      "name": "歩練師",
+      "second": 95.5,
+      "native": "細致入微",
+      "inherited": "仁者無敵"
+    },
+    {
+      "generalId": "g-jp-4-80e1-8eca-5150",
+      "name": "胡車児",
+      "second": 95.5,
+      "native": "驍健神脚",
+      "inherited": "驍健神脚"
+    },
+    {
+      "generalId": "g-jp-4-9022-7d00",
+      "name": "逢紀",
+      "second": 95.5,
+      "native": "腹背受敵",
+      "inherited": "風声鶴唳"
+    },
+    {
+      "generalId": "g-jp-4-7d00-970a",
+      "name": "紀霊",
+      "second": 96,
+      "native": "威武堂々",
+      "inherited": "強攻"
+    },
+    {
+      "generalId": "g-jp-4-5f35-7e4d",
+      "name": "張繍",
+      "second": 96.5,
+      "native": "暗中飛躍",
+      "inherited": "暗中飛躍"
+    },
+    {
+      "generalId": "g-0008",
+      "name": "朱儁",
+      "second": 98.5,
+      "native": "黄巾平定",
+      "inherited": "声東撃西"
+    },
+    {
+      "generalId": "g-jp-4-6587-8058",
+      "name": "文聘",
+      "second": 98.5,
+      "native": "手起刀落",
+      "inherited": "手起刀落"
+    },
+    {
+      "generalId": "g-jp-4-66f9-5f70",
+      "name": "曹彰",
+      "second": 98.5,
+      "native": "挫志怒襲",
+      "inherited": "挫志怒襲"
+    },
+    {
+      "generalId": "g-jp-4-66f9-6d2a",
+      "name": "曹洪",
+      "second": 99,
+      "native": "驍勇善戦",
+      "inherited": "驍勇善戦"
+    },
+    {
+      "generalId": "g-jp-4-937e-7e47",
+      "name": "鍾繇",
+      "second": 99.5,
+      "native": "頑鉄生輝",
+      "inherited": "風声鶴唳"
+    },
+    {
+      "generalId": "g-jp-4-66f9-771f",
+      "name": "曹真",
+      "second": 101,
+      "native": "虎豹上将",
+      "inherited": "虎豹上将"
+    },
+    {
+      "generalId": "g-jp-4-5468-5009",
+      "name": "周倉",
+      "second": 101.5,
+      "native": "矢志不移",
+      "inherited": "矢志不移"
+    },
+    {
+      "generalId": "g-jp-4-5289-5c01",
+      "name": "劉封",
+      "second": 101.5,
+      "native": "騎虎之勢",
+      "inherited": "騎虎之勢"
+    },
+    {
+      "generalId": "g-jp-4-95a2-5e73",
+      "name": "関平",
+      "second": 102,
+      "native": "奮突",
+      "inherited": "奮突"
+    },
+    {
+      "generalId": "g-jp-4-8cbb-7995",
+      "name": "費禕",
+      "second": 103.5,
+      "native": "着眼大局",
+      "inherited": "偃旗息鼓"
+    },
+    {
+      "generalId": "g-jp-4-7c21-96cd",
+      "name": "簡雍",
+      "second": 104,
+      "native": "妙書銘石",
+      "inherited": "強攻"
+    },
+    {
+      "generalId": "g-jp-4-99ac-8b16",
+      "name": "馬謖",
+      "second": 104,
+      "native": "才器過人",
+      "inherited": "才器過人"
+    },
+    {
+      "generalId": "g-jp-4-5ed6-5316",
+      "name": "廖化",
+      "second": 104.5,
+      "native": "詐降",
+      "inherited": "詐降"
+    },
+    {
+      "generalId": "g-jp-4-8463-8972",
+      "name": "董襲",
+      "second": 106.5,
+      "native": "自癒",
+      "inherited": "自癒"
+    },
+    {
+      "generalId": "g-jp-4-848b-6b3d",
+      "name": "蒋欽",
+      "second": 107,
+      "native": "天降火雨",
+      "inherited": "天降火雨"
+    },
+    {
+      "generalId": "g-jp-4-4e01-5949",
+      "name": "丁奉",
+      "second": 107,
+      "native": "短兵相見",
+      "inherited": "短兵相見"
+    },
+    {
+      "generalId": "g-jp-4-9867-96cd",
+      "name": "顧雍",
+      "second": 107,
+      "native": "枯木逢春",
+      "inherited": "枯木逢春"
+    },
+    {
+      "generalId": "g-jp-4-5442-7bc4",
+      "name": "呂範",
+      "second": 107.5,
+      "native": "明察秋毫",
+      "inherited": "百錬成鋼"
+    },
+    {
+      "generalId": "g-jp-4-6f58-748b",
+      "name": "潘璋",
+      "second": 109,
+      "native": "不辱使命",
+      "inherited": "不辱使命"
+    },
+    {
+      "generalId": "g-jp-4-90ed-6c5c",
+      "name": "郭汜",
+      "second": 109.5,
+      "native": "専横略奪",
+      "inherited": "専横略奪"
+    },
+    {
+      "generalId": "g-jp-4-5f35-9b6f",
+      "name": "張魯",
+      "second": 109.5,
+      "native": "養馬有道",
+      "inherited": "養馬有道"
+    },
+    {
+      "generalId": "g-jp-4-97d3-9042",
+      "name": "韓遂",
+      "second": 110,
+      "native": "暗蔵玄機",
+      "inherited": "暗蔵玄機"
+    },
+    {
+      "generalId": "g-jp-4-5f35-71d5",
+      "name": "張燕",
+      "second": 110.5,
+      "native": "勇壮飛燕",
+      "inherited": "勇壮飛燕"
+    },
+    {
+      "generalId": "g-jp-4-5f35-66fc-6210",
+      "name": "張曼成",
+      "second": 113,
+      "native": "神上使",
+      "inherited": "神上使"
+    },
+    {
+      "generalId": "g-jp-4-674e-5095",
+      "name": "李傕",
+      "second": 113,
+      "native": "暴政劫掠",
+      "inherited": "暴政劫掠"
+    },
+    {
+      "generalId": "g-jp-4-5be9-914d",
+      "name": "審配",
+      "second": 113,
+      "native": "座守孤城",
+      "inherited": "座守孤城"
+    },
+    {
+      "generalId": "g-jp-4-5f35-6881",
+      "name": "張梁",
+      "second": 113.5,
+      "native": "一挙殲滅",
+      "inherited": "一挙殲滅"
+    },
+    {
+      "generalId": "g-jp-4-99ac-9244",
+      "name": "馬鉄",
+      "second": 114,
+      "native": "相馬眼",
+      "inherited": "駆散"
+    },
+    {
+      "generalId": "g-jp-4-5f35-5141",
+      "name": "張允",
+      "second": 115.5,
+      "native": "定軍安民",
+      "inherited": "定軍安民"
+    },
+    {
+      "generalId": "g-jp-4-6df3-4e8e-74ca",
+      "name": "淳于瓊",
+      "second": 116,
+      "native": "烏巣遺恨",
+      "inherited": "烏巣遺恨"
+    },
+    {
+      "generalId": "g-jp-4-9b91-4fe1",
+      "name": "鮑信",
+      "second": 116,
+      "native": "識主先知",
+      "inherited": "識主先知"
+    },
+    {
+      "generalId": "g-jp-4-5b54-878d",
+      "name": "孔融",
+      "second": 116,
+      "native": "謙譲",
+      "inherited": "謙譲"
+    },
+    {
+      "generalId": "g-jp-4-7687-752b-5d69",
+      "name": "皇甫嵩",
+      "second": 117,
+      "native": "後発制人",
+      "inherited": "後発制人"
+    },
+    {
+      "generalId": "g-jp-4-5f35-4efb",
+      "name": "張任",
+      "second": 118.5,
+      "native": "落鳳",
+      "inherited": "落鳳"
+    },
+    {
+      "generalId": "g-jp-4-76e7-690d",
+      "name": "盧植",
+      "second": 118.5,
+      "native": "五穀豊穣",
+      "inherited": "五穀豊穣"
+    },
+    {
+      "generalId": "g-jp-4-9673-7433",
+      "name": "陳琳",
+      "second": 119,
+      "native": "豊作日和",
+      "inherited": "名文雷震"
+    },
+    {
+      "generalId": "g-jp-4-738b-6717",
+      "name": "王朗",
+      "second": 119,
+      "native": "唇槍舌戦",
+      "inherited": "唇槍舌戦"
+    },
+    {
+      "generalId": "g-jp-4-81e7-8987",
+      "name": "臧覇",
+      "second": 119.5,
+      "native": "避実撃虚",
+      "inherited": "避実撃虚"
+    },
+    {
+      "generalId": "g-jp-4-90ed-6dee",
+      "name": "郭淮",
+      "second": 121.5,
+      "native": "御敵屏障",
+      "inherited": "御敵屏障"
+    },
+    {
+      "generalId": "g-jp-4-99ac-826f",
+      "name": "馬良",
+      "second": 121.5,
+      "native": "白眉",
+      "inherited": "白眉"
+    },
+    {
+      "generalId": "g-jp-4-6c99-6469-67ef",
+      "name": "沙摩柯",
+      "second": 121.5,
+      "native": "射石飲羽",
+      "inherited": "射石飲羽"
+    },
+    {
+      "generalId": "g-jp-4-674e-53b3",
+      "name": "李厳",
+      "second": 121.5,
+      "native": "枝葉扶蘇",
+      "inherited": "浄化"
+    },
+    {
+      "generalId": "g-jp-4-8af8-845b-747e",
+      "name": "諸葛瑾",
+      "second": 122,
+      "native": "有備無患",
+      "inherited": "有備無患"
+    },
+    {
+      "generalId": "g-jp-4-5f90-76db",
+      "name": "徐盛",
+      "second": 124,
+      "native": "偽城計",
+      "inherited": "百錬成鋼"
+    },
+    {
+      "generalId": "g-jp-4-90ed-56f3",
+      "name": "郭図",
+      "second": 124,
+      "native": "進言",
+      "inherited": "進言"
+    },
+    {
+      "generalId": "g-jp-4-7ba1-4ea5",
+      "name": "管亥",
+      "second": 124,
+      "native": "天下大吉",
+      "inherited": "天下大吉"
+    },
+    {
+      "generalId": "g-jp-4-8a31-8ca2",
+      "name": "許貢",
+      "second": 124.5,
+      "native": "飲恨遺仇",
+      "inherited": "飲恨遺仇"
+    },
+    {
+      "generalId": "g-jp-4-5289-865e",
+      "name": "劉虞",
+      "second": 125,
+      "native": "恩徳衆心",
+      "inherited": "恩徳衆心"
+    },
+    {
+      "generalId": "g-jp-4-5289-5cb1",
+      "name": "劉岱",
+      "second": 127,
+      "native": "守正出鋒",
+      "inherited": "守正出鋒"
+    },
+    {
+      "generalId": "g-jp-4-674e-5178",
+      "name": "李典",
+      "second": 127.5,
+      "native": "長者之風",
+      "inherited": "長者之風"
+    },
+    {
+      "generalId": "g-jp-4-5f35-5b9d",
+      "name": "張宝",
+      "second": 127.5,
+      "native": "妖術",
+      "inherited": "妖術"
+    },
+    {
+      "generalId": "g-jp-4-5289-748b",
+      "name": "劉璋",
+      "second": 127.5,
+      "native": "閉境自安",
+      "inherited": "閉境自安"
+    },
+    {
+      "generalId": "g-jp-4-5289-8868",
+      "name": "劉表",
+      "second": 128,
+      "native": "争分奪秒",
+      "inherited": "偃旗息鼓"
+    },
+    {
+      "generalId": "g-jp-3-8eca-5191",
+      "name": "車冑",
+      "second": 128.5,
+      "native": "重撃",
+      "inherited": "重撃"
+    },
+    {
+      "generalId": "g-jp-3-590f-4faf-6069",
+      "name": "夏侯恩",
+      "second": 130.5,
+      "native": "挑発",
+      "inherited": "挑発"
+    },
+    {
+      "generalId": "g-jp-3-66f9-4f11",
+      "name": "曹休",
+      "second": 130.5,
+      "native": "両断",
+      "inherited": "両断"
+    },
+    {
+      "generalId": "g-jp-3-5411-5bf5",
+      "name": "向寵",
+      "second": 131,
+      "native": "談心",
+      "inherited": "談心"
+    },
+    {
+      "generalId": "g-jp-3-5449-61ff",
+      "name": "呉懿",
+      "second": 131,
+      "native": "刺傷",
+      "inherited": "刺傷"
+    },
+    {
+      "generalId": "g-jp-3-5085-58eb-4ec1",
+      "name": "傅士仁",
+      "second": 131.5,
+      "native": "護衛",
+      "inherited": "護衛"
+    },
+    {
+      "generalId": "g-jp-3-6731-7136",
+      "name": "朱然",
+      "second": 134,
+      "native": "毒気",
+      "inherited": "毒気"
+    },
+    {
+      "generalId": "g-jp-3-5b8b-61b2",
+      "name": "宋憲",
+      "second": 134,
+      "native": "践踏",
+      "inherited": "践踏"
+    },
+    {
+      "generalId": "g-jp-3-9676-8b19",
+      "name": "陶謙",
+      "second": 134,
+      "native": "救援",
+      "inherited": "救援"
+    },
+    {
+      "generalId": "g-jp-3-535e-559c",
+      "name": "卞喜",
+      "second": 134.5,
+      "native": "制圧",
+      "inherited": "制圧"
+    },
+    {
+      "generalId": "g-jp-3-5442-8654",
+      "name": "呂虔",
+      "second": 135,
+      "native": "破甲",
+      "inherited": "破甲"
+    },
+    {
+      "generalId": "g-jp-3-83ef-6b46",
+      "name": "華歆",
+      "second": 135.5,
+      "native": "簡政",
+      "inherited": "簡政"
+    },
+    {
+      "generalId": "g-jp-3-6bdb-73a0",
+      "name": "毛玠",
+      "second": 137,
+      "native": "巧匠",
+      "inherited": "巧匠"
+    },
+    {
+      "generalId": "g-jp-3-8463-662d",
+      "name": "董昭",
+      "second": 137.5,
+      "native": "伐採",
+      "inherited": "伐採"
+    },
+    {
+      "generalId": "g-jp-3-8cbb-8a69",
+      "name": "費詩",
+      "second": 137.5,
+      "native": "急調馬",
+      "inherited": "急調馬"
+    },
+    {
+      "generalId": "g-jp-3-5289-7985",
+      "name": "劉禅",
+      "second": 138,
+      "native": "天運",
+      "inherited": "天運"
+    },
+    {
+      "generalId": "g-jp-3-5289-5df4",
+      "name": "劉巴",
+      "second": 138.5,
+      "native": "採掘",
+      "inherited": "採掘"
+    },
+    {
+      "generalId": "g-jp-3-9127-829d",
+      "name": "鄧芝",
+      "second": 140.5,
+      "native": "博聞",
+      "inherited": "博聞"
+    },
+    {
+      "generalId": "g-jp-3-8af8-845b-77bb",
+      "name": "諸葛瞻",
+      "second": 140.5,
+      "native": "鋳匠",
+      "inherited": "鋳匠"
+    },
+    {
+      "generalId": "g-jp-3-5b6b-4e7e",
+      "name": "孫乾",
+      "second": 140.5,
+      "native": "火計",
+      "inherited": "火計"
+    },
+    {
+      "generalId": "g-jp-3-7cdc-82b3",
+      "name": "糜芳",
+      "second": 141,
+      "native": "識破",
+      "inherited": "識破"
+    },
+    {
+      "generalId": "g-jp-3-865e-7ffb",
+      "name": "虞翻",
+      "second": 141,
+      "native": "殿後",
+      "inherited": "殿後"
+    },
+    {
+      "generalId": "g-jp-3-5168-742e",
+      "name": "全琮",
+      "second": 143,
+      "native": "奮発",
+      "inherited": "奮発"
+    },
+    {
+      "generalId": "g-jp-3-95de-6ca2",
+      "name": "闞沢",
+      "second": 143.5,
+      "native": "放火",
+      "inherited": "放火"
+    },
+    {
+      "generalId": "g-jp-3-6f58-6fec",
+      "name": "潘濬",
+      "second": 143.5,
+      "native": "伐採精通",
+      "inherited": "伐採精通"
+    },
+    {
+      "generalId": "g-jp-3-5b6b-7693",
+      "name": "孫皓",
+      "second": 144,
+      "native": "巻添",
+      "inherited": "巻添"
+    },
+    {
+      "generalId": "g-jp-3-6f58-9cf3",
+      "name": "潘鳳",
+      "second": 147,
+      "native": "大斧上将",
+      "inherited": "追傷"
+    },
+    {
+      "generalId": "g-jp-3-4f55-9032",
+      "name": "何進",
+      "second": 147,
+      "native": "還撃",
+      "inherited": "還撃"
+    },
+    {
+      "generalId": "g-jp-3-6b69-9a2d",
+      "name": "歩騭",
+      "second": 147,
+      "native": "採掘精通",
+      "inherited": "採掘精通"
+    },
+    {
+      "generalId": "g-jp-3-738b-5141",
+      "name": "王允",
+      "second": 147.5,
+      "native": "採石精通",
+      "inherited": "採石精通"
+    },
+    {
+      "generalId": "g-jp-3-4e01-539f",
+      "name": "丁原",
+      "second": 147.5,
+      "native": "猛撃",
+      "inherited": "猛撃"
+    },
+    {
+      "generalId": "g-jp-3-5b54-4f37",
+      "name": "孔伷",
+      "second": 148.5,
+      "native": "政運",
+      "inherited": "政運"
+    },
+    {
+      "generalId": "g-jp-3-5289-7e47",
+      "name": "劉繇",
+      "second": 150.5,
+      "native": "農耕精通",
+      "inherited": "農耕精通"
+    },
+    {
+      "generalId": "g-jp-3-5f35-9088",
+      "name": "張邈",
+      "second": 151,
+      "native": "智定",
+      "inherited": "智定"
+    },
+    {
+      "generalId": "g-jp-2-8b59-5468",
+      "name": "譙周",
+      "second": 151,
+      "native": "初級撹乱",
+      "inherited": null
+    },
+    {
+      "generalId": "g-0018",
+      "name": "程秉",
+      "second": 151.5,
+      "native": "壮胆",
+      "inherited": null
+    },
+    {
+      "generalId": "g-jp-2-8463-627f",
+      "name": "董承",
+      "second": 151.5,
+      "native": "初級激昂",
+      "inherited": null
+    },
+    {
+      "generalId": "g-jp-3-5f35-694a",
+      "name": "張楊",
+      "second": 151.5,
+      "native": "奮進",
+      "inherited": "奮進"
+    },
+    {
+      "generalId": "g-0019",
+      "name": "厳畯",
+      "second": 155,
+      "native": "初級鼓舞",
+      "inherited": null
+    },
+    {
+      "generalId": "g-0020",
+      "name": "孫静",
+      "second": 155,
+      "native": "初級応急",
+      "inherited": null
+    },
+    {
+      "generalId": "g-jp-2-5411-6717",
+      "name": "向朗",
+      "second": 155.5,
+      "native": "初級制圧",
+      "inherited": null
+    },
+    {
+      "generalId": "g-0021",
+      "name": "胡質",
+      "second": 158.5,
+      "native": "初級撹乱",
+      "inherited": null
+    },
+    {
+      "generalId": "g-0022",
+      "name": "曹昂",
+      "second": 158.5,
+      "native": "壮胆",
+      "inherited": null
+    },
+    {
+      "generalId": "g-jp-2-8463-53a5",
+      "name": "董厥",
+      "second": 158.5,
+      "native": "初級制圧",
+      "inherited": null
+    },
+    {
+      "generalId": "g-jp-1-6b7b-58eb",
+      "name": "死士",
+      "second": 159,
+      "native": "勇武",
+      "inherited": null
+    },
+    {
+      "generalId": "g-jp-1-885b-5175",
+      "name": "衛兵",
+      "second": 159,
+      "native": "固陣",
+      "inherited": null
+    },
+    {
+      "generalId": "g-jp-1-904a-9a0e-5175",
+      "name": "遊騎兵",
+      "second": 159,
+      "native": "迅速",
+      "inherited": null
+    },
+    {
+      "generalId": "g-jp-1-5175-9577",
+      "name": "兵長",
+      "second": 159.5,
+      "native": "勇武",
+      "inherited": null
+    },
+    {
+      "generalId": "g-jp-2-9b4f-6538",
+      "name": "魏攸",
+      "second": 159.5,
+      "native": "初級制圧",
+      "inherited": null
+    }
+  ]
+}

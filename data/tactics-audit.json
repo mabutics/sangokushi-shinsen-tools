@@ -1,0 +1,85 @@
+{
+  "sourceId": "jp-tactics-20270101",
+  "checkedOn": "2027-01-01",
+  "matched": 250,
+  "changes": [
+    {
+      "name": "高覧",
+      "second": 72.5,
+      "field": "native",
+      "id": "t-native-g-jp-5-9ad8-89a7",
+      "before": "進軍整営",
+      "after": "進軍撃営"
+    },
+    {
+      "name": "文醜",
+      "second": 75.5,
+      "field": "native",
+      "id": "t-native-g-jp-5-6587-919c",
+      "before": "登鋒陷陣",
+      "after": "登鋒陥陣"
+    },
+    {
+      "name": "華雄",
+      "second": 75.5,
+      "field": "native",
+      "id": "t-native-g-jp-5-83ef-96c4",
+      "before": "揚戦群雄",
+      "after": "搦戦群雄"
+    },
+    {
+      "name": "厳畯",
+      "second": 155,
+      "field": "inherited",
+      "id": "t-low-inspire",
+      "before": "初級鼓舞",
+      "after": null
+    },
+    {
+      "name": "孫静",
+      "second": 155,
+      "field": "inherited",
+      "id": "t-low-aid",
+      "before": "初級応急",
+      "after": null
+    }
+  ],
+  "missing": [
+    "曹操",
+    "司馬懿",
+    "賈詡",
+    "SP荀彧"
+  ],
+  "none": [
+    "程秉",
+    "厳畯",
+    "孫静",
+    "胡質",
+    "曹昂",
+    "董承",
+    "向朗",
+    "董厥",
+    "死士",
+    "衛兵",
+    "遊騎兵",
+    "兵長",
+    "譙周",
+    "魏攸"
+  ],
+  "unknown": [
+    "40Y呂布",
+    "無双呂玲綺",
+    "無双関平",
+    "無双曹丕",
+    "無双小喬",
+    "無双星彩",
+    "無双朱然",
+    "無双大喬",
+    "無双甄姫",
+    "SP荀彧"
+  ],
+  "uniqueNative": 245,
+  "uniqueInherited": 185,
+  "total": 350,
+  "described": 31
+}

@@ -601,5 +601,13 @@
     "url": "https://github.com/mabutics/sangokushi-shinsen-tools/blob/main/data/readings.mjs",
     "checkedOn": "2027-01-01",
     "scope": "修飾語を除く本人名。補完分はゲーム内表記未照合。"
+  },
+  {
+    "id": "jp-tactics-20270101",
+    "title": "日本版ゲーム内名鑑「戦法」",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-01",
+    "scope": "武将別の固有・継承戦法名と継承なしの表示"
   }
 ]

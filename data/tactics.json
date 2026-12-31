@@ -101,7 +101,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0002"
+      "src-g-0002",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0002-a-r1",
@@ -130,7 +131,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0002"
+      "src-g-0002",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0002-b-r1",
@@ -173,7 +175,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0003"
+      "src-g-0003",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0003-a-r1",
@@ -203,7 +206,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0003"
+      "src-g-0003",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0003-b-r1",
@@ -250,7 +254,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0004"
+      "src-g-0004",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0004-a-r1",
@@ -280,7 +285,8 @@
     "playerUsable": true,
     "sources": [
       "src-g-0004",
-      "src-g-0010"
+      "src-g-0010",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0004-b-r1",
@@ -319,7 +325,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0005"
+      "src-g-0005",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0005-a-r1",
@@ -348,7 +355,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0005"
+      "src-g-0005",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0005-b-r1",
@@ -391,7 +399,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0006"
+      "src-g-0006",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0006-a-r1",
@@ -420,7 +429,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0006"
+      "src-g-0006",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0006-b-r1",
@@ -463,7 +473,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0007"
+      "src-g-0007",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0007-a-r1",
@@ -492,7 +503,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0007"
+      "src-g-0007",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0007-b-r1",
@@ -536,7 +548,8 @@
     "playerUsable": true,
     "sources": [
       "src-g-0008",
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-0008-a-r1",
@@ -565,7 +578,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0008"
+      "src-g-0008",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0008-b-r1",
@@ -608,7 +622,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0009"
+      "src-g-0009",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0009-a-r1",
@@ -637,7 +652,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0009"
+      "src-g-0009",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0009-b-r1",
@@ -663,7 +679,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0010"
+      "src-g-0010",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0010-a-r1",
@@ -689,7 +706,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0011"
+      "src-g-0011",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0011-a-r1",
@@ -715,7 +733,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0011"
+      "src-g-0011",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0011-b-r1",
@@ -741,7 +760,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0012"
+      "src-g-0012",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0012-a-r1",
@@ -767,7 +787,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0012"
+      "src-g-0012",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0012-b-r1",
@@ -793,7 +814,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0013"
+      "src-g-0013",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0013-a-r1",
@@ -819,7 +841,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0013"
+      "src-g-0013",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0013-b-r1",
@@ -845,7 +868,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0014"
+      "src-g-0014",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0014-a-r1",
@@ -871,7 +895,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0014"
+      "src-g-0014",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0014-b-r1",
@@ -897,7 +922,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0015"
+      "src-g-0015",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0015-a-r1",
@@ -923,7 +949,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0015"
+      "src-g-0015",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0015-b-r1",
@@ -1064,7 +1091,8 @@
     "sources": [
       "wiki-low-wu",
       "wiki-low-wei",
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-low-courage-r1",
@@ -1100,7 +1128,8 @@
     "playerUsable": true,
     "sources": [
       "wiki-low-wu",
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-low-inspire-r1",
@@ -1136,7 +1165,8 @@
     "playerUsable": true,
     "sources": [
       "wiki-low-wu",
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-low-aid-r1",
@@ -1172,7 +1202,8 @@
     "playerUsable": true,
     "sources": [
       "wiki-low-wei",
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-low-disrupt-r1",
@@ -1215,7 +1246,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1233,7 +1265,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1251,7 +1284,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1269,7 +1303,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1287,7 +1322,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1305,7 +1341,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1323,7 +1360,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1341,7 +1379,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1359,7 +1398,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1377,7 +1417,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1395,7 +1436,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1413,7 +1455,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1431,7 +1474,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1449,7 +1493,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1467,7 +1512,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1485,7 +1531,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1503,7 +1550,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1521,7 +1569,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1539,7 +1588,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1557,7 +1607,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1575,7 +1626,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1593,7 +1645,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1611,7 +1664,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1629,7 +1683,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1647,7 +1702,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1665,7 +1721,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1683,7 +1740,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1701,7 +1759,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1719,7 +1778,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1737,7 +1797,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1755,7 +1816,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1773,7 +1835,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1791,7 +1854,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1809,7 +1873,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1827,7 +1892,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1845,7 +1911,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1863,7 +1930,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1881,7 +1949,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1899,7 +1968,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1917,7 +1987,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1935,7 +2006,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1953,7 +2025,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1971,7 +2044,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -1989,7 +2063,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2007,7 +2082,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2025,7 +2101,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2043,7 +2120,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2061,7 +2139,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2079,7 +2158,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2097,7 +2177,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2115,7 +2196,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2133,7 +2215,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2151,7 +2234,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2169,7 +2253,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2187,7 +2272,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2205,7 +2291,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2223,7 +2310,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2241,7 +2329,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2259,7 +2348,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2277,7 +2367,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2295,7 +2386,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2313,7 +2405,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2331,7 +2424,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2349,7 +2443,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2367,7 +2462,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2385,7 +2481,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2403,7 +2500,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2421,7 +2519,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2439,7 +2538,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2457,7 +2557,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2475,7 +2576,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2493,7 +2595,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2511,7 +2614,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2529,7 +2633,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2547,7 +2652,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2565,7 +2671,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2583,7 +2690,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2601,7 +2709,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2619,7 +2728,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2637,7 +2747,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2655,7 +2766,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2673,7 +2785,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2691,7 +2804,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2709,7 +2823,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2727,7 +2842,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2745,7 +2861,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2763,7 +2880,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2781,7 +2899,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2799,7 +2918,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2817,7 +2937,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2835,7 +2956,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2853,7 +2975,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2871,7 +2994,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2889,7 +3013,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2907,7 +3032,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2915,7 +3041,7 @@
   },
   {
     "id": "t-native-g-jp-5-9ad8-89a7",
-    "name": "進軍整営",
+    "name": "進軍撃営",
     "rank": "S",
     "type": "アクティブ",
     "activationRate": null,
@@ -2925,7 +3051,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2943,7 +3070,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2961,7 +3089,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2979,7 +3108,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -2997,7 +3127,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3005,7 +3136,7 @@
   },
   {
     "id": "t-native-g-jp-5-6587-919c",
-    "name": "登鋒陷陣",
+    "name": "登鋒陥陣",
     "rank": "S",
     "type": "アクティブ",
     "activationRate": null,
@@ -3015,7 +3146,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3023,7 +3155,7 @@
   },
   {
     "id": "t-native-g-jp-5-83ef-96c4",
-    "name": "揚戦群雄",
+    "name": "搦戦群雄",
     "rank": "S",
     "type": "アクティブ",
     "activationRate": null,
@@ -3033,7 +3165,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3051,7 +3184,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3069,7 +3203,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3087,7 +3222,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3105,7 +3241,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3123,7 +3260,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3141,7 +3279,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3159,7 +3298,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3177,7 +3317,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3195,7 +3336,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3213,7 +3355,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3231,7 +3374,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3249,7 +3393,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3267,7 +3412,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3285,7 +3431,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3303,7 +3450,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3321,7 +3469,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3339,7 +3488,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3357,7 +3507,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3375,7 +3526,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3393,7 +3545,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3411,7 +3564,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3429,7 +3583,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3447,7 +3602,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3465,7 +3621,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3483,7 +3640,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3501,7 +3659,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3519,7 +3678,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3537,7 +3697,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3555,7 +3716,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3573,7 +3735,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3591,7 +3754,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3609,7 +3773,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3627,7 +3792,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3645,7 +3811,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3663,7 +3830,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3681,7 +3849,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3699,7 +3868,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3717,7 +3887,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3735,7 +3906,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3753,7 +3925,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3771,7 +3944,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3789,7 +3963,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3807,7 +3982,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3825,7 +4001,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3843,7 +4020,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3861,7 +4039,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3879,7 +4058,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3897,7 +4077,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3915,7 +4096,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3933,7 +4115,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3951,7 +4134,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3969,7 +4153,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -3987,7 +4172,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4005,7 +4191,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4023,7 +4210,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4041,7 +4229,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4059,7 +4248,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4077,7 +4267,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4095,7 +4286,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4113,7 +4305,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4131,7 +4324,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4149,7 +4343,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4167,7 +4362,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4185,7 +4381,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4203,7 +4400,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4221,7 +4419,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4239,7 +4438,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4257,7 +4457,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4275,7 +4476,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4293,7 +4495,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4311,7 +4514,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4329,7 +4533,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4347,7 +4552,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4365,7 +4571,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4383,7 +4590,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4401,7 +4609,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4419,7 +4628,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4437,7 +4647,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4455,7 +4666,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4473,7 +4685,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4491,7 +4704,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4509,7 +4723,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4527,7 +4742,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4545,7 +4761,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4563,7 +4780,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4581,7 +4799,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4599,7 +4818,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4617,7 +4837,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4635,7 +4856,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4653,7 +4875,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4671,7 +4894,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4689,7 +4913,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4707,7 +4932,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4725,7 +4951,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4743,7 +4970,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4761,7 +4989,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4779,7 +5008,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4797,7 +5027,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4815,7 +5046,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4833,7 +5065,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4851,7 +5084,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4869,7 +5103,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4887,7 +5122,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4905,7 +5141,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4923,7 +5160,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4941,7 +5179,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4959,7 +5198,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4977,7 +5217,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -4995,7 +5236,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5013,7 +5255,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5031,7 +5274,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5049,7 +5293,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5067,7 +5312,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5085,7 +5331,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5103,7 +5350,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5121,7 +5369,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5139,7 +5388,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5157,7 +5407,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5175,7 +5426,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5193,7 +5445,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5211,7 +5464,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5229,7 +5483,8 @@
     "levelEffects": null,
     "playerUsable": null,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5247,7 +5502,8 @@
     "levelEffects": null,
     "playerUsable": null,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5265,7 +5521,8 @@
     "levelEffects": null,
     "playerUsable": null,
     "sources": [
-      "jp-game-low-20270101"
+      "jp-game-low-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -5283,7 +5540,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-screen-yang-20270101"
+      "jp-screen-yang-20270101",
+      "jp-tactics-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "名鑑のLv.1表示。上昇量は未確認。",
@@ -5604,5 +5862,1373 @@
     "activationConditions": "最高コストの味方がアクティブか突撃を発動（自身を含み同値は配置順）",
     "target": "自身と混乱・砕心・燃焼のいずれかの敵",
     "description": "他の味方が戦場にいて自身の兵種適性が最低なら、通常攻撃の対象から外れ全属性が上昇。戦法に連動して対象の敵に確率で兵刃攻撃し、1ターン与ダメージを下げる。連動確率と攻撃・低下の効果量は武力依存。"
+  },
+  {
+    "id": "t-jp-5fe0-52c7-7fa9-70c8",
+    "name": "忠勇義烈",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-4e57-6575-4e0d-865e",
+    "name": "乗敵不虞",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-4e07-592b-4e0d-5f53",
+    "name": "万夫不当",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-8d74-6e6f-8e0f-706b",
+    "name": "赴湯踏火",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-76ca-5176-91d1-9f13",
+    "name": "益其金鼓",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-7d50-76df",
+    "name": "結盟",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-667a-8a08",
+    "name": "智計",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-5175-92d2",
+    "name": "兵鋒",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-4e07-8ecd-596a-5e25",
+    "name": "万軍奪帥",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-7b95-5f62-9663",
+    "name": "箕形陣",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-676f-4e2d-86c7-5f71",
+    "name": "杯中蛇影",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-96c4-56f3-5f85-6642",
+    "name": "雄図待時",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-66b4-623b-6063-7762",
+    "name": "暴戻恣睢",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-6b62-6208-70ba-6b66",
+    "name": "止戈為武",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-52df-5175-596e-6226",
+    "name": "募兵奮戦",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-56e0-5229-5236-6a29",
+    "name": "因利制権",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-4e0a-5175-7834-8b00",
+    "name": "上兵破謀",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-4e00-81f4-767e-616e",
+    "name": "一致百慮",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-8077-4eba-8da3-5411",
+    "name": "職人趣向",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-81f3-5584-6975-5730",
+    "name": "至善極地",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-920d-5175-632b-92ed",
+    "name": "鈍兵挫鋭",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-5b88-800c-5fc5-56fa",
+    "name": "守而必固",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-6a2a-6208-8e8d-99ac",
+    "name": "横戈躍馬",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-516b-9580-91d1-9396-306e-9663",
+    "name": "八門金鎖の陣",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-9b45-60d1",
+    "name": "魅惑",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-56db-9762-695a-6b4c",
+    "name": "四面楚歌",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-5947-7b56-5999-8a08",
+    "name": "奇策妙計",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-5408-8ecd-96c6-8846",
+    "name": "合軍集衆",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-7d76-5730-53cd-6483",
+    "name": "絶地反撃",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-6587-6b66-4e21-9053",
+    "name": "文武両道",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-9b5a-9c57-9663",
+    "name": "魚鱗陣",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-7114-9010-98a8-98db",
+    "name": "焔逐風飛",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-6a5f-5909-5236-52dd",
+    "name": "機変制勝",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-596e-6226-529b-95d8",
+    "name": "奮戦力闘",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-58eb-4e89-5148-8d74",
+    "name": "士争先赴",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-79fb-82b1-63a5-6728",
+    "name": "移花接木",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-5f62-6a5f-8ecd-7565",
+    "name": "形機軍略",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-5a01-8b00-5fc5-81f3",
+    "name": "威謀必至",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-6df1-8a08-9060-7565",
+    "name": "深計遠略",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-624d-6c17-7165-767a",
+    "name": "才気煥発",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-5947-8a08-826f-8b00",
+    "name": "奇計良謀",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-767e-9a0e-52ab-55b6",
+    "name": "百騎劫営",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-522e-76ee-76f8-5f85",
+    "name": "刮目相待",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-4e57-52dd-9577-99c6",
+    "name": "乗勝長駆",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-75be-98a8-8c6a-96e8",
+    "name": "疾風豪雨",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-5373-65ad-5373-6c7a",
+    "name": "即断即決",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-5175-7121-5e38-52e2",
+    "name": "兵無常勢",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-9ec4-5929-592a-5e73",
+    "name": "黄天太平",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-96c1-884c-9663",
+    "name": "雁行陣",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-97dc-5fc3-60d1-6575",
+    "name": "韜心惑敵",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-525b-67d4-4e00-4f53",
+    "name": "剛柔一体",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-6574-8ecd-7d4c-6b66",
+    "name": "整軍経武",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-7d4c-8853-653f-8981",
+    "name": "経術政要",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-7834-8ecd-5a01-52dd",
+    "name": "破軍威勝",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-514b-6575-5236-52dd",
+    "name": "克敵制勝",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-92d2-77e2-9663",
+    "name": "鋒矢陣",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-66ab-907f-5176-92d2",
+    "name": "暫避其鋒",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-6c88-7802-6c7a-6c34",
+    "name": "沈砂決水",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-7834-9663-7815-5805",
+    "name": "破陣砕堅",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-8a98-6575-6df1-5165",
+    "name": "誘敵深入",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-610f-6c17-885d-5929",
+    "name": "意気衝天",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-7aed-529b-4f50-8b00",
+    "name": "竭力佐謀",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-522e-9aa8-7642-6bd2",
+    "name": "刮骨療毒",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-529f-4e0d-5510-6350",
+    "name": "功不唐捐",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-667a-8a08-7834-8b00",
+    "name": "智計破謀",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-50be-56fd-50be-57ce",
+    "name": "傾国傾城",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-660f-8ff7-4e71-64fe",
+    "name": "昏迷乱擾",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-4ec1-8005-7121-6575",
+    "name": "仁者無敵",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-98a8-58f0-9db4-5533",
+    "name": "風声鶴唳",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-5f37-653b",
+    "name": "強攻",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-5043-65d7-606f-9f13",
+    "name": "偃旗息鼓",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-767e-932c-6210-92fc",
+    "name": "百錬成鋼",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-99c6-6563",
+    "name": "駆散",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-540d-6587-96f7-9707",
+    "name": "名文雷震",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-6d44-5316",
+    "name": "浄化",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
+  },
+  {
+    "id": "t-jp-8ffd-50b7",
+    "name": "追傷",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-tactics-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "名鑑で継承関係を確認。効果未確認"
   }
 ]

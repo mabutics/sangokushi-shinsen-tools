@@ -39,14 +39,15 @@ const report=['# 武将DB監査 '+meta.checkedOn+' / '+meta.version,'',
 'Lv.50の全6掲載値が同じ組（別版も含む。誤記とは断定しない） '+(repeated.map(names).join(' / ')||'なし'),'',
 'Lv.50の計算値 / 掲載値が異なる項目 '+diff.length+'件。推測による上書きは行わない。','',...diff.map(x=>'- '+x),'',
 '## 後続工程と任意項目','',
-'継承未関連 '+gs.filter(g=>!g.inheritedTacticId).length+'件。継承不可と未調査は未分離。初回実装時期の未記録 '+gs.filter(optional).length+'件は完成判定外。現行の利用・獲得条件は別途管理する。','',
+'継承なし '+gs.filter(g=>g.inheritanceStatus==='none').length+'件、未確認 '+gs.filter(g=>g.inheritanceStatus==='unknown').length+'件。初回実装時期の未記録 '+gs.filter(optional).length+'件は完成判定外。現行の利用・獲得条件は別途管理する。','',
 '戦法 '+ts.length+'件。以下の欠損数は戦法単位で、非該当の可能性を含む。レベル効果は中間レベルまで確定したことを意味しない。','',
 ...Object.entries(fields).map(([k,v])=>'- '+v+' '+ts.filter(t=>empty(t[k])).length+'件'),'',
 '## 武将別の全件明細','',
 '|武将|読み|必須欠損|資料差|初回実装（任意）|継承|固有戦法の未記録欄|',
 '|---|---|---|---|---|---|---|',
-...gs.map(g=>[g.name,g.kana,missing(g).join('、')||'なし',cs.filter(c=>c.generalId===g.id).map(c=>c.field).join('、')||'なし',g.introducedSeason??'未記録',byId.get(g.inheritedTacticId)?.name??'未関連',lacking(byId.get(g.inherentTacticId))].join('|')).map(s=>'|'+s+'|'),''];
+...gs.map(g=>[g.name,g.kana,missing(g).join('、')||'なし',cs.filter(c=>c.generalId===g.id).map(c=>c.field).join('、')||'なし',g.introducedSeason??'未記録',byId.get(g.inheritedTacticId)?.name??(g.inheritanceStatus==='none'?'なし':'未確認'),lacking(byId.get(g.inherentTacticId))].join('|')).map(s=>'|'+s+'|'),''];
 export const output=report.join('\n');
 if(process.argv.includes('--write'))await writeFile(new URL('../DB_AUDIT.md',import.meta.url),output);
 console.log(report.slice(0,20).join('\n'));
 if(errors.length)process.exitCode=1;
+

@@ -5,13 +5,13 @@
   "globalTotal": null,
   "globalCoverage": null,
   "complete": false,
-  "statsComplete": 80,
-  "metadataComplete": 249,
-  "inherentLinked": 22,
+  "statsComplete": 203,
+  "metadataComplete": 251,
+  "inherentLinked": 145,
   "inheritedLinked": 19,
   "fullyVerified": 0,
   "playerUsable": 248,
   "playerUsabilityUnknown": 4,
-  "conflicts": 20,
-  "checkedOn": "2026-12-31"
+  "conflicts": 35,
+  "checkedOn": "2027-01-01"
 }

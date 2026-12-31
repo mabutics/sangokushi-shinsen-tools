@@ -1,7 +1,7 @@
 {
-  "checkedOn": "2026-12-31",
+  "checkedOn": "2027-01-01",
   "generals": 252,
-  "tactics": 37,
+  "tactics": 160,
   "candidateRoster": 252,
   "missingCandidates": [],
   "missingStats": [
@@ -14,187 +14,11 @@
       "stat": "charm"
     },
     {
-      "id": "g-jp-5-53-50-99ac-8d85",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-99ac-8d85",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-95a2-7fbd",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-95a2-7fbd",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-99ac-8d85",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-99ac-8d85",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-8a31-891a",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-8a31-891a",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-8a31-891a",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-8a31-891a",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5178-97cb",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5178-97cb",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-5178-97cb",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-5178-97cb",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-7518-5be7",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-7518-5be7",
-      "stat": "charm"
-    },
-    {
       "id": "g-jp-5-7121-53cc-5442-73b2-7dba",
       "stat": "politics"
     },
     {
       "id": "g-jp-5-7121-53cc-5442-73b2-7dba",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-83ef-96c4",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-83ef-96c4",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9b4f-5ef6",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9b4f-5ef6",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-9f90-5fb3",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-9f90-5fb3",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9f90-5fb3",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9f90-5fb3",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-9ec4-5fe0",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-9ec4-5fe0",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9ec4-5fe0",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9ec4-5fe0",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5442-73b2-7dba",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5442-73b2-7dba",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-738b-53cc",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-738b-53cc",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5b6b-5c1a-9999",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5b6b-5c1a-9999",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5f35-82de",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5f35-82de",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5b6b-7b56",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5b6b-7b56",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-95a2-8208",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-95a2-8208",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-795d-878d",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-795d-878d",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9854-826f",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9854-826f",
       "stat": "charm"
     },
     {
@@ -206,139 +30,11 @@
       "stat": "charm"
     },
     {
-      "id": "g-jp-5-590f-4faf-60c7",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-590f-4faf-60c7",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5f90-6643",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5f90-6643",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-6587-919c",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-6587-919c",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5f35-90c3",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5f35-90c3",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5b6b-5805",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5b6b-5805",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-59dc-7dad",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-59dc-7dad",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-99ac-5cb1",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-99ac-5cb1",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5b5f-7372",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5b5f-7372",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-697d-9032",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-697d-9032",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-697d-9032",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-697d-9032",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-5b6b-5805",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-5b6b-5805",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-51cc-7d71",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-51cc-7d71",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5468-6cf0",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5468-6cf0",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9ad8-89a7",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9ad8-89a7",
-      "stat": "charm"
-    },
-    {
       "id": "g-jp-5-7121-53cc-66f9-4e15",
       "stat": "politics"
     },
     {
       "id": "g-jp-5-7121-53cc-66f9-4e15",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-95a2-9280-5c4f",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-95a2-9280-5c4f",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-99ac-96f2-9a04",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-99ac-96f2-9a04",
       "stat": "charm"
     },
     {
@@ -350,163 +46,11 @@
       "stat": "charm"
     },
     {
-      "id": "g-jp-5-53-50-8463-5353",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-8463-5353",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-8463-5353",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-8463-5353",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-5442-8499",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-5442-8499",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-4e8e-7981",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-4e8e-7981",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5140-7a81-9aa8",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5140-7a81-9aa8",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-516c-5b6b-74da",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-516c-5b6b-74da",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9127-827e",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9127-827e",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53b3-9854",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53b3-9854",
-      "stat": "charm"
-    },
-    {
       "id": "g-jp-5-7121-53cc-661f-5f69",
       "stat": "politics"
     },
     {
       "id": "g-jp-5-7121-53cc-661f-5f69",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-8881-7d39",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-8881-7d39",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-90dd-662d",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-90dd-662d",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5442-8499",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5442-8499",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9ad8-9806",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9ad8-9806",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-5f35-6881",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-5f35-6881",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-99ac-5fe0",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-99ac-5fe0",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-99ac-9a30",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-99ac-9a30",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-8463-767d",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-8463-767d",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-8881-8853",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-8881-8853",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-8881-7d39",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-8881-7d39",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-6728-9e7f-5927-738b",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-6728-9e7f-5927-738b",
       "stat": "charm"
     },
     {
@@ -518,179 +62,11 @@
       "stat": "charm"
     },
     {
-      "id": "g-jp-5-66f9-7d14",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-66f9-7d14",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9ec4-84cb",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9ec4-84cb",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9eb9-7fa9",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9eb9-7fa9",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9673-5230",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9673-5230",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-66f9-4ec1",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-66f9-4ec1",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-738b-5e73",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-738b-5e73",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-7a0b-666e",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-7a0b-666e",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-66f9-64cd",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-66f9-64cd",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-66f9-771f",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-66f9-771f",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-5468-745c",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-5468-745c",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5f35-6c0f",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5f35-6c0f",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-7687-752b-5d69",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-7687-752b-5d69",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-76e7-690d",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-76e7-690d",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-6736-601d-5927-738b",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-6736-601d-5927-738b",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-6e80-5bf5",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-6e80-5bf5",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9678-6297",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9678-6297",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-937e-4f1a",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-937e-4f1a",
-      "stat": "charm"
-    },
-    {
       "id": "g-jp-5-7121-53cc-5927-55ac",
       "stat": "politics"
     },
     {
       "id": "g-jp-5-7121-53cc-5927-55ac",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-5f35-5b9d",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-5f35-5b9d",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5f90-5eb6",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5f90-5eb6",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9673-5bae",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9673-5bae",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9b6f-7c9b",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9b6f-7c9b",
       "stat": "charm"
     },
     {
@@ -702,454 +78,6 @@
       "stat": "charm"
     },
     {
-      "id": "g-jp-5-738b-7570",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-738b-7570",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-7a0b-6631",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-7a0b-6631",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5f35-6625-83ef",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5f35-6625-83ef",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5f35-8b72",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5f35-8b72",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-6cd5-6b63",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-6cd5-6b63",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-8af8-845b-606a",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-8af8-845b-606a",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9f90-7d71",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9f90-7d71",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-6cd5-6b63",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-6cd5-6b63",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-8af8-845b-4eae",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-8af8-845b-4eae",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-6cae-6388",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-6cae-6388",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-738b-5143-59eb",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-738b-5143-59eb",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9ec4-6708-82f1",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9ec4-6708-82f1",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-5289-66c4",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-5289-66c4",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-8c82-8749",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-8c82-8749",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-8c82-8749",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-8c82-8749",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5f35-89d2",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5f35-89d2",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-7530-8c4a",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-7530-8c4a",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-674e-5112",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-674e-5112",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-4f0a-7c4d",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-4f0a-7c4d",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-4f55-6c0f",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-4f55-6c0f",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-8340-6538",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-8340-6538",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-9ec4-6708-82f1",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-9ec4-6708-82f1",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-8340-5f67",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-8340-5f67",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-83ef-4f57",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-83ef-4f57",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-8a31-6538",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-8a31-6538",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-90ed-5609",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-90ed-5609",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5de6-6148",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5de6-6148",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-90ed-5609",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-90ed-5609",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-8521-7430",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-8521-7430",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53-50-6b69-7df4-5e2b",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53-50-6b69-7df4-5e2b",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-4e8e-5409",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-4e8e-5409",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9112-6c0f",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9112-6c0f",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-99ac-921e",
-      "stat": "strength"
-    },
-    {
-      "id": "g-jp-5-99ac-921e",
-      "stat": "intelligence"
-    },
-    {
-      "id": "g-jp-5-99ac-921e",
-      "stat": "leadership"
-    },
-    {
-      "id": "g-jp-5-99ac-921e",
-      "stat": "speed"
-    },
-    {
-      "id": "g-jp-5-99ac-921e",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-99ac-921e",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-9673-7fa3",
-      "stat": "strength"
-    },
-    {
-      "id": "g-jp-5-9673-7fa3",
-      "stat": "intelligence"
-    },
-    {
-      "id": "g-jp-5-9673-7fa3",
-      "stat": "leadership"
-    },
-    {
-      "id": "g-jp-5-9673-7fa3",
-      "stat": "speed"
-    },
-    {
-      "id": "g-jp-5-9673-7fa3",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-9673-7fa3",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-66f9-690d",
-      "stat": "strength"
-    },
-    {
-      "id": "g-jp-5-66f9-690d",
-      "stat": "intelligence"
-    },
-    {
-      "id": "g-jp-5-66f9-690d",
-      "stat": "leadership"
-    },
-    {
-      "id": "g-jp-5-66f9-690d",
-      "stat": "speed"
-    },
-    {
-      "id": "g-jp-5-66f9-690d",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-66f9-690d",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-8521-9095",
-      "stat": "strength"
-    },
-    {
-      "id": "g-jp-5-8521-9095",
-      "stat": "intelligence"
-    },
-    {
-      "id": "g-jp-5-8521-9095",
-      "stat": "leadership"
-    },
-    {
-      "id": "g-jp-5-8521-9095",
-      "stat": "speed"
-    },
-    {
-      "id": "g-jp-5-8521-9095",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-8521-9095",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-66f9-4e15",
-      "stat": "strength"
-    },
-    {
-      "id": "g-jp-5-66f9-4e15",
-      "stat": "intelligence"
-    },
-    {
-      "id": "g-jp-5-66f9-4e15",
-      "stat": "leadership"
-    },
-    {
-      "id": "g-jp-5-66f9-4e15",
-      "stat": "speed"
-    },
-    {
-      "id": "g-jp-5-66f9-4e15",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-66f9-4e15",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5927-55ac",
-      "stat": "strength"
-    },
-    {
-      "id": "g-jp-5-5927-55ac",
-      "stat": "intelligence"
-    },
-    {
-      "id": "g-jp-5-5927-55ac",
-      "stat": "leadership"
-    },
-    {
-      "id": "g-jp-5-5927-55ac",
-      "stat": "speed"
-    },
-    {
-      "id": "g-jp-5-5927-55ac",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5927-55ac",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-53f8-99ac-5fbd",
-      "stat": "strength"
-    },
-    {
-      "id": "g-jp-5-53f8-99ac-5fbd",
-      "stat": "intelligence"
-    },
-    {
-      "id": "g-jp-5-53f8-99ac-5fbd",
-      "stat": "leadership"
-    },
-    {
-      "id": "g-jp-5-53f8-99ac-5fbd",
-      "stat": "speed"
-    },
-    {
-      "id": "g-jp-5-53f8-99ac-5fbd",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-53f8-99ac-5fbd",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5c0f-55ac",
-      "stat": "strength"
-    },
-    {
-      "id": "g-jp-5-5c0f-55ac",
-      "stat": "intelligence"
-    },
-    {
-      "id": "g-jp-5-5c0f-55ac",
-      "stat": "leadership"
-    },
-    {
-      "id": "g-jp-5-5c0f-55ac",
-      "stat": "speed"
-    },
-    {
-      "id": "g-jp-5-5c0f-55ac",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5c0f-55ac",
-      "stat": "charm"
-    },
-    {
       "id": "g-jp-3-865e-7ffb",
       "stat": "strength"
     },
@@ -1579,102 +507,6 @@
     },
     {
       "id": "g-jp-1-5175-9577",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-7504-6c0f",
-      "stat": "strength"
-    },
-    {
-      "id": "g-jp-5-7504-6c0f",
-      "stat": "intelligence"
-    },
-    {
-      "id": "g-jp-5-7504-6c0f",
-      "stat": "leadership"
-    },
-    {
-      "id": "g-jp-5-7504-6c0f",
-      "stat": "speed"
-    },
-    {
-      "id": "g-jp-5-7504-6c0f",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-7504-6c0f",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-8340-5f67",
-      "stat": "strength"
-    },
-    {
-      "id": "g-jp-5-8340-5f67",
-      "stat": "intelligence"
-    },
-    {
-      "id": "g-jp-5-8340-5f67",
-      "stat": "leadership"
-    },
-    {
-      "id": "g-jp-5-8340-5f67",
-      "stat": "speed"
-    },
-    {
-      "id": "g-jp-5-8340-5f67",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-8340-5f67",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5f35-7d18",
-      "stat": "strength"
-    },
-    {
-      "id": "g-jp-5-5f35-7d18",
-      "stat": "intelligence"
-    },
-    {
-      "id": "g-jp-5-5f35-7d18",
-      "stat": "leadership"
-    },
-    {
-      "id": "g-jp-5-5f35-7d18",
-      "stat": "speed"
-    },
-    {
-      "id": "g-jp-5-5f35-7d18",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5f35-7d18",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-5f35-662d",
-      "stat": "strength"
-    },
-    {
-      "id": "g-jp-5-5f35-662d",
-      "stat": "intelligence"
-    },
-    {
-      "id": "g-jp-5-5f35-662d",
-      "stat": "leadership"
-    },
-    {
-      "id": "g-jp-5-5f35-662d",
-      "stat": "speed"
-    },
-    {
-      "id": "g-jp-5-5f35-662d",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-5f35-662d",
       "stat": "charm"
     },
     {
@@ -2203,30 +1035,6 @@
     },
     {
       "id": "g-jp-2-8b59-5468",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-848b-742c",
-      "stat": "strength"
-    },
-    {
-      "id": "g-jp-5-848b-742c",
-      "stat": "intelligence"
-    },
-    {
-      "id": "g-jp-5-848b-742c",
-      "stat": "leadership"
-    },
-    {
-      "id": "g-jp-5-848b-742c",
-      "stat": "speed"
-    },
-    {
-      "id": "g-jp-5-848b-742c",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-848b-742c",
       "stat": "charm"
     }
   ],
@@ -2267,15 +1075,138 @@
     "t-low-courage",
     "t-low-inspire",
     "t-low-aid",
-    "t-low-disrupt"
+    "t-low-disrupt",
+    "t-native-g-jp-5-53-50-8340-5f67",
+    "t-native-g-jp-5-53-50-95a2-7fbd",
+    "t-native-g-jp-5-9f90-7d71",
+    "t-native-g-jp-5-99ac-8d85",
+    "t-native-g-jp-5-53-50-5b6b-5805",
+    "t-native-g-jp-5-53-50-5442-8499",
+    "t-native-g-jp-5-5b6b-5c1a-9999",
+    "t-native-g-jp-5-5f35-7d18",
+    "t-native-g-jp-5-5f35-662d",
+    "t-native-g-jp-5-53-50-99ac-8d85",
+    "t-native-g-jp-5-53-50-8881-7d39",
+    "t-native-g-jp-5-5b5f-7372",
+    "t-native-g-jp-5-4e8e-5409",
+    "t-native-g-jp-5-53-50-66f9-64cd",
+    "t-native-g-jp-5-8463-5353",
+    "t-native-g-jp-5-53-50-697d-9032",
+    "t-native-g-jp-5-53-50-5178-97cb",
+    "t-native-g-jp-5-53-50-8a31-891a",
+    "t-native-g-jp-5-53-50-66f9-771f",
+    "t-native-g-jp-5-53-50-5289-66c4",
+    "t-native-g-jp-5-53-50-9f90-5fb3",
+    "t-native-g-jp-5-53-50-90ed-5609",
+    "t-native-g-jp-5-99ac-921e",
+    "t-native-g-jp-5-738b-7570",
+    "t-native-g-jp-5-9673-7fa3",
+    "t-native-g-jp-5-66f9-690d",
+    "t-native-g-jp-5-8a31-891a",
+    "t-native-g-jp-5-5f35-90c3",
+    "t-native-g-jp-5-90dd-662d",
+    "t-native-g-jp-5-66f9-4ec1",
+    "t-native-g-jp-5-7504-6c0f",
+    "t-native-g-jp-5-7a0b-6631",
+    "t-native-g-jp-5-8340-5f67",
+    "t-native-g-jp-5-8340-6538",
+    "t-native-g-jp-5-5178-97cb",
+    "t-native-g-jp-5-5f90-6643",
+    "t-native-g-jp-5-590f-4faf-60c7",
+    "t-native-g-jp-5-937e-4f1a",
+    "t-native-g-jp-5-53-50-9ec4-5fe0",
+    "t-native-g-jp-5-53-50-6cd5-6b63",
+    "t-native-g-jp-5-53-50-8af8-845b-4eae",
+    "t-native-g-jp-5-4f0a-7c4d",
+    "t-native-g-jp-5-53b3-9854",
+    "t-native-g-jp-5-5f35-82de",
+    "t-native-g-jp-5-95a2-8208",
+    "t-native-g-jp-5-99ac-5cb1",
+    "t-native-g-jp-5-95a2-9280-5c4f",
+    "t-native-g-jp-5-99ac-96f2-9a04",
+    "t-native-g-jp-5-9673-5230",
+    "t-native-g-jp-5-59dc-7dad",
+    "t-native-g-jp-5-9b4f-5ef6",
+    "t-native-g-jp-5-9ec4-5fe0",
+    "t-native-g-jp-5-53-50-6b69-7df4-5e2b",
+    "t-native-g-jp-5-53-50-5468-745c",
+    "t-native-g-jp-5-99ac-5fe0",
+    "t-native-g-jp-5-51cc-7d71",
+    "t-native-g-jp-5-9b6f-7c9b",
+    "t-native-g-jp-5-7518-5be7",
+    "t-native-g-jp-5-5468-6cf0",
+    "t-native-g-jp-5-5442-8499",
+    "t-native-g-jp-5-5b6b-5805",
+    "t-native-g-jp-5-9678-6297",
+    "t-native-g-jp-5-53-50-5f35-5b9d",
+    "t-native-g-jp-5-9eb9-7fa9",
+    "t-native-g-jp-5-8a31-6538",
+    "t-native-g-jp-5-6736-601d-5927-738b",
+    "t-native-g-jp-5-6cae-6388",
+    "t-native-g-jp-5-8881-8853",
+    "t-native-g-jp-5-7530-8c4a",
+    "t-native-g-jp-5-5442-73b2-7dba",
+    "t-native-g-jp-5-795d-878d",
+    "t-native-g-jp-5-5140-7a81-9aa8",
+    "t-native-g-jp-5-516c-5b6b-74da",
+    "t-native-g-jp-5-5f35-89d2",
+    "t-native-g-jp-5-53-50-76e7-690d",
+    "t-native-g-jp-5-53-50-8c82-8749",
+    "t-native-g-jp-5-53-50-8463-5353",
+    "t-native-g-jp-5-53-50-7687-752b-5d69",
+    "t-native-g-jp-5-8521-9095",
+    "t-native-g-jp-5-8881-7d39",
+    "t-native-g-jp-5-6e80-5bf5",
+    "t-native-g-jp-5-738b-53cc",
+    "t-native-g-jp-5-738b-5143-59eb",
+    "t-native-g-jp-5-66f9-7d14",
+    "t-native-g-jp-5-4e8e-7981",
+    "t-native-g-jp-5-697d-9032",
+    "t-native-g-jp-5-9127-827e",
+    "t-native-g-jp-5-9f90-5fb3",
+    "t-native-g-jp-5-90ed-5609",
+    "t-native-g-jp-5-848b-742c",
+    "t-native-g-jp-5-738b-5e73",
+    "t-native-g-jp-5-5f90-5eb6",
+    "t-native-g-jp-5-9ec4-84cb",
+    "t-native-g-jp-5-7a0b-666e",
+    "t-native-g-jp-5-5b6b-7b56",
+    "t-native-g-jp-5-53-50-5f35-6881",
+    "t-native-g-jp-5-9ad8-89a7",
+    "t-native-g-jp-5-6728-9e7f-5927-738b",
+    "t-native-g-jp-5-674e-5112",
+    "t-native-g-jp-5-9ad8-9806",
+    "t-native-g-jp-5-99ac-9a30",
+    "t-native-g-jp-5-6587-919c",
+    "t-native-g-jp-5-83ef-96c4",
+    "t-native-g-jp-5-9854-826f",
+    "t-native-g-jp-5-5de6-6148",
+    "t-native-g-jp-5-5f35-8b72",
+    "t-native-g-jp-5-83ef-4f57",
+    "t-native-g-jp-5-66f9-4e15",
+    "t-native-g-jp-5-53-50-9ec4-6708-82f1",
+    "t-native-g-jp-5-5f35-6c0f",
+    "t-native-g-jp-5-9ec4-6708-82f1",
+    "t-native-g-jp-5-6cd5-6b63",
+    "t-native-g-jp-5-8af8-845b-606a",
+    "t-native-g-jp-5-5927-55ac",
+    "t-native-g-jp-5-9673-5bae",
+    "t-native-g-jp-5-53f8-99ac-5fbd",
+    "t-native-g-jp-5-4f55-6c0f",
+    "t-native-g-jp-5-8c82-8749",
+    "t-native-g-jp-5-5f35-6625-83ef",
+    "t-native-g-jp-5-5c0f-55ac",
+    "t-native-g-jp-5-9112-6c0f",
+    "t-native-g-jp-5-8463-767d",
+    "t-native-g-jp-5-8521-7430"
   ],
   "globalTotal": null,
   "globalCoverage": null,
-  "statsComplete": 80,
-  "lv50Complete": 250,
-  "metadataComplete": 249,
+  "statsComplete": 203,
+  "lv50Complete": 252,
+  "metadataComplete": 251,
   "fullyVerified": 0,
-  "conflictCount": 20,
+  "conflictCount": 35,
   "unknownPlayerUsability": 4,
   "complete": false,
   "errors": [],

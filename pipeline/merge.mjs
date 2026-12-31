@@ -36,6 +36,28 @@ export function mergeBulk(input){
  for(const r of roster)ensure(r.name,r.rarity,r.source);
  for(const snapshot of input.snapshots){
   if(snapshot.region!=='JP')throw new Error('海外版データはJPマスターに自動統合しない: '+snapshot.id);
+  if(snapshot.format==='game'){
+   sources.push({id:snapshot.id,title:'日本版ゲーム内名鑑（提供動画・非公開）',kind:'private-game',url:null,checkedOn:snapshot.checkedOn,scope:'Lv.1 表示。シーズン未確認。戦法名は目視転記・再照合待ち。'});
+   const seen=new Set();
+   for(const [name,second,base,growth,faction,cost,grades,skill,type] of snapshot.rows){
+    if(seen.has(name)||!Number.isFinite(second)||second<0||base.length!==6||growth.length!==6||![...base,...growth].every(v=>Number.isFinite(v)&&v>=0)||!/^[SABC]{5}$/.test(grades)||!skill)throw Error('動画入力不正 '+name);
+    seen.add(name);
+    const g=ensure(name,5,snapshot.id);
+    g.capture={sourceId:snapshot.id,second,season:null};
+    const record=(path,value)=>observe(g,path,value,snapshot.id,500,'game-screen');
+    for(const [path,value] of Object.entries({name,rarity:5,faction,cost,playerUsable:true}))record(path,value);
+    STAT_KEYS.forEach((k,i)=>{record('base.'+k,base[i]);record('growth.'+k,growth[i]);});
+    TROOP_KEYS.forEach((k,i)=>record('aptitudes.'+k,grades[i]));
+    let t=tactics.find(t=>t.id===g.inherentTacticId);
+    if(t&&t.name!==skill)throw Error('固有戦法の照合が必要 '+name);
+    if(!t){
+     t={id:'t-native-'+g.id,name:skill,rank:'S',type,activationRate:null,activationConditions:null,target:null,description:null,levelEffects:null,playerUsable:true,sources:[snapshot.id],checkedOn:snapshot.checkedOn,verification:'transcribed',introducedSeason:null};
+     tactics.push(t);
+    }
+    record('inherentTacticId',t.id);
+   }
+   continue;
+  }
   if(!/^https:\/\//.test(snapshot.url))throw new Error('出典URL不正');
   if(!sources.some(s=>s.id===snapshot.id))sources.push({id:snapshot.id,title:snapshot.id.startsWith('bulk-navi')?'真戦ナビ：能力一覧（一括抽出）':'shinsen-wiki：武将一覧（一括抽出）',url:snapshot.url,kind:'secondary',checkedOn:snapshot.checkedOn,publishedOrUpdatedOn:snapshot.updatedOn,method:'公開一覧の表セルをプログラムで抽出。画像・記事本文・評価順位は保存しない。',scope:'日本語版資料。最新日本版の全件公式照合は未完了。Wikiの更新日時と内容の整合も未確認。',rights:'数値・名称等の事実のみ抽出。公開ページのrobotsと規約を確認。画像・本文の転載許諾を意味しない。'});
   const localKeys=new Set();

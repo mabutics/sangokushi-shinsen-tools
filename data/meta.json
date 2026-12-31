@@ -2,7 +2,7 @@
   "schemaVersion": "1.1.0",
   "version": "1.2.0",
   "status": "beta",
-  "checkedOn": "2026-12-31",
+  "checkedOn": "2027-01-01",
   "region": "JP",
   "coverage": "partial",
   "totalPlayerGenerals": null,
@@ -32,14 +32,14 @@
     "globalTotal": null,
     "globalCoverage": null,
     "complete": false,
-    "statsComplete": 80,
-    "metadataComplete": 249,
-    "inherentLinked": 22,
+    "statsComplete": 203,
+    "metadataComplete": 251,
+    "inherentLinked": 145,
     "inheritedLinked": 19,
     "fullyVerified": 0,
     "playerUsable": 248,
     "playerUsabilityUnknown": 4,
-    "conflicts": 20,
-    "checkedOn": "2026-12-31"
+    "conflicts": 35,
+    "checkedOn": "2027-01-01"
   }
 }

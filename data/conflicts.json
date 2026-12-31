@@ -30,7 +30,7 @@
     "name": "SP朱儁",
     "field": "faction",
     "selected": "漢",
-    "selectedSource": "bulk-wiki-5",
+    "selectedSource": "jp-game-20270101",
     "observations": [
       {
         "value": "群",
@@ -47,6 +47,14 @@
         "region": "JP",
         "status": "source-reported",
         "sourceName": "SP朱儁"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "SP朱儁"
       }
     ],
     "resolution": "pending"
@@ -56,7 +64,7 @@
     "name": "SP朱儁",
     "field": "growth.speed",
     "selected": 1.01,
-    "selectedSource": "src-g-0009",
+    "selectedSource": "jp-game-20270101",
     "observations": [
       {
         "value": 1.01,
@@ -72,6 +80,14 @@
         "checkedOn": "2026-12-31",
         "region": "JP",
         "status": "source-reported",
+        "sourceName": "SP朱儁"
+      },
+      {
+        "value": 1.01,
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
         "sourceName": "SP朱儁"
       }
     ],
@@ -98,14 +114,170 @@
     "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
   },
   {
+    "generalId": "g-jp-5-5178-97cb",
+    "name": "典韋",
+    "field": "aptitudes.cavalry",
+    "selected": "B",
+    "selectedSource": "jp-game-20270101",
+    "observations": [
+      {
+        "value": "A",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "典韋"
+      },
+      {
+        "value": "B",
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "典韋"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-5-53-50-5178-97cb",
+    "name": "SP典韋",
+    "field": "aptitudes.cavalry",
+    "selected": "B",
+    "selectedSource": "jp-game-20270101",
+    "observations": [
+      {
+        "value": "A",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "SP典韋"
+      },
+      {
+        "value": "B",
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "SP典韋"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-5-738b-53cc",
+    "name": "王双",
+    "field": "aptitudes.siege",
+    "selected": "C",
+    "selectedSource": "jp-game-20270101",
+    "observations": [
+      {
+        "value": "B",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "王双"
+      },
+      {
+        "value": "C",
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "王双"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
     "generalId": "g-jp-5-795d-878d",
     "name": "祝融",
-    "field": "level50.leadership",
-    "selected": 134.96,
-    "reported": 124.96,
+    "field": "base.leadership",
+    "selected": 74,
+    "selectedSource": "jp-game-20270101",
+    "observations": [
+      {
+        "value": 84,
+        "sourceId": "bulk-navi-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "祝融"
+      },
+      {
+        "value": 74,
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "祝融"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-5-590f-4faf-60c7",
+    "name": "夏侯惇",
+    "field": "aptitudes.shield",
+    "selected": "S",
+    "selectedSource": "jp-game-20270101",
+    "observations": [
+      {
+        "value": "A",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "夏侯惇"
+      },
+      {
+        "value": "S",
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "夏侯惇"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-5-697d-9032",
+    "name": "楽進",
+    "field": "level50.charm",
+    "selected": 80.19,
+    "reported": 83.19,
     "sourceId": "bulk-wiki-5",
     "resolution": "pending",
     "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-51cc-7d71",
+    "name": "凌統",
+    "field": "aptitudes.shield",
+    "selected": "B",
+    "selectedSource": "jp-game-20270101",
+    "observations": [
+      {
+        "value": "A",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "凌統"
+      },
+      {
+        "value": "B",
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "凌統"
+      }
+    ],
+    "resolution": "pending"
   },
   {
     "generalId": "g-jp-5-53-50-5442-8499",
@@ -120,12 +292,28 @@
   {
     "generalId": "g-jp-5-5442-8499",
     "name": "呂蒙",
-    "field": "level50.strength",
-    "selected": 169.32,
-    "reported": 163.32,
-    "sourceId": "bulk-wiki-5",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "field": "base.strength",
+    "selected": 81,
+    "selectedSource": "jp-game-20270101",
+    "observations": [
+      {
+        "value": 87,
+        "sourceId": "bulk-navi-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "呂蒙"
+      },
+      {
+        "value": 81,
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "呂蒙"
+      }
+    ],
+    "resolution": "pending"
   },
   {
     "generalId": "g-jp-5-7a0b-666e",
@@ -148,14 +336,40 @@
     "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
   },
   {
-    "generalId": "g-jp-5-738b-7570",
-    "name": "王異",
-    "field": "level50.speed",
-    "selected": 76.91,
-    "reported": 77.91,
+    "generalId": "g-jp-5-5f35-6c0f",
+    "name": "張氏",
+    "field": "level50.charm",
+    "selected": 73.03,
+    "reported": 68.13,
     "sourceId": "bulk-wiki-5",
     "resolution": "pending",
     "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-738b-7570",
+    "name": "王異",
+    "field": "base.speed",
+    "selected": 49,
+    "selectedSource": "jp-game-20270101",
+    "observations": [
+      {
+        "value": 48,
+        "sourceId": "bulk-navi-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "王異"
+      },
+      {
+        "value": 49,
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "王異"
+      }
+    ],
+    "resolution": "pending"
   },
   {
     "generalId": "g-jp-5-9f90-7d71",
@@ -178,11 +392,57 @@
     "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
   },
   {
+    "generalId": "g-jp-5-738b-5143-59eb",
+    "name": "王元姫",
+    "field": "aptitudes.siege",
+    "selected": "C",
+    "selectedSource": "jp-game-20270101",
+    "observations": [
+      {
+        "value": "B",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "王元姫"
+      },
+      {
+        "value": "C",
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "王元姫"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
     "generalId": "g-jp-5-90ed-5609",
     "name": "郭嘉",
     "field": "level50.leadership",
     "selected": 157.58,
     "reported": 157.38,
+    "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-53-50-6b69-7df4-5e2b",
+    "name": "SP歩練師",
+    "field": "level50.politics",
+    "selected": 150.4,
+    "reported": 116.1,
+    "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-53-50-6b69-7df4-5e2b",
+    "name": "SP歩練師",
+    "field": "level50.charm",
+    "selected": 148.49,
+    "reported": 142.61,
     "sourceId": "bulk-wiki-5",
     "resolution": "pending",
     "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
@@ -254,5 +514,119 @@
     "sourceId": "bulk-wiki-4",
     "resolution": "pending",
     "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-66f9-4e15",
+    "name": "曹丕",
+    "field": "level50.intelligence",
+    "selected": 173.65,
+    "reported": 176.65,
+    "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-7504-6c0f",
+    "name": "甄氏",
+    "field": "aptitudes.cavalry",
+    "selected": "C",
+    "selectedSource": "jp-game-20270101",
+    "observations": [
+      {
+        "value": "B",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "甄氏"
+      },
+      {
+        "value": "C",
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "甄氏"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-5-7504-6c0f",
+    "name": "甄氏",
+    "field": "aptitudes.shield",
+    "selected": "C",
+    "selectedSource": "jp-game-20270101",
+    "observations": [
+      {
+        "value": "B",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "甄氏"
+      },
+      {
+        "value": "C",
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "甄氏"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-5-7504-6c0f",
+    "name": "甄氏",
+    "field": "aptitudes.archer",
+    "selected": "B",
+    "selectedSource": "jp-game-20270101",
+    "observations": [
+      {
+        "value": "C",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "甄氏"
+      },
+      {
+        "value": "B",
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "甄氏"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-5-7504-6c0f",
+    "name": "甄氏",
+    "field": "aptitudes.siege",
+    "selected": "C",
+    "selectedSource": "jp-game-20270101",
+    "observations": [
+      {
+        "value": "B",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "甄氏"
+      },
+      {
+        "value": "C",
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "甄氏"
+      }
+    ],
+    "resolution": "pending"
   }
 ]

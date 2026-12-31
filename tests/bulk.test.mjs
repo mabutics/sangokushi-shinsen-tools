@@ -9,12 +9,12 @@ const read=async path=>JSON.parse(await readFile(new URL('../'+path,import.meta.
 const [gs,ts,ss,rs,snapshots,coverage,conflicts]=await Promise.all(['data/generals.json','data/tactics.json','data/sources.json','data/roster.json','data/bulk/snapshots.json','data/coverage.json','data/conflicts.json'].map(read));
 test('5一覧の444行を名寄せし、252件を部分収録する',()=>{
  assert.deepEqual(snapshots.map(s=>s.rows.length),[59,135,146,59,45]);assert.equal(gs.length,252);assert.equal(new Set(gs.map(g=>g.id)).size,252);assert.equal(rs.length,252);assert.equal(coverage.knownRosterMissing,0);assert.equal(coverage.globalCoverage,null);assert.equal(coverage.fullyVerified,0);
- assert.equal(coverage.statsComplete,80);assert.equal(coverage.metadataComplete,249);assert.equal(coverage.conflicts,20);
- assert.ok(gs.some(g=>g.name==='蒋琬'));assert.ok(gs.filter(g=>g.faction==='漢').length>=10);
+ assert.equal(coverage.statsComplete,203);assert.equal(coverage.metadataComplete,251);assert.equal(coverage.conflicts,35);
+ assert.ok(gs.some(g=>g.name==='死士'));assert.ok(gs.filter(g=>g.faction==='漢').length>=10);
 });
 test('Lv.50だけの情報から初期値・成長を逆算しない',()=>{
- const g=gs.find(g=>g.name==='蒋琬');assert.equal(g.base.strength,null);assert.equal(g.growth.strength,null);assert.equal(ability(g,'strength',50),69.28);assert.equal(ability(g,'strength',1),null);assert.equal(ability(g,'strength',49),null);
- const a=gs.find(g=>g.name==='甘寧');assert.equal(a.base.politics,null);assert.equal(ability(a,'politics',50),39.56);assert.equal(ability(a,'politics',20),null);
+ const g=gs.find(g=>g.name==='死士');assert.equal(g.base.strength,null);assert.equal(g.growth.strength,null);assert.equal(ability(g,'strength',50),13.43);assert.equal(ability(g,'strength',1),null);assert.equal(ability(g,'strength',49),null);
+ const a=gs.find(g=>g.name==='甘寧');assert.equal(a.base.politics,18);assert.equal(ability(a,'politics',50),39.56);assert.equal(ability(a,'politics',20),26.36);
 });
 test('不一致を保持し、朱儁の旧速度で上書きしない',()=>{
  const g=gs.find(g=>g.id==='g-0008');assert.equal(g.base.speed,49);const c=conflicts.find(c=>c.generalId===g.id&&c.field==='base.speed');assert.deepEqual(c.observations.map(o=>o.value),[49,29]);
@@ -23,7 +23,7 @@ test('不一致を保持し、朱儁の旧速度で上書きしない',()=>{
 });
 test('未確認の素材カードは検索できるが標準順位に含めない',()=>{
  const g=gs.find(g=>g.name==='死士');assert.equal(g.playerUsable,null);assert.equal(filterGenerals(gs,{q:'死士'}).length,1);assert.ok(!ranking(gs,'strength',50).some(r=>r.general.id===g.id));
- const report=coverageReport(gs,ts,rs);assert.equal(report.unknownPlayerUsability,4);assert.equal(report.lv50Complete,250);
+ const report=coverageReport(gs,ts,rs);assert.equal(report.unknownPlayerUsability,4);assert.equal(report.lv50Complete,252);
 });
 test('差分は追加・削除・項目変更を検出する',()=>{
  const before=[{id:'a',name:'甲',rarity:5,base:{strength:0}},{id:'b',name:'乙',rarity:4}];
@@ -49,4 +49,19 @@ test('robotsの最長一致、用途指定、クエリ制限を遵守する',()=
  assert.equal(robotsAllowed(navi,'https://example.org/ranking/').allowed,true);assert.equal(robotsAllowed(navi,'https://example.org/wp-admin/edit').allowed,false);assert.equal(robotsAllowed(navi,'https://example.org/wp-admin/admin-ajax.php').allowed,true);
  assert.equal(robotsAllowed('User-agent: *\nDisallow: /*?','https://example.org/page?cmd=edit').allowed,false);
  assert.equal(robotsAllowed('User-agent: *\nContent-Signal: search=yes,use=reference\nAllow: /','https://example.org/page').allowed,false);
+});
+test('ゲーム名鑑の星5は時刻と全能力・適性・固有戦法を保持する',()=>{
+ const cards=gs.filter(g=>g.capture);
+ assert.equal(cards.length,139);
+ for(const g of cards){
+  assert.equal(g.rarity,5);
+  assert.ok(g.capture.second>=0&&g.capture.second<262.22);
+  assert.equal(g.completeness.base,6);assert.equal(g.completeness.growth,6);assert.equal(g.completeness.aptitudes,5);
+  assert.ok(ts.some(t=>t.id===g.inherentTacticId));
+  assert.equal(g.fieldEvidence['base.strength'].selectedSource,g.capture.sourceId);
+ }
+ for(const name of ['曹操','姜維'])assert.equal(cards.find(g=>g.name===name).base.speed,64);
+ assert.equal(cards.find(g=>g.name==='徐庶').base.strength,64);
+ assert.equal(cards.find(g=>g.name==='董卓').cost,7);
+ assert.equal(cards.find(g=>g.name==='SP董卓').cost,6);
 });

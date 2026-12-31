@@ -633,5 +633,13 @@
     "url": null,
     "checkedOn": "2027-01-01",
     "scope": "名鑑のLv.1・10表示。説明の末尾未確認は個別記載"
+  },
+  {
+    "id": "jp-wei-retake-20270101",
+    "title": "日本版・魏★5固有戦法詳細（再収録）",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-01",
+    "scope": "説明下段とLv.1・10の効果量を再照合"
   }
 ]

@@ -109,66 +109,73 @@
   "uniqueInherited": 188,
   "total": 350,
   "described": 66,
-  "partialDetails": [
+  "reviewedDetails": [
     {
       "name": "遼来遼来",
-      "sourceId": "jp-wei-skills-20270101",
-      "second": 27.5,
-      "pending": "追加の発動率上昇（Lv.1は1.5%、Lv.10は画面外）"
+      "sourceId": "jp-wei-retake-20270101",
+      "second": 43,
+      "reason": "追加の発動率上昇（Lv.1は1.5%、Lv.10は画面外）"
     },
     {
       "name": "神機莫測",
-      "sourceId": "jp-wei-skills-20270101",
-      "second": 11.5,
-      "pending": "主将効果の続き"
+      "sourceId": "jp-wei-retake-20270101",
+      "second": 17.5,
+      "reason": "主将効果の続き"
     },
     {
       "name": "機転先決",
-      "sourceId": "jp-wei-skills-20270101",
-      "second": 5.5,
-      "pending": "軽減の後続条件"
+      "sourceId": "jp-wei-retake-20270101",
+      "second": 4,
+      "reason": "軽減の後続条件"
     },
     {
       "name": "先鋒共闘",
-      "sourceId": "jp-wei-skills-20270101",
-      "second": 33.5,
-      "pending": "自身の速度上昇（Lv.1は10%、Lv.10は画面外）"
+      "sourceId": "jp-wei-retake-20270101",
+      "second": 55,
+      "reason": "自身の速度上昇（Lv.1は10%、Lv.10は画面外）"
     },
     {
       "name": "淵然難測",
-      "sourceId": "jp-wei-skills-20270101",
-      "second": 49.5,
-      "pending": "その他の分岐"
+      "sourceId": "jp-wei-retake-20270101",
+      "second": 80.5,
+      "reason": "その他の分岐"
     },
     {
       "name": "計定謀決",
-      "sourceId": "jp-wei-skills-20270101",
-      "second": 55,
-      "pending": "回復率"
+      "sourceId": "jp-wei-retake-20270101",
+      "second": 89.5,
+      "reason": "回復率"
     },
     {
       "name": "死戦不退",
-      "sourceId": "jp-wei-skills-20270101",
-      "second": 61,
-      "pending": "発動成功後の処理"
+      "sourceId": "jp-wei-retake-20270101",
+      "second": 99.5,
+      "reason": "発動成功後の処理"
     },
     {
       "name": "経天緯地",
-      "sourceId": "jp-wei-skills-20270101",
-      "second": 66.5,
-      "pending": "心攻に続く条件"
+      "sourceId": "jp-wei-retake-20270101",
+      "second": 113.5,
+      "reason": "心攻に続く条件"
+    },
+    {
+      "name": "弱能制強",
+      "sourceId": "jp-wei-retake-20270101",
+      "second": 125.5,
+      "reason": "通常攻撃に連動する計略攻撃を追加"
     },
     {
       "name": "鎮扼防拒",
-      "sourceId": "jp-wei-skills-20270101",
-      "second": 172.5,
-      "pending": "強化解除の続き"
+      "sourceId": "jp-wei-retake-20270101",
+      "second": 166.5,
+      "reason": "強化解除の続き"
     },
     {
       "name": "垂心万物",
-      "sourceId": "jp-wei-skills-20270101",
-      "second": 182.5,
-      "pending": "連撃時の分岐"
+      "sourceId": "jp-wei-retake-20270101",
+      "second": 177,
+      "reason": "連撃時の分岐"
     }
-  ]
+  ],
+  "partialDetails": []
 }

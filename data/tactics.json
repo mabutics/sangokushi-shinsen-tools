@@ -945,7 +945,7 @@
     "activationRate": 1,
     "activationConditions": "戦闘中・突撃成功時",
     "target": "自身・攻撃対象",
-    "description": "突撃発動率を加算し、副将なら武力が影響。突撃成功時に対象へ兵刃攻撃。2ターン目から敵1人への追加攻撃を抽選。",
+    "description": "突撃発動率を加算し、副将なら武力が影響。突撃成功時に対象へ兵刃攻撃。2ターン目から敵1人への追加攻撃を抽選。この追加攻撃で自身の突撃発動率も上がる。主将なら通常攻撃時に確率で敵主将を狙う。",
     "levelEffects": {
       "intermediateLevels": null,
       "endpoints": {
@@ -963,7 +963,11 @@
         ],
         "追加の突撃発動率上昇%": [
           1.5,
-          null
+          3
+        ],
+        "主将時の敵主将ロック確率%": [
+          34,
+          68
         ]
       }
     },
@@ -972,7 +976,8 @@
     "sources": [
       "src-g-0015",
       "jp-tactics-20270101",
-      "jp-wei-skills-20270101"
+      "jp-wei-skills-20270101",
+      "jp-wei-retake-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-0015-a-r1",
@@ -983,12 +988,17 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "魏★5 名鑑・戦法詳細 27.5秒（2027-01-01）／末尾未確認：追加の発動率上昇（Lv.1は1.5%、Lv.10は画面外）",
+    "verification": "魏★5 名鑑・戦法詳細 27.5秒（2027-01-01）／再収録 43秒",
     "priorSummary": "通常攻撃の敵主将への集中と突撃戦法を補助する。最新調整後の追加条件・数値は未確認。",
     "detailCapture": {
       "sourceId": "jp-wei-skills-20270101",
       "second": 27.5,
-      "pending": "追加の発動率上昇（Lv.1は1.5%、Lv.10は画面外）"
+      "pending": null,
+      "review": {
+        "sourceId": "jp-wei-retake-20270101",
+        "second": 43,
+        "reason": "追加の発動率上昇（Lv.1は1.5%、Lv.10は画面外）"
+      }
     }
   },
   {
@@ -1103,7 +1113,7 @@
     "activationRate": 0.65,
     "activationConditions": "発動時",
     "target": "敵単体・自身以外の全員",
-    "description": "敵1人を2ターン混乱させ、続いて自身以外の未混乱者にも個別に2ターンの混乱を抽選。混乱中の友軍は弱体を解除し、主将時は与ダメージも増加。",
+    "description": "敵1人を2ターン混乱させ、続いて自身以外の未混乱者にも個別に2ターンの混乱を抽選。混乱中の友軍は弱体を解除し、主将時は与ダメージも増加。主将時の増加量は知力依存で2ターン持続。すでに混乱していた敵には知力依存の計略攻撃を行う。",
     "levelEffects": {
       "intermediateLevels": null,
       "endpoints": {
@@ -1114,6 +1124,10 @@
         "主将時与ダメージ増加%": [
           6,
           12
+        ],
+        "混乱中の敵への計略率%": [
+          87.5,
+          175
         ]
       }
     },
@@ -1122,7 +1136,8 @@
     "sources": [
       "src-g-0017",
       "jp-tactics-screen-20270101",
-      "jp-wei-skills-20270101"
+      "jp-wei-skills-20270101",
+      "jp-wei-retake-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-0017-a-r1",
@@ -1133,12 +1148,17 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "魏★5 名鑑・戦法詳細 11.5秒（2027-01-01）／末尾未確認：主将効果の続き",
+    "verification": "魏★5 名鑑・戦法詳細 11.5秒（2027-01-01）／再収録 17.5秒",
     "priorSummary": "混乱状態を利用して敵を妨害する。対象・状態解除・追加効果の詳細は未確認。",
     "detailCapture": {
       "sourceId": "jp-wei-skills-20270101",
       "second": 11.5,
-      "pending": "主将効果の続き"
+      "pending": null,
+      "review": {
+        "sourceId": "jp-wei-retake-20270101",
+        "second": 17.5,
+        "reason": "主将効果の続き"
+      }
     }
   },
   {
@@ -1323,9 +1343,9 @@
     "rank": "S",
     "type": "指揮",
     "activationRate": 1,
-    "activationConditions": "準備・毎ターン",
-    "target": "自軍2～3人",
-    "description": "準備時に警戒2回を付与し、その後も知力依存の抽選で1回追加。3ターン持続、上限4回。兵力100以上で最大兵力の6%を超す被害を知力依存で軽減。",
+    "activationConditions": "準備・毎ターン・主将時の状態異常被弾",
+    "target": "自軍2～3人・敵単体",
+    "description": "準備時に警戒2回を付与し、その後も知力依存の抽選で1回追加。3ターン持続、上限4回。兵力100以上で最大兵力の6%を超す被害を知力依存で軽減。軽減時に警戒を1回消費。主将なら最初の2ターン、自軍が封印・砕心・混乱・恐慌を受けると、確率で同じ状態を敵1人にも付与。各ターン、自軍の武将1人につき1回まで。",
     "levelEffects": {
       "intermediateLevels": null,
       "endpoints": {
@@ -1336,6 +1356,10 @@
         "軽減率%": [
           20,
           40
+        ],
+        "主将時の状態付与確率%": [
+          37.5,
+          75
         ]
       }
     },
@@ -1343,15 +1367,21 @@
     "sources": [
       "jp-game-20270101",
       "jp-tactics-screen-20270101",
-      "jp-wei-skills-20270101"
+      "jp-wei-skills-20270101",
+      "jp-wei-retake-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★5 名鑑・戦法詳細 5.5秒（2027-01-01）／末尾未確認：軽減の後続条件",
+    "verification": "魏★5 名鑑・戦法詳細 5.5秒（2027-01-01）／再収録 4秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-skills-20270101",
       "second": 5.5,
-      "pending": "軽減の後続条件"
+      "pending": null,
+      "review": {
+        "sourceId": "jp-wei-retake-20270101",
+        "second": 4,
+        "reason": "軽減の後続条件"
+      }
     }
   },
   {
@@ -1628,7 +1658,7 @@
     "activationRate": 0.7,
     "activationConditions": "発動時・通常攻撃被弾時",
     "target": "自軍全体・敵単体",
-    "description": "全員に防御1回を付与。ランダムな自軍1人が1ターン、通常攻撃を受けると統率依存の確率で兵刃反撃し、通常攻撃に伴う効果も発動可能。発動ごとに発動率が10%低下。",
+    "description": "全員に防御1回を付与。ランダムな自軍1人が1ターン、通常攻撃を受けると統率依存の確率で兵刃反撃し、通常攻撃に伴う効果も発動可能。発動ごとに発動率が10%低下。同時に自身の速度が上がる。",
     "levelEffects": {
       "intermediateLevels": null,
       "endpoints": {
@@ -1642,7 +1672,7 @@
         ],
         "速度上昇%": [
           10,
-          null
+          20
         ]
       }
     },
@@ -1650,15 +1680,21 @@
     "sources": [
       "jp-game-20270101",
       "jp-tactics-20270101",
-      "jp-wei-skills-20270101"
+      "jp-wei-skills-20270101",
+      "jp-wei-retake-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★5 名鑑・戦法詳細 33.5秒（2027-01-01）／末尾未確認：自身の速度上昇（Lv.1は10%、Lv.10は画面外）",
+    "verification": "魏★5 名鑑・戦法詳細 33.5秒（2027-01-01）／再収録 55秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-skills-20270101",
       "second": 33.5,
-      "pending": "自身の速度上昇（Lv.1は10%、Lv.10は画面外）"
+      "pending": null,
+      "review": {
+        "sourceId": "jp-wei-retake-20270101",
+        "second": 55,
+        "reason": "自身の速度上昇（Lv.1は10%、Lv.10は画面外）"
+      }
     }
   },
   {
@@ -1751,7 +1787,7 @@
     "activationRate": 1,
     "activationConditions": "自軍2～3人が通常攻撃を受けた時",
     "target": "攻撃者",
-    "description": "統率依存の抽選で攻撃者の被害を増やす。3回まで累積。初回ターンに発動し攻撃者の武力が知力を上回ると封印する。",
+    "description": "統率依存の抽選で攻撃者の被害を増やす。3回まで累積。第1ターンに発動した場合、攻撃者の武力が知力を上回れば封印、それ以外なら砕心を2ターン付与する。",
     "levelEffects": {
       "intermediateLevels": null,
       "endpoints": {
@@ -1773,15 +1809,21 @@
     "sources": [
       "jp-game-20270101",
       "jp-tactics-20270101",
-      "jp-wei-skills-20270101"
+      "jp-wei-skills-20270101",
+      "jp-wei-retake-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★5 名鑑・戦法詳細 49.5秒（2027-01-01）／末尾未確認：その他の分岐",
+    "verification": "魏★5 名鑑・戦法詳細 49.5秒（2027-01-01）／再収録 80.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-skills-20270101",
       "second": 49.5,
-      "pending": "その他の分岐"
+      "pending": null,
+      "review": {
+        "sourceId": "jp-wei-retake-20270101",
+        "second": 80.5,
+        "reason": "その他の分岐"
+      }
     }
   },
   {
@@ -1792,7 +1834,7 @@
     "activationRate": 1,
     "activationConditions": "戦闘中・自身のアクティブ発動試行時",
     "target": "敵味方の各最高属性者・自軍単体",
-    "description": "敵の最高知力者と最高武力者からそれぞれの属性を奪い、対応する自軍の最高値の武将に移す。奪取量は知力依存。発動を試みるたび味方を回復。",
+    "description": "敵の最高知力者と最高武力者からそれぞれの属性を奪い、対応する自軍の最高値の武将に移す。奪取量は知力依存。発動を試みるたび味方を回復。回復量は知力に依存する。",
     "levelEffects": {
       "intermediateLevels": null,
       "endpoints": {
@@ -1803,6 +1845,10 @@
         "武力奪取": [
           12,
           24
+        ],
+        "回復率%": [
+          32,
+          64
         ]
       }
     },
@@ -1810,15 +1856,21 @@
     "sources": [
       "jp-game-20270101",
       "jp-tactics-20270101",
-      "jp-wei-skills-20270101"
+      "jp-wei-skills-20270101",
+      "jp-wei-retake-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★5 名鑑・戦法詳細 55秒（2027-01-01）／末尾未確認：回復率",
+    "verification": "魏★5 名鑑・戦法詳細 55秒（2027-01-01）／再収録 89.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-skills-20270101",
       "second": 55,
-      "pending": "回復率"
+      "pending": null,
+      "review": {
+        "sourceId": "jp-wei-retake-20270101",
+        "second": 89.5,
+        "reason": "回復率"
+      }
     }
   },
   {
@@ -1829,7 +1881,7 @@
     "activationRate": 1,
     "activationConditions": "被弾時・通常攻撃後",
     "target": "自身・敵単体",
-    "description": "混乱を無効化。被弾時80%で蓄威を1獲得し最大20。通常攻撃後に武力依存の50%の抽選で蓄威1を消費し兵刃攻撃。",
+    "description": "混乱を無効化。被弾時80%で蓄威を1獲得し最大20。通常攻撃後に武力依存の50%の抽選で蓄威1を消費し兵刃攻撃。成功ごとにその通常攻撃での発動確率を8%下げて再判定する。通常攻撃1回につき最大5回発動。",
     "levelEffects": {
       "intermediateLevels": null,
       "endpoints": {
@@ -1843,15 +1895,21 @@
     "sources": [
       "jp-game-20270101",
       "jp-tactics-20270101",
-      "jp-wei-skills-20270101"
+      "jp-wei-skills-20270101",
+      "jp-wei-retake-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★5 名鑑・戦法詳細 61秒（2027-01-01）／末尾未確認：発動成功後の処理",
+    "verification": "魏★5 名鑑・戦法詳細 61秒（2027-01-01）／再収録 99.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-skills-20270101",
       "second": 61,
-      "pending": "発動成功後の処理"
+      "pending": null,
+      "review": {
+        "sourceId": "jp-wei-retake-20270101",
+        "second": 99.5,
+        "reason": "発動成功後の処理"
+      }
     }
   },
   {
@@ -1862,7 +1920,7 @@
     "activationRate": 1,
     "activationConditions": "自軍のアクティブ・突撃発動時",
     "target": "敵単体・自軍2人",
-    "description": "知力依存の確率で計略攻撃。自身の発動ならさらに50%で味方に2ターン心攻を付与し、最大3回重複する。",
+    "description": "知力依存の確率で計略攻撃。自身の発動ならさらに50%で味方に2ターン心攻を付与し、最大3回重複する。主将のときは付与する心攻の効果量が上がる。",
     "levelEffects": {
       "intermediateLevels": null,
       "endpoints": {
@@ -1877,6 +1935,10 @@
         "心攻%": [
           5,
           10
+        ],
+        "主将時心攻%": [
+          10,
+          20
         ]
       }
     },
@@ -1884,15 +1946,21 @@
     "sources": [
       "jp-game-20270101",
       "jp-tactics-20270101",
-      "jp-wei-skills-20270101"
+      "jp-wei-skills-20270101",
+      "jp-wei-retake-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★5 名鑑・戦法詳細 66.5秒（2027-01-01）／末尾未確認：心攻に続く条件",
+    "verification": "魏★5 名鑑・戦法詳細 66.5秒（2027-01-01）／再収録 113.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-skills-20270101",
       "second": 66.5,
-      "pending": "心攻に続く条件"
+      "pending": null,
+      "review": {
+        "sourceId": "jp-wei-retake-20270101",
+        "second": 113.5,
+        "reason": "心攻に続く条件"
+      }
     }
   },
   {
@@ -1934,9 +2002,9 @@
     "rank": "S",
     "type": "指揮",
     "activationRate": 1,
-    "activationConditions": "戦闘中・被弾時",
-    "target": "敵味方全体・攻撃者",
-    "description": "双方の通常攻撃を弱める。被弾時に知力依存の抽選で攻撃者の知力・統率・速度から1つを無作為に奪う。奪取量も知力依存で5ターン持続し累積可能。",
+    "activationConditions": "戦闘中・被弾時・自軍の通常攻撃時",
+    "target": "敵味方全体・攻撃者・敵単体",
+    "description": "双方の通常攻撃を弱める。被弾時に知力依存の抽選で攻撃者の知力・統率・速度から1つを無作為に奪う。奪取量も知力依存で5ターン持続し累積可能。自軍の通常攻撃時には王異が確率で敵1人に計略攻撃を行う。発生確率とダメージは知力依存。",
     "levelEffects": {
       "intermediateLevels": null,
       "endpoints": {
@@ -1951,6 +2019,14 @@
         "奪取量": [
           5,
           10
+        ],
+        "計略攻撃の発生確率%": [
+          25,
+          50
+        ],
+        "計略率%": [
+          53,
+          106
         ]
       }
     },
@@ -1958,15 +2034,21 @@
     "sources": [
       "jp-game-20270101",
       "jp-tactics-20270101",
-      "jp-wei-skills-20270101"
+      "jp-wei-skills-20270101",
+      "jp-wei-retake-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★5 名鑑・戦法詳細 77.5秒（2027-01-01）",
+    "verification": "魏★5 名鑑・戦法詳細 77.5秒（2027-01-01）／再収録 125.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-skills-20270101",
       "second": 77.5,
-      "pending": null
+      "pending": null,
+      "review": {
+        "sourceId": "jp-wei-retake-20270101",
+        "second": 125.5,
+        "reason": "通常攻撃に連動する計略攻撃を追加"
+      }
     }
   },
   {
@@ -3277,7 +3359,7 @@
     "activationRate": 1,
     "activationConditions": "毎ターン",
     "target": "自軍単体・攻撃者",
-    "description": "知力依存の50%の抽選で、自身以外の副将を優先し1ターン援護と休養を付与。休養は知力依存。通常攻撃を受けるたび攻撃者の強化解除を抽選。",
+    "description": "知力依存の50%の抽選で、自身以外の副将を優先し1ターン援護と休養を付与。休養は知力依存。通常攻撃を受けるたび攻撃者の強化解除を抽選。この解除確率は知力に依存し、判定期間は1ターン。",
     "levelEffects": {
       "intermediateLevels": null,
       "endpoints": {
@@ -3295,15 +3377,21 @@
     "sources": [
       "jp-game-20270101",
       "jp-tactics-20270101",
-      "jp-wei-skills-20270101"
+      "jp-wei-skills-20270101",
+      "jp-wei-retake-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★5 名鑑・戦法詳細 172.5秒（2027-01-01）／末尾未確認：強化解除の続き",
+    "verification": "魏★5 名鑑・戦法詳細 172.5秒（2027-01-01）／再収録 166.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-skills-20270101",
       "second": 172.5,
-      "pending": "強化解除の続き"
+      "pending": null,
+      "review": {
+        "sourceId": "jp-wei-retake-20270101",
+        "second": 166.5,
+        "reason": "強化解除の続き"
+      }
     }
   },
   {
@@ -3349,9 +3437,9 @@
     "rank": "S",
     "type": "指揮",
     "activationRate": 1,
-    "activationConditions": "奇数ターン",
-    "target": "自軍最高武力者・敵単体",
-    "description": "知力依存の抽選で次の行動開始まで兵刃攻撃を強化。連撃中でなければ敵1人への通常攻撃を1回行わせる。",
+    "activationConditions": "奇数ターンに攻撃支援・偶数ターンに回復判定",
+    "target": "自軍最高武力者・敵単体・自軍2人",
+    "description": "知力依存の抽選で次の行動開始まで兵刃攻撃を強化。連撃中でなければ敵1人への通常攻撃を1回行わせる。連撃中なら代わりに王元姫が敵1人に計略攻撃。偶数ターンは確率で自軍2人を回復。計略ダメージ、回復の発生確率と回復量は知力依存。",
     "levelEffects": {
       "intermediateLevels": null,
       "endpoints": {
@@ -3362,6 +3450,18 @@
         "兵刃上昇%": [
           10,
           20
+        ],
+        "連撃時の計略率%": [
+          94,
+          188
+        ],
+        "偶数ターンの回復確率%": [
+          35,
+          70
+        ],
+        "回復率%": [
+          43,
+          86
         ]
       }
     },
@@ -3369,15 +3469,21 @@
     "sources": [
       "jp-game-20270101",
       "jp-tactics-20270101",
-      "jp-wei-skills-20270101"
+      "jp-wei-skills-20270101",
+      "jp-wei-retake-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★5 名鑑・戦法詳細 182.5秒（2027-01-01）／末尾未確認：連撃時の分岐",
+    "verification": "魏★5 名鑑・戦法詳細 182.5秒（2027-01-01）／再収録 177秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-skills-20270101",
       "second": 182.5,
-      "pending": "連撃時の分岐"
+      "pending": null,
+      "review": {
+        "sourceId": "jp-wei-retake-20270101",
+        "second": 177,
+        "reason": "連撃時の分岐"
+      }
     }
   },
   {

@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "1.0.0",
-  "version": "1.1.0",
+  "schemaVersion": "1.1.0",
+  "version": "1.2.0",
   "status": "beta",
   "checkedOn": "2026-12-31",
   "region": "JP",
@@ -9,7 +9,7 @@
   "formula": {
     "id": "linear-lv1-v1",
     "expression": "base + growth * (level - 1)",
-    "status": "二次資料のLv.1とLv.50表との一致を確認。公式の成長回数・端数仕様は未確定。",
+    "status": "二次資料のLv.1とLv.50表との一致を確認。公式の成長回数・端数仕様は未確定。 初期値または成長値が欠損する能力は、Lv.50に限り資料掲載値を表示する。他Lvへの逆算・補間は行わない。",
     "rounding": "内部は百分の整数で計算し、表示は小数第2位。実ゲームの端数処理は未確認。",
     "sources": [
       "official-formula",
@@ -24,5 +24,22 @@
     "全武将データの取得・再利用条件の追加確認が必要",
     "全武将収録・最新公式仕様の確認後に正式リリースする"
   ],
-  "portraitPolicy": "hold"
+  "portraitPolicy": "hold",
+  "coverageMetrics": {
+    "knownRoster": 252,
+    "registered": 252,
+    "knownRosterMissing": 0,
+    "globalTotal": null,
+    "globalCoverage": null,
+    "complete": false,
+    "statsComplete": 80,
+    "metadataComplete": 249,
+    "inherentLinked": 22,
+    "inheritedLinked": 19,
+    "fullyVerified": 0,
+    "playerUsable": 248,
+    "playerUsabilityUnknown": 4,
+    "conflicts": 20,
+    "checkedOn": "2026-12-31"
+  }
 }

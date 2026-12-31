@@ -1,0 +1,45 @@
+name: Dictionary data validation
+on:
+  push:
+    branches: [main, data/bulk-ingestion]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      fetch_sources:
+        description: "条件確認済み一覧の取得候補を作る（公開はしない）"
+        type: boolean
+        default: false
+      checked_on:
+        description: "確認日 YYYY-MM-DD（取得時のみ必須）"
+        type: string
+        required: false
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node scripts/build-data.mjs
+      - run: node scripts/validate.mjs
+      - run: node --test
+      - run: node --check app.mjs
+      - run: git diff --exit-code -- data/generals.json data/tactics.json data/sources.json data/roster.json data/meta.json data/portraits.json data/coverage.json data/conflicts.json data/validation-report.json
+      - if: github.event_name == 'workflow_dispatch' && inputs.fetch_sources
+        env:
+          CHECKED_ON: ${{ inputs.checked_on }}
+        run: node scripts/collect-data.mjs --fetch --checked-on "$CHECKED_ON"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dictionary-validation
+          path: |
+            data/coverage.json
+            data/conflicts.json
+            data/validation-report.json
+            .cache/collection/candidate-snapshots.json
+            .cache/collection/receipt.json

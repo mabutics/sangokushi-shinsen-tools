@@ -1,0 +1,258 @@
+[
+  {
+    "generalId": "g-0008",
+    "name": "朱儁",
+    "field": "base.speed",
+    "selected": 49,
+    "selectedSource": "src-g-0008",
+    "observations": [
+      {
+        "value": 49,
+        "sourceId": "src-g-0008",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "manual-source-review",
+        "sourceName": "朱儁"
+      },
+      {
+        "value": 29,
+        "sourceId": "bulk-navi-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "朱儁"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-0009",
+    "name": "SP朱儁",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "bulk-wiki-5",
+    "observations": [
+      {
+        "value": "群",
+        "sourceId": "src-g-0009",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "manual-source-review",
+        "sourceName": "SP朱儁"
+      },
+      {
+        "value": "漢",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "SP朱儁"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-0009",
+    "name": "SP朱儁",
+    "field": "growth.speed",
+    "selected": 1.01,
+    "selectedSource": "src-g-0009",
+    "observations": [
+      {
+        "value": 1.01,
+        "sourceId": "src-g-0009",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "manual-source-review",
+        "sourceName": "SP朱儁"
+      },
+      {
+        "value": 0.77,
+        "sourceId": "bulk-navi-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "SP朱儁"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-0015",
+    "name": "張遼",
+    "field": "level50.charm",
+    "selected": 146.11,
+    "reported": 98.58,
+    "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-0022",
+    "name": "曹昂",
+    "field": "level50.leadership",
+    "selected": 89.19,
+    "reported": 89.24,
+    "sourceId": "bulk-wiki-low",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-795d-878d",
+    "name": "祝融",
+    "field": "level50.leadership",
+    "selected": 134.96,
+    "reported": 124.96,
+    "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-53-50-5442-8499",
+    "name": "SP呂蒙",
+    "field": "level50.leadership",
+    "selected": 202.23,
+    "reported": 202.03,
+    "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-5442-8499",
+    "name": "呂蒙",
+    "field": "level50.strength",
+    "selected": 169.32,
+    "reported": 163.32,
+    "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-7a0b-666e",
+    "name": "程普",
+    "field": "level50.intelligence",
+    "selected": 149.56,
+    "reported": 149.46,
+    "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-53-50-66f9-771f",
+    "name": "SP曹真",
+    "field": "level50.speed",
+    "selected": 95.2,
+    "reported": 151.01,
+    "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-738b-7570",
+    "name": "王異",
+    "field": "level50.speed",
+    "selected": 76.91,
+    "reported": 77.91,
+    "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-9f90-7d71",
+    "name": "龐統",
+    "field": "level50.leadership",
+    "selected": 171.24,
+    "reported": 150.17,
+    "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-9f90-7d71",
+    "name": "龐統",
+    "field": "level50.speed",
+    "selected": 72.71,
+    "reported": 141.84,
+    "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-5-90ed-5609",
+    "name": "郭嘉",
+    "field": "level50.leadership",
+    "selected": 157.58,
+    "reported": 157.38,
+    "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-4-90ed-6c5c",
+    "name": "郭汜",
+    "field": "level50.charm",
+    "selected": 20.47,
+    "reported": 14.47,
+    "sourceId": "bulk-wiki-4",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-4-674e-53b3",
+    "name": "李厳",
+    "field": "faction",
+    "selected": null,
+    "observations": [
+      {
+        "value": "魏",
+        "sourceId": "bulk-wiki-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "李厳"
+      }
+    ],
+    "resolution": "pending",
+    "rule": "一覧の誤記疑いを保留。推測して蜀へ変更しない。"
+  },
+  {
+    "generalId": "g-jp-4-5442-7bc4",
+    "name": "呂範",
+    "field": "level50.speed",
+    "selected": 104.71,
+    "reported": 103.24,
+    "sourceId": "bulk-wiki-4",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-4-5289-8868",
+    "name": "劉表",
+    "field": "level50.charm",
+    "selected": 184.53,
+    "reported": 179.53,
+    "sourceId": "bulk-wiki-4",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-4-5289-66c4",
+    "name": "劉曄",
+    "field": "level50.politics",
+    "selected": 99.95,
+    "reported": 99.05,
+    "sourceId": "bulk-wiki-4",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-4-7cdc-7afa",
+    "name": "糜竺",
+    "field": "level50.intelligence",
+    "selected": 135.33,
+    "reported": 153.33,
+    "sourceId": "bulk-wiki-4",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  }
+]

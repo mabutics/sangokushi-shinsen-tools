@@ -609,5 +609,21 @@
     "url": null,
     "checkedOn": "2027-01-01",
     "scope": "武将別の固有・継承戦法名と継承なしの表示"
+  },
+  {
+    "id": "jp-tactics-screen-20270101",
+    "title": "日本版名鑑「戦法」先頭4人の画面",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-01",
+    "scope": "固有・継承戦法名"
+  },
+  {
+    "id": "jp-inheritance-review-20270101",
+    "title": "利用者確認（周年・無双）",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-01",
+    "scope": "指定9人は継承なし"
   }
 ]

@@ -48,13 +48,39 @@ export function applyTacticsVideo({generals,tactics,sources,coverage},video){
       g.fieldEvidence[field]={selectedSource:sourceId,status,observations};
     }
   }
+  const screen=[
+    ['SP荀彧','機転先決','竭力佐謀'],['賈詡','神機莫測','偽書疑心'],
+    ['司馬懿','鷹視狼顧','神算鬼謀'],['曹操','乱世の奸雄','夢中弑臣']
+  ];
+  const noInheritance=['40Y呂布','無双呂玲綺','無双関平','無双曹丕','無双小喬','無双星彩','無双朱然','無双大喬','無双甄姫'];
+  const screenId='jp-tactics-screen-20270101',ownerId='jp-inheritance-review-20270101';
+  sources.push({id:screenId,title:'日本版名鑑「戦法」先頭4人の画面',kind:'private-game',url:null,checkedOn:'2027-01-01',scope:'固有・継承戦法名'},
+    {id:ownerId,title:'利用者確認（周年・無双）',kind:'private-game',url:null,checkedOn:'2027-01-01',scope:'指定9人は継承なし'});
+  const videoCount=seen.size;
+  for(const [name,native,inherited] of [...screen,...noInheritance.map(n=>[n,null,null])]){
+    const g=generals.find(x=>x.name===name),src=native?screenId:ownerId;
+    const skill=names.get(inherited);
+    if(!g||seen.has(g.id)||!!native!==(g.dictionaryStatus==='detail')||
+       (native&&(names.get(native)?.id!==g.inherentTacticId||!skill))||
+       (g.inheritedTacticId&&g.inheritedTacticId!==skill?.id)) throw Error('補足資料の照合失敗 '+name);
+    seen.add(g.id);
+    g.inheritedTacticId=skill?.id??null;
+    g.completeness.inherited=!!skill;
+    for(const item of [g,names.get(native),skill]) if(item&&!item.sources.includes(src))item.sources.push(src);
+    for(const field of native?['inherentTacticId','inheritedTacticId']:['inheritedTacticId']){
+      const observations=g.fieldEvidence[field]?.observations??[];
+      const status=native?'screenshot-reviewed':'user-confirmed';
+      observations.push({value:g[field],sourceId:src,checkedOn:'2027-01-01',region:'JP',status,sourceName:name});
+      g.fieldEvidence[field]={selectedSource:src,status,observations};
+    }
+  }
   for(const g of generals) g.inheritanceStatus=g.inheritedTacticId?'linked':seen.has(g.id)?'none':'unknown';
   const count=status=>generals.filter(g=>g.inheritanceStatus===status).length;
-  Object.assign(coverage,{inheritedLinked:count('linked'),inheritanceNone:count('none'),inheritanceUnknown:count('unknown'),tacticsVideo:seen.size});
-  return {sourceId,checkedOn,matched:seen.size,changes,
+  Object.assign(coverage,{inheritedLinked:count('linked'),inheritanceNone:count('none'),inheritanceUnknown:count('unknown'),tacticsVideo:videoCount,tacticsScreen:screen.length});
+  return {sourceId,checkedOn,matched:videoCount+screen.length,videoCount,screen,noInheritance,changes,
     missing:generals.filter(g=>g.dictionaryStatus==='detail'&&!seen.has(g.id)).map(g=>g.name),
     none:generals.filter(g=>g.inheritanceStatus==='none').map(g=>g.name),
     unknown:generals.filter(g=>g.inheritanceStatus==='unknown').map(g=>g.name),
-    uniqueNative:new Set(rows.map(r=>r.native)).size,uniqueInherited:new Set(rows.map(r=>r.inherited).filter(Boolean)).size,
+    uniqueNative:new Set([...rows.map(r=>r.native),...screen.map(r=>r[1])]).size,uniqueInherited:new Set([...rows.map(r=>r.inherited).filter(Boolean),...screen.map(r=>r[2])]).size,
     total:tactics.length,described:tactics.filter(t=>t.description).length};
 }

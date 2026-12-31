@@ -17,18 +17,25 @@ test('戦法動画と名鑑を版別IDで照合する',()=>{
     assert.equal(g.inheritedTacticId===null?null:byId.get(g.inheritedTacticId),r.inherited);
     assert.equal(g.inheritanceStatus,r.inherited===null?'none':'linked');
   }
-  assert.deepEqual(audit.missing,['曹操','司馬懿','賈詡','SP荀彧']);
+  assert.deepEqual(audit.missing,[]);
 });
 test('継承なしと未確認を区別し、名鑑外と従来の関連を保持',()=>{
-  assert.equal(audit.none.length,14);
-  assert.equal(audit.unknown.length,10);
+  assert.equal(audit.none.length,23);
+  assert.equal(audit.unknown.length,0);
   for(const g of gs){
     assert.equal(g.inheritanceStatus,g.inheritedTacticId?'linked':audit.none.includes(g.name)?'none':'unknown');
     if(g.dictionaryStatus!=='detail') assert.ok(g.inherentTacticId&&!g.tacticsCapture);
   }
-  assert.equal(gs.filter(g=>g.inheritedTacticId).length,239);
+  assert.equal(gs.filter(g=>g.inheritedTacticId).length,240);
   assert.equal(gs.find(g=>g.name==='厳畯').inheritanceStatus,'none');
-  assert.equal(gs.find(g=>g.name==='SP荀彧').inheritanceStatus,'unknown');
+  assert.equal(audit.matched,254);
+  assert.equal(audit.uniqueInherited,188);
+  assert.equal(audit.uniqueNative,249);
+  for(const g of gs.filter(g=>g.dictionaryStatus!=='detail'))assert.equal(g.inheritanceStatus,'none');
+  const shared=gs.find(g=>g.name==='SP荀彧').inheritedTacticId;
+  assert.equal(byId.get(shared),'竭力佐謀');
+  assert.equal(shared,gs.find(g=>g.name==='張譲').inheritedTacticId);
+  assert.notEqual(shared,gs.find(g=>g.name==='荀彧').inheritedTacticId);
 });
 test('名称とIDが一意で継承元を逆引きできる',()=>{
   assert.equal(byId.size,ts.length);
@@ -40,3 +47,4 @@ test('名称とIDが一意で継承元を逆引きできる',()=>{
   assert.ok(ts.filter(t=>t.description).length>=31);
   assert.ok(ts.filter(t=>t.levelEffects).length>=21);
 });
+

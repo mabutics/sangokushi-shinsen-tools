@@ -40,7 +40,8 @@
       "bulk-navi-5",
       "bulk-wiki-5",
       "jp-game-20270101",
-      "jp-person-kana"
+      "jp-person-kana",
+      "jp-tactics-screen-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-0001-r1",
@@ -276,8 +277,8 @@
         ]
       },
       "inherentTacticId": {
-        "selectedSource": "jp-game-20270101",
-        "status": "game-screen",
+        "selectedSource": "jp-tactics-screen-20270101",
+        "status": "screenshot-reviewed",
         "observations": [
           {
             "value": "t-0001-a",
@@ -294,12 +295,20 @@
             "region": "JP",
             "status": "game-screen",
             "sourceName": "曹操"
+          },
+          {
+            "value": "t-0001-a",
+            "sourceId": "jp-tactics-screen-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "screenshot-reviewed",
+            "sourceName": "曹操"
           }
         ]
       },
       "inheritedTacticId": {
-        "selectedSource": "src-g-0001",
-        "status": "manual-source-review",
+        "selectedSource": "jp-tactics-screen-20270101",
+        "status": "screenshot-reviewed",
         "observations": [
           {
             "value": "t-0001-b",
@@ -307,6 +316,14 @@
             "checkedOn": "2026-12-31",
             "region": "JP",
             "status": "manual-source-review",
+            "sourceName": "曹操"
+          },
+          {
+            "value": "t-0001-b",
+            "sourceId": "jp-tactics-screen-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "screenshot-reviewed",
             "sourceName": "曹操"
           }
         ]
@@ -13916,7 +13933,8 @@
       "bulk-navi-5",
       "bulk-wiki-5",
       "jp-game-20270101",
-      "jp-person-kana"
+      "jp-person-kana",
+      "jp-tactics-screen-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-0016-r1",
@@ -14153,8 +14171,8 @@
         ]
       },
       "inherentTacticId": {
-        "selectedSource": "jp-game-20270101",
-        "status": "game-screen",
+        "selectedSource": "jp-tactics-screen-20270101",
+        "status": "screenshot-reviewed",
         "observations": [
           {
             "value": "t-0016-a",
@@ -14171,12 +14189,20 @@
             "region": "JP",
             "status": "game-screen",
             "sourceName": "司馬懿"
+          },
+          {
+            "value": "t-0016-a",
+            "sourceId": "jp-tactics-screen-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "screenshot-reviewed",
+            "sourceName": "司馬懿"
           }
         ]
       },
       "inheritedTacticId": {
-        "selectedSource": "src-g-0016",
-        "status": "manual-source-review",
+        "selectedSource": "jp-tactics-screen-20270101",
+        "status": "screenshot-reviewed",
         "observations": [
           {
             "value": "t-0016-b",
@@ -14184,6 +14210,14 @@
             "checkedOn": "2026-12-31",
             "region": "JP",
             "status": "manual-source-review",
+            "sourceName": "司馬懿"
+          },
+          {
+            "value": "t-0016-b",
+            "sourceId": "jp-tactics-screen-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "screenshot-reviewed",
             "sourceName": "司馬懿"
           }
         ]
@@ -14817,7 +14851,8 @@
       "bulk-navi-5",
       "bulk-wiki-5",
       "jp-game-20270101",
-      "jp-person-kana"
+      "jp-person-kana",
+      "jp-tactics-screen-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-0017-r1",
@@ -15053,8 +15088,8 @@
         ]
       },
       "inherentTacticId": {
-        "selectedSource": "jp-game-20270101",
-        "status": "game-screen",
+        "selectedSource": "jp-tactics-screen-20270101",
+        "status": "screenshot-reviewed",
         "observations": [
           {
             "value": "t-0017-a",
@@ -15071,12 +15106,20 @@
             "region": "JP",
             "status": "game-screen",
             "sourceName": "賈詡"
+          },
+          {
+            "value": "t-0017-a",
+            "sourceId": "jp-tactics-screen-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "screenshot-reviewed",
+            "sourceName": "賈詡"
           }
         ]
       },
       "inheritedTacticId": {
-        "selectedSource": "src-g-0017",
-        "status": "manual-source-review",
+        "selectedSource": "jp-tactics-screen-20270101",
+        "status": "screenshot-reviewed",
         "observations": [
           {
             "value": "t-0017-b",
@@ -15084,6 +15127,14 @@
             "checkedOn": "2026-12-31",
             "region": "JP",
             "status": "manual-source-review",
+            "sourceName": "賈詡"
+          },
+          {
+            "value": "t-0017-b",
+            "sourceId": "jp-tactics-screen-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "screenshot-reviewed",
             "sourceName": "賈詡"
           }
         ]
@@ -19758,7 +19809,8 @@
       "jp-x-40y-balance",
       "jp-40y-base-20270101",
       "jp-40y-current",
-      "jp-person-kana"
+      "jp-person-kana",
+      "jp-inheritance-review-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-34-30-59-5442-5e03-r1",
@@ -20366,6 +20418,20 @@
             "sourceName": "40Y呂布"
           }
         ]
+      },
+      "inheritedTacticId": {
+        "selectedSource": "jp-inheritance-review-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": null,
+            "sourceId": "jp-inheritance-review-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "40Y呂布"
+          }
+        ]
       }
     },
     "reportedLevels": {
@@ -20391,7 +20457,7 @@
       "latestJapaneseRules": false,
       "conflictCount": 2
     },
-    "inheritanceStatus": "unknown"
+    "inheritanceStatus": "none"
   },
   {
     "id": "g-jp-5-53-50-99ac-8d85",
@@ -26116,7 +26182,8 @@
       "bulk-wiki-5",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-5442-73b2-7dba",
       "wiki-detail-g-jp-5-7121-53cc-5442-73b2-7dba",
-      "jp-person-kana"
+      "jp-person-kana",
+      "jp-inheritance-review-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-7121-53cc-5442-73b2-7dba-20270101-card",
@@ -26751,6 +26818,20 @@
             "sourceName": "無双呂玲綺"
           }
         ]
+      },
+      "inheritedTacticId": {
+        "selectedSource": "jp-inheritance-review-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": null,
+            "sourceId": "jp-inheritance-review-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "無双呂玲綺"
+          }
+        ]
       }
     },
     "reportedLevels": {
@@ -26776,7 +26857,7 @@
       "latestJapaneseRules": false,
       "conflictCount": 0
     },
-    "inheritanceStatus": "unknown"
+    "inheritanceStatus": "none"
   },
   {
     "id": "g-jp-5-83ef-96c4",
@@ -36763,7 +36844,8 @@
       "bulk-wiki-5",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-95a2-5e73",
       "wiki-detail-g-jp-5-7121-53cc-95a2-5e73",
-      "jp-person-kana"
+      "jp-person-kana",
+      "jp-inheritance-review-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-7121-53cc-95a2-5e73-20270101-card",
@@ -37397,6 +37479,20 @@
             "sourceName": "無双関平"
           }
         ]
+      },
+      "inheritedTacticId": {
+        "selectedSource": "jp-inheritance-review-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": null,
+            "sourceId": "jp-inheritance-review-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "無双関平"
+          }
+        ]
       }
     },
     "reportedLevels": {
@@ -37422,7 +37518,7 @@
       "latestJapaneseRules": false,
       "conflictCount": 0
     },
-    "inheritanceStatus": "unknown"
+    "inheritanceStatus": "none"
   },
   {
     "id": "g-jp-5-590f-4faf-60c7",
@@ -47409,7 +47505,8 @@
       "bulk-wiki-5",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-66f9-4e15",
       "wiki-detail-g-jp-5-7121-53cc-66f9-4e15",
-      "jp-person-kana"
+      "jp-person-kana",
+      "jp-inheritance-review-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-7121-53cc-66f9-4e15-20270101-card",
@@ -48043,6 +48140,20 @@
             "sourceName": "無双曹丕"
           }
         ]
+      },
+      "inheritedTacticId": {
+        "selectedSource": "jp-inheritance-review-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": null,
+            "sourceId": "jp-inheritance-review-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "無双曹丕"
+          }
+        ]
       }
     },
     "reportedLevels": {
@@ -48068,7 +48179,7 @@
       "latestJapaneseRules": false,
       "conflictCount": 0
     },
-    "inheritanceStatus": "unknown"
+    "inheritanceStatus": "none"
   },
   {
     "id": "g-jp-5-95a2-9280-5c4f",
@@ -49555,7 +49666,8 @@
       "bulk-wiki-5",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-5c0f-55ac",
       "wiki-detail-g-jp-5-7121-53cc-5c0f-55ac",
-      "jp-person-kana"
+      "jp-person-kana",
+      "jp-inheritance-review-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-7121-53cc-5c0f-55ac-20270101-card",
@@ -50189,6 +50301,20 @@
             "sourceName": "無双小喬"
           }
         ]
+      },
+      "inheritedTacticId": {
+        "selectedSource": "jp-inheritance-review-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": null,
+            "sourceId": "jp-inheritance-review-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "無双小喬"
+          }
+        ]
       }
     },
     "reportedLevels": {
@@ -50214,7 +50340,7 @@
       "latestJapaneseRules": false,
       "conflictCount": 0
     },
-    "inheritanceStatus": "unknown"
+    "inheritanceStatus": "none"
   },
   {
     "id": "g-jp-5-53-50-8463-5353",
@@ -55941,7 +56067,8 @@
       "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69",
       "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
-      "jp-person-kana"
+      "jp-person-kana",
+      "jp-inheritance-review-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-7121-53cc-661f-5f69-20270101-card",
@@ -56575,6 +56702,20 @@
             "sourceName": "無双星彩"
           }
         ]
+      },
+      "inheritedTacticId": {
+        "selectedSource": "jp-inheritance-review-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": null,
+            "sourceId": "jp-inheritance-review-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "無双星彩"
+          }
+        ]
       }
     },
     "reportedLevels": {
@@ -56600,7 +56741,7 @@
       "latestJapaneseRules": false,
       "conflictCount": 0
     },
-    "inheritanceStatus": "unknown"
+    "inheritanceStatus": "none"
   },
   {
     "id": "g-jp-5-53-50-8881-7d39",
@@ -64466,7 +64607,8 @@
       "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136",
       "wiki-detail-g-jp-5-7121-53cc-6731-7136",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136-correction",
-      "jp-person-kana"
+      "jp-person-kana",
+      "jp-inheritance-review-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-7121-53cc-6731-7136-20270101-card",
@@ -65101,6 +65243,20 @@
             "sourceName": "無双朱然"
           }
         ]
+      },
+      "inheritedTacticId": {
+        "selectedSource": "jp-inheritance-review-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": null,
+            "sourceId": "jp-inheritance-review-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "無双朱然"
+          }
+        ]
       }
     },
     "reportedLevels": {
@@ -65126,7 +65282,7 @@
       "latestJapaneseRules": false,
       "conflictCount": 1
     },
-    "inheritanceStatus": "unknown"
+    "inheritanceStatus": "none"
   },
   {
     "id": "g-jp-5-66f9-7d14",
@@ -77088,7 +77244,8 @@
       "bulk-wiki-5",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-5927-55ac",
       "wiki-detail-g-jp-5-7121-53cc-5927-55ac",
-      "jp-person-kana"
+      "jp-person-kana",
+      "jp-inheritance-review-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-7121-53cc-5927-55ac-20270101-card",
@@ -77722,6 +77879,20 @@
             "sourceName": "無双大喬"
           }
         ]
+      },
+      "inheritedTacticId": {
+        "selectedSource": "jp-inheritance-review-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": null,
+            "sourceId": "jp-inheritance-review-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "無双大喬"
+          }
+        ]
       }
     },
     "reportedLevels": {
@@ -77747,7 +77918,7 @@
       "latestJapaneseRules": false,
       "conflictCount": 0
     },
-    "inheritanceStatus": "unknown"
+    "inheritanceStatus": "none"
   },
   {
     "id": "g-jp-5-53-50-5f35-5b9d",
@@ -80632,7 +80803,8 @@
       "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
       "jp-confirmed-20270101",
-      "jp-person-kana"
+      "jp-person-kana",
+      "jp-inheritance-review-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-7121-53cc-7504-59eb-20270101-card",
@@ -81277,6 +81449,20 @@
             "sourceName": "無双甄姫"
           }
         ]
+      },
+      "inheritedTacticId": {
+        "selectedSource": "jp-inheritance-review-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": null,
+            "sourceId": "jp-inheritance-review-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "無双甄姫"
+          }
+        ]
       }
     },
     "reportedLevels": {
@@ -81302,7 +81488,7 @@
       "latestJapaneseRules": false,
       "conflictCount": 0
     },
-    "inheritanceStatus": "unknown"
+    "inheritanceStatus": "none"
   },
   {
     "id": "g-jp-5-738b-7570",
@@ -96790,7 +96976,7 @@
       "siege": "C"
     },
     "inherentTacticId": "t-native-g-jp-5-53-50-8340-5f67",
-    "inheritedTacticId": null,
+    "inheritedTacticId": "t-jp-7aed-529b-4f50-8b00",
     "introducedSeason": null,
     "playerUsable": true,
     "sources": [
@@ -96798,7 +96984,8 @@
       "bulk-navi-5",
       "bulk-wiki-5",
       "jp-game-20270101",
-      "jp-person-kana"
+      "jp-person-kana",
+      "jp-tactics-screen-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-53-50-8340-5f67-r1",
@@ -97386,8 +97573,8 @@
         ]
       },
       "inherentTacticId": {
-        "selectedSource": "jp-game-20270101",
-        "status": "game-screen",
+        "selectedSource": "jp-tactics-screen-20270101",
+        "status": "screenshot-reviewed",
         "observations": [
           {
             "value": "t-native-g-jp-5-53-50-8340-5f67",
@@ -97395,6 +97582,14 @@
             "checkedOn": "2027-01-01",
             "region": "JP",
             "status": "game-screen",
+            "sourceName": "SP荀彧"
+          },
+          {
+            "value": "t-native-g-jp-5-53-50-8340-5f67",
+            "sourceId": "jp-tactics-screen-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "screenshot-reviewed",
             "sourceName": "SP荀彧"
           }
         ]
@@ -97409,6 +97604,20 @@
             "checkedOn": "2027-01-01",
             "region": "JP",
             "status": "editorial",
+            "sourceName": "SP荀彧"
+          }
+        ]
+      },
+      "inheritedTacticId": {
+        "selectedSource": "jp-tactics-screen-20270101",
+        "status": "screenshot-reviewed",
+        "observations": [
+          {
+            "value": "t-jp-7aed-529b-4f50-8b00",
+            "sourceId": "jp-tactics-screen-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "screenshot-reviewed",
             "sourceName": "SP荀彧"
           }
         ]
@@ -97429,7 +97638,7 @@
       "growth": 6,
       "aptitudes": 5,
       "inherent": true,
-      "inherited": false
+      "inherited": true
     },
     "dictionaryStatus": "detail",
     "verification": {
@@ -97437,7 +97646,7 @@
       "latestJapaneseRules": false,
       "conflictCount": 0
     },
-    "inheritanceStatus": "unknown"
+    "inheritanceStatus": "linked"
   },
   {
     "id": "g-jp-5-83ef-4f57",

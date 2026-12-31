@@ -29,7 +29,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0001"
+      "src-g-0001",
+      "jp-tactics-screen-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0001-a-r1",
@@ -58,7 +59,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0001"
+      "src-g-0001",
+      "jp-tactics-screen-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0001-b-r1",
@@ -976,7 +978,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0016"
+      "src-g-0016",
+      "jp-tactics-screen-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0016-a-r1",
@@ -1002,7 +1005,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0016"
+      "src-g-0016",
+      "jp-tactics-screen-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0016-b-r1",
@@ -1028,7 +1032,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0017"
+      "src-g-0017",
+      "jp-tactics-screen-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0017-a-r1",
@@ -1054,7 +1059,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0017"
+      "src-g-0017",
+      "jp-tactics-screen-20270101"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0017-b-r1",
@@ -1228,7 +1234,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-game-20270101"
+      "jp-game-20270101",
+      "jp-tactics-screen-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
@@ -6973,7 +6980,8 @@
     "levelEffects": null,
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-tactics-screen-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,

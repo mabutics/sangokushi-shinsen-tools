@@ -50,3 +50,11 @@ return {generals:generals.length,tactics:tactics.length,candidateRoster:roster.l
 }
 
 export function inheritedFrom(generals,id){return id?generals.filter(g=>g.inheritedTacticId===id):[];}
+
+// 戦法Lv.1～10は9区間。表示用の丸めは呼び出し側で行う。
+export function tacticValue([low,high],level){
+  if(!Number.isInteger(level)||level<1||level>10)throw RangeError('戦法レベルは1～10');
+  if(level===1)return low??null;
+  if(level===10)return high??null;
+  return Number.isFinite(low)&&Number.isFinite(high)?low+(high-low)*(level-1)/9:null;
+}

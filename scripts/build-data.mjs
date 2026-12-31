@@ -26,7 +26,7 @@ for (const tactic of tactics) {
   tactic.activationConditions=review.conditions;
   tactic.target=review.target;
   tactic.description=review.description;
-  tactic.levelEffects={endpoints:review.effects,intermediateLevels:null,interpolation:'未確認のため補間しない'};
+  tactic.levelEffects={endpoints:review.effects,intermediateLevels:null,interpolation:'linear'};
   tactic.verification='公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。';
   tactic.sourceImages=[review.image,review.extraImage].filter(Boolean).map(path=>'https://sangokushi-shinsen.com/wp-content/uploads/'+path);
 }
@@ -38,7 +38,7 @@ for(const [id,name,faction,cost,base,growth,apt,inherentTacticId,inheritedTactic
  const source=faction==='魏'?'wiki-low-wei':'wiki-low-wu';
  generals.push({id,name,kana:null,variant:'通常',faction,rarity:2,cost,base:Object.fromEntries(stats.map((s,i)=>[s,base[i]])),growth:Object.fromEntries(stats.map((s,i)=>[s,growth[i]])),aptitudes:Object.fromEntries(troops.map((s,i)=>[s,apt[i]])),inherentTacticId,inheritedTacticId,introducedSeason:null,playerUsable:true,sources:[source],checkedOn,revisionId:id+'-r1',applicability:{region:'JP',season:null,scenario:null,validFrom:null,validTo:null,status:'二次資料確認。最新ゲーム内・公式照合未完了'},notes:['読み・登場時期・未記載の継承関係は未確認。',...(id==='g-0022'?['資料のLv.10統率76.80と初期74・成長0.31からの76.79に差異。初期値と成長値を保持し、補正しない。']:[])]});
 }
-for(const[id,name,rate,target,description,endpoints,refs]of lowTactics)tactics.push({id,name,rank:null,type:'アクティブ',activationRate:rate,activationConditions:'アクティブ戦法の抽選。準備の有無は未確認。',target,description,levelEffects:{endpoints,intermediateLevels:null,interpolation:'未確認のため補間しない'},structuredEffects:[],playerUsable:true,sources:refs,checkedOn,revisionId:id+'-r1',applicability:{region:'JP',season:null,scenario:null,validFrom:null,validTo:null},verification:'公開wikiのLv.1・Lv.10の端点確認。ランク・中間レベル・最新日本版の公式照合は未確認。'});
+for(const[id,name,rate,target,description,endpoints,refs]of lowTactics)tactics.push({id,name,rank:null,type:'アクティブ',activationRate:rate,activationConditions:'アクティブ戦法の抽選。準備の有無は未確認。',target,description,levelEffects:{endpoints,intermediateLevels:null,interpolation:'linear'},structuredEffects:[],playerUsable:true,sources:refs,checkedOn,revisionId:id+'-r1',applicability:{region:'JP',season:null,scenario:null,validFrom:null,validTo:null},verification:'公開wikiのLv.1・Lv.10の端点確認。ランク・中間レベル・最新日本版の公式照合は未確認。'});
 sources.push(...[['wiki-low-wu','星2武将(呉)'],['wiki-low-wei','星2武将(魏)'],['wiki-roster-5','全武将一覧/星5'],['wiki-roster-4','全武将一覧/星4'],['wiki-roster-low','全武将一覧/星3～1']].map(([id,path])=>({id,title:'shinsen-wiki：'+path,url:'https://wikiwiki.jp/shinsen-wiki/'+path,publisher:'shinsen-wiki / WIKIWIKI',kind:'secondary',checkedOn,method:id.startsWith('wiki-low')?'公開の個別欄を目視確認。数値などの事実と短い独自要約のみ。':'公開一覧の名前・レアリティのみ確認。数値表は転用しない。',scope:'編集型二次資料。記載漏れ・誤記・更新遅延の可能性あり。最新公式照合未完了。',rights:'本文・画像を転載しない。自動巡回・一括再利用の条件は未確認のため実施しない。'})));
 const extraRoster=JSON.parse(await readFile(new URL('roster-additions.json',root),'utf8'));
 const candidates=[...new Map([...roster5.map(name=>({name,rarity:5,source:'roster-5'})),...roster4.map(name=>({name,rarity:4,source:'roster-4'})),...extraRoster].map(r=>[r.rarity+':'+r.name,r])).values()].map(r=>({...r,id:'r-'+r.rarity+'-'+[...r.name].map(c=>c.codePointAt(0).toString(16)).join('-'),checkedOn,status:'二次資料候補・最新公式照合未完了',playerUsable:null}));
@@ -53,12 +53,13 @@ import {applyTacticsVideo} from '../pipeline/tactics-video.mjs';
 const audit=applyTacticsVideo(merged,JSON.parse(await readFile(new URL('bulk/tactics-video.json',root),'utf8')));
 import {applyDetails} from '../pipeline/skill-details.mjs';
 applyDetails(merged,JSON.parse(await readFile(new URL('bulk/wei-skills.json',root),'utf8')));
+for(const t of merged.tactics)if(t.levelEffects)t.levelEffects.interpolation='linear';
 audit.described=merged.tactics.filter(t=>t.description).length;
 audit.reviewedDetails=merged.tactics.filter(t=>t.detailCapture?.review).map(t=>({name:t.name,...t.detailCapture.review}));
 audit.partialDetails=merged.tactics.filter(t=>t.detailCapture?.pending).map(t=>({name:t.name,...t.detailCapture}));
 await writeFile(new URL('tactics-audit.json',root),JSON.stringify(audit,null,2)+'\n');
 generals.splice(0,generals.length,...merged.generals);tactics.splice(0,tactics.length,...merged.tactics);sources.splice(0,sources.length,...merged.sources);candidates.splice(0,candidates.length,...merged.roster);
-meta.checkedOn=snapshots.at(-1).checkedOn;meta.version='1.5.1';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
+meta.checkedOn=snapshots.at(-1).checkedOn;meta.version='1.6.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
 meta.formula.status+=' 初期値または成長値が欠損する能力は、Lv.50に限り資料掲載値を表示する。他Lvへの逆算・補間は行わない。';
 await writeFile(new URL('coverage.json',root),JSON.stringify(merged.coverage,null,2)+'\n');
 await writeFile(new URL('conflicts.json',root),JSON.stringify(merged.conflicts,null,2)+'\n');

@@ -1,4 +1,4 @@
-# 武将DB監査 2027-01-01 / 1.5.1
+# 武将DB監査 2027-01-01 / 1.6.0
 
 再実行は node scripts/build-data.mjs → node scripts/validate.mjs → node scripts/audit.mjs --write。未確認と0を区別する。名簿外の未発見武将は集計できない。
 

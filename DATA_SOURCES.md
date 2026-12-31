@@ -115,7 +115,7 @@ shinsen-wikiの[星2武将(呉)](https://wikiwiki.jp/shinsen-wiki/星2武将(呉
 
 画面末尾未確認はSP荀彧、賈詡、張遼、SP楽進、SP曹真、SP劉曄、SP龐徳、SP郭嘉、満寵、王元姫。[確認箇所と秒位置](data/tactics-audit.json) の partialDetails を参照。動画・画像は非公開。
 
-入力は data/bulk/wei-skills.json。pipeline/skill-details.mjs が版別武将名・固有ID・戦法名・種別を照合する。endpoints は [Lv.1,Lv.10]。不明値は null、中間レベルは補間しない。今回の activationRate はLv.10の割合。変動時は「発動率%」の両端を表示。抽選確率は別項目。detailCapture.pending に見切れた箇所を記録する。
+入力は data/bulk/wei-skills.json。pipeline/skill-details.mjs が版別武将名・固有ID・戦法名・種別を照合する。endpoints は [Lv.1,Lv.10]。不明値は null、1.6.0から中間レベルは線形補間する。今回の activationRate はLv.10の割合。変動時は「発動率%」の両端を表示。抽選確率は別項目。detailCapture.pending に見切れた箇所を記録する。
 
 
 ## 1.5.1 ベータ（2027-01-01）
@@ -123,3 +123,8 @@ shinsen-wikiの[星2武将(呉)](https://wikiwiki.jp/shinsen-wiki/星2武将(呉
 魏★5の再収録で前回の末尾未確認10件を解消。王異「弱能制強」の通常攻撃に伴う計略攻撃も追記し計11件を更新。名鑑40人の登録済み効果量はLv.1・10の欠損なし。中間レベルは未確認。全350戦法中、説明収録66件。動画・画像は非公開。
 
 初回収録と再収録の再生位置を区別する。data/bulk/wei-skills.json の review に出典ID、再収録の秒位置、確認理由を記録し、生成時に detailCapture.review と [監査記録](data/tactics-audit.json) の reviewedDetails に反映する。pending は現在の未確認点のみを示す。
+
+
+## 1.6.0 ベータ（2027-01-01）
+
+戦法レベルを武将レベルと別に選択可能。利用者指定の線形補間により、Lv.2～9は Lv.1値＋（Lv.10値－Lv.1値）×（指定Lv－1）÷9 で計算。元データを維持して表示時のみ小数第2位まで丸める。ゲーム内の端数処理は未確認。片端が不明の項目は中間値も未確認。interpolation は linear、intermediateLevels は実測値用に予約する。

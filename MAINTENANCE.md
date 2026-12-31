@@ -63,3 +63,5 @@ data/bulk/game-low.json は星5の9列に星数と戦法ランクを追加。動
 静止画はdata/bulk/yang.jsonの形式でmediumにscreenshot、再生秒はnull。名鑑外データはdata/bulk/musou.jsonに個別表の初期値・記事または提供画像の項目を区別して登録。訂正時は原表記と訂正URLを保持する。
 
 読みの追加時は SPEC.md と data/readings.mjs を参照。ゲーム表記が未確認のときは一般読みと区別し、読みだけを目的とした再撮影は不要。
+
+生成・検証後に node scripts/audit.mjs --write を実行し、DB_AUDIT.md の差分を確認して node --test を実行する。監査結果が古い場合はテストが失敗する。

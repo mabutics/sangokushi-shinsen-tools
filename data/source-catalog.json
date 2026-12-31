@@ -32,9 +32,10 @@
     "updatedOn": "2025-05-28",
     "region": "JP",
     "minRows": 146,
-    "collection": "enabled",
+    "collection": "manual-only",
     "policyCheckedOn": "2026-12-31",
-    "allowedFactsOnly": true
+    "allowedFactsOnly": true,
+    "blocker": "GitHub Actions HTTP 403。自動取得停止。"
   },
   {
     "id": "bulk-wiki-4",
@@ -45,9 +46,10 @@
     "updatedOn": null,
     "region": "JP",
     "minRows": 59,
-    "collection": "enabled",
+    "collection": "manual-only",
     "policyCheckedOn": "2026-12-31",
-    "allowedFactsOnly": true
+    "allowedFactsOnly": true,
+    "blocker": "GitHub Actions HTTP 403。自動取得停止。"
   },
   {
     "id": "bulk-wiki-low",
@@ -58,9 +60,10 @@
     "updatedOn": "2025-02-09",
     "region": "JP",
     "minRows": 45,
-    "collection": "enabled",
+    "collection": "manual-only",
     "policyCheckedOn": "2026-12-31",
-    "allowedFactsOnly": true
+    "allowedFactsOnly": true,
+    "blocker": "GitHub Actions HTTP 403。自動取得停止。"
   },
   {
     "id": "navi-ranking-4-images",

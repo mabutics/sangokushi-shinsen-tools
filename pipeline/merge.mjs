@@ -21,7 +21,7 @@ export function mergeBulk(input){
   name=canonical(name);const k=key(name,rarity);let g=index.get(k);
   if(!g){g={id:stable('g-jp',name,rarity),name,kana:null,variant:name.startsWith('SP')?'SP':name.startsWith('無双')?'無双':name==='40Y呂布'?'40周年記念':'通常',faction:null,rarity,cost:null,base:empty(STAT_KEYS),growth:empty(STAT_KEYS),aptitudes:empty(TROOP_KEYS),inherentTacticId:null,inheritedTacticId:null,introducedSeason:null,playerUsable:null,sources:[],checkedOn,revisionId:stable('g-jp',name,rarity)+'-r1',applicability:{region:'JP',season:null,scenario:null,validFrom:null,validTo:null,status:'部分収録・最新日本版公式照合未完了'},notes:['未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。']};generals.push(g);index.set(k,g);}
   if(source&&!g.sources.includes(source))g.sources.push(source);
-  if(!registry.has(k)){const r={id:stable('r',name,rarity),name,rarity,source,checkedOn,status:'二次資料名簿・最新公式照合未完了',playerUsable:null};registry.set(k,r);roster.push(r);}
+  if(!registry.has(k)){const r={id:stable('r',name,rarity),name,rarity,source,checkedOn,status:source?.startsWith('jp-game')?'名鑑詳細・適用時期未確認':'二次資料名簿・最新公式照合未完了',playerUsable:null};registry.set(k,r);roster.push(r);}
   if(!evidence.has(g.id))evidence.set(g.id,{});
   return g;
  }
@@ -37,21 +37,31 @@ export function mergeBulk(input){
  for(const snapshot of input.snapshots){
   if(snapshot.region!=='JP')throw new Error('海外版データはJPマスターに自動統合しない: '+snapshot.id);
   if(snapshot.format==='game'){
-   sources.push({id:snapshot.id,title:'日本版ゲーム内名鑑（提供動画・非公開）',kind:'private-game',url:null,checkedOn:snapshot.checkedOn,scope:'Lv.1 表示。シーズン未確認。戦法名は目視転記・再照合待ち。'});
+   sources.push({id:snapshot.id,title:'日本版ゲーム内名鑑（'+(snapshot.rarity===5?'星5':'星4以下')+'・提供動画非公開）',kind:'private-game',url:null,checkedOn:snapshot.checkedOn,scope:'Lv.1 表示。シーズン未確認。戦法名は目視転記・再照合待ち。'});
    const seen=new Set();
-   for(const [name,second,base,growth,faction,cost,grades,skill,type] of snapshot.rows){
+   for(const [name,second,base,growth,faction,cost,grades,skill,type,rarity=snapshot.rarity,rank='S'] of snapshot.rows){
+    if(!Number.isInteger(rarity)||rarity<1||rarity>5||!['D','C','B','A','S'].includes(rank)||!['魏','蜀','呉','群','漢'].includes(faction)||!Number.isInteger(cost)||cost<=0||!type)throw Error('名鑑分類不正 '+name);
     if(seen.has(name)||!Number.isFinite(second)||second<0||base.length!==6||growth.length!==6||![...base,...growth].every(v=>Number.isFinite(v)&&v>=0)||!/^[SABC]{5}$/.test(grades)||!skill)throw Error('動画入力不正 '+name);
     seen.add(name);
-    const g=ensure(name,5,snapshot.id);
+    const g=ensure(name,rarity,snapshot.id);
     g.capture={sourceId:snapshot.id,second,season:null};
     const record=(path,value)=>observe(g,path,value,snapshot.id,500,'game-screen');
-    for(const [path,value] of Object.entries({name,rarity:5,faction,cost,playerUsable:true}))record(path,value);
+    for(const [path,value] of Object.entries({name,rarity,faction,cost,playerUsable:rarity===1?null:true}))record(path,value);
     STAT_KEYS.forEach((k,i)=>{record('base.'+k,base[i]);record('growth.'+k,growth[i]);});
     TROOP_KEYS.forEach((k,i)=>record('aptitudes.'+k,grades[i]));
     let t=tactics.find(t=>t.id===g.inherentTacticId);
     if(t&&t.name!==skill)throw Error('固有戦法の照合が必要 '+name);
+    if(rarity<5){
+     t??=tactics.find(x=>x.name===skill&&(x.rank===rank||x.rank===null)&&x.type===type);
+     if(t){
+      if((t.rank&&t.rank!==rank)||(t.type&&t.type!==type))throw Error('戦法分類差異 '+name);
+      t.rank=rank;t.type=type;
+      if(!t.sources.includes(snapshot.id))t.sources.push(snapshot.id);
+      t.checkedOn=snapshot.checkedOn;
+     }
+    }
     if(!t){
-     t={id:'t-native-'+g.id,name:skill,rank:'S',type,activationRate:null,activationConditions:null,target:null,description:null,levelEffects:null,playerUsable:true,sources:[snapshot.id],checkedOn:snapshot.checkedOn,verification:'transcribed',introducedSeason:null};
+     t={id:'t-native-'+g.id,name:skill,rank,type,activationRate:null,activationConditions:null,target:null,description:null,levelEffects:null,playerUsable:rarity===1?null:true,sources:[snapshot.id],checkedOn:snapshot.checkedOn,verification:'transcribed',introducedSeason:null};
      tactics.push(t);
     }
     record('inherentTacticId',t.id);
@@ -101,13 +111,17 @@ export function mergeBulk(input){
   }
   if(baseline.has(g.id)&&ordinaryPaths.some(p=>JSON.stringify(get(baseline.get(g.id),p))!==JSON.stringify(get(g,p))))g.revisionId=g.id+'-r2-bulk';
   g.completeness={base:STAT_KEYS.filter(k=>g.base[k]!==null).length,growth:STAT_KEYS.filter(k=>g.growth[k]!==null).length,aptitudes:TROOP_KEYS.filter(k=>g.aptitudes[k]!==null).length,inherent:g.inherentTacticId!==null,inherited:g.inheritedTacticId!==null};
+  g.dictionaryStatus=g.capture?'detail':g.variant==='無双'||g.name==='40Y呂布'?'excluded':g.name==='楊脩'?'list-only':'unknown';
+  if(g.dictionaryStatus==='excluded')g.notes.push('ゲーム内名鑑対象外。コラボ武将・周年呂布は別資料で確認。');
+  if(g.dictionaryStatus==='list-only')g.notes.push('名鑑一覧で名前のみ確認。詳細画面は未照合。');
+  if(g.capture&&g.rarity<5)g.revisionId=g.id+'-20270101-game';
   g.verification={status:'partial',latestJapaneseRules:false,conflictCount:conflicts.filter(c=>c.generalId===g.id).length};
   if(g.rarity===1)g.notes.push('素材カードを含む候補。プレイヤー使用可否は未確認のため順位計算から除外。');
-  if(g.name==='李厳')g.notes.push('Wiki一覧は勢力「魏」と記載。一般に知られる所属との差異を含め公式確認が必要。資料の記載値として保持。');
-  if(g.reportedLevels)g.notes.push('初期値・成長値が不足する能力はLv.50に限り一覧の掲載値を表示。他レベルへ逆算・補間しない。');
+  if(g.name==='李厳'&&!g.capture)g.notes.push('Wiki一覧は勢力「魏」と記載。一般に知られる所属との差異を含め公式確認が必要。資料の記載値として保持。');
+  if(g.reportedLevels&&g.completeness.base+g.completeness.growth<12)g.notes.push('初期値・成長値が不足する能力はLv.50に限り一覧の掲載値を表示。他レベルへ逆算・補間しない。');
   if(g.verification.conflictCount)g.notes.push('資料間またはLv.50計算との不一致あり。項目別の確認状況を参照。');
  }
- const coverage={knownRoster:roster.length,registered:generals.length,knownRosterMissing:roster.filter(r=>!index.has(key(r.name,r.rarity))).length,globalTotal:null,globalCoverage:null,complete:false,statsComplete:generals.filter(g=>g.completeness.base===6&&g.completeness.growth===6).length,metadataComplete:generals.filter(g=>g.faction!==null&&g.cost!==null&&g.completeness.aptitudes===5).length,inherentLinked:generals.filter(g=>g.inherentTacticId!==null).length,inheritedLinked:generals.filter(g=>g.inheritedTacticId!==null).length,fullyVerified:0,playerUsable:generals.filter(g=>g.playerUsable===true).length,playerUsabilityUnknown:generals.filter(g=>g.playerUsable===null).length,conflicts:conflicts.length,checkedOn};
+ const coverage={dictionaryDetails:generals.filter(g=>g.capture).length,dictionaryExcluded:generals.filter(g=>g.dictionaryStatus==="excluded").length,knownRoster:roster.length,registered:generals.length,knownRosterMissing:roster.filter(r=>!index.has(key(r.name,r.rarity))).length,globalTotal:null,globalCoverage:null,complete:false,statsComplete:generals.filter(g=>g.completeness.base===6&&g.completeness.growth===6).length,metadataComplete:generals.filter(g=>g.faction!==null&&g.cost!==null&&g.completeness.aptitudes===5).length,inherentLinked:generals.filter(g=>g.inherentTacticId!==null).length,inheritedLinked:generals.filter(g=>g.inheritedTacticId!==null).length,fullyVerified:0,playerUsable:generals.filter(g=>g.playerUsable===true).length,playerUsabilityUnknown:generals.filter(g=>g.playerUsable===null).length,conflicts:conflicts.length,checkedOn};
  return {generals,tactics,sources,roster,conflicts,coverage};
 }
 export function diffRecords(before,after){

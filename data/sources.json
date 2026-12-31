@@ -371,7 +371,15 @@
   },
   {
     "id": "jp-game-20270101",
-    "title": "日本版ゲーム内名鑑（提供動画・非公開）",
+    "title": "日本版ゲーム内名鑑（星5・提供動画非公開）",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-01",
+    "scope": "Lv.1 表示。シーズン未確認。戦法名は目視転記・再照合待ち。"
+  },
+  {
+    "id": "jp-game-low-20270101",
+    "title": "日本版ゲーム内名鑑（星4以下・提供動画非公開）",
     "kind": "private-game",
     "url": null,
     "checkedOn": "2027-01-01",

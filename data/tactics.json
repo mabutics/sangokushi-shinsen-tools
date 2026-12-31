@@ -535,9 +535,10 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0008"
+      "src-g-0008",
+      "jp-game-low-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0008-a-r1",
     "applicability": {
       "region": "JP",
@@ -1042,7 +1043,7 @@
   {
     "id": "t-low-courage",
     "name": "壮胆",
-    "rank": null,
+    "rank": "C",
     "type": "アクティブ",
     "activationRate": null,
     "activationConditions": "アクティブ戦法の抽選。準備の有無は未確認。",
@@ -1062,9 +1063,10 @@
     "playerUsable": true,
     "sources": [
       "wiki-low-wu",
-      "wiki-low-wei"
+      "wiki-low-wei",
+      "jp-game-low-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-low-courage-r1",
     "applicability": {
       "region": "JP",
@@ -1078,7 +1080,7 @@
   {
     "id": "t-low-inspire",
     "name": "初級鼓舞",
-    "rank": null,
+    "rank": "C",
     "type": "アクティブ",
     "activationRate": 0.4,
     "activationConditions": "アクティブ戦法の抽選。準備の有無は未確認。",
@@ -1097,9 +1099,10 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "wiki-low-wu"
+      "wiki-low-wu",
+      "jp-game-low-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-low-inspire-r1",
     "applicability": {
       "region": "JP",
@@ -1113,7 +1116,7 @@
   {
     "id": "t-low-aid",
     "name": "初級応急",
-    "rank": null,
+    "rank": "C",
     "type": "アクティブ",
     "activationRate": 0.4,
     "activationConditions": "アクティブ戦法の抽選。準備の有無は未確認。",
@@ -1132,9 +1135,10 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "wiki-low-wu"
+      "wiki-low-wu",
+      "jp-game-low-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-low-aid-r1",
     "applicability": {
       "region": "JP",
@@ -1148,7 +1152,7 @@
   {
     "id": "t-low-disrupt",
     "name": "初級撹乱",
-    "rank": null,
+    "rank": "C",
     "type": "アクティブ",
     "activationRate": 0.4,
     "activationConditions": "アクティブ戦法の抽選。準備の有無は未確認。",
@@ -1167,9 +1171,10 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "wiki-low-wei"
+      "wiki-low-wei",
+      "jp-game-low-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-low-disrupt-r1",
     "applicability": {
       "region": "JP",
@@ -3389,6 +3394,1878 @@
     "playerUsable": true,
     "sources": [
       "jp-game-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5289-66c4",
+    "name": "料事如神",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-9ec4-6a29",
+    "name": "機略縦横",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-7cdc-7afa",
+    "name": "随機応変",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-8463-5141",
+    "name": "取磨寸鉄",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-9673-6b66",
+    "name": "廬江上甲",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-6731-6853",
+    "name": "千里馳援",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-97d3-5f53",
+    "name": "左右開弓",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-6b69-7df4-5e2b",
+    "name": "細致入微",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-80e1-8eca-5150",
+    "name": "驍健神脚",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-9022-7d00",
+    "name": "腹背受敵",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-7d00-970a",
+    "name": "威武堂々",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5f35-7e4d",
+    "name": "暗中飛躍",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-6587-8058",
+    "name": "手起刀落",
+    "rank": "A",
+    "type": "突撃",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-66f9-5f70",
+    "name": "挫志怒襲",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-66f9-6d2a",
+    "name": "驍勇善戦",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-937e-7e47",
+    "name": "頑鉄生輝",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-66f9-771f",
+    "name": "虎豹上将",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5468-5009",
+    "name": "矢志不移",
+    "rank": "A",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5289-5c01",
+    "name": "騎虎之勢",
+    "rank": "A",
+    "type": "指揮",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-95a2-5e73",
+    "name": "奮突",
+    "rank": "A",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-8cbb-7995",
+    "name": "着眼大局",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-7c21-96cd",
+    "name": "妙書銘石",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-99ac-8b16",
+    "name": "才器過人",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5ed6-5316",
+    "name": "詐降",
+    "rank": "A",
+    "type": "指揮",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-8463-8972",
+    "name": "自癒",
+    "rank": "A",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-848b-6b3d",
+    "name": "天降火雨",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-4e01-5949",
+    "name": "短兵相見",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-9867-96cd",
+    "name": "枯木逢春",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5442-7bc4",
+    "name": "明察秋毫",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-6f58-748b",
+    "name": "不辱使命",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-90ed-6c5c",
+    "name": "専横略奪",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5f35-9b6f",
+    "name": "養馬有道",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-97d3-9042",
+    "name": "暗蔵玄機",
+    "rank": "A",
+    "type": "突撃",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5f35-71d5",
+    "name": "勇壮飛燕",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5f35-66fc-6210",
+    "name": "神上使",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-674e-5095",
+    "name": "暴政劫掠",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5be9-914d",
+    "name": "座守孤城",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5f35-6881",
+    "name": "一挙殲滅",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-99ac-9244",
+    "name": "相馬眼",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5f35-5141",
+    "name": "定軍安民",
+    "rank": "A",
+    "type": "指揮",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-6df3-4e8e-74ca",
+    "name": "烏巣遺恨",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-9b91-4fe1",
+    "name": "識主先知",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5b54-878d",
+    "name": "謙譲",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-7687-752b-5d69",
+    "name": "後発制人",
+    "rank": "A",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5f35-4efb",
+    "name": "落鳳",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-76e7-690d",
+    "name": "五穀豊穣",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-9673-7433",
+    "name": "豊作日和",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-738b-6717",
+    "name": "唇槍舌戦",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-81e7-8987",
+    "name": "避実撃虚",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-90ed-6dee",
+    "name": "御敵屏障",
+    "rank": "A",
+    "type": "指揮",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-99ac-826f",
+    "name": "白眉",
+    "rank": "A",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-6c99-6469-67ef",
+    "name": "射石飲羽",
+    "rank": "A",
+    "type": "突撃",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-674e-53b3",
+    "name": "枝葉扶蘇",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-8af8-845b-747e",
+    "name": "有備無患",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5f90-76db",
+    "name": "偽城計",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-90ed-56f3",
+    "name": "進言",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-7ba1-4ea5",
+    "name": "天下大吉",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-8a31-8ca2",
+    "name": "飲恨遺仇",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5289-865e",
+    "name": "恩徳衆心",
+    "rank": "A",
+    "type": "突撃",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5289-5cb1",
+    "name": "守正出鋒",
+    "rank": "A",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-674e-5178",
+    "name": "長者之風",
+    "rank": "A",
+    "type": "指揮",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5f35-5b9d",
+    "name": "妖術",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5289-748b",
+    "name": "閉境自安",
+    "rank": "A",
+    "type": "指揮",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-5289-8868",
+    "name": "争分奪秒",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-8eca-5191",
+    "name": "重撃",
+    "rank": "B",
+    "type": "突撃",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-590f-4faf-6069",
+    "name": "挑発",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-66f9-4f11",
+    "name": "両断",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5411-5bf5",
+    "name": "談心",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5449-61ff",
+    "name": "刺傷",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5085-58eb-4ec1",
+    "name": "護衛",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-6731-7136",
+    "name": "毒気",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5b8b-61b2",
+    "name": "践踏",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-9676-8b19",
+    "name": "救援",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-535e-559c",
+    "name": "制圧",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5442-8654",
+    "name": "破甲",
+    "rank": "B",
+    "type": "突撃",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-83ef-6b46",
+    "name": "簡政",
+    "rank": "B",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-6bdb-73a0",
+    "name": "巧匠",
+    "rank": "B",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-8463-662d",
+    "name": "伐採",
+    "rank": "B",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-8cbb-8a69",
+    "name": "急調馬",
+    "rank": "B",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5289-7985",
+    "name": "天運",
+    "rank": "B",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5289-5df4",
+    "name": "採掘",
+    "rank": "B",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-9127-829d",
+    "name": "博聞",
+    "rank": "B",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-8af8-845b-77bb",
+    "name": "鋳匠",
+    "rank": "B",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5b6b-4e7e",
+    "name": "火計",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-7cdc-82b3",
+    "name": "識破",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-865e-7ffb",
+    "name": "殿後",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5168-742e",
+    "name": "奮発",
+    "rank": "B",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-95de-6ca2",
+    "name": "放火",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-6f58-6fec",
+    "name": "伐採精通",
+    "rank": "B",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-6b69-9a2d",
+    "name": "採掘精通",
+    "rank": "B",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5b6b-7693",
+    "name": "巻添",
+    "rank": "B",
+    "type": "突撃",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-6f58-9cf3",
+    "name": "大斧上将",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-4f55-9032",
+    "name": "還撃",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-4e01-539f",
+    "name": "猛撃",
+    "rank": "B",
+    "type": "突撃",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-738b-5141",
+    "name": "採石精通",
+    "rank": "B",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5289-7e47",
+    "name": "農耕精通",
+    "rank": "B",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5b54-4f37",
+    "name": "政運",
+    "rank": "B",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5f35-9088",
+    "name": "智定",
+    "rank": "B",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-3-5f35-694a",
+    "name": "奮進",
+    "rank": "B",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-2-8463-627f",
+    "name": "初級激昂",
+    "rank": "C",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-2-5411-6717",
+    "name": "初級制圧",
+    "rank": "C",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-1-6b7b-58eb",
+    "name": "勇武",
+    "rank": "D",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": null,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-1-885b-5175",
+    "name": "固陣",
+    "rank": "D",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": null,
+    "sources": [
+      "jp-game-low-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "transcribed",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-1-904a-9a0e-5175",
+    "name": "迅速",
+    "rank": "D",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "playerUsable": null,
+    "sources": [
+      "jp-game-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "verification": "transcribed",

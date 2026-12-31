@@ -2266,5 +2266,104 @@
     "checkedOn": "2027-01-01",
     "status": "二次資料名簿・最新公式照合未完了",
     "playerUsable": null
+  },
+  {
+    "id": "r-4-5f35-5141",
+    "name": "張允",
+    "rarity": 4,
+    "source": "jp-game-low-20270101",
+    "checkedOn": "2027-01-01",
+    "status": "名鑑詳細・適用時期未確認",
+    "playerUsable": null
+  },
+  {
+    "id": "r-4-6df3-4e8e-74ca",
+    "name": "淳于瓊",
+    "rarity": 4,
+    "source": "jp-game-low-20270101",
+    "checkedOn": "2027-01-01",
+    "status": "名鑑詳細・適用時期未確認",
+    "playerUsable": null
+  },
+  {
+    "id": "r-4-9b91-4fe1",
+    "name": "鮑信",
+    "rarity": 4,
+    "source": "jp-game-low-20270101",
+    "checkedOn": "2027-01-01",
+    "status": "名鑑詳細・適用時期未確認",
+    "playerUsable": null
+  },
+  {
+    "id": "r-4-8a31-8ca2",
+    "name": "許貢",
+    "rarity": 4,
+    "source": "jp-game-low-20270101",
+    "checkedOn": "2027-01-01",
+    "status": "名鑑詳細・適用時期未確認",
+    "playerUsable": null
+  },
+  {
+    "id": "r-4-5289-865e",
+    "name": "劉虞",
+    "rarity": 4,
+    "source": "jp-game-low-20270101",
+    "checkedOn": "2027-01-01",
+    "status": "名鑑詳細・適用時期未確認",
+    "playerUsable": null
+  },
+  {
+    "id": "r-4-5289-5cb1",
+    "name": "劉岱",
+    "rarity": 4,
+    "source": "jp-game-low-20270101",
+    "checkedOn": "2027-01-01",
+    "status": "名鑑詳細・適用時期未確認",
+    "playerUsable": null
+  },
+  {
+    "id": "r-4-5289-748b",
+    "name": "劉璋",
+    "rarity": 4,
+    "source": "jp-game-low-20270101",
+    "checkedOn": "2027-01-01",
+    "status": "名鑑詳細・適用時期未確認",
+    "playerUsable": null
+  },
+  {
+    "id": "r-3-5b54-4f37",
+    "name": "孔伷",
+    "rarity": 3,
+    "source": "jp-game-low-20270101",
+    "checkedOn": "2027-01-01",
+    "status": "名鑑詳細・適用時期未確認",
+    "playerUsable": null
+  },
+  {
+    "id": "r-3-5f35-9088",
+    "name": "張邈",
+    "rarity": 3,
+    "source": "jp-game-low-20270101",
+    "checkedOn": "2027-01-01",
+    "status": "名鑑詳細・適用時期未確認",
+    "playerUsable": null
+  },
+  {
+    "id": "r-3-5f35-694a",
+    "name": "張楊",
+    "rarity": 3,
+    "source": "jp-game-low-20270101",
+    "checkedOn": "2027-01-01",
+    "status": "名鑑詳細・適用時期未確認",
+    "playerUsable": null
+  },
+  {
+    "id": "r-2-9b4f-6538",
+    "name": "魏攸",
+    "rarity": 2,
+    "source": "jp-game-low-20270101",
+    "checkedOn": "2027-01-01",
+    "status": "名鑑詳細・適用時期未確認",
+    "playerUsable": null
   }
 ]

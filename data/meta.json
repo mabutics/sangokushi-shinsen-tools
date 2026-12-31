@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "status": "beta",
   "checkedOn": "2027-01-01",
   "region": "JP",
@@ -26,20 +26,22 @@
   ],
   "portraitPolicy": "hold",
   "coverageMetrics": {
-    "knownRoster": 252,
-    "registered": 252,
+    "dictionaryDetails": 253,
+    "dictionaryExcluded": 9,
+    "knownRoster": 263,
+    "registered": 263,
     "knownRosterMissing": 0,
     "globalTotal": null,
     "globalCoverage": null,
     "complete": false,
-    "statsComplete": 203,
-    "metadataComplete": 251,
-    "inherentLinked": 145,
+    "statsComplete": 254,
+    "metadataComplete": 263,
+    "inherentLinked": 253,
     "inheritedLinked": 19,
     "fullyVerified": 0,
-    "playerUsable": 248,
+    "playerUsable": 259,
     "playerUsabilityUnknown": 4,
-    "conflicts": 35,
+    "conflicts": 60,
     "checkedOn": "2027-01-01"
   }
 }

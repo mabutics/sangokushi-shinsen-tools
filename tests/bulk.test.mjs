@@ -7,23 +7,23 @@ import {robotsAllowed} from '../pipeline/robots.mjs';
 import {ability,filterGenerals,ranking,coverageReport} from '../core.mjs';
 const read=async path=>JSON.parse(await readFile(new URL('../'+path,import.meta.url),'utf8'));
 const [gs,ts,ss,rs,snapshots,coverage,conflicts]=await Promise.all(['data/generals.json','data/tactics.json','data/sources.json','data/roster.json','data/bulk/snapshots.json','data/coverage.json','data/conflicts.json'].map(read));
-test('5一覧の444行を名寄せし、252件を部分収録する',()=>{
- assert.deepEqual(snapshots.map(s=>s.rows.length),[59,135,146,59,45]);assert.equal(gs.length,252);assert.equal(new Set(gs.map(g=>g.id)).size,252);assert.equal(rs.length,252);assert.equal(coverage.knownRosterMissing,0);assert.equal(coverage.globalCoverage,null);assert.equal(coverage.fullyVerified,0);
- assert.equal(coverage.statsComplete,203);assert.equal(coverage.metadataComplete,251);assert.equal(coverage.conflicts,35);
+test('5一覧と名鑑を名寄せし、263件を部分収録する',()=>{
+ assert.deepEqual(snapshots.map(s=>s.rows.length),[59,135,146,59,45]);assert.equal(gs.length,263);assert.equal(new Set(gs.map(g=>g.id)).size,263);assert.equal(rs.length,263);assert.equal(coverage.knownRosterMissing,0);assert.equal(coverage.globalCoverage,null);assert.equal(coverage.fullyVerified,0);
+ assert.equal(coverage.statsComplete,254);assert.equal(coverage.metadataComplete,263);assert.equal(coverage.conflicts,60);
  assert.ok(gs.some(g=>g.name==='死士'));assert.ok(gs.filter(g=>g.faction==='漢').length>=10);
 });
 test('Lv.50だけの情報から初期値・成長を逆算しない',()=>{
- const g=gs.find(g=>g.name==='死士');assert.equal(g.base.strength,null);assert.equal(g.growth.strength,null);assert.equal(ability(g,'strength',50),13.43);assert.equal(ability(g,'strength',1),null);assert.equal(ability(g,'strength',49),null);
+ const g=structuredClone(gs.find(g=>g.name==='死士'));g.base.strength=null;g.growth.strength=null;assert.equal(g.base.strength,null);assert.equal(g.growth.strength,null);assert.equal(ability(g,'strength',50),13.43);assert.equal(ability(g,'strength',1),null);assert.equal(ability(g,'strength',49),null);
  const a=gs.find(g=>g.name==='甘寧');assert.equal(a.base.politics,18);assert.equal(ability(a,'politics',50),39.56);assert.equal(ability(a,'politics',20),26.36);
 });
 test('不一致を保持し、朱儁の旧速度で上書きしない',()=>{
- const g=gs.find(g=>g.id==='g-0008');assert.equal(g.base.speed,49);const c=conflicts.find(c=>c.generalId===g.id&&c.field==='base.speed');assert.deepEqual(c.observations.map(o=>o.value),[49,29]);
+ const g=gs.find(g=>g.id==='g-0008');assert.equal(g.base.speed,49);const c=conflicts.find(c=>c.generalId===g.id&&c.field==='base.speed');assert.deepEqual(c.observations.map(o=>o.value),[49,29,49]);
  const sp=gs.find(g=>g.id==='g-0009');assert.equal(sp.faction,'漢');assert.equal(sp.growth.speed,1.01);assert.ok(conflicts.some(c=>c.generalId===sp.id&&c.field==='growth.speed'));
- const li=gs.find(g=>g.name==='李厳');assert.equal(li.faction,null);assert.equal(li.fieldEvidence.faction.status,'disputed');
+ const li=gs.find(g=>g.name==='李厳');assert.equal(li.faction,'蜀');assert.equal(li.fieldEvidence.faction.status,'conflict');
 });
 test('未確認の素材カードは検索できるが標準順位に含めない',()=>{
  const g=gs.find(g=>g.name==='死士');assert.equal(g.playerUsable,null);assert.equal(filterGenerals(gs,{q:'死士'}).length,1);assert.ok(!ranking(gs,'strength',50).some(r=>r.general.id===g.id));
- const report=coverageReport(gs,ts,rs);assert.equal(report.unknownPlayerUsability,4);assert.equal(report.lv50Complete,252);
+ const report=coverageReport(gs,ts,rs);assert.equal(report.unknownPlayerUsability,4);assert.equal(report.lv50Complete,263);
 });
 test('差分は追加・削除・項目変更を検出する',()=>{
  const before=[{id:'a',name:'甲',rarity:5,base:{strength:0}},{id:'b',name:'乙',rarity:4}];
@@ -51,7 +51,7 @@ test('robotsの最長一致、用途指定、クエリ制限を遵守する',()=
  assert.equal(robotsAllowed('User-agent: *\nContent-Signal: search=yes,use=reference\nAllow: /','https://example.org/page').allowed,false);
 });
 test('ゲーム名鑑の星5は時刻と全能力・適性・固有戦法を保持する',()=>{
- const cards=gs.filter(g=>g.capture);
+ const cards=gs.filter(g=>g.capture&&g.rarity===5);
  assert.equal(cards.length,139);
  for(const g of cards){
   assert.equal(g.rarity,5);
@@ -64,4 +64,19 @@ test('ゲーム名鑑の星5は時刻と全能力・適性・固有戦法を保�
  assert.equal(cards.find(g=>g.name==='徐庶').base.strength,64);
  assert.equal(cards.find(g=>g.name==='董卓').cost,7);
  assert.equal(cards.find(g=>g.name==='SP董卓').cost,6);
+});
+
+test('星4以下の名鑑詳細と対象外を区別し、同じ戦法のIDを共有する',()=>{
+ const low=gs.filter(g=>g.rarity<5&&g.capture);
+ assert.deepEqual([4,3,2,1].map(r=>low.filter(g=>g.rarity===r).length),[65,35,10,4]);
+ for(const g of low){
+  assert.ok(g.capture.second>=0&&g.capture.second<230);
+  assert.equal(g.completeness.base+g.completeness.growth,12);
+  assert.equal(g.completeness.aptitudes,5);
+  assert.ok(ts.find(t=>t.id===g.inherentTacticId)?.rank);
+ }
+ assert.equal(gs.filter(g=>g.dictionaryStatus==='excluded').length,9);
+ assert.deepEqual(gs.filter(g=>g.dictionaryStatus==='list-only').map(g=>g.name),['楊脩']);
+ assert.equal(gs.find(g=>g.name==='譙周').inherentTacticId,gs.find(g=>g.name==='胡質').inherentTacticId);
+ assert.equal(gs.find(g=>g.name==='朱儁').faction,'漢');
 });

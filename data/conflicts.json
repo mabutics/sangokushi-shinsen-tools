@@ -2,9 +2,43 @@
   {
     "generalId": "g-0008",
     "name": "朱儁",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "群",
+        "sourceId": "src-g-0008",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "manual-source-review",
+        "sourceName": "朱儁"
+      },
+      {
+        "value": "群",
+        "sourceId": "bulk-wiki-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "朱儁"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "朱儁"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-0008",
+    "name": "朱儁",
     "field": "base.speed",
     "selected": 49,
-    "selectedSource": "src-g-0008",
+    "selectedSource": "jp-game-low-20270101",
     "observations": [
       {
         "value": 49,
@@ -20,6 +54,14 @@
         "checkedOn": "2026-12-31",
         "region": "JP",
         "status": "source-reported",
+        "sourceName": "朱儁"
+      },
+      {
+        "value": 49,
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
         "sourceName": "朱儁"
       }
     ],
@@ -448,20 +490,115 @@
     "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
   },
   {
+    "generalId": "g-jp-4-5468-5009",
+    "name": "周倉",
+    "field": "aptitudes.cavalry",
+    "selected": "B",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "C",
+        "sourceId": "bulk-wiki-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "周倉"
+      },
+      {
+        "value": "B",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "周倉"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-4-5f35-4efb",
+    "name": "張任",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "群",
+        "sourceId": "bulk-wiki-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "張任"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "張任"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
     "generalId": "g-jp-4-90ed-6c5c",
     "name": "郭汜",
-    "field": "level50.charm",
-    "selected": 20.47,
-    "reported": 14.47,
-    "sourceId": "bulk-wiki-4",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "field": "base.charm",
+    "selected": 13,
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": 19,
+        "sourceId": "bulk-navi-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "郭汜"
+      },
+      {
+        "value": 13,
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "郭汜"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-4-674e-5095",
+    "name": "李傕",
+    "field": "aptitudes.siege",
+    "selected": "B",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "C",
+        "sourceId": "bulk-wiki-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "李傕"
+      },
+      {
+        "value": "B",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "李傕"
+      }
+    ],
+    "resolution": "pending"
   },
   {
     "generalId": "g-jp-4-674e-53b3",
     "name": "李厳",
     "field": "faction",
-    "selected": null,
+    "selected": "蜀",
+    "selectedSource": "jp-game-low-20270101",
     "observations": [
       {
         "value": "魏",
@@ -470,10 +607,17 @@
         "region": "JP",
         "status": "source-reported",
         "sourceName": "李厳"
+      },
+      {
+        "value": "蜀",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "李厳"
       }
     ],
-    "resolution": "pending",
-    "rule": "一覧の誤記疑いを保留。推測して蜀へ変更しない。"
+    "resolution": "pending"
   },
   {
     "generalId": "g-jp-4-5442-7bc4",
@@ -486,14 +630,186 @@
     "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
   },
   {
+    "generalId": "g-jp-4-7687-752b-5d69",
+    "name": "皇甫嵩",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "群",
+        "sourceId": "bulk-wiki-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "皇甫嵩"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "皇甫嵩"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-4-76e7-690d",
+    "name": "盧植",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "群",
+        "sourceId": "bulk-wiki-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "盧植"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "盧植"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-4-937e-7e47",
+    "name": "鍾繇",
+    "field": "aptitudes.shield",
+    "selected": "B",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "C",
+        "sourceId": "bulk-wiki-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "鍾繇"
+      },
+      {
+        "value": "B",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "鍾繇"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-4-937e-7e47",
+    "name": "鍾繇",
+    "field": "aptitudes.siege",
+    "selected": "C",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "B",
+        "sourceId": "bulk-wiki-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "鍾繇"
+      },
+      {
+        "value": "C",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "鍾繇"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-4-9673-7433",
+    "name": "陳琳",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "魏",
+        "sourceId": "bulk-wiki-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "陳琳"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "陳琳"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
     "generalId": "g-jp-4-5289-8868",
     "name": "劉表",
-    "field": "level50.charm",
-    "selected": 184.53,
-    "reported": 179.53,
-    "sourceId": "bulk-wiki-4",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "field": "base.charm",
+    "selected": 83,
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": 88,
+        "sourceId": "bulk-navi-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "劉表"
+      },
+      {
+        "value": 83,
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "劉表"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-4-5289-8868",
+    "name": "劉表",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "群",
+        "sourceId": "bulk-wiki-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "劉表"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "劉表"
+      }
+    ],
+    "resolution": "pending"
   },
   {
     "generalId": "g-jp-4-5289-66c4",
@@ -516,12 +832,228 @@
     "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
   },
   {
+    "generalId": "g-jp-4-5b54-878d",
+    "name": "孔融",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "群",
+        "sourceId": "bulk-wiki-4",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "孔融"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "孔融"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
     "generalId": "g-jp-5-66f9-4e15",
     "name": "曹丕",
     "field": "level50.intelligence",
     "selected": 173.65,
     "reported": 176.65,
     "sourceId": "bulk-wiki-5",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-3-4f55-9032",
+    "name": "何進",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "群",
+        "sourceId": "bulk-wiki-low",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "何進"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "何進"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-3-4e01-539f",
+    "name": "丁原",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "群",
+        "sourceId": "bulk-wiki-low",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "丁原"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "丁原"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-3-738b-5141",
+    "name": "王允",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "群",
+        "sourceId": "bulk-wiki-low",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "王允"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "王允"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-3-5289-7e47",
+    "name": "劉繇",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "群",
+        "sourceId": "bulk-wiki-low",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "劉繇"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "劉繇"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-2-8463-627f",
+    "name": "董承",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "群",
+        "sourceId": "bulk-wiki-low",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "董承"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "董承"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-2-5411-6717",
+    "name": "向朗",
+    "field": "level50.strength",
+    "selected": 25.84,
+    "reported": 100.32,
+    "sourceId": "bulk-wiki-low",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-2-5411-6717",
+    "name": "向朗",
+    "field": "level50.intelligence",
+    "selected": 98.01,
+    "reported": 77.33,
+    "sourceId": "bulk-wiki-low",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-2-5411-6717",
+    "name": "向朗",
+    "field": "level50.leadership",
+    "selected": 42.7,
+    "reported": 89.24,
+    "sourceId": "bulk-wiki-low",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-2-5411-6717",
+    "name": "向朗",
+    "field": "level50.speed",
+    "selected": 47.13,
+    "reported": 41.35,
+    "sourceId": "bulk-wiki-low",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-2-5411-6717",
+    "name": "向朗",
+    "field": "level50.politics",
+    "selected": 93.6,
+    "reported": 72.9,
+    "sourceId": "bulk-wiki-low",
+    "resolution": "pending",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+  },
+  {
+    "generalId": "g-jp-2-5411-6717",
+    "name": "向朗",
+    "field": "level50.charm",
+    "selected": 74.88,
+    "reported": 81.9,
+    "sourceId": "bulk-wiki-low",
     "resolution": "pending",
     "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
   },
@@ -625,6 +1157,84 @@
         "region": "JP",
         "status": "game-screen",
         "sourceName": "甄氏"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-3-5449-61ff",
+    "name": "呉懿",
+    "field": "aptitudes.archer",
+    "selected": "C",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "B",
+        "sourceId": "bulk-wiki-low",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "呉懿"
+      },
+      {
+        "value": "C",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "呉懿"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-3-5449-61ff",
+    "name": "呉懿",
+    "field": "aptitudes.spear",
+    "selected": "C",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "B",
+        "sourceId": "bulk-wiki-low",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "呉懿"
+      },
+      {
+        "value": "C",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "呉懿"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-3-9676-8b19",
+    "name": "陶謙",
+    "field": "faction",
+    "selected": "漢",
+    "selectedSource": "jp-game-low-20270101",
+    "observations": [
+      {
+        "value": "群",
+        "sourceId": "bulk-wiki-low",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "陶謙"
+      },
+      {
+        "value": "漢",
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "game-screen",
+        "sourceName": "陶謙"
       }
     ],
     "resolution": "pending"

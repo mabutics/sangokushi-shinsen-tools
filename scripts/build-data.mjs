@@ -46,9 +46,10 @@ sources.push({id:'roster-5',title:'真戦ナビ 星5武将能力ランキング'
 const meta={schemaVersion:'1.0.0',version:'1.0.0',status:'beta',checkedOn,region:'JP',coverage:'partial',totalPlayerGenerals:null,formula:{id:'linear-lv1-v1',expression:'base + growth * (level - 1)',status:'二次資料のLv.1とLv.50表との一致を確認。公式の成長回数・端数仕様は未確定。',rounding:'内部は百分の整数で計算し、表示は小数第2位。実ゲームの端数処理は未確認。',sources:['official-formula','official-growth-conflict','roster-5']},chartMaximum:300,releaseBlockers:['全プレイヤー使用可能武将の名簿照合が未完了','最新の日本版適用仕様・公式X発表との照合が未完了','全武将データの取得・再利用条件の追加確認が必要','全武将収録・最新公式仕様の確認後に正式リリースする']};
 const snapshots=JSON.parse(await readFile(new URL('bulk/snapshots.json',root),'utf8'));
 snapshots.push(JSON.parse(await readFile(new URL('bulk/game.json',root),'utf8')));
+snapshots.push(JSON.parse(await readFile(new URL('bulk/game-low.json',root),'utf8')));
 const merged=mergeBulk({generals,tactics,sources,roster:candidates,snapshots});
 generals.splice(0,generals.length,...merged.generals);tactics.splice(0,tactics.length,...merged.tactics);sources.splice(0,sources.length,...merged.sources);candidates.splice(0,candidates.length,...merged.roster);
-meta.checkedOn=snapshots.at(-1).checkedOn;meta.version='1.2.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
+meta.checkedOn=snapshots.at(-1).checkedOn;meta.version='1.3.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
 meta.formula.status+=' 初期値または成長値が欠損する能力は、Lv.50に限り資料掲載値を表示する。他Lvへの逆算・補間は行わない。';
 await writeFile(new URL('coverage.json',root),JSON.stringify(merged.coverage,null,2)+'\n');
 await writeFile(new URL('conflicts.json',root),JSON.stringify(merged.conflicts,null,2)+'\n');

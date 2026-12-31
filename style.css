@@ -4,6 +4,7 @@
 .faction-badge{display:inline-flex;align-items:center;justify-content:center;min-width:2.2em;padding:.2em .6em;border-radius:.4em;font-weight:700;color:var(--faction-light-fg);background:var(--faction-light-bg);border:1px solid currentColor;flex-shrink:0}
 .portrait{display:flex;align-items:center;justify-content:center;width:68px;height:84px;flex-shrink:0;border:1px solid #8d9a98;border-radius:12px;background:#e9eee9;color:#56665e;font:700 32px serif}
 .portrait img{width:100%;height:100%;object-fit:contain;border-radius:inherit}
+.detail-head>div:nth-child(2){flex:1;min-width:0}
 :root{color-scheme:light}
 html[data-theme=dark]{color-scheme:dark;--ink:#e5edf1;--muted:#bccbd4;--paper:#101a20;--white:#192831;--line:#536570;--accent:#9cdac7;--a:#73c8b4;--b:#eaa56e}
 html[data-theme=dark] body{background:#101a20;color:#e5edf1}
@@ -14,6 +15,7 @@ html[data-theme=dark] :is(.muted,.kana,.chart-note,caption,footer,.bar-title,.ge
 html[data-theme=dark] :is(.notice,.chip,.portrait,.track){background:#2c3b42;color:#e5edf1}
 html[data-theme=dark] :is(th,td){border-color:#536570;background:transparent}
 html[data-theme=dark] a{color:#a6d8f4}
+html[data-theme=dark] .seal{background:#9cdac7;color:#142b28}
 html[data-theme=dark] :is(.notice strong,.eyebrow,.aptitude strong,.text-button){color:#bde5d6}
 html[data-theme=dark] :is(.missing-names span,.edition b){background:#2c3b42;color:#e5edf1}
 html[data-theme=dark] .general-card[aria-pressed=true]{background:#28463e;border-color:#9cdac7}

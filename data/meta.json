@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "status": "beta",
   "checkedOn": "2027-01-01",
   "region": "JP",
@@ -34,7 +34,7 @@
     "globalTotal": null,
     "globalCoverage": null,
     "complete": false,
-    "statsComplete": 262,
+    "statsComplete": 263,
     "metadataComplete": 263,
     "inherentLinked": 263,
     "inheritedLinked": 19,

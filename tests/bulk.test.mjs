@@ -9,7 +9,7 @@ const read=async path=>JSON.parse(await readFile(new URL('../'+path,import.meta.
 const [gs,ts,ss,rs,snapshots,coverage,conflicts]=await Promise.all(['data/generals.json','data/tactics.json','data/sources.json','data/roster.json','data/bulk/snapshots.json','data/coverage.json','data/conflicts.json'].map(read));
 test('5一覧と名鑑を名寄せし、263件を部分収録する',()=>{
  assert.deepEqual(snapshots.map(s=>s.rows.length),[59,135,146,59,45]);assert.equal(gs.length,263);assert.equal(new Set(gs.map(g=>g.id)).size,263);assert.equal(rs.length,263);assert.equal(coverage.knownRosterMissing,0);assert.equal(coverage.globalCoverage,null);assert.equal(coverage.fullyVerified,0);
- assert.equal(coverage.statsComplete,262);assert.equal(coverage.metadataComplete,263);assert.equal(coverage.conflicts,64);
+ assert.equal(coverage.statsComplete,263);assert.equal(coverage.metadataComplete,263);assert.equal(coverage.conflicts,64);
  assert.ok(gs.some(g=>g.name==='死士'));assert.ok(gs.filter(g=>g.faction==='漢').length>=10);
 });
 test('Lv.50だけの情報から初期値・成長を逆算しない',()=>{
@@ -103,11 +103,22 @@ test('朱然の公式訂正を原画像より優先し、魅力と出典を検�
 
 test('周年呂布の公式適性と正式サーバー調整、無双の部分確認',()=>{
  const g=gs.find(g=>g.name==='40Y呂布'),t=ts.find(t=>t.id===g.inherentTacticId);
- assert.equal(g.aptitudes.cavalry,'A');assert.equal(g.aptitudes.spear,'S');assert.equal(g.base.politics,null);
+ assert.equal(g.aptitudes.cavalry,'A');assert.equal(g.aptitudes.spear,'S');
  assert.equal(t.activationRate,.55);assert.deepEqual(t.levelEffects.endpoints.desertion,[88,178]);
  for(const name of ['無双星彩','無双甄姫']){
   const f=gs.find(g=>g.name===name).fieldEvidence;
   assert.match(f['growth.speed'].selectedSource,/-detail$/);
   assert.match(f['growth.politics'].selectedSource,/wiki-detail/);
+ }
+});
+
+test('周年呂布の初期値・成長値から全レベルを計算しLv.50を照合',()=>{
+ const g=gs.find(g=>g.name==='40Y呂布');
+ for(const [k,b,r,last] of [['politics',13,0.08,16.92],['charm',40,0.58,68.42]]){
+  assert.equal(ability(g,k,1),b);
+  assert.equal(g.growth[k],r);assert.equal(g.reportedLevels[50][k],last);
+  for(let l=2;l<50;l++)assert.equal(ability(g,k,l),Math.round((b+r*(l-1))*100)/100);
+  assert.equal(ability(g,k,50),last);
+  assert.equal(g.fieldEvidence['base.'+k].selectedSource,'jp-40y-base-20270101');
  }
 });

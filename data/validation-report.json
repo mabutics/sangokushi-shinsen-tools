@@ -4,16 +4,7 @@
   "tactics": 274,
   "candidateRoster": 263,
   "missingCandidates": [],
-  "missingStats": [
-    {
-      "id": "g-jp-5-34-30-59-5442-5e03",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-34-30-59-5442-5e03",
-      "stat": "charm"
-    }
-  ],
+  "missingStats": [],
   "incompleteTactics": [
     "t-0001-a",
     "t-0001-b",
@@ -292,7 +283,7 @@
   ],
   "globalTotal": null,
   "globalCoverage": null,
-  "statsComplete": 262,
+  "statsComplete": 263,
   "lv50Complete": 263,
   "metadataComplete": 263,
   "fullyVerified": 0,

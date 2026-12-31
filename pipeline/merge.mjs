@@ -42,6 +42,13 @@ export function mergeBulk(input){
     sources.push({id,title:'公式X・40周年記念武将呂布（兵演春秋）',kind:'official',url:a.url,checkedOn,publishedOrUpdatedOn:'2026-09-02',scope:'政治・魅力を除くLv.50と成長、適性、固有戦法'},{id:update,title:'公式X・天威嘯陣の調整',kind:'official',url:a.update,checkedOn,publishedOrUpdatedOn:'2026-09-08',scope:'正式サーバーの発動率・逃亡ダメージ率'});
     const g=ensure('40Y呂布',5,id);ensure(g.name,5,update);
     const record=(p,v)=>observe(g,p,v,id,450,'official-image');
+    if(a.confirmedBase){
+     const source='jp-40y-base-20270101';
+     sources.push({id:source,title:'40Y呂布・初期値・成長値（ユーザー確定）',kind:'private-game',url:null,checkedOn,scope:'政治・魅力の初期値と成長値。Lv.50は別資料で照合。'});
+     ensure(g.name,5,source);
+     for(const k of ['politics','charm'])observe(g,'base.'+k,a.confirmedBase[k],source,350,'user-confirmed');
+     for(const k of ['politics','charm'])observe(g,'growth.'+k,a.confirmedGrowth[k],source,350,'user-confirmed');
+    }
     record('cost',7);record('faction','群');
     TROOP_KEYS.forEach((k,i)=>record('aptitudes.'+k,a.grades[i]));
     STAT_KEYS.slice(0,4).forEach((k,i)=>{record('growth.'+k,a.growth[i]);record('reportedLevels.50.'+k,a.lv50[i])});

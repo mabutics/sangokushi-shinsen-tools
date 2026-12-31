@@ -498,6 +498,14 @@
         "intermediateLevels": null
       },
       "verification": "兵演春秋。9月2日の発表値（発動50%、逃亡64～136%）を9月8日の正式サーバー向け告知で更新。以降の変更は未確認。"
+    },
+    "confirmedBase": {
+      "politics": 13,
+      "charm": 40
+    },
+    "confirmedGrowth": {
+      "politics": 0.08,
+      "charm": 0.58
     }
   }
 }

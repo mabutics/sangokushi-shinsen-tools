@@ -18896,16 +18896,16 @@
       "intelligence": 26,
       "leadership": 97,
       "speed": 74,
-      "politics": null,
-      "charm": null
+      "politics": 13,
+      "charm": 40
     },
     "growth": {
       "strength": 3.04,
       "intelligence": 0.27,
       "leadership": 1.4,
       "speed": 1.41,
-      "politics": null,
-      "charm": null
+      "politics": 0.08,
+      "charm": 0.58
     },
     "aptitudes": {
       "cavalry": "A",
@@ -18923,7 +18923,8 @@
       "bulk-navi-5",
       "bulk-wiki-5",
       "jp-x-40y",
-      "jp-x-40y-balance"
+      "jp-x-40y-balance",
+      "jp-40y-base-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-34-30-59-5442-5e03-r1",
@@ -18938,7 +18939,6 @@
     "notes": [
       "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
       "ゲーム内名鑑対象外。コラボ武将・周年呂布は別資料で確認。",
-      "初期値・成長値が不足する能力はLv.50に限り一覧の掲載値を表示。他レベルへ逆算・補間しない。",
       "資料間またはLv.50計算との不一致あり。項目別の確認状況を参照。"
     ],
     "fieldEvidence": {
@@ -19422,6 +19422,62 @@
           }
         ]
       },
+      "base.politics": {
+        "selectedSource": "jp-40y-base-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": 13,
+            "sourceId": "jp-40y-base-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "40Y呂布"
+          }
+        ]
+      },
+      "base.charm": {
+        "selectedSource": "jp-40y-base-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": 40,
+            "sourceId": "jp-40y-base-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "40Y呂布"
+          }
+        ]
+      },
+      "growth.politics": {
+        "selectedSource": "jp-40y-base-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": 0.08,
+            "sourceId": "jp-40y-base-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "40Y呂布"
+          }
+        ]
+      },
+      "growth.charm": {
+        "selectedSource": "jp-40y-base-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": 0.58,
+            "sourceId": "jp-40y-base-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "40Y呂布"
+          }
+        ]
+      },
       "inherentTacticId": {
         "selectedSource": "jp-x-40y",
         "status": "official-image",
@@ -19448,8 +19504,8 @@
       }
     },
     "completeness": {
-      "base": 4,
-      "growth": 4,
+      "base": 6,
+      "growth": 6,
       "aptitudes": 5,
       "inherent": true,
       "inherited": false

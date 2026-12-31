@@ -394,6 +394,24 @@
     "scope": "Lv.1 表示。シーズン未確認。戦法名は目視転記・再照合待ち。"
   },
   {
+    "id": "jp-x-40y",
+    "title": "公式X・40周年記念武将呂布（兵演春秋）",
+    "kind": "official",
+    "url": "https://x.com/ShinSen_SGS/status/2095101374480453717",
+    "checkedOn": "2027-01-01",
+    "publishedOrUpdatedOn": "2026-09-02",
+    "scope": "政治・魅力を除くLv.50と成長、適性、固有戦法"
+  },
+  {
+    "id": "jp-x-40y-balance",
+    "title": "公式X・天威嘯陣の調整",
+    "kind": "official",
+    "url": "https://x.com/ShinSen_SGS/status/2097206723627127257",
+    "checkedOn": "2027-01-01",
+    "publishedOrUpdatedOn": "2026-09-08",
+    "scope": "正式サーバーの発動率・逃亡ダメージ率"
+  },
+  {
     "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-66f9-4e15",
     "title": "公式Xの武将攻略画像（提供資料）・無双曹丕",
     "kind": "private-game",
@@ -473,7 +491,7 @@
     "url": "https://x.com/ShinSen_SGS/status/1911977853438267513",
     "checkedOn": "2027-01-01",
     "publishedOrUpdatedOn": "2025-04-15",
-    "scope": "武将とコスト。縮小画像のため数値詳細は個別Wikiを使用。"
+    "scope": "コラボ武将の紹介"
   },
   {
     "id": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
@@ -484,13 +502,22 @@
     "scope": "個別能力表・戦法の照合"
   },
   {
+    "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+    "title": "公式X・無双甄姫の能力と戦法",
+    "kind": "official",
+    "url": "https://x.com/ShinSen_SGS/status/1911298305109209281",
+    "checkedOn": "2027-01-01",
+    "publishedOrUpdatedOn": "2025-04-13",
+    "scope": "Lv.50と成長（政治を除き、星彩は魅力も除く）、兵種適性、固有戦法"
+  },
+  {
     "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69",
     "title": "公式X・無双星彩",
     "kind": "official",
     "url": "https://x.com/ShinSen_SGS/status/1911977853438267513",
     "checkedOn": "2027-01-01",
     "publishedOrUpdatedOn": "2025-04-15",
-    "scope": "武将とコスト。縮小画像のため数値詳細は個別Wikiを使用。"
+    "scope": "コラボ武将の紹介"
   },
   {
     "id": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
@@ -499,6 +526,15 @@
     "url": "https://wikiwiki.jp/shinsen-wiki/%E7%84%A1%E5%8F%8C%E6%98%9F%E5%BD%A9",
     "checkedOn": "2027-01-01",
     "scope": "個別能力表・戦法の照合"
+  },
+  {
+    "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+    "title": "公式X・無双星彩の能力と戦法",
+    "kind": "official",
+    "url": "https://x.com/ShinSen_SGS/status/1911298305109209281",
+    "checkedOn": "2027-01-01",
+    "publishedOrUpdatedOn": "2025-04-13",
+    "scope": "Lv.50と成長（政治を除き、星彩は魅力も除く）、兵種適性、固有戦法"
   },
   {
     "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-5927-55ac",

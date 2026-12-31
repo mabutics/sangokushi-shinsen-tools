@@ -9,11 +9,11 @@
   "complete": false,
   "statsComplete": 262,
   "metadataComplete": 263,
-  "inherentLinked": 262,
+  "inherentLinked": 263,
   "inheritedLinked": 19,
   "fullyVerified": 0,
   "playerUsable": 259,
   "playerUsabilityUnknown": 4,
-  "conflicts": 61,
+  "conflicts": 64,
   "checkedOn": "2027-01-01"
 }

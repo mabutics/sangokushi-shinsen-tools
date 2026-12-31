@@ -156,6 +156,84 @@
     "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
   },
   {
+    "generalId": "g-jp-5-34-30-59-5442-5e03",
+    "name": "40Y呂布",
+    "field": "faction",
+    "selected": "群",
+    "selectedSource": "jp-x-40y",
+    "observations": [
+      {
+        "value": "漢",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "40Y呂布"
+      },
+      {
+        "value": "群",
+        "sourceId": "jp-x-40y",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "official-image",
+        "sourceName": "40Y呂布"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-5-34-30-59-5442-5e03",
+    "name": "40Y呂布",
+    "field": "aptitudes.cavalry",
+    "selected": "A",
+    "selectedSource": "jp-x-40y",
+    "observations": [
+      {
+        "value": "S",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "40Y呂布"
+      },
+      {
+        "value": "A",
+        "sourceId": "jp-x-40y",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "official-image",
+        "sourceName": "40Y呂布"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
+    "generalId": "g-jp-5-34-30-59-5442-5e03",
+    "name": "40Y呂布",
+    "field": "aptitudes.spear",
+    "selected": "S",
+    "selectedSource": "jp-x-40y",
+    "observations": [
+      {
+        "value": "A",
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "40Y呂布"
+      },
+      {
+        "value": "S",
+        "sourceId": "jp-x-40y",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "official-image",
+        "sourceName": "40Y呂布"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
     "generalId": "g-jp-5-5178-97cb",
     "name": "典韋",
     "field": "aptitudes.cavalry",

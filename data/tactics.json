@@ -5290,6 +5290,45 @@
     "introducedSeason": null
   },
   {
+    "name": "天威嘯陣",
+    "type": "アクティブ",
+    "rank": null,
+    "activationRate": 0.55,
+    "activationConditions": "発動後、そのターンの通常攻撃の回数で追加効果を判定。",
+    "target": "自身・敵2～3人",
+    "description": "突撃戦法が使えなくなり、通常攻撃を2回行う。武力依存の確率で以降の通常攻撃が1回増える。戦闘終了まで累積可能。3回目に自身の被ダメージを軽減。5回以上で敵2～3人に怯気を与え、ダメージや制御が失敗する確率は通常20%、逃亡・潰走時40%（武力依存）。7回以上で敵2～3人に武力・知力の高い方に依存する防御無視の逃亡を付与。各追加効果は1ターン。",
+    "levelEffects": {
+      "endpoints": {
+        "extraAttack": [
+          32,
+          50
+        ],
+        "leaderAttack": [
+          42,
+          60
+        ],
+        "selfReductionPercent": [
+          10,
+          20
+        ],
+        "desertion": [
+          88,
+          178
+        ]
+      },
+      "intermediateLevels": null
+    },
+    "verification": "兵演春秋。9月2日の発表値（発動50%、逃亡64～136%）を9月8日の正式サーバー向け告知で更新。以降の変更は未確認。",
+    "id": "t-native-g-jp-5-34-30-59-5442-5e03",
+    "checkedOn": "2027-01-01",
+    "sources": [
+      "jp-x-40y-balance",
+      "jp-x-40y"
+    ],
+    "playerUsable": true,
+    "introducedSeason": null
+  },
+  {
     "id": "t-native-g-jp-5-7121-53cc-66f9-4e15",
     "rank": null,
     "activationRate": null,
@@ -5443,6 +5482,7 @@
     },
     "playerUsable": true,
     "sources": [
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
       "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb"
     ],
@@ -5474,6 +5514,7 @@
     },
     "playerUsable": true,
     "sources": [
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
       "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69"
     ],
@@ -5513,8 +5554,8 @@
     },
     "playerUsable": true,
     "sources": [
-      "wiki-detail-g-jp-5-7121-53cc-5927-55ac",
-      "jp-x-musou-20270101-g-jp-5-7121-53cc-5927-55ac"
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-5927-55ac",
+      "wiki-detail-g-jp-5-7121-53cc-5927-55ac"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
@@ -5552,8 +5593,8 @@
     },
     "playerUsable": true,
     "sources": [
-      "wiki-detail-g-jp-5-7121-53cc-5c0f-55ac",
-      "jp-x-musou-20270101-g-jp-5-7121-53cc-5c0f-55ac"
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-5c0f-55ac",
+      "wiki-detail-g-jp-5-7121-53cc-5c0f-55ac"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,

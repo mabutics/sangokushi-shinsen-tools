@@ -18888,7 +18888,7 @@
     "name": "40Y呂布",
     "kana": null,
     "variant": "40周年記念",
-    "faction": "漢",
+    "faction": "群",
     "rarity": 5,
     "cost": 7,
     "base": {
@@ -18908,22 +18908,24 @@
       "charm": null
     },
     "aptitudes": {
-      "cavalry": "S",
+      "cavalry": "A",
       "shield": "B",
       "archer": "S",
-      "spear": "A",
+      "spear": "S",
       "siege": "C"
     },
-    "inherentTacticId": null,
+    "inherentTacticId": "t-native-g-jp-5-34-30-59-5442-5e03",
     "inheritedTacticId": null,
     "introducedSeason": null,
     "playerUsable": true,
     "sources": [
       "wiki-roster-5",
       "bulk-navi-5",
-      "bulk-wiki-5"
+      "bulk-wiki-5",
+      "jp-x-40y",
+      "jp-x-40y-balance"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-34-30-59-5442-5e03-r1",
     "applicability": {
       "region": "JP",
@@ -18936,7 +18938,8 @@
     "notes": [
       "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
       "ゲーム内名鑑対象外。コラボ武将・周年呂布は別資料で確認。",
-      "初期値・成長値が不足する能力はLv.50に限り一覧の掲載値を表示。他レベルへ逆算・補間しない。"
+      "初期値・成長値が不足する能力はLv.50に限り一覧の掲載値を表示。他レベルへ逆算・補間しない。",
+      "資料間またはLv.50計算との不一致あり。項目別の確認状況を参照。"
     ],
     "fieldEvidence": {
       "name": {
@@ -19020,8 +19023,8 @@
         ]
       },
       "growth.strength": {
-        "selectedSource": "bulk-navi-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "official-image",
         "observations": [
           {
             "value": 3.04,
@@ -19029,6 +19032,14 @@
             "checkedOn": "2026-12-31",
             "region": "JP",
             "status": "source-reported",
+            "sourceName": "40Y呂布"
+          },
+          {
+            "value": 3.04,
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
             "sourceName": "40Y呂布"
           }
         ]
@@ -19048,8 +19059,8 @@
         ]
       },
       "growth.intelligence": {
-        "selectedSource": "bulk-navi-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "official-image",
         "observations": [
           {
             "value": 0.27,
@@ -19057,6 +19068,14 @@
             "checkedOn": "2026-12-31",
             "region": "JP",
             "status": "source-reported",
+            "sourceName": "40Y呂布"
+          },
+          {
+            "value": 0.27,
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
             "sourceName": "40Y呂布"
           }
         ]
@@ -19076,8 +19095,8 @@
         ]
       },
       "growth.leadership": {
-        "selectedSource": "bulk-navi-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "official-image",
         "observations": [
           {
             "value": 1.4,
@@ -19085,6 +19104,14 @@
             "checkedOn": "2026-12-31",
             "region": "JP",
             "status": "source-reported",
+            "sourceName": "40Y呂布"
+          },
+          {
+            "value": 1.4,
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
             "sourceName": "40Y呂布"
           }
         ]
@@ -19104,8 +19131,8 @@
         ]
       },
       "growth.speed": {
-        "selectedSource": "bulk-navi-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "official-image",
         "observations": [
           {
             "value": 1.41,
@@ -19114,12 +19141,20 @@
             "region": "JP",
             "status": "source-reported",
             "sourceName": "40Y呂布"
+          },
+          {
+            "value": 1.41,
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
+            "sourceName": "40Y呂布"
           }
         ]
       },
       "faction": {
-        "selectedSource": "bulk-wiki-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "conflict",
         "observations": [
           {
             "value": "漢",
@@ -19128,12 +19163,20 @@
             "region": "JP",
             "status": "source-reported",
             "sourceName": "40Y呂布"
+          },
+          {
+            "value": "群",
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
+            "sourceName": "40Y呂布"
           }
         ]
       },
       "cost": {
-        "selectedSource": "bulk-wiki-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "official-image",
         "observations": [
           {
             "value": 7,
@@ -19142,12 +19185,20 @@
             "region": "JP",
             "status": "source-reported",
             "sourceName": "40Y呂布"
+          },
+          {
+            "value": 7,
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
+            "sourceName": "40Y呂布"
           }
         ]
       },
       "aptitudes.cavalry": {
-        "selectedSource": "bulk-wiki-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "conflict",
         "observations": [
           {
             "value": "S",
@@ -19156,12 +19207,20 @@
             "region": "JP",
             "status": "source-reported",
             "sourceName": "40Y呂布"
+          },
+          {
+            "value": "A",
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
+            "sourceName": "40Y呂布"
           }
         ]
       },
       "aptitudes.shield": {
-        "selectedSource": "bulk-wiki-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "official-image",
         "observations": [
           {
             "value": "B",
@@ -19170,12 +19229,20 @@
             "region": "JP",
             "status": "source-reported",
             "sourceName": "40Y呂布"
+          },
+          {
+            "value": "B",
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
+            "sourceName": "40Y呂布"
           }
         ]
       },
       "aptitudes.archer": {
-        "selectedSource": "bulk-wiki-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "official-image",
         "observations": [
           {
             "value": "S",
@@ -19184,12 +19251,20 @@
             "region": "JP",
             "status": "source-reported",
             "sourceName": "40Y呂布"
+          },
+          {
+            "value": "S",
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
+            "sourceName": "40Y呂布"
           }
         ]
       },
       "aptitudes.spear": {
-        "selectedSource": "bulk-wiki-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "conflict",
         "observations": [
           {
             "value": "A",
@@ -19198,12 +19273,20 @@
             "region": "JP",
             "status": "source-reported",
             "sourceName": "40Y呂布"
+          },
+          {
+            "value": "S",
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
+            "sourceName": "40Y呂布"
           }
         ]
       },
       "aptitudes.siege": {
-        "selectedSource": "bulk-wiki-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "official-image",
         "observations": [
           {
             "value": "C",
@@ -19212,12 +19295,20 @@
             "region": "JP",
             "status": "source-reported",
             "sourceName": "40Y呂布"
+          },
+          {
+            "value": "C",
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
+            "sourceName": "40Y呂布"
           }
         ]
       },
       "reportedLevels.50.strength": {
-        "selectedSource": "bulk-wiki-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "official-image",
         "observations": [
           {
             "value": 248.96,
@@ -19226,12 +19317,20 @@
             "region": "JP",
             "status": "source-reported",
             "sourceName": "40Y呂布"
+          },
+          {
+            "value": 248.96,
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
+            "sourceName": "40Y呂布"
           }
         ]
       },
       "reportedLevels.50.intelligence": {
-        "selectedSource": "bulk-wiki-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "official-image",
         "observations": [
           {
             "value": 39.23,
@@ -19240,12 +19339,20 @@
             "region": "JP",
             "status": "source-reported",
             "sourceName": "40Y呂布"
+          },
+          {
+            "value": 39.23,
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
+            "sourceName": "40Y呂布"
           }
         ]
       },
       "reportedLevels.50.leadership": {
-        "selectedSource": "bulk-wiki-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "official-image",
         "observations": [
           {
             "value": 165.6,
@@ -19254,12 +19361,20 @@
             "region": "JP",
             "status": "source-reported",
             "sourceName": "40Y呂布"
+          },
+          {
+            "value": 165.6,
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
+            "sourceName": "40Y呂布"
           }
         ]
       },
       "reportedLevels.50.speed": {
-        "selectedSource": "bulk-wiki-5",
-        "status": "source-reported",
+        "selectedSource": "jp-x-40y",
+        "status": "official-image",
         "observations": [
           {
             "value": 143.09,
@@ -19267,6 +19382,14 @@
             "checkedOn": "2026-12-31",
             "region": "JP",
             "status": "source-reported",
+            "sourceName": "40Y呂布"
+          },
+          {
+            "value": 143.09,
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
             "sourceName": "40Y呂布"
           }
         ]
@@ -19298,6 +19421,20 @@
             "sourceName": "40Y呂布"
           }
         ]
+      },
+      "inherentTacticId": {
+        "selectedSource": "jp-x-40y",
+        "status": "official-image",
+        "observations": [
+          {
+            "value": "t-native-g-jp-5-34-30-59-5442-5e03",
+            "sourceId": "jp-x-40y",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "official-image",
+            "sourceName": "40Y呂布"
+          }
+        ]
       }
     },
     "reportedLevels": {
@@ -19314,14 +19451,14 @@
       "base": 4,
       "growth": 4,
       "aptitudes": 5,
-      "inherent": false,
+      "inherent": true,
       "inherited": false
     },
     "dictionaryStatus": "excluded",
     "verification": {
       "status": "partial",
       "latestJapaneseRules": false,
-      "conflictCount": 0
+      "conflictCount": 3
     }
   },
   {
@@ -52406,7 +52543,8 @@
       "bulk-navi-5",
       "bulk-wiki-5",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69",
-      "wiki-detail-g-jp-5-7121-53cc-661f-5f69"
+      "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-7121-53cc-661f-5f69-20270101-card",
@@ -52512,8 +52650,8 @@
         ]
       },
       "growth.strength": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 1.78,
@@ -52525,10 +52663,10 @@
           },
           {
             "value": 1.78,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
@@ -52556,8 +52694,8 @@
         ]
       },
       "growth.intelligence": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 1.07,
@@ -52569,10 +52707,10 @@
           },
           {
             "value": 1.07,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
@@ -52600,8 +52738,8 @@
         ]
       },
       "growth.leadership": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 2.09,
@@ -52613,10 +52751,10 @@
           },
           {
             "value": 2.09,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
@@ -52644,8 +52782,8 @@
         ]
       },
       "growth.speed": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 1.25,
@@ -52657,16 +52795,16 @@
           },
           {
             "value": 1.25,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
       },
       "faction": {
-        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
         "status": "official-image",
         "observations": [
           {
@@ -52679,7 +52817,7 @@
           },
           {
             "value": "蜀",
-            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
             "status": "official-image",
@@ -52688,7 +52826,7 @@
         ]
       },
       "cost": {
-        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
         "status": "official-image",
         "observations": [
           {
@@ -52701,7 +52839,7 @@
           },
           {
             "value": 6,
-            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
             "status": "official-image",
@@ -52710,8 +52848,8 @@
         ]
       },
       "aptitudes.cavalry": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": "B",
@@ -52723,17 +52861,17 @@
           },
           {
             "value": "B",
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
       },
       "aptitudes.shield": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": "S",
@@ -52745,17 +52883,17 @@
           },
           {
             "value": "S",
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
       },
       "aptitudes.archer": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": "C",
@@ -52767,17 +52905,17 @@
           },
           {
             "value": "C",
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
       },
       "aptitudes.spear": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": "S",
@@ -52789,17 +52927,17 @@
           },
           {
             "value": "S",
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
       },
       "aptitudes.siege": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": "B",
@@ -52811,17 +52949,17 @@
           },
           {
             "value": "B",
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
       },
       "reportedLevels.50.strength": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 170.22,
@@ -52833,17 +52971,17 @@
           },
           {
             "value": 170.22,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
       },
       "reportedLevels.50.intelligence": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 112.43,
@@ -52855,17 +52993,17 @@
           },
           {
             "value": 112.43,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
       },
       "reportedLevels.50.leadership": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 187.41,
@@ -52877,17 +53015,17 @@
           },
           {
             "value": 187.41,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
       },
       "reportedLevels.50.speed": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 113.25,
@@ -52899,10 +53037,10 @@
           },
           {
             "value": 113.25,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
@@ -53008,15 +53146,15 @@
         ]
       },
       "inherentTacticId": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": "t-native-g-jp-5-7121-53cc-661f-5f69",
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双星彩"
           }
         ]
@@ -75365,7 +75503,8 @@
       "bulk-navi-5",
       "bulk-wiki-5",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb",
-      "wiki-detail-g-jp-5-7121-53cc-7504-59eb"
+      "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "g-jp-5-7121-53cc-7504-59eb-20270101-card",
@@ -75471,8 +75610,8 @@
         ]
       },
       "growth.strength": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 0.48,
@@ -75484,10 +75623,10 @@
           },
           {
             "value": 0.48,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
@@ -75515,8 +75654,8 @@
         ]
       },
       "growth.intelligence": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 2.08,
@@ -75528,10 +75667,10 @@
           },
           {
             "value": 2.08,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
@@ -75559,8 +75698,8 @@
         ]
       },
       "growth.leadership": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 1.6,
@@ -75572,10 +75711,10 @@
           },
           {
             "value": 1.6,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
@@ -75603,8 +75742,8 @@
         ]
       },
       "growth.speed": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 0.96,
@@ -75616,16 +75755,16 @@
           },
           {
             "value": 0.96,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
       },
       "faction": {
-        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
         "status": "official-image",
         "observations": [
           {
@@ -75638,7 +75777,7 @@
           },
           {
             "value": "魏",
-            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
             "status": "official-image",
@@ -75647,7 +75786,7 @@
         ]
       },
       "cost": {
-        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
         "status": "official-image",
         "observations": [
           {
@@ -75660,7 +75799,7 @@
           },
           {
             "value": 5,
-            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
             "status": "official-image",
@@ -75669,8 +75808,8 @@
         ]
       },
       "aptitudes.cavalry": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": "S",
@@ -75682,17 +75821,17 @@
           },
           {
             "value": "S",
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
       },
       "aptitudes.shield": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": "B",
@@ -75704,17 +75843,17 @@
           },
           {
             "value": "B",
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
       },
       "aptitudes.archer": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": "S",
@@ -75726,17 +75865,17 @@
           },
           {
             "value": "S",
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
       },
       "aptitudes.spear": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": "B",
@@ -75748,17 +75887,17 @@
           },
           {
             "value": "B",
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
       },
       "aptitudes.siege": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": "C",
@@ -75770,17 +75909,17 @@
           },
           {
             "value": "C",
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
       },
       "reportedLevels.50.strength": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 73.52,
@@ -75792,17 +75931,17 @@
           },
           {
             "value": 73.52,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
       },
       "reportedLevels.50.intelligence": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 196.92,
@@ -75814,17 +75953,17 @@
           },
           {
             "value": 196.92,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
       },
       "reportedLevels.50.leadership": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 158.4,
@@ -75836,17 +75975,17 @@
           },
           {
             "value": 158.4,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
       },
       "reportedLevels.50.speed": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 127.04,
@@ -75858,10 +75997,10 @@
           },
           {
             "value": 127.04,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
@@ -75889,8 +76028,8 @@
         ]
       },
       "reportedLevels.50.charm": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 224.34,
@@ -75902,10 +76041,10 @@
           },
           {
             "value": 224.34,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
@@ -75953,29 +76092,29 @@
         ]
       },
       "growth.charm": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": 2.66,
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]
       },
       "inherentTacticId": {
-        "selectedSource": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-        "status": "source-reported",
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+        "status": "official-image",
         "observations": [
           {
             "value": "t-native-g-jp-5-7121-53cc-7504-59eb",
-            "sourceId": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+            "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
             "checkedOn": "2027-01-01",
             "region": "JP",
-            "status": "source-reported",
+            "status": "official-image",
             "sourceName": "無双甄姫"
           }
         ]

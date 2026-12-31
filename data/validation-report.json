@@ -1,7 +1,7 @@
 {
   "checkedOn": "2027-01-01",
   "generals": 263,
-  "tactics": 273,
+  "tactics": 274,
   "candidateRoster": 263,
   "missingCandidates": [],
   "missingStats": [
@@ -280,6 +280,7 @@
     "t-native-g-jp-1-885b-5175",
     "t-native-g-jp-1-904a-9a0e-5175",
     "t-native-g-jp-4-694a-8129",
+    "t-native-g-jp-5-34-30-59-5442-5e03",
     "t-native-g-jp-5-7121-53cc-66f9-4e15",
     "t-native-g-jp-5-7121-53cc-6731-7136",
     "t-native-g-jp-5-7121-53cc-95a2-5e73",
@@ -295,7 +296,7 @@
   "lv50Complete": 263,
   "metadataComplete": 263,
   "fullyVerified": 0,
-  "conflictCount": 61,
+  "conflictCount": 64,
   "unknownPlayerUsability": 4,
   "complete": false,
   "errors": [],

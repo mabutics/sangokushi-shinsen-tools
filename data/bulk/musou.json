@@ -248,7 +248,6 @@
       ],
       "officialUrl": "https://x.com/ShinSen_SGS/status/1911977853438267513",
       "publishedOn": "2025-04-15",
-      "wikiStats": true,
       "wikiSkill": "玉肌花貌",
       "skill": {
         "name": "玉肌花貌",
@@ -266,7 +265,9 @@
           },
           "intermediateLevels": null
         }
-      }
+      },
+      "extraUrl": "https://x.com/ShinSen_SGS/status/1911298305109209281",
+      "officialCount": 5
     },
     {
       "name": "無双星彩",
@@ -299,7 +300,6 @@
       ],
       "officialUrl": "https://x.com/ShinSen_SGS/status/1911977853438267513",
       "publishedOn": "2025-04-15",
-      "wikiStats": true,
       "wikiSkill": "伏盾反撃",
       "skill": {
         "name": "伏盾反撃",
@@ -321,7 +321,9 @@
           },
           "intermediateLevels": null
         }
-      }
+      },
+      "extraUrl": "https://x.com/ShinSen_SGS/status/1911298305109209281",
+      "officialCount": 4
     },
     {
       "name": "無双大喬",
@@ -449,5 +451,53 @@
         }
       }
     }
-  ]
+  ],
+  "anniversary": {
+    "url": "https://x.com/ShinSen_SGS/status/2095101374480453717",
+    "update": "https://x.com/ShinSen_SGS/status/2097206723627127257",
+    "grades": "ABSSC",
+    "growth": [
+      3.04,
+      0.27,
+      1.4,
+      1.41
+    ],
+    "lv50": [
+      248.96,
+      39.23,
+      165.6,
+      143.09
+    ],
+    "skill": {
+      "name": "天威嘯陣",
+      "type": "アクティブ",
+      "rank": null,
+      "activationRate": 0.55,
+      "activationConditions": "発動後、そのターンの通常攻撃の回数で追加効果を判定。",
+      "target": "自身・敵2～3人",
+      "description": "突撃戦法が使えなくなり、通常攻撃を2回行う。武力依存の確率で以降の通常攻撃が1回増える。戦闘終了まで累積可能。3回目に自身の被ダメージを軽減。5回以上で敵2～3人に怯気を与え、ダメージや制御が失敗する確率は通常20%、逃亡・潰走時40%（武力依存）。7回以上で敵2～3人に武力・知力の高い方に依存する防御無視の逃亡を付与。各追加効果は1ターン。",
+      "levelEffects": {
+        "endpoints": {
+          "extraAttack": [
+            32,
+            50
+          ],
+          "leaderAttack": [
+            42,
+            60
+          ],
+          "selfReductionPercent": [
+            10,
+            20
+          ],
+          "desertion": [
+            88,
+            178
+          ]
+        },
+        "intermediateLevels": null
+      },
+      "verification": "兵演春秋。9月2日の発表値（発動50%、逃亡64～136%）を9月8日の正式サーバー向け告知で更新。以降の変更は未確認。"
+    }
+  }
 }

@@ -1,0 +1,11 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {STATS,ability,validateData,coverageReport} from '../core.mjs';
+const read=async name=>JSON.parse(await readFile(new URL(`../data/${name}.json`,import.meta.url),'utf8'));
+const [generals,tactics,sources,roster,meta]=await Promise.all(['generals','tactics','sources','roster','meta'].map(read));
+const errors=validateData(generals,tactics,sources);
+if(new Set(roster.map(g=>`${g.rarity}:${g.name}`)).size!==roster.length)errors.push('参考名簿に重複があります。');
+for(const g of generals)for(const s of Object.keys(STATS))if(ability(g,s,50)>meta.chartMaximum)errors.push(`固定尺度超過: ${g.id}/${s}`);
+const report={checkedOn:meta.checkedOn,...coverageReport(generals,tactics,roster),errors,releaseBlockers:meta.releaseBlockers};
+await writeFile(new URL('../data/validation-report.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({...report,missingCandidates:`${report.missingCandidates.length}人（詳細はdata/validation-report.json）`},null,2));
+if(errors.length)process.exitCode=1;

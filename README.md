@@ -32,7 +32,7 @@ http://localhost:4173/sangokushi-shinsen-tools/ を開く。file://起動は非�
 
 公開予定（未公開）: https://mabutics.github.io/sangokushi-shinsen-tools/
 
-リポジトリ予定（未作成）: https://github.com/mabutics/sangokushi-shinsen-tools
+リポジトリ: https://github.com/mabutics/sangokushi-shinsen-tools
 
 Pagesデプロイ成功・公開サイトをPC/スマホで確認した後、ポータルmabutics/mabutics.github.ioのapps.jsonへid:sangokushi-shinsen-tools、name:三國志 真戦 攻略支援ツール、version:1.0.0、適切なstatus、公開URL、GitHub URLを登録し、ポータルのテストと公開確認を行う。未公開をpublished登録しない。
 

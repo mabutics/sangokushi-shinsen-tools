@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "status": "development",
+  "checkedOn": "2026-12-31",
+  "region": "JP",
+  "coverage": "partial",
+  "totalPlayerGenerals": null,
+  "formula": {
+    "id": "linear-lv1-v1",
+    "expression": "base + growth * (level - 1)",
+    "status": "二次資料のLv.1とLv.50表との一致を確認。公式の成長回数・端数仕様は未確定。",
+    "rounding": "内部は百分の整数で計算し、表示は小数第2位。実ゲームの端数処理は未確認。",
+    "sources": [
+      "official-formula",
+      "official-growth-conflict",
+      "roster-5"
+    ]
+  },
+  "chartMaximum": 300,
+  "releaseBlockers": [
+    "全プレイヤー使用可能武将の名簿照合が未完了",
+    "最新の日本版適用仕様・公式X発表との照合が未完了",
+    "公開に用いるデータの利用条件確認が未完了",
+    "Pages公開は未実施（リポジトリは作成済み）"
+  ]
+}

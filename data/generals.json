@@ -1,0 +1,459 @@
+[
+  {
+    "id": "g-0001",
+    "name": "曹操",
+    "kana": "そうそう",
+    "variant": "通常",
+    "faction": "魏",
+    "rarity": 5,
+    "cost": 7,
+    "base": {
+      "strength": 72,
+      "intelligence": 91,
+      "leadership": 99,
+      "speed": 64,
+      "politics": 94,
+      "charm": 96
+    },
+    "growth": {
+      "strength": 1.33,
+      "intelligence": 1.94,
+      "leadership": 2.7,
+      "speed": 1.18,
+      "politics": 1.7,
+      "charm": 1.65
+    },
+    "aptitudes": {
+      "cavalry": "S",
+      "shield": "S",
+      "archer": "A",
+      "spear": "A",
+      "siege": "B"
+    },
+    "inherentTacticId": "t-0001-a",
+    "inheritedTacticId": "t-0001-b",
+    "introducedSeason": "S1",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0001"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0001-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0002",
+    "name": "諸葛亮",
+    "kana": "しょかつりょう",
+    "variant": "通常",
+    "faction": "蜀",
+    "rarity": 5,
+    "cost": 7,
+    "base": {
+      "strength": 38,
+      "intelligence": 100,
+      "leadership": 98,
+      "speed": 37,
+      "politics": 95,
+      "charm": 92
+    },
+    "growth": {
+      "strength": 0.41,
+      "intelligence": 3,
+      "leadership": 2.36,
+      "speed": 0.55,
+      "politics": 2.61,
+      "charm": 1.8
+    },
+    "aptitudes": {
+      "cavalry": "C",
+      "shield": "B",
+      "archer": "S",
+      "spear": "S",
+      "siege": "S"
+    },
+    "inherentTacticId": "t-0002-a",
+    "inheritedTacticId": "t-0002-b",
+    "introducedSeason": "S1",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0002"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0002-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0003",
+    "name": "呂布",
+    "kana": "りょふ",
+    "variant": "通常",
+    "faction": "群",
+    "rarity": 5,
+    "cost": 7,
+    "base": {
+      "strength": 100,
+      "intelligence": 26,
+      "leadership": 97,
+      "speed": 74,
+      "politics": 13,
+      "charm": 40
+    },
+    "growth": {
+      "strength": 3.04,
+      "intelligence": 0.27,
+      "leadership": 1.4,
+      "speed": 1.41,
+      "politics": 0.08,
+      "charm": 0.58
+    },
+    "aptitudes": {
+      "cavalry": "S",
+      "shield": "B",
+      "archer": "S",
+      "spear": "A",
+      "siege": "C"
+    },
+    "inherentTacticId": "t-0003-a",
+    "inheritedTacticId": "t-0003-b",
+    "introducedSeason": "S1",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0003"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0003-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0004",
+    "name": "趙雲",
+    "kana": "ちょううん",
+    "variant": "通常",
+    "faction": "蜀",
+    "rarity": 5,
+    "cost": 6,
+    "base": {
+      "strength": 96,
+      "intelligence": 77,
+      "leadership": 96,
+      "speed": 70,
+      "politics": 65,
+      "charm": 81
+    },
+    "growth": {
+      "strength": 2.62,
+      "intelligence": 0.96,
+      "leadership": 2.06,
+      "speed": 1.11,
+      "politics": 0.7,
+      "charm": 0.9
+    },
+    "aptitudes": {
+      "cavalry": "S",
+      "shield": "A",
+      "archer": "A",
+      "spear": "S",
+      "siege": "C"
+    },
+    "inherentTacticId": "t-0004-a",
+    "inheritedTacticId": "t-0004-b",
+    "introducedSeason": "S1",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0004"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0004-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0005",
+    "name": "孫権",
+    "kana": "そんけん",
+    "variant": "通常",
+    "faction": "呉",
+    "rarity": 5,
+    "cost": 6,
+    "base": {
+      "strength": 67,
+      "intelligence": 80,
+      "leadership": 79,
+      "speed": 77,
+      "politics": 89,
+      "charm": 95
+    },
+    "growth": {
+      "strength": 1.71,
+      "intelligence": 1.56,
+      "leadership": 1.69,
+      "speed": 0.83,
+      "politics": 1.42,
+      "charm": 1.34
+    },
+    "aptitudes": {
+      "cavalry": "S",
+      "shield": "B",
+      "archer": "S",
+      "spear": "A",
+      "siege": "C"
+    },
+    "inherentTacticId": "t-0005-a",
+    "inheritedTacticId": "t-0005-b",
+    "introducedSeason": "S1",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0005"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0005-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0006",
+    "name": "劉備",
+    "kana": "りゅうび",
+    "variant": "通常",
+    "faction": "蜀",
+    "rarity": 5,
+    "cost": 7,
+    "base": {
+      "strength": 77,
+      "intelligence": 78,
+      "leadership": 81,
+      "speed": 41,
+      "politics": 80,
+      "charm": 99
+    },
+    "growth": {
+      "strength": 1.36,
+      "intelligence": 1.67,
+      "leadership": 1.98,
+      "speed": 1.05,
+      "politics": 1.31,
+      "charm": 2.7
+    },
+    "aptitudes": {
+      "cavalry": "S",
+      "shield": "S",
+      "archer": "A",
+      "spear": "A",
+      "siege": "C"
+    },
+    "inherentTacticId": "t-0006-a",
+    "inheritedTacticId": "t-0006-b",
+    "introducedSeason": "S1",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0006"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0006-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": [
+      "記事見出しの「人徳」と画像の「仁徳」に差異あり。固有戦法名はゲーム内画像を優先。"
+    ]
+  },
+  {
+    "id": "g-0007",
+    "name": "張飛",
+    "kana": "ちょうひ",
+    "variant": "通常",
+    "faction": "蜀",
+    "rarity": 5,
+    "cost": 6,
+    "base": {
+      "strength": 98,
+      "intelligence": 30,
+      "leadership": 94,
+      "speed": 70,
+      "politics": 22,
+      "charm": 45
+    },
+    "growth": {
+      "strength": 2.69,
+      "intelligence": 0.22,
+      "leadership": 1.69,
+      "speed": 1.26,
+      "politics": 0.2,
+      "charm": 0.34
+    },
+    "aptitudes": {
+      "cavalry": "A",
+      "shield": "S",
+      "archer": "C",
+      "spear": "S",
+      "siege": "C"
+    },
+    "inherentTacticId": "t-0007-a",
+    "inheritedTacticId": "t-0007-b",
+    "introducedSeason": "S1",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0007"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0007-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0008",
+    "name": "朱儁",
+    "kana": "しゅしゅん",
+    "variant": "通常",
+    "faction": "群",
+    "rarity": 4,
+    "cost": 6,
+    "base": {
+      "strength": 65,
+      "intelligence": 70,
+      "leadership": 89,
+      "speed": 49,
+      "politics": 71,
+      "charm": 73
+    },
+    "growth": {
+      "strength": 0.65,
+      "intelligence": 1.76,
+      "leadership": 1.57,
+      "speed": 0.56,
+      "politics": 0.43,
+      "charm": 0.44
+    },
+    "aptitudes": {
+      "cavalry": "C",
+      "shield": "B",
+      "archer": "S",
+      "spear": "B",
+      "siege": "A"
+    },
+    "inherentTacticId": "t-0008-a",
+    "inheritedTacticId": "t-0008-b",
+    "introducedSeason": "S1",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0008"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0008-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": [
+      "旧画像の速度29を採用せず、記事内の2023年12月調整告知に基づき49を採用。"
+    ]
+  },
+  {
+    "id": "g-0009",
+    "name": "SP朱儁",
+    "kana": "えすぴーしゅしゅん",
+    "variant": "SP",
+    "faction": "群",
+    "rarity": 5,
+    "cost": 6,
+    "base": {
+      "strength": 65,
+      "intelligence": 70,
+      "leadership": 89,
+      "speed": 49,
+      "politics": 71,
+      "charm": 73
+    },
+    "growth": {
+      "strength": 1.98,
+      "intelligence": 1.96,
+      "leadership": 2.09,
+      "speed": 1.01,
+      "politics": 0.43,
+      "charm": 0.44
+    },
+    "aptitudes": {
+      "cavalry": "C",
+      "shield": "B",
+      "archer": "S",
+      "spear": "B",
+      "siege": "A"
+    },
+    "inherentTacticId": "t-0009-a",
+    "inheritedTacticId": "t-0009-b",
+    "introducedSeason": "PK（詳細シーズン未確認）",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0009"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0009-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": [
+      "記事の2025年8月調整注記に基づき統御6。登場シーズン番号は未確認。",
+      "速度は初期49・成長1.01を採用しLv.50は98.49。記事のLv.50表86.73と不一致。画像・調整注記を優先、現行ゲーム内での再確認は未完了。"
+    ]
+  }
+]

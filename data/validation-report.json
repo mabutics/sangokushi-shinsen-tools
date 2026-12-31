@@ -1,0 +1,962 @@
+{
+  "checkedOn": "2026-12-31",
+  "generals": 9,
+  "tactics": 18,
+  "candidateRoster": 194,
+  "missingCandidates": [
+    {
+      "name": "40Y呂布",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP馬超",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP関羽",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "関羽",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "馬超",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP許褚",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "許褚",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "典韋",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP典韋",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "甘寧",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "無双呂玲綺",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "張遼",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "華雄",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "魏延",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP龐徳",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "龐徳",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "夏侯淵",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP黄忠",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "黄忠",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "呂玲綺",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "王双",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "孫尚香",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "張苞",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "孫策",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "関興",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "祝融",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "顔良",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "無双関平",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "太史慈",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "夏侯惇",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "徐晃",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "文醜",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "張郃",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "孫堅",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "姜維",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "馬岱",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "孟獲",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "楽進",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP楽進",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP孫堅",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "凌統",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "周泰",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "高覧",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "無双曹丕",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "関銀屏",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "馬雲騄",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "無双小喬",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP董卓",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "董卓",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP呂蒙",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "于禁",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "兀突骨",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "公孫瓚",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "鄧艾",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "厳顔",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "無双星彩",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP袁紹",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "郝昭",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "呂蒙",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "高順",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP張梁",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "馬忠",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "馬騰",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "董白",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "袁術",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "袁紹",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "木鹿大王",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "無双朱然",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "曹純",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "黄蓋",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "麹義",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "陳到",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "曹仁",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "王平",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "程普",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP曹操",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP曹真",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP周瑜",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "張氏",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP皇甫嵩",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP盧植",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "朶思大王",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "満寵",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "陸抗",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "周瑜",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "鍾会",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "陸遜",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "無双大喬",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP張宝",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "司馬懿",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "徐庶",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "陳宮",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "魯粛",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "無双甄姫",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "王異",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "程昱",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "張春華",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "張譲",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "法正",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "諸葛恪",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "龐統",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "賈詡",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP法正",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP諸葛亮",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "沮授",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "王元姫",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "黄月英",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP劉曄",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "貂蝉",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP貂蝉",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "張角",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "田豊",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "李儒",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "伊籍",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "何氏",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "荀攸",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP黄月英",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP荀彧",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "華佗",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "許攸",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP郭嘉",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "左慈",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "郭嘉",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "蔡琰",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "SP歩練師",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "于吉",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "鄒氏",
+      "rarity": 5,
+      "source": "roster-5"
+    },
+    {
+      "name": "曹彰",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "陳武",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "管亥",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "周倉",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "紀霊",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "韓当",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "蒋欽",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "徐盛",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "董襲",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "胡車児",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "文聘",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "張燕",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "張梁",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "潘璋",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "沙摩柯",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "関平",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "臧覇",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "張曼成",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "劉封",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "張繍",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "張任",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "丁奉",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "郭汜",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "李傕",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "曹洪",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "韓遂",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "曹真",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "朱桓",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "李典",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "李厳",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "廖化",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "呂範",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "郭淮",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "皇甫嵩",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "盧植",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "馬謖",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "諸葛瑾",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "馬鉄",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "黄権",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "費禕",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "董允",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "鍾繇",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "張宝",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "郭図",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "歩練師",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "顧雍",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "陳琳",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "審配",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "楊脩",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "簡雍",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "王朗",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "劉表",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "劉曄",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "馬良",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "糜竺",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "張魯",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "逢紀",
+      "rarity": 4,
+      "source": "roster-4"
+    },
+    {
+      "name": "孔融",
+      "rarity": 4,
+      "source": "roster-4"
+    }
+  ],
+  "missingStats": [],
+  "incompleteTactics": [
+    "t-0001-a",
+    "t-0001-b",
+    "t-0002-a",
+    "t-0002-b",
+    "t-0003-a",
+    "t-0003-b",
+    "t-0004-a",
+    "t-0004-b",
+    "t-0005-a",
+    "t-0005-b",
+    "t-0006-a",
+    "t-0006-b",
+    "t-0007-a",
+    "t-0007-b",
+    "t-0008-a",
+    "t-0008-b",
+    "t-0009-a",
+    "t-0009-b"
+  ],
+  "complete": false,
+  "errors": [],
+  "releaseBlockers": [
+    "全プレイヤー使用可能武将の名簿照合が未完了",
+    "最新の日本版適用仕様・公式X発表との照合が未完了",
+    "公開に用いるデータの利用条件確認が未完了",
+    "Pages公開は未実施（リポジトリは作成済み）"
+  ]
+}

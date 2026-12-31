@@ -1,0 +1,651 @@
+[
+  {
+    "id": "t-0001-a",
+    "name": "乱世の奸雄",
+    "rank": "S",
+    "type": "指揮",
+    "activationRate": 1,
+    "activationConditions": "戦闘中。回復効果は自身が主将のとき。",
+    "target": "自身・友軍2人",
+    "description": "友軍2人の与ダメージを知力依存で8～16%増やし、自身の被ダメージを知力依存で9～18%軽減する。主将時は副将の与ダメージの10%に相当する兵力を回復する。",
+    "levelEffects": {
+      "endpoints": {
+        "friendDamagePercent": [
+          8,
+          16
+        ],
+        "selfReductionPercent": [
+          9,
+          18
+        ],
+        "leaderRecoveryPercent": [
+          10,
+          10
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "未確認のため補間しない"
+    },
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0001"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0001-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "sourceImages": [
+      "https://sangokushi-shinsen.com/wp-content/uploads/2022/10/乱世の奸雄-1.jpg"
+    ]
+  },
+  {
+    "id": "t-0001-b",
+    "name": "夢中弑臣",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0001"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0001-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0002-a",
+    "name": "神機妙算",
+    "rank": "S",
+    "type": "指揮",
+    "activationRate": null,
+    "activationConditions": "対象となる敵がアクティブ戦法を発動するとき。",
+    "target": "敵軍2人",
+    "description": "対象の敵がアクティブ戦法を発動すると、25～35%の確率で阻止し、知力依存の計略ダメージを与える。知力差でダメージがさらに増え、主将時は基本ダメージ率が最大128%になる。",
+    "levelEffects": {
+      "endpoints": {
+        "interruptPercent": [
+          25,
+          35
+        ],
+        "baseDamagePercent": [
+          100,
+          100
+        ],
+        "leaderDamagePercent": [
+          null,
+          128
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "未確認のため補間しない"
+    },
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0002"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0002-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "sourceImages": [
+      "https://sangokushi-shinsen.com/wp-content/uploads/2022/10/image-118-2.jpg"
+    ]
+  },
+  {
+    "id": "t-0002-b",
+    "name": "舌戦群儒",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0002"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0002-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0003-a",
+    "name": "天下無双",
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.35,
+    "activationConditions": "アクティブ戦法発動時。",
+    "target": "敵軍単体・自身",
+    "description": "敵1人と交互に3回ずつ通常攻撃し、自身が先手となる。決闘中は封印・恐慌の影響を受けず、範囲攻撃と突撃戦法が発動可能。主将時は決闘前に武力依存の被ダメージ軽減3.5～7%を得て、2ターン持続する。",
+    "levelEffects": {
+      "endpoints": {
+        "duelAttacks": [
+          3,
+          3
+        ],
+        "leaderReductionPercent": [
+          3.5,
+          7
+        ],
+        "durationTurns": [
+          2,
+          2
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "未確認のため補間しない"
+    },
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0003"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0003-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "sourceImages": [
+      "https://sangokushi-shinsen.com/wp-content/uploads/2022/12/天下無双.jpg",
+      "https://sangokushi-shinsen.com/wp-content/uploads/2022/12/image-30.png"
+    ]
+  },
+  {
+    "id": "t-0003-b",
+    "name": "一騎当千",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0003"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0003-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0004-a",
+    "name": "一身是胆",
+    "rank": "S",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": "戦闘中。最大兵力7%相当の被ダメージ、または制御無効化のたびに追加効果を抽選。",
+    "target": "自身。主将の追加効果は敵または自軍の単体。",
+    "description": "洞察を得て武力・知力・速度・統率が20～40上がる。条件を満たすたび、武力依存35～70%の確率で戦闘属性が3.5～7上昇（最大7回）。主将は7回発動後、毎ターン7回、敵単体への兵刃攻撃または味方単体の回復を行う。",
+    "levelEffects": {
+      "endpoints": {
+        "attributes": [
+          20,
+          40
+        ],
+        "additionalChancePercent": [
+          35,
+          70
+        ],
+        "additionalAttributes": [
+          3.5,
+          7
+        ],
+        "damageOrRecoveryPercent": [
+          16.5,
+          33
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "未確認のため補間しない"
+    },
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0004"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0004-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "sourceImages": [
+      "https://sangokushi-shinsen.com/wp-content/uploads/2022/10/image-184.png"
+    ]
+  },
+  {
+    "id": "t-0004-b",
+    "name": "千軍一掃",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0004"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0004-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0005-a",
+    "name": "坐断東南",
+    "rank": "S",
+    "type": "指揮",
+    "activationRate": 1,
+    "activationConditions": "自身または友軍の通常攻撃後。主将時は最初の行動前にも追加抽選。",
+    "target": "自身",
+    "description": "通常攻撃に応じ75%の確率で連撃・洞察・先攻・必中・破陣のうち異なる状態を優先して得る（2ターン）。主将は初回行動前にも37.5～75%の確率で連撃・洞察・必中のいずれかを得る（1ターン）。",
+    "levelEffects": {
+      "endpoints": {
+        "normalAttackChancePercent": [
+          75,
+          75
+        ],
+        "leaderInitialChancePercent": [
+          37.5,
+          75
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "未確認のため補間しない"
+    },
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0005"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0005-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "sourceImages": [
+      "https://sangokushi-shinsen.com/wp-content/uploads/2022/11/image-4.jpg"
+    ]
+  },
+  {
+    "id": "t-0005-b",
+    "name": "臥薪嘗胆",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0005"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0005-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0006-a",
+    "name": "仁徳載世",
+    "rank": "S",
+    "type": "指揮",
+    "activationRate": 1,
+    "activationConditions": "毎ターン。主将時は虚弱の確率が増加。",
+    "target": "自軍2～3人、敵単体",
+    "description": "毎ターン、自軍2～3人を知力依存の回復率34～68%で回復する。旧画像では回復対象の被ダメージを知力依存4%軽減（1ターン）する効果も記載。敵単体に5～10%の確率で虚弱を与え、主将時は12.5～25%になる（1ターン）。対象人数は2024年12月の調整注記を優先。",
+    "levelEffects": {
+      "endpoints": {
+        "recoveryPercent": [
+          34,
+          68
+        ],
+        "weaknessChancePercent": [
+          5,
+          10
+        ],
+        "leaderWeaknessChancePercent": [
+          12.5,
+          25
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "未確認のため補間しない"
+    },
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0006"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0006-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "sourceImages": [
+      "https://sangokushi-shinsen.com/wp-content/uploads/2023/09/人徳載世.jpg"
+    ]
+  },
+  {
+    "id": "t-0006-b",
+    "name": "義心昭烈",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0006"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0006-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0007-a",
+    "name": "燕人咆哮",
+    "rank": "S",
+    "type": "パッシブ",
+    "activationRate": 1,
+    "activationConditions": "第2・第4ターン。自身が主将なら第6ターンにも追加攻撃。",
+    "target": "敵軍全体",
+    "description": "第2・第4ターンに敵全体へ兵刃ダメージ52～104%。封印または砕心中の敵は統率が25～50%低下（2ターン）。主将時は第6ターンにも敵全体へ兵刃ダメージ44～88%。",
+    "levelEffects": {
+      "endpoints": {
+        "damagePercent": [
+          52,
+          104
+        ],
+        "leadershipReductionPercent": [
+          25,
+          50
+        ],
+        "leaderTurn6DamagePercent": [
+          44,
+          88
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "未確認のため補間しない"
+    },
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0007"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0007-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "sourceImages": [
+      "https://sangokushi-shinsen.com/wp-content/uploads/2022/08/image-6-1024x109.png"
+    ]
+  },
+  {
+    "id": "t-0007-b",
+    "name": "瞋目大喝",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0007"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0007-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0008-a",
+    "name": "黄巾平定",
+    "rank": "A",
+    "type": "指揮",
+    "activationRate": 1,
+    "activationConditions": "第2ターン。",
+    "target": "自軍全体・敵軍全体",
+    "description": "第2ターンに味方全体へ砂嵐耐性を与え、敵全体を2ターンの逃亡にする。毎ターン44～88%の防御無視ダメージを、武力・知力の高い方に応じて与える。黄巾軍へのダメージ率は20%増す。",
+    "levelEffects": {
+      "endpoints": {
+        "damagePercent": [
+          44,
+          88
+        ],
+        "durationTurns": [
+          2,
+          2
+        ],
+        "yellowTurbanIncreasePercent": [
+          20,
+          20
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "未確認のため補間しない"
+    },
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0008"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0008-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "sourceImages": [
+      "https://sangokushi-shinsen.com/wp-content/uploads/2023/12/image-4-4.jpg"
+    ]
+  },
+  {
+    "id": "t-0008-b",
+    "name": "声東撃西",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0008"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0008-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0009-a",
+    "name": "囲師必闕",
+    "rank": "S",
+    "type": "指揮",
+    "activationRate": null,
+    "activationConditions": "敵が潰走・逃亡状態のとき。第2ターンには敵全体へ逃亡を付与。",
+    "target": "逃亡付与は敵全体、計略与ダメージ低下は状態中の最大2人。",
+    "description": "潰走・逃亡中の敵最大2人の計略与ダメージを統率依存19.5～39%低下させ、毎ターン初期効果の1/3ずつ減少して3ターン後に終了。第2ターンに敵全体を2ターンの逃亡にし、防御無視60～120%ダメージ。主将時の低下率は22.5～45%。",
+    "levelEffects": {
+      "endpoints": {
+        "strategyReductionPercent": [
+          19.5,
+          39
+        ],
+        "damagePercent": [
+          60,
+          120
+        ],
+        "leaderReductionPercent": [
+          22.5,
+          45
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "未確認のため補間しない"
+    },
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0009"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0009-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "sourceImages": [
+      "https://sangokushi-shinsen.com/wp-content/uploads/2023/01/囲師必闕2.jpg"
+    ]
+  },
+  {
+    "id": "t-0009-b",
+    "name": "速乗其利",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0009"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0009-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  }
+]

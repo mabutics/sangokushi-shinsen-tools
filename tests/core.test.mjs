@@ -1,0 +1,22 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {STATS,ability,value,filterGenerals,ranking,validateData,coverageReport} from '../core.mjs';
+const read=async name=>JSON.parse(await readFile(new URL(`../data/${name}.json`,import.meta.url),'utf8'));
+const [gs,ts,ss,roster]=await Promise.all(['generals','tactics','sources','roster'].map(read));
+test('確認済みLv.50表と計算の一致（独立した公開資料との照合）',()=>{
+  const expected={'g-0001':[137.17,186.06,231.30,121.82],'g-0002':[58.09,247,213.64,63.95],'g-0003':[248.96,39.23,165.60,143.09],'g-0004':[224.38,124.04,196.94,124.39],'g-0005':[150.79,156.44,161.81,117.67],'g-0006':[143.64,159.83,178.02,92.45],'g-0007':[229.81,40.78,176.81,131.74],'g-0008':[96.85,156.24,165.93,76.44],'g-0009':[162.02,166.04,191.41,98.49]};
+  // SP朱儁は記事のLv.50速度86.73と、更新後Lv.1 49+成長1.01の98.49に差異。
+  for(const g of gs)Object.keys(STATS).slice(0,4).forEach((s,i)=>assert.equal(ability(g,s,50),expected[g.id][i],`${g.name}/${s}`));
+});
+test('Lv.1は初期値、境界外・小数レベルを拒否',()=>{assert.equal(ability(gs[0],'strength',1),72);for(const n of [0,51,1.5,NaN])assert.throws(()=>ability(gs[0],'strength',n),RangeError);});
+test('欠損と0は異なり、Lv.1は成長未確認でも計算可能',()=>{const g=structuredClone(gs[0]);g.base.strength=0;g.growth.strength=0;assert.equal(ability(g,'strength',50),0);g.growth.strength=null;assert.equal(ability(g,'strength',1),0);assert.equal(ability(g,'strength',50),null);assert.equal(value(g,'total',50),null);});
+test('同値は1,1,3で採番し、入力順を変更しても順位は不変',()=>{const a=structuredClone(gs[0]),b=structuredClone(gs[1]),c=structuredClone(gs[2]);a.base.strength=10;b.base.strength=10;c.base.strength=5;assert.deepEqual(ranking([c,b,a],'strength',1).map(r=>r.rank),[1,1,3]);assert.deepEqual(ranking([a,b,c],'strength',1).map(r=>r.rank),[1,1,3]);});
+test('NPCと欠損は項目別順位から除外',()=>{const a=structuredClone(gs[0]),b=structuredClone(gs[1]),c=structuredClone(gs[2]);b.playerUsable=false;c.base.strength=null;assert.equal(ranking([a,b,c],'strength',50).length,1);assert.equal(ranking([a,b,c],'intelligence',50).length,2);});
+test('名前・部分一致・カタカナ・全角SPの検索',()=>{assert.equal(filterGenerals(gs,{q:'ソウソウ'})[0].name,'曹操');assert.equal(filterGenerals(gs,{q:'葛'})[0].name,'諸葛亮');assert.equal(filterGenerals(gs,{q:'ＳＰ朱'})[0].name,'SP朱儁');assert.equal(filterGenerals(gs,{q:'不存在'}).length,0);});
+test('陣営・レア・兵種適性はANDで絞り込み',()=>{assert.deepEqual(filterGenerals(gs,{faction:'群',rarity:'4',troop:'archer',grade:'S'}).map(g=>g.name),['朱儁']);assert.equal(filterGenerals(gs,{faction:'魏',rarity:'4'}).length,0);});
+test('全データのID・参照・数値の整合性',()=>assert.deepEqual(validateData(gs,ts,ss),[]));
+test('参照切れ・重複・誤型・欠落フィールドを検出',()=>{const rows=structuredClone(gs);rows[0].inherentTacticId='missing';rows[1].id=rows[0].id;rows[2].base.strength='100';delete rows[3].growth.charm;assert.ok(validateData(rows,ts,ss).length>=4);});
+test('参考名簿194、収録9、未収録185。完全収録フラグは常にfalse',()=>{const report=coverageReport(gs,ts,roster);assert.equal(report.candidateRoster,194);assert.equal(report.missingCandidates.length,185);assert.equal(report.complete,false);assert.equal(new Set(roster.map(r=>r.name+':'+r.rarity)).size,194);});
+test('成長値ランキングと全6能力の合計',()=>{const rows=ranking(gs,'strength',50,'growth');assert.equal(rows[0].general.name,'呂布');assert.equal(rows[0].value,3.04);assert.equal(value(gs[0],'total',1),516);});
+test('UIは安全なDOM構築、サブパス相対データ読み込み',async()=>{const app=await readFile(new URL('../app.mjs',import.meta.url),'utf8');assert.doesNotMatch(app,/innerHTML|outerHTML|eval\(/);assert.match(app,/new URL\(`\.\/data/);const html=await readFile(new URL('../index.html',import.meta.url),'utf8');assert.match(html,/lang="ja"/);assert.match(html,/name="viewport"/);assert.match(html,/noscript/);});

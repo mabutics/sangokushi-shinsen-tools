@@ -216,6 +216,238 @@
         "type": "指揮",
         "activationRate": 1
       }
+    },
+    {
+      "name": "無双甄姫",
+      "faction": "魏",
+      "cost": 5,
+      "grades": "SBSBC",
+      "wikiBase": [
+        50,
+        95,
+        80,
+        80,
+        66,
+        94
+      ],
+      "growth": [
+        0.48,
+        2.08,
+        1.6,
+        0.96,
+        1.22,
+        2.66
+      ],
+      "lv50": [
+        73.52,
+        196.92,
+        158.4,
+        127.04,
+        125.78,
+        224.34
+      ],
+      "officialUrl": "https://x.com/ShinSen_SGS/status/1911977853438267513",
+      "publishedOn": "2025-04-15",
+      "wikiStats": true,
+      "wikiSkill": "玉肌花貌",
+      "skill": {
+        "name": "玉肌花貌",
+        "type": "パッシブ",
+        "activationRate": 1,
+        "activationConditions": "ターンの奇偶で切替",
+        "target": "自身",
+        "description": "奇数ターンはアクティブ戦法を使うと再発動を抽選。偶数ターンは回避を得る。どちらの確率も魅力に依存。",
+        "levelEffects": {
+          "endpoints": {
+            "repeatEvade": [
+              22,
+              40
+            ]
+          },
+          "intermediateLevels": null
+        }
+      }
+    },
+    {
+      "name": "無双星彩",
+      "faction": "蜀",
+      "cost": 6,
+      "grades": "BSCSB",
+      "wikiBase": [
+        83,
+        60,
+        85,
+        52,
+        22,
+        78
+      ],
+      "growth": [
+        1.78,
+        1.07,
+        2.09,
+        1.25,
+        0.44,
+        0.48
+      ],
+      "lv50": [
+        170.22,
+        112.43,
+        187.41,
+        113.25,
+        43.56,
+        101.52
+      ],
+      "officialUrl": "https://x.com/ShinSen_SGS/status/1911977853438267513",
+      "publishedOn": "2025-04-15",
+      "wikiStats": true,
+      "wikiSkill": "伏盾反撃",
+      "skill": {
+        "name": "伏盾反撃",
+        "type": "アクティブ",
+        "activationRate": 0.5,
+        "activationConditions": "発動時と次ターンの行動前",
+        "target": "自身・主将・敵2人",
+        "description": "自身と主将に兵力の10%を基準とするシールドを1ターン付与し、残っている間は制御を確率で無効化。吸収量と無効化率は統率に依存。次ターンの行動前に自身の盾が残れば敵2人に兵刃攻撃。",
+        "levelEffects": {
+          "endpoints": {
+            "negate": [
+              50,
+              80
+            ],
+            "damagePercent": [
+              77,
+              154
+            ]
+          },
+          "intermediateLevels": null
+        }
+      }
+    },
+    {
+      "name": "無双大喬",
+      "faction": "呉",
+      "cost": 6,
+      "grades": "ACSAC",
+      "wikiBase": [
+        58,
+        82,
+        88,
+        80,
+        78,
+        92
+      ],
+      "growth": [
+        0.58,
+        1.88,
+        1.92,
+        0.65,
+        1.1,
+        2.4
+      ],
+      "lv50": [
+        86.42,
+        174.12,
+        182.08,
+        111.85,
+        131.9,
+        209.6
+      ],
+      "officialUrl": "https://x.com/ShinSen_SGS/status/1970367526589665599",
+      "publishedOn": "2025-09-23",
+      "wikiStats": false,
+      "wikiSkill": "儚くも強き花",
+      "skill": {
+        "name": "儚くも強き花",
+        "type": "指揮",
+        "activationRate": 1,
+        "activationConditions": "通常攻撃を受ける直前",
+        "target": "武力最高の味方と攻撃者",
+        "description": "統率依存の抽選に成功すると味方の与ダメージを1ターン増やし、味方先攻で通常攻撃を1回ずつ交換。同ターン中は発動ごとに確率が20%低下。与ダメージで勝ると統率依存の確率で連撃・破陣・反撃・先攻・必中から2～3種を1ターン獲得。劣ると知力依存の確率で回復。",
+        "levelEffects": {
+          "endpoints": {
+            "duelChance": [
+              20,
+              38
+            ],
+            "friendDamagePercent": [
+              7.8,
+              18.6
+            ],
+            "resultChance": [
+              18,
+              36.9
+            ],
+            "recoveryPercent": [
+              100,
+              172
+            ]
+          },
+          "intermediateLevels": null
+        }
+      }
+    },
+    {
+      "name": "無双小喬",
+      "faction": "呉",
+      "cost": 5,
+      "grades": "BCAAC",
+      "wikiBase": [
+        82,
+        74,
+        40,
+        81,
+        77,
+        92
+      ],
+      "growth": [
+        1.98,
+        0.95,
+        0.7,
+        1.62,
+        1.05,
+        2.35
+      ],
+      "lv50": [
+        179.02,
+        120.55,
+        74.3,
+        160.38,
+        128.45,
+        207.15
+      ],
+      "officialUrl": "https://x.com/ShinSen_SGS/status/1970367526589665599",
+      "publishedOn": "2025-09-23",
+      "wikiStats": false,
+      "wikiSkill": "無垢なる花",
+      "skill": {
+        "name": "無垢なる花",
+        "type": "指揮",
+        "activationRate": 1,
+        "activationConditions": "最高コストの味方がアクティブか突撃を発動（自身を含み同値は配置順）",
+        "target": "自身と混乱・砕心・燃焼のいずれかの敵",
+        "description": "他の味方が戦場にいて自身の兵種適性が最低なら、通常攻撃の対象から外れ全属性が上昇。戦法に連動して対象の敵に確率で兵刃攻撃し、1ターン与ダメージを下げる。連動確率と攻撃・低下の効果量は武力依存。",
+        "levelEffects": {
+          "endpoints": {
+            "allUp": [
+              10,
+              15
+            ],
+            "followChance": [
+              33,
+              60
+            ],
+            "damagePercent": [
+              70,
+              136
+            ],
+            "enemyDown": [
+              15,
+              30
+            ]
+          },
+          "intermediateLevels": null
+        }
+      }
     }
   ]
 }

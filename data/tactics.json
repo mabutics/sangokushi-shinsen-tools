@@ -5427,5 +5427,141 @@
     "target": "敵2～3人、または自身と武力首位の友軍",
     "description": "自身の武力が部隊最高なら、武力に応じた兵刃攻撃を行う。それ以外は戦闘終了まで自身の武力が上がり、武力首位の友軍に1ターンの反撃と固有アクティブ戦法の発動率上昇（8%、自身が主将なら15%）を付与。",
     "type": "指揮"
+  },
+  {
+    "id": "t-native-g-jp-5-7121-53cc-7504-59eb",
+    "rank": null,
+    "activationRate": 1,
+    "levelEffects": {
+      "endpoints": {
+        "repeatEvade": [
+          22,
+          40
+        ]
+      },
+      "intermediateLevels": null
+    },
+    "playerUsable": true,
+    "sources": [
+      "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。",
+    "name": "玉肌花貌",
+    "type": "パッシブ",
+    "activationConditions": "ターンの奇偶で切替",
+    "target": "自身",
+    "description": "奇数ターンはアクティブ戦法を使うと再発動を抽選。偶数ターンは回避を得る。どちらの確率も魅力に依存。"
+  },
+  {
+    "id": "t-native-g-jp-5-7121-53cc-661f-5f69",
+    "rank": null,
+    "activationRate": 0.5,
+    "levelEffects": {
+      "endpoints": {
+        "negate": [
+          50,
+          80
+        ],
+        "damagePercent": [
+          77,
+          154
+        ]
+      },
+      "intermediateLevels": null
+    },
+    "playerUsable": true,
+    "sources": [
+      "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。",
+    "name": "伏盾反撃",
+    "type": "アクティブ",
+    "activationConditions": "発動時と次ターンの行動前",
+    "target": "自身・主将・敵2人",
+    "description": "自身と主将に兵力の10%を基準とするシールドを1ターン付与し、残っている間は制御を確率で無効化。吸収量と無効化率は統率に依存。次ターンの行動前に自身の盾が残れば敵2人に兵刃攻撃。"
+  },
+  {
+    "id": "t-native-g-jp-5-7121-53cc-5927-55ac",
+    "rank": null,
+    "activationRate": 1,
+    "levelEffects": {
+      "endpoints": {
+        "duelChance": [
+          20,
+          38
+        ],
+        "friendDamagePercent": [
+          7.8,
+          18.6
+        ],
+        "resultChance": [
+          18,
+          36.9
+        ],
+        "recoveryPercent": [
+          100,
+          172
+        ]
+      },
+      "intermediateLevels": null
+    },
+    "playerUsable": true,
+    "sources": [
+      "wiki-detail-g-jp-5-7121-53cc-5927-55ac",
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-5927-55ac"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。",
+    "name": "儚くも強き花",
+    "type": "指揮",
+    "activationConditions": "通常攻撃を受ける直前",
+    "target": "武力最高の味方と攻撃者",
+    "description": "統率依存の抽選に成功すると味方の与ダメージを1ターン増やし、味方先攻で通常攻撃を1回ずつ交換。同ターン中は発動ごとに確率が20%低下。与ダメージで勝ると統率依存の確率で連撃・破陣・反撃・先攻・必中から2～3種を1ターン獲得。劣ると知力依存の確率で回復。"
+  },
+  {
+    "id": "t-native-g-jp-5-7121-53cc-5c0f-55ac",
+    "rank": null,
+    "activationRate": 1,
+    "levelEffects": {
+      "endpoints": {
+        "allUp": [
+          10,
+          15
+        ],
+        "followChance": [
+          33,
+          60
+        ],
+        "damagePercent": [
+          70,
+          136
+        ],
+        "enemyDown": [
+          15,
+          30
+        ]
+      },
+      "intermediateLevels": null
+    },
+    "playerUsable": true,
+    "sources": [
+      "wiki-detail-g-jp-5-7121-53cc-5c0f-55ac",
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-5c0f-55ac"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。",
+    "name": "無垢なる花",
+    "type": "指揮",
+    "activationConditions": "最高コストの味方がアクティブか突撃を発動（自身を含み同値は配置順）",
+    "target": "自身と混乱・砕心・燃焼のいずれかの敵",
+    "description": "他の味方が戦場にいて自身の兵種適性が最低なら、通常攻撃の対象から外れ全属性が上昇。戦法に連動して対象の敵に確率で兵刃攻撃し、1ターン与ダメージを下げる。連動確率と攻撃・低下の効果量は武力依存。"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "checkedOn": "2027-01-01",
   "generals": 263,
-  "tactics": 269,
+  "tactics": 273,
   "candidateRoster": 263,
   "missingCandidates": [],
   "missingStats": [
@@ -11,38 +11,6 @@
     },
     {
       "id": "g-jp-5-34-30-59-5442-5e03",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-5c0f-55ac",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-5c0f-55ac",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-661f-5f69",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-661f-5f69",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-5927-55ac",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-5927-55ac",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-7504-59eb",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-7504-59eb",
       "stat": "charm"
     }
   ],
@@ -315,11 +283,15 @@
     "t-native-g-jp-5-7121-53cc-66f9-4e15",
     "t-native-g-jp-5-7121-53cc-6731-7136",
     "t-native-g-jp-5-7121-53cc-95a2-5e73",
-    "t-native-g-jp-5-7121-53cc-5442-73b2-7dba"
+    "t-native-g-jp-5-7121-53cc-5442-73b2-7dba",
+    "t-native-g-jp-5-7121-53cc-7504-59eb",
+    "t-native-g-jp-5-7121-53cc-661f-5f69",
+    "t-native-g-jp-5-7121-53cc-5927-55ac",
+    "t-native-g-jp-5-7121-53cc-5c0f-55ac"
   ],
   "globalTotal": null,
   "globalCoverage": null,
-  "statsComplete": 258,
+  "statsComplete": 262,
   "lv50Complete": 263,
   "metadataComplete": 263,
   "fullyVerified": 0,

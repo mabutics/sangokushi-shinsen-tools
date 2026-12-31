@@ -465,5 +465,73 @@
     "url": "https://wikiwiki.jp/shinsen-wiki/%E7%84%A1%E5%8F%8C%E5%91%82%E7%8E%B2%E7%B6%BA",
     "checkedOn": "2027-01-01",
     "scope": "個別能力表・戦法の照合"
+  },
+  {
+    "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb",
+    "title": "公式X・無双甄姫",
+    "kind": "official",
+    "url": "https://x.com/ShinSen_SGS/status/1911977853438267513",
+    "checkedOn": "2027-01-01",
+    "publishedOrUpdatedOn": "2025-04-15",
+    "scope": "武将とコスト。縮小画像のため数値詳細は個別Wikiを使用。"
+  },
+  {
+    "id": "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
+    "title": "shinsen-wiki 個別表・無双甄姫",
+    "kind": "secondary",
+    "url": "https://wikiwiki.jp/shinsen-wiki/%E7%84%A1%E5%8F%8C%E7%94%84%E5%A7%AB",
+    "checkedOn": "2027-01-01",
+    "scope": "個別能力表・戦法の照合"
+  },
+  {
+    "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69",
+    "title": "公式X・無双星彩",
+    "kind": "official",
+    "url": "https://x.com/ShinSen_SGS/status/1911977853438267513",
+    "checkedOn": "2027-01-01",
+    "publishedOrUpdatedOn": "2025-04-15",
+    "scope": "武将とコスト。縮小画像のため数値詳細は個別Wikiを使用。"
+  },
+  {
+    "id": "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
+    "title": "shinsen-wiki 個別表・無双星彩",
+    "kind": "secondary",
+    "url": "https://wikiwiki.jp/shinsen-wiki/%E7%84%A1%E5%8F%8C%E6%98%9F%E5%BD%A9",
+    "checkedOn": "2027-01-01",
+    "scope": "個別能力表・戦法の照合"
+  },
+  {
+    "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-5927-55ac",
+    "title": "公式X・無双大喬",
+    "kind": "official",
+    "url": "https://x.com/ShinSen_SGS/status/1970367526589665599",
+    "checkedOn": "2027-01-01",
+    "publishedOrUpdatedOn": "2025-09-23",
+    "scope": "Lv.50・成長・適性・固有戦法"
+  },
+  {
+    "id": "wiki-detail-g-jp-5-7121-53cc-5927-55ac",
+    "title": "shinsen-wiki 個別表・無双大喬",
+    "kind": "secondary",
+    "url": "https://wikiwiki.jp/shinsen-wiki/%E7%84%A1%E5%8F%8C%E5%A4%A7%E5%96%AC",
+    "checkedOn": "2027-01-01",
+    "scope": "個別能力表・戦法の照合"
+  },
+  {
+    "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-5c0f-55ac",
+    "title": "公式X・無双小喬",
+    "kind": "official",
+    "url": "https://x.com/ShinSen_SGS/status/1970367526589665599",
+    "checkedOn": "2027-01-01",
+    "publishedOrUpdatedOn": "2025-09-23",
+    "scope": "Lv.50・成長・適性・固有戦法"
+  },
+  {
+    "id": "wiki-detail-g-jp-5-7121-53cc-5c0f-55ac",
+    "title": "shinsen-wiki 個別表・無双小喬",
+    "kind": "secondary",
+    "url": "https://wikiwiki.jp/shinsen-wiki/%E7%84%A1%E5%8F%8C%E5%B0%8F%E5%96%AC",
+    "checkedOn": "2027-01-01",
+    "scope": "個別能力表・戦法の照合"
   }
 ]

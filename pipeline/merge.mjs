@@ -42,10 +42,10 @@ export function mergeBulk(input){
     const g=index.get(key(name,5));
     if(!g||g.variant!=='無双'||![wikiBase,growth,lv50].every(a=>a.length===6&&a.every(v=>Number.isFinite(v)&&v>=0))||!/^[SABC]{5}$/.test(grades))throw Error('コラボ入力不正 '+name);
     const id=snapshot.id+'-'+g.id,wiki='wiki-detail-'+g.id,checkedOn=snapshot.checkedOn;
-    sources.push(card.article?{id,title:'かず天・無双武将解説（'+name+'）',kind:'secondary',url:card.article,checkedOn,publishedOrUpdatedOn:'2024-03-31',scope:'固有戦法の発動条件と効果'}:{id,title:'公式Xの武将攻略画像（提供資料）・'+name,kind:'private-game',url:null,checkedOn,scope:'Lv.50・成長・適性・戦法。元投稿日時と適用シーズン未確認。'},
+    sources.push(card.officialUrl?{id,title:'公式X・'+name,kind:'official',url:card.officialUrl,checkedOn,publishedOrUpdatedOn:card.publishedOn,scope:card.wikiStats?'武将とコスト。縮小画像のため数値詳細は個別Wikiを使用。':'Lv.50・成長・適性・固有戦法'}:card.article?{id,title:'かず天・無双武将解説（'+name+'）',kind:'secondary',url:card.article,checkedOn,publishedOrUpdatedOn:'2024-03-31',scope:'固有戦法の発動条件と効果'}:{id,title:'公式Xの武将攻略画像（提供資料）・'+name,kind:'private-game',url:null,checkedOn,scope:'Lv.50・成長・適性・戦法。元投稿日時と適用シーズン未確認。'},
      {id:wiki,title:'shinsen-wiki 個別表・'+name,kind:'secondary',url:'https://wikiwiki.jp/shinsen-wiki/'+encodeURIComponent(name),checkedOn,scope:'個別能力表・戦法の照合'});
     ensure(name,5,id);ensure(name,5,wiki);
-    const record=(path,value)=>observe(g,path,value,card.article?wiki:id,card.article?120:450,card.article?'source-reported':'official-image');
+    const record=(path,value)=>{const secondary=card.article||(card.wikiStats&&!['faction','cost'].includes(path));observe(g,path,value,secondary?wiki:id,secondary?120:450,secondary?'source-reported':'official-image')};
     record('faction',faction);record('cost',cost);
     STAT_KEYS.forEach((k,i)=>{
      observe(g,'base.'+k,wikiBase[i],wiki,110);
@@ -53,6 +53,7 @@ export function mergeBulk(input){
     });
     TROOP_KEYS.forEach((k,i)=>record('aptitudes.'+k,grades[i]));
     const t={id:'t-native-'+g.id,rank:null,activationRate:null,levelEffects:null,playerUsable:true,sources:[id],checkedOn,introducedSeason:null,verification:'公式X提供画像の要約。適用時期未確認。',...skill};
+    if(card.officialUrl){t.sources=[wiki,id];t.verification='公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。'}
     if(card.article){
      t.sources.push(wiki);t.verification='解説記事と個別Wikiを照合。最新の適用時期は未確認。';
     }
@@ -67,7 +68,7 @@ export function mergeBulk(input){
      t.verification+=' Wiki表記「'+wikiSkill+'」との差異あり。現行ゲーム内表記は要確認。';
      conflicts.push({generalId:g.id,name,field:'inherentTacticName',selected:skill.name,selectedSource:id,observations:[{sourceId:id,value:skill.name,checkedOn},{sourceId:wiki,value:wikiSkill,checkedOn}],resolution:'pending'});
     }
-    tactics.push(t);observe(g,'inherentTacticId',t.id,card.correction?id+'-correction':id,450,card.article?'source-reported':'official-image');g.revisionId=g.id+'-20270101-card';
+    tactics.push(t);observe(g,'inherentTacticId',t.id,card.correction?id+'-correction':card.wikiStats?wiki:id,450,card.article||card.wikiStats?'source-reported':'official-image');g.revisionId=g.id+'-20270101-card';
    }
    continue;
   }

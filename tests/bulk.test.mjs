@@ -9,7 +9,7 @@ const read=async path=>JSON.parse(await readFile(new URL('../'+path,import.meta.
 const [gs,ts,ss,rs,snapshots,coverage,conflicts]=await Promise.all(['data/generals.json','data/tactics.json','data/sources.json','data/roster.json','data/bulk/snapshots.json','data/coverage.json','data/conflicts.json'].map(read));
 test('5一覧と名鑑を名寄せし、263件を部分収録する',()=>{
  assert.deepEqual(snapshots.map(s=>s.rows.length),[59,135,146,59,45]);assert.equal(gs.length,263);assert.equal(new Set(gs.map(g=>g.id)).size,263);assert.equal(rs.length,263);assert.equal(coverage.knownRosterMissing,0);assert.equal(coverage.globalCoverage,null);assert.equal(coverage.fullyVerified,0);
- assert.equal(coverage.statsComplete,258);assert.equal(coverage.metadataComplete,263);assert.equal(coverage.conflicts,61);
+ assert.equal(coverage.statsComplete,262);assert.equal(coverage.metadataComplete,263);assert.equal(coverage.conflicts,61);
  assert.ok(gs.some(g=>g.name==='死士'));assert.ok(gs.filter(g=>g.faction==='漢').length>=10);
 });
 test('Lv.50だけの情報から初期値・成長を逆算しない',()=>{
@@ -86,7 +86,7 @@ test('名鑑254件と名鑑外の公式画像を分離し、初期値を別出�
  const skill=g=>ts.find(t=>t.id===g.inherentTacticId);
  const y=gs.find(g=>g.name==='楊脩');
  assert.equal(y.dictionaryStatus,'detail');assert.equal(skill(y).name,'有智高才');
- for(const [name,t] of [['無双曹丕','受禅称帝'],['無双朱然','坐釣鯨鰲'],['無双関平','軍神の子'],['無双呂玲綺','鬼神の娘']]){
+ for(const [name,t] of [['無双曹丕','受禅称帝'],['無双朱然','坐釣鯨鰲'],['無双甄姫','玉肌花貌'],['無双星彩','伏盾反撃'],['無双大喬','儚くも強き花'],['無双小喬','無垢なる花'],['無双関平','軍神の子'],['無双呂玲綺','鬼神の娘']]){
   const g=gs.find(g=>g.name===name);
   assert.equal(g.dictionaryStatus,'excluded');assert.equal(skill(g).name,t);
   assert.match(g.fieldEvidence['base.charm'].selectedSource,/wiki-detail/);
@@ -98,5 +98,5 @@ test('朱然の公式訂正を原画像より優先し、魅力と出典を検�
  const g=gs.find(g=>g.name==='無双朱然'),t=ts.find(t=>t.id===g.inherentTacticId);
  assert.equal(t.nameHistory.at(-1).name,'坐釣鯨鰲');assert.equal(g.reportedLevels['50'].charm,123.51);
  assert.ok(ss.some(s=>t.sources.includes(s.id)&&s.url?.endsWith('/1770410002240737679')));
- assert.equal(coverage.inherentLinked,258);
+ assert.equal(coverage.inherentLinked,262);
 });

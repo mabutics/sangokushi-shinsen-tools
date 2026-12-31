@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "version": "1.0.0",
-  "status": "development",
+  "status": "beta",
   "checkedOn": "2026-12-31",
   "region": "JP",
   "coverage": "partial",
@@ -21,7 +21,7 @@
   "releaseBlockers": [
     "全プレイヤー使用可能武将の名簿照合が未完了",
     "最新の日本版適用仕様・公式X発表との照合が未完了",
-    "公開に用いるデータの利用条件確認が未完了",
+    "全武将データの取得・再利用条件の追加確認が必要",
     "Pages公開は未実施（リポジトリは作成済み）"
   ]
 }

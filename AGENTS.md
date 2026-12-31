@@ -12,6 +12,6 @@
 - HTML/CSS/JavaScriptのみ、外部依存なし。DOMはtextContent等で構築し、innerHTMLにデータを挿入しない。
 - 検証: node scripts/build-data.mjs、node scripts/validate.mjs、node --test、node --check app.mjs。
 - PC/スマートフォンのブラウザ確認を実施してから公開する。ブラウザ接続不可を確認済みと扱わない。
-- 公開前にSTATUS.mdの残作業を完了する。Pages公開確認後にポータルapps.jsonを登録し、ポータル側の指定テストも実行する。
+- 正式リリース前にSTATUS.mdのデータ確認事項を完了する。部分公開では収録範囲を明示し、Pagesの実ブラウザ確認後にポータルへbetaとして登録する。
 - 重要な仕様変更、有料サービス利用、権利条件上の重大な問題はユーザーに報告する。
 - この作業ではサブエージェントの利用は指示されていない。自動的に委任しない。

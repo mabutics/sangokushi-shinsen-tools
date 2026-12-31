@@ -1,6 +1,6 @@
 # 三國志 真戦 攻略支援ツール
 
-日本版「三國志 真戦」の非公式武将辞典。**現在は部分実装・未公開の開発版です。全武将収録済みではありません。**
+日本版「三國志 真戦」の非公式武将辞典。**現在は部分実装の開発版です。全武将収録済みではありません。**
 
 目標版 1.0.0。Node.js 22以降。外部パッケージ不要。
 
@@ -28,7 +28,7 @@ http://localhost:4173/sangokushi-shinsen-tools/ を開く。file://起動は非�
 
 ## 公開手順
 
-現在の阻害要因は[STATUS.md](STATUS.md)。利用条件・データ・ブラウザ検証を完了してから、独立リポジトリに反映し、GitHub Settings → Pages → Deploy from a branch / main / rootを設定する。.nojekyllを配置済み。プロジェクトサブパスに対応した相対URLを使用。
+正式リリースまでの残作業は[STATUS.md](STATUS.md)。部分公開では未収録・未確認を明示し、ブラウザ検証のための開発版配置後に動作を確認する。GitHub Settings → Pages → Deploy from a branch / main / rootを設定する。.nojekyllを配置済み。プロジェクトサブパスに対応した相対URLを使用。
 
 公開予定（未公開）: https://mabutics.github.io/sangokushi-shinsen-tools/
 

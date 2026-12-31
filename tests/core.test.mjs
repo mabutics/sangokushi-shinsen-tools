@@ -20,3 +20,27 @@ test('参照切れ・重複・誤型・欠落フィールドを検出',()=>{cons
 test('参考名簿263、部分収録263。世界全体の網羅と区別。完全収録フラグは常にfalse',()=>{const report=coverageReport(gs,ts,roster);assert.equal(report.candidateRoster,263);assert.equal(report.missingCandidates.length,0);assert.equal(report.complete,false);assert.equal(new Set(roster.map(r=>r.name+':'+r.rarity)).size,263);});
 test('成長値ランキングと全6能力の合計',()=>{const rows=ranking(gs,'strength',50,'growth');assert.equal(rows[0].general.name,'呂布');assert.equal(rows[0].value,3.04);assert.equal(value(gs[0],'total',1),516);});
 test('UIは安全なDOM構築、サブパス相対データ読み込み',async()=>{const app=await readFile(new URL('../app.mjs',import.meta.url),'utf8');assert.doesNotMatch(app,/innerHTML|outerHTML|eval\(/);assert.match(app,/new URL\(`\.\/data/);const html=await readFile(new URL('../index.html',import.meta.url),'utf8');assert.match(html,/lang="ja"/);assert.match(html,/name="viewport"/);assert.match(html,/noscript/);});
+
+test('全名簿の本人読み、表記混在、修飾語単独と全角・半角の一致',()=>{
+ const find=(q,faction='')=>filterGenerals(gs,{q,faction}).map(g=>g.name);
+ for(const g of gs){
+  assert.ok(find(g.kana).includes(g.name),g.name);
+  assert.ok(find(g.name).includes(g.name),g.name);
+ }
+ for(const q of ['SP朱しゅん','ＳＰ シュシュン','えすぴー朱儁','ｓｐｼｭｼｭﾝ'])assert.deepEqual(find(q),['SP朱儁']);
+ assert.deepEqual(find('しゅしゅん'),['朱儁','SP朱儁']);
+ assert.equal(gs.find(g=>g.name==='SP朱儁').kana,'しゅしゅん');
+ for(const q of ['無双リョ玲綺','むそう呂れいき','ムソウりょれいき'])assert.deepEqual(find(q),['無双呂玲綺']);
+ assert.ok(find('無双').every(n=>n.startsWith('無双')));
+ assert.deepEqual(find('りょふ','漢'),['40Y呂布']);
+ assert.equal(find('りょふ','群').includes('40Y呂布'),false);
+ for(const q of ['40Yりょふ','４０周年呂フ','周年呂布','40周年記念武将リョフ','よんじゅっしゅうねん呂布'])assert.deepEqual(find(q),['40Y呂布']);
+ assert.deepEqual(gs.find(g=>g.name==='40Y呂布').factionHistory.map(x=>x.value),['群','漢']);
+});
+test('欠損・修飾語混入・別版の読み不一致を検出',()=>{
+ const sp=gs.find(g=>g.name==='SP朱儁');
+ for(const kana of [null,'えすぴーしゅしゅん','むそうしゅしゅん','40周年しゅしゅん','しゅじゅん']){
+  const bad=gs.map(g=>g===sp?{...g,kana}:g);
+  assert.ok(validateData(bad,ts,ss).some(e=>e.includes('読み')));
+ }
+});

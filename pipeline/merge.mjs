@@ -1,3 +1,4 @@
+import {readings,reviewNames,alternateReadings} from '../data/readings.mjs';
 // 項目単位の統合。欠損を推測せず、原資料の値・採用元・不一致を保持する。
 export const STAT_KEYS=['strength','intelligence','leadership','speed','politics','charm'];
 export const TROOP_KEYS=['cavalry','shield','archer','spear','siege'];
@@ -156,6 +157,28 @@ export function mergeBulk(input){
    }else throw new Error('未知の資料形式: '+snapshot.format);
   }
  }
+ const readingSource='jp-person-kana',current='jp-40y-current';
+ if(generals.some(g=>g.name==='40Y呂布')){
+  const g=ensure('40Y呂布',5,current);
+  sources.push({id:current,title:'40Y呂布・現所属（ユーザー確認）',kind:'private-game',url:null,checkedOn,scope:'現在は漢。変更日は未確認。'});
+  observe(g,'faction','漢',current,600,'user-confirmed');
+  g.factionHistory=[{phase:'登場時',value:'群',sourceId:'jp-x-40y'},{phase:'現在',value:'漢',sourceId:current}];
+  g.notes.push('登場時は群、現在は漢。所属変更日は未確認。');
+ }
+ sources.push({id:readingSource,title:'人名読み辞書（既存資料・一般読み）',kind:'editorial',url:'https://github.com/mabutics/sangokushi-shinsen-tools/blob/main/data/readings.mjs',checkedOn,scope:'修飾語を除く本人名。補完分はゲーム内表記未照合。'});
+ for(const g of generals){
+  const person=g.name.replace(/^(SP|無双|40Y)/,'');
+  if(!readings[person])continue;
+  const parts=readings[person].split(' ');
+  g.kanaParts=parts;
+  g.kanaAliases=alternateReadings[person]??[];
+  const existing=evidence.get(g.id)?.kana?.length;
+  const reused=generals.some(other=>other.name===person&&evidence.get(other.id)?.kana?.some(o=>o.sourceId!==readingSource));
+  g.kanaStatus=existing?'既存資料':reused?'同名武将から流用':'一般読み';
+  if(reviewNames.has(person)){g.kanaStatus+='・要確認';g.notes.push('読みは要確認。ゲーム内の表記と異なる可能性があります。')}
+  ensure(g.name,g.rarity,readingSource);
+  observe(g,'kana',parts.join(''),readingSource,existing?50:350,'editorial');
+ }
  for(const g of generals){
   g.fieldEvidence={};
   for(const[path,values]of Object.entries(evidence.get(g.id)??{})){
@@ -163,7 +186,8 @@ export function mergeBulk(input){
    const selected=sorted[0];set(g,path,selected.value);
    const distinct=new Set(values.map(v=>JSON.stringify(v.value)));
    g.fieldEvidence[path]={selectedSource:selected.sourceId,status:distinct.size>1?'conflict':selected.status,observations:values.map(({priority,...v})=>v)};
-   if(distinct.size>1)conflicts.push({generalId:g.id,name:g.name,field:path,selected:selected.value,selectedSource:selected.sourceId,observations:g.fieldEvidence[path].observations,resolution:'pending'});
+   if(g.name==="40Y呂布"&&path==="faction")g.fieldEvidence[path].status="historical-change";
+   else if(distinct.size>1)conflicts.push({generalId:g.id,name:g.name,field:path,selected:selected.value,selectedSource:selected.sourceId,observations:g.fieldEvidence[path].observations,resolution:'pending'});
   }
   if(g.name==='李厳'&&g.faction==='魏'){const e=g.fieldEvidence.faction;conflicts.push({generalId:g.id,name:g.name,field:'faction',selected:null,observations:e.observations,resolution:'pending',rule:'一覧の誤記疑いを保留。推測して蜀へ変更しない。'});g.faction=null;e.status='disputed';e.selectedSource=null;}
   g.checkedOn=g.sources.map(id=>sources.find(s=>s.id===id)?.checkedOn).filter(Boolean).sort().at(-1)??checkedOn;

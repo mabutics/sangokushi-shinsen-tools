@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "version": "1.3.4",
+  "version": "1.3.5",
   "status": "beta",
   "checkedOn": "2027-01-01",
   "region": "JP",
@@ -41,7 +41,7 @@
     "fullyVerified": 0,
     "playerUsable": 259,
     "playerUsabilityUnknown": 4,
-    "conflicts": 64,
+    "conflicts": 63,
     "checkedOn": "2027-01-01"
   }
 }

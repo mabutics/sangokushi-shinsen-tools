@@ -23,7 +23,7 @@ test('画像は全件未登録。将来の画像は許諾・安全なローカ�
 test('共有戦法は同じID。未確認の低レア武将情報を補完しない',()=>{
  assert.equal(gs.find(g=>g.name==='関羽').inheritedTacticId,gs.find(g=>g.name==='趙雲').inheritedTacticId);
  assert.equal(ts.filter(t=>t.name==='千軍一掃').length,1);
- for(const g of gs.filter(g=>g.rarity===2)){assert.equal(g.kana,null);assert.equal(g.introducedSeason,null);}
+ for(const g of gs.filter(g=>g.rarity===2)){assert.match(g.kana,/^[ぁ-ん]+$/);assert.equal(g.introducedSeason,null);}
  assert.equal(gs.find(g=>g.name==='程秉').inheritedTacticId,null);
  assert.equal(ts.find(t=>t.name==='壮胆').activationRate,null);
 });

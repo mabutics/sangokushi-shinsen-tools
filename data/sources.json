@@ -577,5 +577,21 @@
     "url": "https://wikiwiki.jp/shinsen-wiki/%E7%84%A1%E5%8F%8C%E5%B0%8F%E5%96%AC",
     "checkedOn": "2027-01-01",
     "scope": "個別能力表・戦法の照合"
+  },
+  {
+    "id": "jp-40y-current",
+    "title": "40Y呂布・現所属（ユーザー確認）",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-01",
+    "scope": "現在は漢。変更日は未確認。"
+  },
+  {
+    "id": "jp-person-kana",
+    "title": "人名読み辞書（既存資料・一般読み）",
+    "kind": "editorial",
+    "url": "https://github.com/mabutics/sangokushi-shinsen-tools/blob/main/data/readings.mjs",
+    "checkedOn": "2027-01-01",
+    "scope": "修飾語を除く本人名。補完分はゲーム内表記未照合。"
   }
 ]

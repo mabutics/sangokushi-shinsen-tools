@@ -9,7 +9,7 @@ const read=async path=>JSON.parse(await readFile(new URL('../'+path,import.meta.
 const [gs,ts,ss,rs,snapshots,coverage,conflicts]=await Promise.all(['data/generals.json','data/tactics.json','data/sources.json','data/roster.json','data/bulk/snapshots.json','data/coverage.json','data/conflicts.json'].map(read));
 test('5一覧と名鑑を名寄せし、263件を部分収録する',()=>{
  assert.deepEqual(snapshots.map(s=>s.rows.length),[59,135,146,59,45]);assert.equal(gs.length,263);assert.equal(new Set(gs.map(g=>g.id)).size,263);assert.equal(rs.length,263);assert.equal(coverage.knownRosterMissing,0);assert.equal(coverage.globalCoverage,null);assert.equal(coverage.fullyVerified,0);
- assert.equal(coverage.statsComplete,263);assert.equal(coverage.metadataComplete,263);assert.equal(coverage.conflicts,64);
+ assert.equal(coverage.statsComplete,263);assert.equal(coverage.metadataComplete,263);assert.equal(coverage.conflicts,63);
  assert.ok(gs.some(g=>g.name==='死士'));assert.ok(gs.filter(g=>g.faction==='漢').length>=10);
 });
 test('Lv.50だけの情報から初期値・成長を逆算しない',()=>{

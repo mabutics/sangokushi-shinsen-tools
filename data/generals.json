@@ -46558,6 +46558,7 @@
       "bulk-navi-5",
       "bulk-wiki-5",
       "jp-game-20270101",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -46571,8 +46572,7 @@
       "status": "部分収録・最新日本版公式照合未完了"
     },
     "notes": [
-      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "読みは要確認。ゲーム内の表記と異なる可能性があります。"
+      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。"
     ],
     "capture": {
       "sourceId": "jp-game-20270101",
@@ -46587,7 +46587,7 @@
     "kanaAliases": [
       "かんぎんへい"
     ],
-    "kanaStatus": "一般読み・要確認",
+    "kanaStatus": "ユーザー確認済み",
     "fieldEvidence": {
       "name": {
         "selectedSource": "jp-game-20270101",
@@ -47164,9 +47164,17 @@
         ]
       },
       "kana": {
-        "selectedSource": "jp-person-kana",
-        "status": "editorial",
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
         "observations": [
+          {
+            "value": "かんぎんぺい",
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "関銀屏"
+          },
           {
             "value": "かんぎんぺい",
             "sourceId": "jp-person-kana",
@@ -47242,6 +47250,7 @@
       "bulk-navi-5",
       "bulk-wiki-5",
       "jp-game-20270101",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -47255,8 +47264,7 @@
       "status": "部分収録・最新日本版公式照合未完了"
     },
     "notes": [
-      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "読みは要確認。ゲーム内の表記と異なる可能性があります。"
+      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。"
     ],
     "capture": {
       "sourceId": "jp-game-20270101",
@@ -47271,7 +47279,7 @@
     "kanaAliases": [
       "ばうんろく"
     ],
-    "kanaStatus": "一般読み・要確認",
+    "kanaStatus": "ユーザー確認済み",
     "fieldEvidence": {
       "name": {
         "selectedSource": "jp-game-20270101",
@@ -47848,9 +47856,17 @@
         ]
       },
       "kana": {
-        "selectedSource": "jp-person-kana",
-        "status": "editorial",
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
         "observations": [
+          {
+            "value": "ばうんりょく",
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "馬雲騄"
+          },
           {
             "value": "ばうんりょく",
             "sourceId": "jp-person-kana",
@@ -61573,6 +61589,7 @@
       "bulk-navi-5",
       "bulk-wiki-5",
       "jp-game-20270101",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -61586,8 +61603,7 @@
       "status": "部分収録・最新日本版公式照合未完了"
     },
     "notes": [
-      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "読みは要確認。ゲーム内の表記と異なる可能性があります。"
+      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。"
     ],
     "capture": {
       "sourceId": "jp-game-20270101",
@@ -61601,7 +61617,7 @@
       "おう"
     ],
     "kanaAliases": [],
-    "kanaStatus": "一般読み・要確認",
+    "kanaStatus": "ユーザー確認済み",
     "fieldEvidence": {
       "name": {
         "selectedSource": "jp-game-20270101",
@@ -62178,9 +62194,17 @@
         ]
       },
       "kana": {
-        "selectedSource": "jp-person-kana",
-        "status": "editorial",
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
         "observations": [
+          {
+            "value": "ぼくろくだいおう",
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "木鹿大王"
+          },
           {
             "value": "ぼくろくだいおう",
             "sourceId": "jp-person-kana",
@@ -64319,6 +64343,7 @@
       "bulk-navi-5",
       "bulk-wiki-5",
       "jp-game-20270101",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -64332,8 +64357,7 @@
       "status": "部分収録・最新日本版公式照合未完了"
     },
     "notes": [
-      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "読みは要確認。ゲーム内の表記と異なる可能性があります。"
+      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。"
     ],
     "capture": {
       "sourceId": "jp-game-20270101",
@@ -64345,7 +64369,7 @@
       "ぎ"
     ],
     "kanaAliases": [],
-    "kanaStatus": "一般読み・要確認",
+    "kanaStatus": "ユーザー確認済み",
     "fieldEvidence": {
       "name": {
         "selectedSource": "jp-game-20270101",
@@ -64922,9 +64946,17 @@
         ]
       },
       "kana": {
-        "selectedSource": "jp-person-kana",
-        "status": "editorial",
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
         "observations": [
+          {
+            "value": "きくぎ",
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "麹義"
+          },
           {
             "value": "きくぎ",
             "sourceId": "jp-person-kana",
@@ -71629,6 +71661,7 @@
       "bulk-navi-5",
       "bulk-wiki-5",
       "jp-game-20270101",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -71642,8 +71675,7 @@
       "status": "部分収録・最新日本版公式照合未完了"
     },
     "notes": [
-      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "読みは要確認。ゲーム内の表記と異なる可能性があります。"
+      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。"
     ],
     "capture": {
       "sourceId": "jp-game-20270101",
@@ -71657,7 +71689,7 @@
       "おう"
     ],
     "kanaAliases": [],
-    "kanaStatus": "一般読み・要確認",
+    "kanaStatus": "ユーザー確認済み",
     "fieldEvidence": {
       "name": {
         "selectedSource": "jp-game-20270101",
@@ -72234,9 +72266,17 @@
         ]
       },
       "kana": {
-        "selectedSource": "jp-person-kana",
-        "status": "editorial",
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
         "observations": [
+          {
+            "value": "だしだいおう",
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "朶思大王"
+          },
           {
             "value": "だしだいおう",
             "sourceId": "jp-person-kana",
@@ -77775,6 +77815,7 @@
       "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb",
       "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -77789,7 +77830,6 @@
     },
     "notes": [
       "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "読みは要確認。ゲーム内の表記と異なる可能性があります。",
       "ゲーム内名鑑対象外。コラボ武将・周年呂布は別資料で確認。"
     ],
     "kanaParts": [
@@ -77800,7 +77840,7 @@
       "しんひめ",
       "しんし"
     ],
-    "kanaStatus": "一般読み・要確認",
+    "kanaStatus": "ユーザー確認済み",
     "fieldEvidence": {
       "name": {
         "selectedSource": "bulk-navi-5",
@@ -78401,9 +78441,17 @@
         ]
       },
       "kana": {
-        "selectedSource": "jp-person-kana",
-        "status": "editorial",
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
         "observations": [
+          {
+            "value": "しんき",
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "無双甄姫"
+          },
           {
             "value": "しんき",
             "sourceId": "jp-person-kana",
@@ -129572,7 +129620,7 @@
   {
     "id": "g-jp-4-937e-7e47",
     "name": "鍾繇",
-    "kana": "しゅうよう",
+    "kana": "しょうよう",
     "variant": "通常",
     "faction": "魏",
     "rarity": 4,
@@ -129609,6 +129657,7 @@
       "bulk-navi-4",
       "bulk-wiki-4",
       "jp-game-low-20270101",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -129623,7 +129672,6 @@
     },
     "notes": [
       "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "読みは要確認。ゲーム内の表記と異なる可能性があります。",
       "資料間またはLv.50計算との不一致あり。項目別の確認状況を参照。"
     ],
     "capture": {
@@ -129632,13 +129680,11 @@
       "season": null
     },
     "kanaParts": [
-      "しゅう",
+      "しょう",
       "よう"
     ],
-    "kanaAliases": [
-      "しょうよう"
-    ],
-    "kanaStatus": "既存資料・要確認",
+    "kanaAliases": [],
+    "kanaStatus": "ユーザー確認済み",
     "fieldEvidence": {
       "name": {
         "selectedSource": "jp-game-low-20270101",
@@ -129731,8 +129777,8 @@
         ]
       },
       "kana": {
-        "selectedSource": "bulk-navi-4",
-        "status": "source-reported",
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
         "observations": [
           {
             "value": "しゅうよう",
@@ -129743,7 +129789,15 @@
             "sourceName": "鍾繇"
           },
           {
-            "value": "しゅうよう",
+            "value": "しょうよう",
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "鍾繇"
+          },
+          {
+            "value": "しょうよう",
             "sourceId": "jp-person-kana",
             "checkedOn": "2027-01-01",
             "region": "JP",
@@ -154863,11 +154917,12 @@
     "inherentTacticId": "t-native-g-jp-1-6b7b-58eb",
     "inheritedTacticId": null,
     "introducedSeason": null,
-    "playerUsable": null,
+    "playerUsable": true,
     "sources": [
       "wiki-roster-low",
       "bulk-wiki-low",
       "jp-game-low-20270101",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -154881,8 +154936,7 @@
       "status": "部分収録・最新日本版公式照合未完了"
     },
     "notes": [
-      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "素材カードを含む候補。プレイヤー使用可否は未確認のため順位計算から除外。"
+      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。"
     ],
     "capture": {
       "sourceId": "jp-game-low-20270101",
@@ -155360,6 +155414,20 @@
           }
         ]
       },
+      "playerUsable": {
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": true,
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "死士"
+          }
+        ]
+      },
       "kana": {
         "selectedSource": "jp-person-kana",
         "status": "editorial",
@@ -155433,11 +155501,12 @@
     "inherentTacticId": "t-native-g-jp-1-885b-5175",
     "inheritedTacticId": null,
     "introducedSeason": null,
-    "playerUsable": null,
+    "playerUsable": true,
     "sources": [
       "wiki-roster-low",
       "bulk-wiki-low",
       "jp-game-low-20270101",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -155451,8 +155520,7 @@
       "status": "部分収録・最新日本版公式照合未完了"
     },
     "notes": [
-      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "素材カードを含む候補。プレイヤー使用可否は未確認のため順位計算から除外。"
+      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。"
     ],
     "capture": {
       "sourceId": "jp-game-low-20270101",
@@ -155930,6 +155998,20 @@
           }
         ]
       },
+      "playerUsable": {
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": true,
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "衛兵"
+          }
+        ]
+      },
       "kana": {
         "selectedSource": "jp-person-kana",
         "status": "editorial",
@@ -156003,11 +156085,12 @@
     "inherentTacticId": "t-native-g-jp-1-904a-9a0e-5175",
     "inheritedTacticId": null,
     "introducedSeason": null,
-    "playerUsable": null,
+    "playerUsable": true,
     "sources": [
       "wiki-roster-low",
       "bulk-wiki-low",
       "jp-game-low-20270101",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -156021,8 +156104,7 @@
       "status": "部分収録・最新日本版公式照合未完了"
     },
     "notes": [
-      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "素材カードを含む候補。プレイヤー使用可否は未確認のため順位計算から除外。"
+      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。"
     ],
     "capture": {
       "sourceId": "jp-game-low-20270101",
@@ -156501,6 +156583,20 @@
           }
         ]
       },
+      "playerUsable": {
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": true,
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "遊騎兵"
+          }
+        ]
+      },
       "kana": {
         "selectedSource": "jp-person-kana",
         "status": "editorial",
@@ -156574,11 +156670,12 @@
     "inherentTacticId": "t-native-g-jp-1-6b7b-58eb",
     "inheritedTacticId": null,
     "introducedSeason": null,
-    "playerUsable": null,
+    "playerUsable": true,
     "sources": [
       "wiki-roster-low",
       "bulk-wiki-low",
       "jp-game-low-20270101",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -156592,8 +156689,7 @@
       "status": "部分収録・最新日本版公式照合未完了"
     },
     "notes": [
-      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "素材カードを含む候補。プレイヤー使用可否は未確認のため順位計算から除外。"
+      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。"
     ],
     "capture": {
       "sourceId": "jp-game-low-20270101",
@@ -157071,6 +157167,20 @@
           }
         ]
       },
+      "playerUsable": {
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
+        "observations": [
+          {
+            "value": true,
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "兵長"
+          }
+        ]
+      },
       "kana": {
         "selectedSource": "jp-person-kana",
         "status": "editorial",
@@ -157149,6 +157259,7 @@
       "wiki-roster-5",
       "bulk-wiki-5",
       "jp-game-20270101",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -157163,7 +157274,6 @@
     },
     "notes": [
       "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "読みは要確認。ゲーム内の表記と異なる可能性があります。",
       "資料間またはLv.50計算との不一致あり。項目別の確認状況を参照。"
     ],
     "capture": {
@@ -157178,7 +157288,7 @@
     "kanaAliases": [
       "しんき"
     ],
-    "kanaStatus": "一般読み・要確認",
+    "kanaStatus": "ユーザー確認済み",
     "fieldEvidence": {
       "name": {
         "selectedSource": "jp-game-20270101",
@@ -157667,9 +157777,17 @@
         ]
       },
       "kana": {
-        "selectedSource": "jp-person-kana",
-        "status": "editorial",
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
         "observations": [
+          {
+            "value": "しんし",
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "甄氏"
+          },
           {
             "value": "しんし",
             "sourceId": "jp-person-kana",
@@ -176018,6 +176136,7 @@
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -176031,8 +176150,7 @@
       "status": "部分収録・最新日本版公式照合未完了"
     },
     "notes": [
-      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "読みは要確認。ゲーム内の表記と異なる可能性があります。"
+      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。"
     ],
     "capture": {
       "sourceId": "jp-game-low-20270101",
@@ -176044,7 +176162,7 @@
       "ちゅう"
     ],
     "kanaAliases": [],
-    "kanaStatus": "一般読み・要確認",
+    "kanaStatus": "ユーザー確認済み",
     "fieldEvidence": {
       "name": {
         "selectedSource": "jp-game-low-20270101",
@@ -176369,9 +176487,17 @@
         ]
       },
       "kana": {
-        "selectedSource": "jp-person-kana",
-        "status": "editorial",
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
         "observations": [
+          {
+            "value": "こうちゅう",
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "孔伷"
+          },
           {
             "value": "こうちゅう",
             "sourceId": "jp-person-kana",
@@ -177264,6 +177390,7 @@
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
+      "jp-confirmed-20270101",
       "jp-person-kana"
     ],
     "checkedOn": "2027-01-01",
@@ -177277,8 +177404,7 @@
       "status": "部分収録・最新日本版公式照合未完了"
     },
     "notes": [
-      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。",
-      "読みは要確認。ゲーム内の表記と異なる可能性があります。"
+      "未確認項目を持つ部分収録。数値は資料掲載値であり、全項目の検証完了を意味しない。"
     ],
     "capture": {
       "sourceId": "jp-game-low-20270101",
@@ -177290,7 +177416,7 @@
       "ゆう"
     ],
     "kanaAliases": [],
-    "kanaStatus": "一般読み・要確認",
+    "kanaStatus": "ユーザー確認済み",
     "fieldEvidence": {
       "name": {
         "selectedSource": "jp-game-low-20270101",
@@ -177615,9 +177741,17 @@
         ]
       },
       "kana": {
-        "selectedSource": "jp-person-kana",
-        "status": "editorial",
+        "selectedSource": "jp-confirmed-20270101",
+        "status": "user-confirmed",
         "observations": [
+          {
+            "value": "ぎゆう",
+            "sourceId": "jp-confirmed-20270101",
+            "checkedOn": "2027-01-01",
+            "region": "JP",
+            "status": "user-confirmed",
+            "sourceName": "魏攸"
+          },
           {
             "value": "ぎゆう",
             "sourceId": "jp-person-kana",

@@ -1,4 +1,4 @@
-import {readings,reviewNames,alternateReadings} from '../data/readings.mjs';
+import {readings,confirmedNames,reviewNames,alternateReadings} from '../data/readings.mjs';
 // 項目単位の統合。欠損を推測せず、原資料の値・採用元・不一致を保持する。
 export const STAT_KEYS=['strength','intelligence','leadership','speed','politics','charm'];
 export const TROOP_KEYS=['cavalry','shield','archer','spear','siege'];
@@ -157,6 +157,9 @@ export function mergeBulk(input){
    }else throw new Error('未知の資料形式: '+snapshot.format);
   }
  }
+ const confirmed='jp-confirmed-20270101';
+ const playable=new Set(['死士','衛兵','遊騎兵','兵長']);
+ sources.push({id:confirmed,title:'ユーザー確認・武将の使用可否と読み',kind:'private-game',url:null,checkedOn:'2027-01-01',scope:'星1の4人の使用可否、指定10人の本人読み'});
  const readingSource='jp-person-kana',current='jp-40y-current';
  if(generals.some(g=>g.name==='40Y呂布')){
   const g=ensure('40Y呂布',5,current);
@@ -167,6 +170,12 @@ export function mergeBulk(input){
  }
  sources.push({id:readingSource,title:'人名読み辞書（既存資料・一般読み）',kind:'editorial',url:'https://github.com/mabutics/sangokushi-shinsen-tools/blob/main/data/readings.mjs',checkedOn,scope:'修飾語を除く本人名。補完分はゲーム内表記未照合。'});
  for(const g of generals){
+  if(g.rarity===1&&playable.has(g.name)){
+   ensure(g.name,g.rarity,confirmed);
+   observe(g,'playerUsable',true,confirmed,600,'user-confirmed');
+   const entry=registry.get(key(g.name,g.rarity));
+   entry.playerUsable=true;entry.usabilitySource=confirmed;
+  }
   const person=g.name.replace(/^(SP|無双|40Y)/,'');
   if(!readings[person])continue;
   const parts=readings[person].split(' ');
@@ -175,6 +184,11 @@ export function mergeBulk(input){
   const existing=evidence.get(g.id)?.kana?.length;
   const reused=generals.some(other=>other.name===person&&evidence.get(other.id)?.kana?.some(o=>o.sourceId!==readingSource));
   g.kanaStatus=existing?'既存資料':reused?'同名武将から流用':'一般読み';
+  if(confirmedNames.has(g.name)){
+   g.kanaStatus='ユーザー確認済み';
+   ensure(g.name,g.rarity,confirmed);
+   observe(g,'kana',parts.join(''),confirmed,600,'user-confirmed');
+  }
   if(reviewNames.has(person)){g.kanaStatus+='・要確認';g.notes.push('読みは要確認。ゲーム内の表記と異なる可能性があります。')}
   ensure(g.name,g.rarity,readingSource);
   observe(g,'kana',parts.join(''),readingSource,existing?50:350,'editorial');
@@ -187,6 +201,7 @@ export function mergeBulk(input){
    const distinct=new Set(values.map(v=>JSON.stringify(v.value)));
    g.fieldEvidence[path]={selectedSource:selected.sourceId,status:distinct.size>1?'conflict':selected.status,observations:values.map(({priority,...v})=>v)};
    if(g.name==="40Y呂布"&&path==="faction")g.fieldEvidence[path].status="historical-change";
+   else if(path==='kana'&&selected.sourceId===confirmed)g.fieldEvidence[path].status='user-confirmed';
    else if(distinct.size>1)conflicts.push({generalId:g.id,name:g.name,field:path,selected:selected.value,selectedSource:selected.sourceId,observations:g.fieldEvidence[path].observations,resolution:'pending'});
   }
   if(g.name==='李厳'&&g.faction==='魏'){const e=g.fieldEvidence.faction;conflicts.push({generalId:g.id,name:g.name,field:'faction',selected:null,observations:e.observations,resolution:'pending',rule:'一覧の誤記疑いを保留。推測して蜀へ変更しない。'});g.faction=null;e.status='disputed';e.selectedSource=null;}
@@ -202,7 +217,7 @@ export function mergeBulk(input){
 
   if(g.capture&&g.rarity<5)g.revisionId=g.id+'-20270101-game';
   g.verification={status:'partial',latestJapaneseRules:false,conflictCount:conflicts.filter(c=>c.generalId===g.id).length};
-  if(g.rarity===1)g.notes.push('素材カードを含む候補。プレイヤー使用可否は未確認のため順位計算から除外。');
+  if(g.rarity===1&&g.playerUsable===null)g.notes.push('素材カードを含む候補。プレイヤー使用可否は未確認のため順位計算から除外。');
   if(g.name==='李厳'&&!g.capture)g.notes.push('Wiki一覧は勢力「魏」と記載。一般に知られる所属との差異を含め公式確認が必要。資料の記載値として保持。');
   if(g.reportedLevels&&g.completeness.base+g.completeness.growth<12)g.notes.push('初期値・成長値が不足する能力はLv.50に限り一覧の掲載値を表示。他レベルへ逆算・補間しない。');
   if(g.verification.conflictCount)g.notes.push('資料間またはLv.50計算との不一致あり。項目別の確認状況を参照。');

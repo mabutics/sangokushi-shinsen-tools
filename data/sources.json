@@ -579,6 +579,14 @@
     "scope": "個別能力表・戦法の照合"
   },
   {
+    "id": "jp-confirmed-20270101",
+    "title": "ユーザー確認・武将の使用可否と読み",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-01",
+    "scope": "星1の4人の使用可否、指定10人の本人読み"
+  },
+  {
     "id": "jp-40y-current",
     "title": "40Y呂布・現所属（ユーザー確認）",
     "kind": "private-game",

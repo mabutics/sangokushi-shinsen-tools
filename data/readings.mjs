@@ -212,7 +212,7 @@ export const readings={
  '黄権':'こう けん',
  '費禕':'ひ い',
  '董允':'とう いん',
- '鍾繇':'しゅう よう',
+ '鍾繇':'しょう よう',
  '張宝':'ちょう ほう',
  '郭図':'かく と',
  '歩練師':'ほ れん し',
@@ -230,6 +230,7 @@ export const readings={
  '逢紀':'ほう き',
  '孔融':'こう ゆう',
 };
-export const reviewNames=new Set('鍾繇 馬雲騄 甄姫 甄氏 麹義 孔伷 魏攸 朶思大王 木鹿大王 関銀屏'.split(' '));
-export const alternateReadings={鍾繇:['しょうよう'],馬雲騄:['ばうんろく'],甄姫:['しんひめ','しんし'],甄氏:['しんき'],関銀屏:['かんぎんへい']};
+export const reviewNames=new Set();
+export const confirmedNames=new Set('関銀屏 馬雲騄 木鹿大王 麹義 朶思大王 無双甄姫 鍾繇 甄氏 孔伷 魏攸'.split(' '));
+export const alternateReadings={馬雲騄:['ばうんろく'],甄姫:['しんひめ','しんし'],甄氏:['しんき'],関銀屏:['かんぎんへい']};
 

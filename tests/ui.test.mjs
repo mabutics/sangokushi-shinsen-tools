@@ -34,7 +34,7 @@ test('画面ロジック：読込、検索ゼロ、比較、レベル、ラン�
     nodes.level.value='1';nodes.level.events.input();assert.match(nodes.comparison.textContent,/72.00/);
     nodes.level.value='51';nodes.level.events.input();assert.equal(nodes.level.attributes['aria-invalid'],'true');assert.match(nodes['level-error'].textContent,/1～50/);
     nodes.level.value='50';nodes.level.events.input();assert.equal(nodes.level.attributes['aria-invalid'],undefined);
-    buttons[2].events.click();assert.equal(nodes['ranking-body'].children.length,259);assert.match(nodes['ranking-body'].children[0].textContent,/呂布/);
+    buttons[2].events.click();assert.equal(nodes['ranking-body'].children.length,263);assert.match(nodes['ranking-body'].children[0].textContent,/呂布/);
     nodes['ranking-key'].value='growth:intelligence';nodes['ranking-key'].events.change();assert.match(nodes['ranking-body'].children[0].textContent,/諸葛亮/);
     nodes.faction.value='魏';nodes.faction.events.change();assert.ok(nodes['ranking-body'].children.length>7);
     nodes['ranking-body'].children[0].children[1].children[0].events.click();assert.equal(nodes.dictionary.hidden,false);assert.match(nodes.detail.textContent,/司馬懿/);assert.equal(nodes.faction.value,'');

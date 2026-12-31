@@ -1995,7 +1995,8 @@
     "id": "r-1-6b7b-58eb",
     "checkedOn": "2026-12-31",
     "status": "二次資料候補・最新公式照合未完了",
-    "playerUsable": null
+    "playerUsable": true,
+    "usabilitySource": "jp-confirmed-20270101"
   },
   {
     "name": "衛兵",
@@ -2004,7 +2005,8 @@
     "id": "r-1-885b-5175",
     "checkedOn": "2026-12-31",
     "status": "二次資料候補・最新公式照合未完了",
-    "playerUsable": null
+    "playerUsable": true,
+    "usabilitySource": "jp-confirmed-20270101"
   },
   {
     "name": "遊騎兵",
@@ -2013,7 +2015,8 @@
     "id": "r-1-904a-9a0e-5175",
     "checkedOn": "2026-12-31",
     "status": "二次資料候補・最新公式照合未完了",
-    "playerUsable": null
+    "playerUsable": true,
+    "usabilitySource": "jp-confirmed-20270101"
   },
   {
     "name": "兵長",
@@ -2022,7 +2025,8 @@
     "id": "r-1-5175-9577",
     "checkedOn": "2026-12-31",
     "status": "二次資料候補・最新公式照合未完了",
-    "playerUsable": null
+    "playerUsable": true,
+    "usabilitySource": "jp-confirmed-20270101"
   },
   {
     "name": "甄氏",

@@ -21,9 +21,23 @@ test('不一致を保持し、朱儁の旧速度で上書きしない',()=>{
  const sp=gs.find(g=>g.id==='g-0009');assert.equal(sp.faction,'漢');assert.equal(sp.growth.speed,1.01);assert.ok(conflicts.some(c=>c.generalId===sp.id&&c.field==='growth.speed'));
  const li=gs.find(g=>g.name==='李厳');assert.equal(li.faction,'蜀');assert.equal(li.fieldEvidence.faction.status,'conflict');
 });
-test('未確認の素材カードは検索できるが標準順位に含めない',()=>{
- const g=gs.find(g=>g.name==='死士');assert.equal(g.playerUsable,null);assert.equal(filterGenerals(gs,{q:'死士'}).length,1);assert.ok(!ranking(gs,'strength',50).some(r=>r.general.id===g.id));
- const report=coverageReport(gs,ts,rs);assert.equal(report.unknownPlayerUsability,4);assert.equal(report.lv50Complete,263);
+test('指定の星1武将は検索とランキングの対象',()=>{
+ for(const name of ['死士','衛兵','遊騎兵','兵長']){
+  const g=gs.find(g=>g.name===name);
+  assert.equal(g.playerUsable,true);assert.equal(rs.find(r=>r.name===name).playerUsable,true);
+  assert.ok(!g.notes.join('').includes('順位計算から除外'));
+  assert.ok(ranking(gs,'strength',50).some(r=>r.general.id===g.id));
+ }
+ assert.equal(coverageReport(gs,ts,rs).unknownPlayerUsability,0);
+ assert.equal(ranking(gs,'total',50).length,263);
+});
+test('指定10件の確定読みを保持し検索できる',()=>{
+ for(const [name,kana] of Object.entries({"関銀屏":"かんぎんぺい","馬雲騄":"ばうんりょく","木鹿大王":"ぼくろくだいおう","麹義":"きくぎ","朶思大王":"だしだいおう","無双甄姫":"しんき","鍾繇":"しょうよう","甄氏":"しんし","孔伷":"こうちゅう","魏攸":"ぎゆう"})){
+  const g=gs.find(g=>g.name===name);
+  assert.equal(g.kana,kana);assert.equal(g.kanaStatus,'ユーザー確認済み');
+  assert.equal(g.fieldEvidence.kana.status,'user-confirmed');
+  assert.ok(filterGenerals(gs,{q:kana}).includes(g));
+ }
 });
 test('差分は追加・削除・項目変更を検出する',()=>{
  const before=[{id:'a',name:'甲',rarity:5,base:{strength:0}},{id:'b',name:'乙',rarity:4}];

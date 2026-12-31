@@ -1,7 +1,7 @@
 {
   "checkedOn": "2027-01-01",
   "generals": 263,
-  "tactics": 264,
+  "tactics": 269,
   "candidateRoster": 263,
   "missingCandidates": [],
   "missingStats": [
@@ -14,30 +14,6 @@
       "stat": "charm"
     },
     {
-      "id": "g-jp-5-7121-53cc-5442-73b2-7dba",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-5442-73b2-7dba",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-95a2-5e73",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-95a2-5e73",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-66f9-4e15",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-66f9-4e15",
-      "stat": "charm"
-    },
-    {
       "id": "g-jp-5-7121-53cc-5c0f-55ac",
       "stat": "politics"
     },
@@ -51,14 +27,6 @@
     },
     {
       "id": "g-jp-5-7121-53cc-661f-5f69",
-      "stat": "charm"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-6731-7136",
-      "stat": "politics"
-    },
-    {
-      "id": "g-jp-5-7121-53cc-6731-7136",
       "stat": "charm"
     },
     {
@@ -342,15 +310,20 @@
     "t-native-g-jp-2-5411-6717",
     "t-native-g-jp-1-6b7b-58eb",
     "t-native-g-jp-1-885b-5175",
-    "t-native-g-jp-1-904a-9a0e-5175"
+    "t-native-g-jp-1-904a-9a0e-5175",
+    "t-native-g-jp-4-694a-8129",
+    "t-native-g-jp-5-7121-53cc-66f9-4e15",
+    "t-native-g-jp-5-7121-53cc-6731-7136",
+    "t-native-g-jp-5-7121-53cc-95a2-5e73",
+    "t-native-g-jp-5-7121-53cc-5442-73b2-7dba"
   ],
   "globalTotal": null,
   "globalCoverage": null,
-  "statsComplete": 254,
+  "statsComplete": 258,
   "lv50Complete": 263,
   "metadataComplete": 263,
   "fullyVerified": 0,
-  "conflictCount": 60,
+  "conflictCount": 61,
   "unknownPlayerUsability": 4,
   "complete": false,
   "errors": [],

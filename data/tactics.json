@@ -5270,5 +5270,162 @@
     "checkedOn": "2027-01-01",
     "verification": "transcribed",
     "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-4-694a-8129",
+    "name": "有智高才",
+    "rank": "A",
+    "type": "内政",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": "自身",
+    "description": "自身の魅力が上昇する。",
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-screen-yang-20270101"
+    ],
+    "checkedOn": "2027-01-01",
+    "verification": "名鑑のLv.1表示。上昇量は未確認。",
+    "introducedSeason": null
+  },
+  {
+    "id": "t-native-g-jp-5-7121-53cc-66f9-4e15",
+    "rank": null,
+    "activationRate": null,
+    "levelEffects": {
+      "endpoints": {
+        "abdication": [
+          24,
+          48
+        ],
+        "gain": [
+          8,
+          16
+        ],
+        "armyReduction": [
+          6,
+          12
+        ],
+        "strike": [
+          104,
+          208
+        ]
+      },
+      "intermediateLevels": null
+    },
+    "playerUsable": true,
+    "sources": [
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-66f9-4e15"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "公式X提供画像の要約。適用時期未確認。",
+    "name": "受禅称帝",
+    "type": "指揮",
+    "activationConditions": "称帝前に友軍2人のいずれかがアクティブ戦法を発動すると禅譲の抽選。3回で称帝。",
+    "target": "自身・自軍全体・ランダムな敵単体",
+    "description": "禅譲のたびに味方1人の武力・知力・統率・速度の一部を獲得。自身が主将なら自軍全体の被ダメージも2ターン軽減する（知力依存）。称帝時に自身の弱体を解除し、対象と兵刃・計略の別を毎回抽選して3回攻撃する（武力依存）。この攻撃で敵将を倒すと称帝効果が再発動。"
+  },
+  {
+    "id": "t-native-g-jp-5-7121-53cc-6731-7136",
+    "rank": null,
+    "activationRate": null,
+    "levelEffects": null,
+    "playerUsable": true,
+    "sources": [
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136",
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136-correction"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "公式Xの訂正後の戦法名を採用。効果は提供画像のLv.10を要約。",
+    "name": "坐釣鯨鰲",
+    "type": "パッシブ",
+    "activationConditions": "毎ターンの行動時と、自身の防御効果が消費された時。",
+    "target": "自身・燃焼中の敵",
+    "description": "戦闘中は通常攻撃ができず、解除もできない。行動時に燃焼中の敵がいなければ、1ターン有効なダメージ無効化を1回得る。自身の防御効果を消費すると燃焼中の敵に兵刃ダメージ。Lv.10のダメージ率は52%に戦闘中の防御消費累計を掛けた値。",
+    "nameHistory": [
+      {
+        "name": "鯨鰲釣り",
+        "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136",
+        "status": "superseded"
+      },
+      {
+        "name": "坐釣鯨鰲",
+        "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136-correction",
+        "status": "corrected"
+      }
+    ]
+  },
+  {
+    "id": "t-native-g-jp-5-7121-53cc-95a2-5e73",
+    "rank": null,
+    "activationRate": 1,
+    "levelEffects": {
+      "endpoints": {
+        "defDown": [
+          15,
+          30
+        ],
+        "extend": [
+          50,
+          90
+        ]
+      },
+      "intermediateLevels": null
+    },
+    "playerUsable": true,
+    "sources": [
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-95a2-5e73",
+      "wiki-detail-g-jp-5-7121-53cc-95a2-5e73"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "解説記事と個別Wikiを照合。最新の適用時期は未確認。",
+    "name": "軍神の子",
+    "activationConditions": "第1ターン開始時。自身の行動順には依存しない。",
+    "target": "敵の武力首位と統率首位",
+    "description": "武力首位の敵の通常攻撃を封じ、統率首位の敵は統率を下げる（武力依存）。通常は1ターンで、確率でさらに1～3ターン延長。関羽が主将なら基本2ターンで延長は1～2ターン。",
+    "type": "指揮"
+  },
+  {
+    "id": "t-native-g-jp-5-7121-53cc-5442-73b2-7dba",
+    "rank": null,
+    "activationRate": 1,
+    "levelEffects": {
+      "endpoints": {
+        "check": [
+          30,
+          48
+        ],
+        "strike": [
+          62,
+          98
+        ],
+        "strengthIncrease": [
+          25.5,
+          30
+        ],
+        "counter": [
+          36,
+          72
+        ]
+      },
+      "intermediateLevels": null
+    },
+    "playerUsable": true,
+    "sources": [
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-5442-73b2-7dba",
+      "wiki-detail-g-jp-5-7121-53cc-5442-73b2-7dba"
+    ],
+    "checkedOn": "2027-01-01",
+    "introducedSeason": null,
+    "verification": "解説記事と個別Wikiを照合。最新の適用時期は未確認。",
+    "name": "鬼神の娘",
+    "activationConditions": "毎ターン自身の行動前に武力依存の確率で判定。",
+    "target": "敵2～3人、または自身と武力首位の友軍",
+    "description": "自身の武力が部隊最高なら、武力に応じた兵刃攻撃を行う。それ以外は戦闘終了まで自身の武力が上がり、武力首位の友軍に1ターンの反撃と固有アクティブ戦法の発動率上昇（8%、自身が主将なら15%）を付与。",
+    "type": "指揮"
   }
 ]

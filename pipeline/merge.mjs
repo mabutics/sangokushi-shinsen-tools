@@ -36,12 +36,48 @@ export function mergeBulk(input){
  for(const r of roster)ensure(r.name,r.rarity,r.source);
  for(const snapshot of input.snapshots){
   if(snapshot.region!=='JP')throw new Error('海外版データはJPマスターに自動統合しない: '+snapshot.id);
+  if(snapshot.format==='official-cards'){
+   for(const card of snapshot.rows){
+    const {name,grades,wikiBase,growth,lv50,skill,wikiSkill,faction,cost}=card;
+    const g=index.get(key(name,5));
+    if(!g||g.variant!=='無双'||![wikiBase,growth,lv50].every(a=>a.length===6&&a.every(v=>Number.isFinite(v)&&v>=0))||!/^[SABC]{5}$/.test(grades))throw Error('コラボ入力不正 '+name);
+    const id=snapshot.id+'-'+g.id,wiki='wiki-detail-'+g.id,checkedOn=snapshot.checkedOn;
+    sources.push(card.article?{id,title:'かず天・無双武将解説（'+name+'）',kind:'secondary',url:card.article,checkedOn,publishedOrUpdatedOn:'2024-03-31',scope:'固有戦法の発動条件と効果'}:{id,title:'公式Xの武将攻略画像（提供資料）・'+name,kind:'private-game',url:null,checkedOn,scope:'Lv.50・成長・適性・戦法。元投稿日時と適用シーズン未確認。'},
+     {id:wiki,title:'shinsen-wiki 個別表・'+name,kind:'secondary',url:'https://wikiwiki.jp/shinsen-wiki/'+encodeURIComponent(name),checkedOn,scope:'個別能力表・戦法の照合'});
+    ensure(name,5,id);ensure(name,5,wiki);
+    const record=(path,value)=>observe(g,path,value,card.article?wiki:id,card.article?120:450,card.article?'source-reported':'official-image');
+    record('faction',faction);record('cost',cost);
+    STAT_KEYS.forEach((k,i)=>{
+     observe(g,'base.'+k,wikiBase[i],wiki,110);
+     record('growth.'+k,growth[i]);record('reportedLevels.50.'+k,lv50[i]);
+    });
+    TROOP_KEYS.forEach((k,i)=>record('aptitudes.'+k,grades[i]));
+    const t={id:'t-native-'+g.id,rank:null,activationRate:null,levelEffects:null,playerUsable:true,sources:[id],checkedOn,introducedSeason:null,verification:'公式X提供画像の要約。適用時期未確認。',...skill};
+    if(card.article){
+     t.sources.push(wiki);t.verification='解説記事と個別Wikiを照合。最新の適用時期は未確認。';
+    }
+    if(card.correction){
+     const correction=id+'-correction';
+     sources.push({id:correction,title:'公式X・無双朱然の戦法名訂正',url:card.correction,kind:'official',checkedOn});
+     ensure(name,5,correction);t.sources.push(correction);
+     t.nameHistory=[{name:card.imageName,sourceId:id,status:'superseded'},{name:t.name,sourceId:correction,status:'corrected'}];
+     t.verification='公式Xの訂正後の戦法名を採用。効果は提供画像のLv.10を要約。';
+    }
+    if(wikiSkill!==skill.name){
+     t.verification+=' Wiki表記「'+wikiSkill+'」との差異あり。現行ゲーム内表記は要確認。';
+     conflicts.push({generalId:g.id,name,field:'inherentTacticName',selected:skill.name,selectedSource:id,observations:[{sourceId:id,value:skill.name,checkedOn},{sourceId:wiki,value:wikiSkill,checkedOn}],resolution:'pending'});
+    }
+    tactics.push(t);observe(g,'inherentTacticId',t.id,card.correction?id+'-correction':id,450,card.article?'source-reported':'official-image');g.revisionId=g.id+'-20270101-card';
+   }
+   continue;
+  }
   if(snapshot.format==='game'){
-   sources.push({id:snapshot.id,title:'日本版ゲーム内名鑑（'+(snapshot.rarity===5?'星5':'星4以下')+'・提供動画非公開）',kind:'private-game',url:null,checkedOn:snapshot.checkedOn,scope:'Lv.1 表示。シーズン未確認。戦法名は目視転記・再照合待ち。'});
+   const still=snapshot.medium==='screenshot';
+   sources.push({id:snapshot.id,title:still?'日本版ゲーム内名鑑（提供スクリーンショット）':'日本版ゲーム内名鑑（'+(snapshot.rarity===5?'星5':'星4以下')+'・提供動画非公開）',kind:'private-game',url:null,checkedOn:snapshot.checkedOn,scope:'Lv.1 表示。シーズン未確認。戦法名は目視転記・再照合待ち。'});
    const seen=new Set();
    for(const [name,second,base,growth,faction,cost,grades,skill,type,rarity=snapshot.rarity,rank='S'] of snapshot.rows){
     if(!Number.isInteger(rarity)||rarity<1||rarity>5||!['D','C','B','A','S'].includes(rank)||!['魏','蜀','呉','群','漢'].includes(faction)||!Number.isInteger(cost)||cost<=0||!type)throw Error('名鑑分類不正 '+name);
-    if(seen.has(name)||!Number.isFinite(second)||second<0||base.length!==6||growth.length!==6||![...base,...growth].every(v=>Number.isFinite(v)&&v>=0)||!/^[SABC]{5}$/.test(grades)||!skill)throw Error('動画入力不正 '+name);
+    if(seen.has(name)||(still?second!==null:!Number.isFinite(second)||second<0)||base.length!==6||growth.length!==6||![...base,...growth].every(v=>Number.isFinite(v)&&v>=0)||!/^[SABC]{5}$/.test(grades)||!skill)throw Error('動画入力不正 '+name);
     seen.add(name);
     const g=ensure(name,rarity,snapshot.id);
     g.capture={sourceId:snapshot.id,second,season:null};
@@ -64,6 +100,7 @@ export function mergeBulk(input){
      t={id:'t-native-'+g.id,name:skill,rank,type,activationRate:null,activationConditions:null,target:null,description:null,levelEffects:null,playerUsable:rarity===1?null:true,sources:[snapshot.id],checkedOn:snapshot.checkedOn,verification:'transcribed',introducedSeason:null};
      tactics.push(t);
     }
+    if(still&&name==='楊脩')Object.assign(t,{target:'自身',description:'自身の魅力が上昇する。',verification:'名鑑のLv.1表示。上昇量は未確認。'});
     record('inherentTacticId',t.id);
    }
    continue;
@@ -111,9 +148,9 @@ export function mergeBulk(input){
   }
   if(baseline.has(g.id)&&ordinaryPaths.some(p=>JSON.stringify(get(baseline.get(g.id),p))!==JSON.stringify(get(g,p))))g.revisionId=g.id+'-r2-bulk';
   g.completeness={base:STAT_KEYS.filter(k=>g.base[k]!==null).length,growth:STAT_KEYS.filter(k=>g.growth[k]!==null).length,aptitudes:TROOP_KEYS.filter(k=>g.aptitudes[k]!==null).length,inherent:g.inherentTacticId!==null,inherited:g.inheritedTacticId!==null};
-  g.dictionaryStatus=g.capture?'detail':g.variant==='無双'||g.name==='40Y呂布'?'excluded':g.name==='楊脩'?'list-only':'unknown';
+  g.dictionaryStatus=g.capture?'detail':g.variant==='無双'||g.name==='40Y呂布'?'excluded':'unknown';
   if(g.dictionaryStatus==='excluded')g.notes.push('ゲーム内名鑑対象外。コラボ武将・周年呂布は別資料で確認。');
-  if(g.dictionaryStatus==='list-only')g.notes.push('名鑑一覧で名前のみ確認。詳細画面は未照合。');
+
   if(g.capture&&g.rarity<5)g.revisionId=g.id+'-20270101-game';
   g.verification={status:'partial',latestJapaneseRules:false,conflictCount:conflicts.filter(c=>c.generalId===g.id).length};
   if(g.rarity===1)g.notes.push('素材カードを含む候補。プレイヤー使用可否は未確認のため順位計算から除外。');

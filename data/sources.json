@@ -384,5 +384,86 @@
     "url": null,
     "checkedOn": "2027-01-01",
     "scope": "Lv.1 表示。シーズン未確認。戦法名は目視転記・再照合待ち。"
+  },
+  {
+    "id": "jp-screen-yang-20270101",
+    "title": "日本版ゲーム内名鑑（提供スクリーンショット）",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-01",
+    "scope": "Lv.1 表示。シーズン未確認。戦法名は目視転記・再照合待ち。"
+  },
+  {
+    "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-66f9-4e15",
+    "title": "公式Xの武将攻略画像（提供資料）・無双曹丕",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-01",
+    "scope": "Lv.50・成長・適性・戦法。元投稿日時と適用シーズン未確認。"
+  },
+  {
+    "id": "wiki-detail-g-jp-5-7121-53cc-66f9-4e15",
+    "title": "shinsen-wiki 個別表・無双曹丕",
+    "kind": "secondary",
+    "url": "https://wikiwiki.jp/shinsen-wiki/%E7%84%A1%E5%8F%8C%E6%9B%B9%E4%B8%95",
+    "checkedOn": "2027-01-01",
+    "scope": "個別能力表・戦法の照合"
+  },
+  {
+    "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136",
+    "title": "公式Xの武将攻略画像（提供資料）・無双朱然",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-01",
+    "scope": "Lv.50・成長・適性・戦法。元投稿日時と適用シーズン未確認。"
+  },
+  {
+    "id": "wiki-detail-g-jp-5-7121-53cc-6731-7136",
+    "title": "shinsen-wiki 個別表・無双朱然",
+    "kind": "secondary",
+    "url": "https://wikiwiki.jp/shinsen-wiki/%E7%84%A1%E5%8F%8C%E6%9C%B1%E7%84%B6",
+    "checkedOn": "2027-01-01",
+    "scope": "個別能力表・戦法の照合"
+  },
+  {
+    "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136-correction",
+    "title": "公式X・無双朱然の戦法名訂正",
+    "url": "https://x.com/ShinSen_SGS/status/1770410002240737679",
+    "kind": "official",
+    "checkedOn": "2027-01-01"
+  },
+  {
+    "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-95a2-5e73",
+    "title": "かず天・無双武将解説（無双関平）",
+    "kind": "secondary",
+    "url": "https://kazten.com/entry/2024/03/31/190000",
+    "checkedOn": "2027-01-01",
+    "publishedOrUpdatedOn": "2024-03-31",
+    "scope": "固有戦法の発動条件と効果"
+  },
+  {
+    "id": "wiki-detail-g-jp-5-7121-53cc-95a2-5e73",
+    "title": "shinsen-wiki 個別表・無双関平",
+    "kind": "secondary",
+    "url": "https://wikiwiki.jp/shinsen-wiki/%E7%84%A1%E5%8F%8C%E9%96%A2%E5%B9%B3",
+    "checkedOn": "2027-01-01",
+    "scope": "個別能力表・戦法の照合"
+  },
+  {
+    "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-5442-73b2-7dba",
+    "title": "かず天・無双武将解説（無双呂玲綺）",
+    "kind": "secondary",
+    "url": "https://kazten.com/entry/2024/03/31/190000",
+    "checkedOn": "2027-01-01",
+    "publishedOrUpdatedOn": "2024-03-31",
+    "scope": "固有戦法の発動条件と効果"
+  },
+  {
+    "id": "wiki-detail-g-jp-5-7121-53cc-5442-73b2-7dba",
+    "title": "shinsen-wiki 個別表・無双呂玲綺",
+    "kind": "secondary",
+    "url": "https://wikiwiki.jp/shinsen-wiki/%E7%84%A1%E5%8F%8C%E5%91%82%E7%8E%B2%E7%B6%BA",
+    "checkedOn": "2027-01-01",
+    "scope": "個別能力表・戦法の照合"
   }
 ]

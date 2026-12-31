@@ -358,6 +358,32 @@
     "resolution": "pending"
   },
   {
+    "generalId": "g-jp-5-7121-53cc-6731-7136",
+    "name": "無双朱然",
+    "field": "reportedLevels.50.charm",
+    "selected": 123.51,
+    "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136",
+    "observations": [
+      {
+        "value": 113.51,
+        "sourceId": "bulk-wiki-5",
+        "checkedOn": "2026-12-31",
+        "region": "JP",
+        "status": "source-reported",
+        "sourceName": "無双朱然"
+      },
+      {
+        "value": 123.51,
+        "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136",
+        "checkedOn": "2027-01-01",
+        "region": "JP",
+        "status": "official-image",
+        "sourceName": "無双朱然"
+      }
+    ],
+    "resolution": "pending"
+  },
+  {
     "generalId": "g-jp-5-7a0b-666e",
     "name": "程普",
     "field": "level50.intelligence",

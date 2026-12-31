@@ -1,5 +1,5 @@
 {
-  "dictionaryDetails": 253,
+  "dictionaryDetails": 254,
   "dictionaryExcluded": 9,
   "knownRoster": 263,
   "registered": 263,
@@ -7,13 +7,13 @@
   "globalTotal": null,
   "globalCoverage": null,
   "complete": false,
-  "statsComplete": 254,
+  "statsComplete": 258,
   "metadataComplete": 263,
-  "inherentLinked": 253,
+  "inherentLinked": 258,
   "inheritedLinked": 19,
   "fullyVerified": 0,
   "playerUsable": 259,
   "playerUsabilityUnknown": 4,
-  "conflicts": 60,
+  "conflicts": 61,
   "checkedOn": "2027-01-01"
 }

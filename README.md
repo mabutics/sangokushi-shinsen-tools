@@ -30,7 +30,7 @@ http://localhost:4173/sangokushi-shinsen-tools/ を開く。file://起動は非�
 
 正式リリースまでの残作業は[STATUS.md](STATUS.md)。部分公開では未収録・未確認を明示し、ブラウザ検証のための開発版配置後に動作を確認する。GitHub Settings → Pages → Deploy from a branch / main / rootを設定する。.nojekyllを配置済み。プロジェクトサブパスに対応した相対URLを使用。
 
-公開予定（未公開）: https://mabutics.github.io/sangokushi-shinsen-tools/
+公開（データ検証中ベータ版）: https://mabutics.github.io/sangokushi-shinsen-tools/
 
 リポジトリ: https://github.com/mabutics/sangokushi-shinsen-tools
 

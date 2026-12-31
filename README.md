@@ -1,6 +1,6 @@
 # 三國志 真戦 攻略支援ツール
 
-日本版の非公式武将辞典。**作業版1.2.0ベータ候補は未公開です。公開版1.1.0は22武将・37戦法のままです。**
+日本版の非公式武将辞典。1.2.0ベータ。
 
 [公開アプリ](https://mabutics.github.io/sangokushi-shinsen-tools/) / [GitHub](https://github.com/mabutics/sangokushi-shinsen-tools)
 

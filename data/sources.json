@@ -313,5 +313,68 @@
     "kind": "secondary",
     "checkedOn": "2026-12-31",
     "scope": "確認したページではデータ再利用の明示的許諾を発見できず。robots.txtは取得ツールで閲覧不可、自動巡回は実施しない。"
+  },
+  {
+    "id": "bulk-navi-4",
+    "title": "真戦ナビ：能力一覧（一括抽出）",
+    "url": "https://sangokushi-shinsen.com/ranking-4-ability/",
+    "kind": "secondary",
+    "checkedOn": "2026-12-31",
+    "publishedOrUpdatedOn": "2023-10-28",
+    "method": "公開一覧の表セルをプログラムで抽出。画像・記事本文・評価順位は保存しない。",
+    "scope": "日本語版資料。最新日本版の全件公式照合は未完了。Wikiの更新日時と内容の整合も未確認。",
+    "rights": "数値・名称等の事実のみ抽出。公開ページのrobotsと規約を確認。画像・本文の転載許諾を意味しない。"
+  },
+  {
+    "id": "bulk-navi-5",
+    "title": "真戦ナビ：能力一覧（一括抽出）",
+    "url": "https://sangokushi-shinsen.com/ranking-5-ability/",
+    "kind": "secondary",
+    "checkedOn": "2026-12-31",
+    "publishedOrUpdatedOn": "2026-11-07",
+    "method": "公開一覧の表セルをプログラムで抽出。画像・記事本文・評価順位は保存しない。",
+    "scope": "日本語版資料。最新日本版の全件公式照合は未完了。Wikiの更新日時と内容の整合も未確認。",
+    "rights": "数値・名称等の事実のみ抽出。公開ページのrobotsと規約を確認。画像・本文の転載許諾を意味しない。"
+  },
+  {
+    "id": "bulk-wiki-5",
+    "title": "shinsen-wiki：武将一覧（一括抽出）",
+    "url": "https://wikiwiki.jp/shinsen-wiki/全武将一覧/星5",
+    "kind": "secondary",
+    "checkedOn": "2026-12-31",
+    "publishedOrUpdatedOn": "2025-05-28",
+    "method": "公開一覧の表セルをプログラムで抽出。画像・記事本文・評価順位は保存しない。",
+    "scope": "日本語版資料。最新日本版の全件公式照合は未完了。Wikiの更新日時と内容の整合も未確認。",
+    "rights": "数値・名称等の事実のみ抽出。公開ページのrobotsと規約を確認。画像・本文の転載許諾を意味しない。"
+  },
+  {
+    "id": "bulk-wiki-4",
+    "title": "shinsen-wiki：武将一覧（一括抽出）",
+    "url": "https://wikiwiki.jp/shinsen-wiki/全武将一覧/星4",
+    "kind": "secondary",
+    "checkedOn": "2026-12-31",
+    "publishedOrUpdatedOn": null,
+    "method": "公開一覧の表セルをプログラムで抽出。画像・記事本文・評価順位は保存しない。",
+    "scope": "日本語版資料。最新日本版の全件公式照合は未完了。Wikiの更新日時と内容の整合も未確認。",
+    "rights": "数値・名称等の事実のみ抽出。公開ページのrobotsと規約を確認。画像・本文の転載許諾を意味しない。"
+  },
+  {
+    "id": "bulk-wiki-low",
+    "title": "shinsen-wiki：武将一覧（一括抽出）",
+    "url": "https://wikiwiki.jp/shinsen-wiki/全武将一覧/星3～1",
+    "kind": "secondary",
+    "checkedOn": "2026-12-31",
+    "publishedOrUpdatedOn": "2025-02-09",
+    "method": "公開一覧の表セルをプログラムで抽出。画像・記事本文・評価順位は保存しない。",
+    "scope": "日本語版資料。最新日本版の全件公式照合は未完了。Wikiの更新日時と内容の整合も未確認。",
+    "rights": "数値・名称等の事実のみ抽出。公開ページのrobotsと規約を確認。画像・本文の転載許諾を意味しない。"
+  },
+  {
+    "id": "jp-game-20270101",
+    "title": "日本版ゲーム内名鑑（提供動画・非公開）",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-01",
+    "scope": "Lv.1 表示。シーズン未確認。戦法名は目視転記・再照合待ち。"
   }
 ]

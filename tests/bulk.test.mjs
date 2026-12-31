@@ -1,0 +1,67 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {mergeBulk,diffRecords} from '../pipeline/merge.mjs';
+import {extract} from '../pipeline/extract.mjs';
+import {robotsAllowed} from '../pipeline/robots.mjs';
+import {ability,filterGenerals,ranking,coverageReport} from '../core.mjs';
+const read=async path=>JSON.parse(await readFile(new URL('../'+path,import.meta.url),'utf8'));
+const [gs,ts,ss,rs,snapshots,coverage,conflicts]=await Promise.all(['data/generals.json','data/tactics.json','data/sources.json','data/roster.json','data/bulk/snapshots.json','data/coverage.json','data/conflicts.json'].map(read));
+test('5一覧の444行を名寄せし、252件を部分収録する',()=>{
+ assert.deepEqual(snapshots.map(s=>s.rows.length),[59,135,146,59,45]);assert.equal(gs.length,252);assert.equal(new Set(gs.map(g=>g.id)).size,252);assert.equal(rs.length,252);assert.equal(coverage.knownRosterMissing,0);assert.equal(coverage.globalCoverage,null);assert.equal(coverage.fullyVerified,0);
+ assert.equal(coverage.statsComplete,203);assert.equal(coverage.metadataComplete,251);assert.equal(coverage.conflicts,35);
+ assert.ok(gs.some(g=>g.name==='死士'));assert.ok(gs.filter(g=>g.faction==='漢').length>=10);
+});
+test('Lv.50だけの情報から初期値・成長を逆算しない',()=>{
+ const g=gs.find(g=>g.name==='死士');assert.equal(g.base.strength,null);assert.equal(g.growth.strength,null);assert.equal(ability(g,'strength',50),13.43);assert.equal(ability(g,'strength',1),null);assert.equal(ability(g,'strength',49),null);
+ const a=gs.find(g=>g.name==='甘寧');assert.equal(a.base.politics,18);assert.equal(ability(a,'politics',50),39.56);assert.equal(ability(a,'politics',20),26.36);
+});
+test('不一致を保持し、朱儁の旧速度で上書きしない',()=>{
+ const g=gs.find(g=>g.id==='g-0008');assert.equal(g.base.speed,49);const c=conflicts.find(c=>c.generalId===g.id&&c.field==='base.speed');assert.deepEqual(c.observations.map(o=>o.value),[49,29]);
+ const sp=gs.find(g=>g.id==='g-0009');assert.equal(sp.faction,'漢');assert.equal(sp.growth.speed,1.01);assert.ok(conflicts.some(c=>c.generalId===sp.id&&c.field==='growth.speed'));
+ const li=gs.find(g=>g.name==='李厳');assert.equal(li.faction,null);assert.equal(li.fieldEvidence.faction.status,'disputed');
+});
+test('未確認の素材カードは検索できるが標準順位に含めない',()=>{
+ const g=gs.find(g=>g.name==='死士');assert.equal(g.playerUsable,null);assert.equal(filterGenerals(gs,{q:'死士'}).length,1);assert.ok(!ranking(gs,'strength',50).some(r=>r.general.id===g.id));
+ const report=coverageReport(gs,ts,rs);assert.equal(report.unknownPlayerUsability,4);assert.equal(report.lv50Complete,252);
+});
+test('差分は追加・削除・項目変更を検出する',()=>{
+ const before=[{id:'a',name:'甲',rarity:5,base:{strength:0}},{id:'b',name:'乙',rarity:4}];
+ const after=[{id:'a',name:'甲',rarity:5,base:{strength:1}},{id:'c',name:'丙',rarity:4}];const d=diffRecords(before,after);assert.deepEqual(d.added,['c']);assert.deepEqual(d.removed,['b']);assert.ok(d.changed.some(x=>x.field==='base.strength'&&x.from===0&&x.to===1));
+});
+test('海外版、同一資料の重複、未対応形式を拒否する',()=>{
+ const seed={generals:[],tactics:[],sources:[],roster:[]};const source={id:'sample',region:'JP',url:'https://example.org/list',checkedOn:'2026-12-31',format:'navi5',rows:[['甲',[1,2,3,4],[0,0,0,0]]]};
+ assert.throws(()=>mergeBulk({...seed,snapshots:[{...source,region:'CN'}]}),/海外版/);
+ assert.throws(()=>mergeBulk({...seed,snapshots:[{...source,rows:[...source.rows,...source.rows]}]}),/重複/);
+ assert.throws(()=>mergeBulk({...seed,snapshots:[{...source,format:'unknown'}]}),/未知/);
+});
+test('HTML表の項目対応を検証し、構造変更や文字数値を拒否する',()=>{
+ const header='<tr><th>武将名</th><th>勢力</th><th>コスト</th>'+['騎兵','盾兵','弓兵','槍兵','兵器','武力','知力','統率','速度','政治','魅力'].map(x=>'<th>'+x+'</th>').join('')+'</tr>';
+ const row='<tr>'+['▌甲','魏','7','1S','2A','3B','4C','1S','10','20','30','40','50','60'].map(x=>'<td>'+x+'</td>').join('')+'</tr>';const html='<table>'+header+row+'</table>';
+ assert.deepEqual(extract(html,{format:'wiki',minRows:1}),[['甲','魏',7,'SABCS',[10,20,30,40,50,60]]]);
+ assert.throws(()=>extract(html.replace('60</td>','oops</td>'),{format:'wiki',minRows:1}),/数値/);
+ assert.throws(()=>extract(html.replace('コスト','費用'),{format:'wiki',minRows:1}),/ヘッダー/);
+ const nav=Array.from({length:4},(_,i)=>'<table><tr>'+['順位','名前',['武力','知力','統率','速度'][i],'伸び','Lv50時'].map(x=>'<th>'+x+'</th>').join('')+'</tr><tr><td>1</td><td>甲</td><td>0</td><td>0.01</td><td>0.49</td></tr></table>').join('');
+ assert.deepEqual(extract(nav,{format:'navi5',minRows:1}),[['甲',[0,0,0,0],[.01,.01,.01,.01]]]);
+});
+test('robotsの最長一致、用途指定、クエリ制限を遵守する',()=>{
+ const navi='User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php';
+ assert.equal(robotsAllowed(navi,'https://example.org/ranking/').allowed,true);assert.equal(robotsAllowed(navi,'https://example.org/wp-admin/edit').allowed,false);assert.equal(robotsAllowed(navi,'https://example.org/wp-admin/admin-ajax.php').allowed,true);
+ assert.equal(robotsAllowed('User-agent: *\nDisallow: /*?','https://example.org/page?cmd=edit').allowed,false);
+ assert.equal(robotsAllowed('User-agent: *\nContent-Signal: search=yes,use=reference\nAllow: /','https://example.org/page').allowed,false);
+});
+test('ゲーム名鑑の星5は時刻と全能力・適性・固有戦法を保持する',()=>{
+ const cards=gs.filter(g=>g.capture);
+ assert.equal(cards.length,139);
+ for(const g of cards){
+  assert.equal(g.rarity,5);
+  assert.ok(g.capture.second>=0&&g.capture.second<262.22);
+  assert.equal(g.completeness.base,6);assert.equal(g.completeness.growth,6);assert.equal(g.completeness.aptitudes,5);
+  assert.ok(ts.some(t=>t.id===g.inherentTacticId));
+  assert.equal(g.fieldEvidence['base.strength'].selectedSource,g.capture.sourceId);
+ }
+ for(const name of ['曹操','姜維'])assert.equal(cards.find(g=>g.name===name).base.speed,64);
+ assert.equal(cards.find(g=>g.name==='徐庶').base.strength,64);
+ assert.equal(cards.find(g=>g.name==='董卓').cost,7);
+ assert.equal(cards.find(g=>g.name==='SP董卓').cost,6);
+});

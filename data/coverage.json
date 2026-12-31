@@ -1,0 +1,17 @@
+{
+  "knownRoster": 252,
+  "registered": 252,
+  "knownRosterMissing": 0,
+  "globalTotal": null,
+  "globalCoverage": null,
+  "complete": false,
+  "statsComplete": 203,
+  "metadataComplete": 251,
+  "inherentLinked": 145,
+  "inheritedLinked": 19,
+  "fullyVerified": 0,
+  "playerUsable": 248,
+  "playerUsabilityUnknown": 4,
+  "conflicts": 35,
+  "checkedOn": "2027-01-01"
+}

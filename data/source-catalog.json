@@ -1,0 +1,116 @@
+[
+  {
+    "id": "bulk-navi-4",
+    "format": "navi4",
+    "url": "https://sangokushi-shinsen.com/ranking-4-ability/",
+    "checkedOn": "2026-12-31",
+    "updatedOn": "2023-10-28",
+    "region": "JP",
+    "minRows": 59,
+    "collection": "enabled",
+    "policyCheckedOn": "2026-12-31",
+    "allowedFactsOnly": true
+  },
+  {
+    "id": "bulk-navi-5",
+    "format": "navi5",
+    "url": "https://sangokushi-shinsen.com/ranking-5-ability/",
+    "checkedOn": "2026-12-31",
+    "updatedOn": "2026-11-07",
+    "region": "JP",
+    "minRows": 135,
+    "collection": "enabled",
+    "policyCheckedOn": "2026-12-31",
+    "allowedFactsOnly": true
+  },
+  {
+    "id": "bulk-wiki-5",
+    "format": "wiki",
+    "rarity": 5,
+    "url": "https://wikiwiki.jp/shinsen-wiki/全武将一覧/星5",
+    "checkedOn": "2026-12-31",
+    "updatedOn": "2025-05-28",
+    "region": "JP",
+    "minRows": 146,
+    "collection": "manual-only",
+    "policyCheckedOn": "2026-12-31",
+    "allowedFactsOnly": true,
+    "blocker": "GitHub Actions HTTP 403。自動取得停止。"
+  },
+  {
+    "id": "bulk-wiki-4",
+    "format": "wiki",
+    "rarity": 4,
+    "url": "https://wikiwiki.jp/shinsen-wiki/全武将一覧/星4",
+    "checkedOn": "2026-12-31",
+    "updatedOn": null,
+    "region": "JP",
+    "minRows": 59,
+    "collection": "manual-only",
+    "policyCheckedOn": "2026-12-31",
+    "allowedFactsOnly": true,
+    "blocker": "GitHub Actions HTTP 403。自動取得停止。"
+  },
+  {
+    "id": "bulk-wiki-low",
+    "format": "wiki",
+    "rarity": null,
+    "url": "https://wikiwiki.jp/shinsen-wiki/全武将一覧/星3～1",
+    "checkedOn": "2026-12-31",
+    "updatedOn": "2025-02-09",
+    "region": "JP",
+    "minRows": 45,
+    "collection": "manual-only",
+    "policyCheckedOn": "2026-12-31",
+    "allowedFactsOnly": true,
+    "blocker": "GitHub Actions HTTP 403。自動取得停止。"
+  },
+  {
+    "id": "navi-ranking-4-images",
+    "url": "https://sangokushi-shinsen.com/ranking-4/",
+    "format": "images",
+    "collection": "manual-only",
+    "available": "画像中のコスト・勢力・適性・初期/成長・固有名。順位本文から数値を補完しない。",
+    "blocker": "数値の多くが画像。イラスト収集保留。HTMLの数値表がないため一覧表を優先。"
+  },
+  {
+    "id": "navi-politics",
+    "url": "https://sangokushi-shinsen.com/politics/",
+    "format": "tables-review",
+    "collection": "manual-only",
+    "available": "内政武将の政治・魅力等の表",
+    "blocker": "見出しと表ヘッダーの重複・誤記を確認。安全な項目対応の追加レビューが必要。"
+  },
+  {
+    "id": "slgsim-generals",
+    "url": "https://sangokushi.slgsim.com/ja/generals/",
+    "format": "client-rendered",
+    "collection": "blocked",
+    "available": "公開UIの初期/成長/Lv50・名簿・戦法名。技術的に一括DOM抽出可能。",
+    "blocker": "robots.txtにContent-Signal use=reference。DBへの一括再配信の許諾未確認のため取り込み保留。海外版由来の設定ファイルとの説明もあり日本版との差異に注意。"
+  },
+  {
+    "id": "official-wiki",
+    "url": "https://sangokushi-wiki.qookkagames.jp/#/main",
+    "format": "spa-articles",
+    "collection": "manual-only",
+    "available": "武将紹介・戦法解説・シーズン/調整告知",
+    "blocker": "JavaScript表示。全武将の一覧API・エクスポート仕様は未確認。公式掲載でも別リージョン編集記事がある。接続断により追加のAPI構造調査は中断。"
+  },
+  {
+    "id": "official-home",
+    "url": "https://sangokushi.qookkagames.jp/prism-kldd0u80/",
+    "format": "season-pages",
+    "collection": "manual-only",
+    "available": "新武将・新シーズン・公式告知",
+    "blocker": "共通武将マスターの公開APIを未確認。個別告知を検証根拠として併用。"
+  },
+  {
+    "id": "official-x",
+    "url": "https://x.com/ShinSen_SGS",
+    "format": "social",
+    "collection": "manual-only",
+    "available": "実装・調整・訂正と適用日",
+    "blocker": "無認証の一括取得用APIは未確認。アクセス制限を回避しない。閲覧できる公式投稿のリンクを根拠として記録。"
+  }
+]

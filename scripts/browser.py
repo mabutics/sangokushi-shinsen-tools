@@ -1,0 +1,10 @@
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
+ for w in [390,1366]:
+  a=b.new_page(viewport=dict(width=w,height=850));a.set_default_timeout(4000);errors=[];a.on('pageerror',lambda e:errors.append(e));a.goto('http://127.0.0.1:8765');a.wait_for_selector('#general-list button')
+  print(w,a.inner_text('#result-count'));a.select_option('#faction',value='漢');print(a.inner_text('#result-count'));a.click('#general-list button');a.click('#theme-toggle');a.click('#reset')
+  for v in ['compare','ranking','quality']:
+   a.click('[data-view='+v+']');print(v,a.evaluate('document.body.scrollWidth'),a.inner_text('#'+v)[:45])
+  a.click('[data-view=ranking]');a.fill('#level','1');a.press('#level','Enter');print(a.inner_text('#ranking-count'))
+  assert not errors, errors

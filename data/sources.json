@@ -625,5 +625,13 @@
     "url": null,
     "checkedOn": "2027-01-01",
     "scope": "指定9人は継承なし"
+  },
+  {
+    "id": "jp-wei-skills-20270101",
+    "title": "日本版・魏★5固有戦法詳細",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-01",
+    "scope": "名鑑のLv.1・10表示。説明の末尾未確認は個別記載"
   }
 ]

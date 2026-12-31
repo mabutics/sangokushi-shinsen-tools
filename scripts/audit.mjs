@@ -25,7 +25,7 @@ for(const g of gs){
 }
 const repeated=group(gs.filter(g=>keys.every(k=>g.reportedLevels?.[50]?.[k]!=null)),g=>keys.map(k=>g.reportedLevels[50][k]).join('/'));
 const fields={rank:'ランク',type:'種別',activationRate:'発動率',activationConditions:'条件',target:'対象',description:'説明',levelEffects:'レベル効果',playerUsable:'使用可否'};
-const lacking=t=>t?Object.entries(fields).filter(([k])=>empty(t[k])).map(([,v])=>v).join('、')||'なし':'参照なし';
+const lacking=t=>t?.detailCapture?.pending?'末尾未確認：'+t.detailCapture.pending:t?Object.entries(fields).filter(([k])=>empty(t[k])).map(([,v])=>v).join('、')||'なし':'参照なし';
 const optional=g=>g.introducedSeason==null;
 const report=['# 武将DB監査 '+meta.checkedOn+' / '+meta.version,'',
 '再実行は node scripts/build-data.mjs → node scripts/validate.mjs → node scripts/audit.mjs --write。未確認と0を区別する。名簿外の未発見武将は集計できない。','',

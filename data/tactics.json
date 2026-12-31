@@ -5,10 +5,11 @@
     "rank": "S",
     "type": "指揮",
     "activationRate": 1,
-    "activationConditions": "戦闘中。回復効果は自身が主将のとき。",
+    "activationConditions": "戦闘中",
     "target": "自身・友軍2人",
-    "description": "友軍2人の与ダメージを知力依存で8～16%増やし、自身の被ダメージを知力依存で9～18%軽減する。主将時は副将の与ダメージの10%に相当する兵力を回復する。",
+    "description": "友軍の与ダメージを増やし自身の被害を軽減。ともに知力依存。主将なら副将の与ダメージの10%分を回復。",
     "levelEffects": {
+      "intermediateLevels": null,
       "endpoints": {
         "friendDamagePercent": [
           8,
@@ -23,16 +24,16 @@
           10
         ]
       },
-      "intermediateLevels": null,
       "interpolation": "未確認のため補間しない"
     },
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
       "src-g-0001",
-      "jp-tactics-screen-20270101"
+      "jp-tactics-screen-20270101",
+      "jp-wei-skills-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0001-a-r1",
     "applicability": {
       "region": "JP",
@@ -41,10 +42,16 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "verification": "魏★5 名鑑・戦法詳細 22秒（2027-01-01）",
     "sourceImages": [
       "https://sangokushi-shinsen.com/wp-content/uploads/2022/10/乱世の奸雄-1.jpg"
-    ]
+    ],
+    "priorSummary": "友軍2人の与ダメージを知力依存で8～16%増やし、自身の被ダメージを知力依存で9～18%軽減する。主将時は副将の与ダメージの10%に相当する兵力を回復する。",
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 22,
+      "pending": null
+    }
   },
   {
     "id": "t-0001-b",
@@ -862,18 +869,31 @@
     "name": "疾風二連",
     "rank": "S",
     "type": "突撃",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": "通常攻撃後に追加の兵刃攻撃を行う。敵主将に命中した場合の追加効果・数値は未確認。",
-    "levelEffects": null,
+    "activationRate": 0.6,
+    "activationConditions": "通常攻撃後",
+    "target": "ランダムな敵単体",
+    "description": "兵刃攻撃を1回行い、敵主将に当たると2ターン砕心にする。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "兵刃率%": [
+          158,
+          158
+        ],
+        "発動率%": [
+          30,
+          60
+        ]
+      }
+    },
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
       "src-g-0014",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0014-a-r1",
     "applicability": {
       "region": "JP",
@@ -882,7 +902,13 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了"
+    "verification": "魏★5 名鑑・戦法詳細 216秒（2027-01-01）",
+    "priorSummary": "通常攻撃後に追加の兵刃攻撃を行う。敵主将に命中した場合の追加効果・数値は未確認。",
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 216,
+      "pending": null
+    }
   },
   {
     "id": "t-0014-b",
@@ -916,18 +942,39 @@
     "name": "遼来遼来",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": "通常攻撃の敵主将への集中と突撃戦法を補助する。最新調整後の追加条件・数値は未確認。",
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "戦闘中・突撃成功時",
+    "target": "自身・攻撃対象",
+    "description": "突撃発動率を加算し、副将なら武力が影響。突撃成功時に対象へ兵刃攻撃。2ターン目から敵1人への追加攻撃を抽選。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "突撃発動上昇%": [
+          7.5,
+          15
+        ],
+        "兵刃率%": [
+          47.5,
+          95
+        ],
+        "追加攻撃確率%": [
+          34,
+          68
+        ],
+        "追加の突撃発動率上昇%": [
+          1.5,
+          null
+        ]
+      }
+    },
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
       "src-g-0015",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0015-a-r1",
     "applicability": {
       "region": "JP",
@@ -936,7 +983,13 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了"
+    "verification": "魏★5 名鑑・戦法詳細 27.5秒（2027-01-01）／末尾未確認：追加の発動率上昇（Lv.1は1.5%、Lv.10は画面外）",
+    "priorSummary": "通常攻撃の敵主将への集中と突撃戦法を補助する。最新調整後の追加条件・数値は未確認。",
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 27.5,
+      "pending": "追加の発動率上昇（Lv.1は1.5%、Lv.10は画面外）"
+    }
   },
   {
     "id": "t-0015-b",
@@ -970,18 +1023,35 @@
     "name": "鷹視狼顧",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": "前半に自身を強化し、後半に計略攻撃を行う。2024年4月以降の発動条件・効果量は精査中。",
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "毎ターン",
+    "target": "自身・敵1～2人",
+    "description": "4ターン目まで毎ターン80%で心攻か鬼謀の発生率を上げる。各2回まで。5ターン目以降は毎ターン知力依存の計略攻撃。主将なら鬼謀率も上昇。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "心攻・鬼謀上昇%": [
+          3.5,
+          7
+        ],
+        "計略率%": [
+          77,
+          154
+        ],
+        "主将鬼謀上昇%": [
+          8,
+          16
+        ]
+      }
+    },
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
       "src-g-0016",
-      "jp-tactics-screen-20270101"
+      "jp-tactics-screen-20270101",
+      "jp-wei-skills-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0016-a-r1",
     "applicability": {
       "region": "JP",
@@ -990,7 +1060,13 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了"
+    "verification": "魏★5 名鑑・戦法詳細 17.5秒（2027-01-01）",
+    "priorSummary": "前半に自身を強化し、後半に計略攻撃を行う。2024年4月以降の発動条件・効果量は精査中。",
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 17.5,
+      "pending": null
+    }
   },
   {
     "id": "t-0016-b",
@@ -1024,18 +1100,31 @@
     "name": "神機莫測",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": "混乱状態を利用して敵を妨害する。対象・状態解除・追加効果の詳細は未確認。",
-    "levelEffects": null,
+    "activationRate": 0.65,
+    "activationConditions": "発動時",
+    "target": "敵単体・自身以外の全員",
+    "description": "敵1人を2ターン混乱させ、続いて自身以外の未混乱者にも個別に2ターンの混乱を抽選。混乱中の友軍は弱体を解除し、主将時は与ダメージも増加。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "混乱確率%": [
+          25,
+          35
+        ],
+        "主将時与ダメージ増加%": [
+          6,
+          12
+        ]
+      }
+    },
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
       "src-g-0017",
-      "jp-tactics-screen-20270101"
+      "jp-tactics-screen-20270101",
+      "jp-wei-skills-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0017-a-r1",
     "applicability": {
       "region": "JP",
@@ -1044,7 +1133,13 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了"
+    "verification": "魏★5 名鑑・戦法詳細 11.5秒（2027-01-01）／末尾未確認：主将効果の続き",
+    "priorSummary": "混乱状態を利用して敵を妨害する。対象・状態解除・追加効果の詳細は未確認。",
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 11.5,
+      "pending": "主将効果の続き"
+    }
   },
   {
     "id": "t-0017-b",
@@ -1227,19 +1322,37 @@
     "name": "機転先決",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "準備・毎ターン",
+    "target": "自軍2～3人",
+    "description": "準備時に警戒2回を付与し、その後も知力依存の抽選で1回追加。3ターン持続、上限4回。兵力100以上で最大兵力の6%を超す被害を知力依存で軽減。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "追加確率%": [
+          21,
+          42
+        ],
+        "軽減率%": [
+          20,
+          40
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-screen-20270101"
+      "jp-tactics-screen-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 5.5秒（2027-01-01）／末尾未確認：軽減の後続条件",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 5.5,
+      "pending": "軽減の後続条件"
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-95a2-7fbd",
@@ -1512,437 +1625,851 @@
     "name": "先鋒共闘",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.7,
+    "activationConditions": "発動時・通常攻撃被弾時",
+    "target": "自軍全体・敵単体",
+    "description": "全員に防御1回を付与。ランダムな自軍1人が1ターン、通常攻撃を受けると統率依存の確率で兵刃反撃し、通常攻撃に伴う効果も発動可能。発動ごとに発動率が10%低下。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "反撃確率%": [
+          17.5,
+          35
+        ],
+        "兵刃率%": [
+          10,
+          20
+        ],
+        "速度上昇%": [
+          10,
+          null
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 33.5秒（2027-01-01）／末尾未確認：自身の速度上昇（Lv.1は10%、Lv.10は画面外）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 33.5,
+      "pending": "自身の速度上昇（Lv.1は10%、Lv.10は画面外）"
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-5178-97cb",
     "name": "献身守護",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "被ダメージ時",
+    "target": "自身",
+    "description": "被害を軽減するが被弾のたびに軽減幅が縮小。5回低下後は統率依存の抽選で1回の被弾を2回分と判定し、反撃や応急などの発動機会が増える。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "軽減率%": [
+          45,
+          90
+        ],
+        "低下幅%": [
+          1.5,
+          3
+        ],
+        "二重判定確率%": [
+          17.5,
+          35
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 38.5秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 38.5,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-8a31-891a",
     "name": "虎侯",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "友軍が通常攻撃を行うか受けた時",
+    "target": "自軍全体・敵単体",
+    "description": "確率で全員の統率を2ターン上げ、敵1人に兵刃ダメージ。統率上昇は5回まで累積。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "効果確率%": [
+          22.5,
+          45
+        ],
+        "統率": [
+          7.5,
+          15
+        ],
+        "兵刃率%": [
+          33,
+          66
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 44秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 44,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-66f9-771f",
     "name": "淵然難測",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "自軍2～3人が通常攻撃を受けた時",
+    "target": "攻撃者",
+    "description": "統率依存の抽選で攻撃者の被害を増やす。3回まで累積。初回ターンに発動し攻撃者の武力が知力を上回ると封印する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "抽選確率%": [
+          25,
+          50
+        ],
+        "主将時確率%": [
+          30,
+          60
+        ],
+        "被ダメージ増加%": [
+          3,
+          6
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 49.5秒（2027-01-01）／末尾未確認：その他の分岐",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 49.5,
+      "pending": "その他の分岐"
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-5289-66c4",
     "name": "計定謀決",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "戦闘中・自身のアクティブ発動試行時",
+    "target": "敵味方の各最高属性者・自軍単体",
+    "description": "敵の最高知力者と最高武力者からそれぞれの属性を奪い、対応する自軍の最高値の武将に移す。奪取量は知力依存。発動を試みるたび味方を回復。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "知力奪取": [
+          12,
+          24
+        ],
+        "武力奪取": [
+          12,
+          24
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 55秒（2027-01-01）／末尾未確認：回復率",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 55,
+      "pending": "回復率"
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-9f90-5fb3",
     "name": "死戦不退",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "被弾時・通常攻撃後",
+    "target": "自身・敵単体",
+    "description": "混乱を無効化。被弾時80%で蓄威を1獲得し最大20。通常攻撃後に武力依存の50%の抽選で蓄威1を消費し兵刃攻撃。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "兵刃率%": [
+          65,
+          130
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 61秒（2027-01-01）／末尾未確認：発動成功後の処理",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 61,
+      "pending": "発動成功後の処理"
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-90ed-5609",
     "name": "経天緯地",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "自軍のアクティブ・突撃発動時",
+    "target": "敵単体・自軍2人",
+    "description": "知力依存の確率で計略攻撃。自身の発動ならさらに50%で味方に2ターン心攻を付与し、最大3回重複する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "攻撃確率%": [
+          35,
+          70
+        ],
+        "計略率%": [
+          50,
+          100
+        ],
+        "心攻%": [
+          5,
+          10
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 66.5秒（2027-01-01）／末尾未確認：心攻に続く条件",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 66.5,
+      "pending": "心攻に続く条件"
+    }
   },
   {
     "id": "t-native-g-jp-5-99ac-921e",
     "name": "妙技巧匠",
     "rank": "S",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "使節に委任",
+    "target": "探訪",
+    "description": "上品・珍品が出る確率を引き上げる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "出現率増加%": [
+          4.5,
+          9
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 72秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 72,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-738b-7570",
     "name": "弱能制強",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "戦闘中・被弾時",
+    "target": "敵味方全体・攻撃者",
+    "description": "双方の通常攻撃を弱める。被弾時に知力依存の抽選で攻撃者の知力・統率・速度から1つを無作為に奪う。奪取量も知力依存で5ターン持続し累積可能。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "通常攻撃低下%": [
+          17.5,
+          35
+        ],
+        "奪取確率%": [
+          25,
+          50
+        ],
+        "奪取量": [
+          5,
+          10
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 77.5秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 77.5,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-9673-7fa3",
     "name": "清流雅望",
     "rank": "S",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "製鉄官に委任",
+    "target": "鉄鉱産出",
+    "description": "鉄鉱の産出量が増える。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "増産率%": [
+          1.5,
+          3
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 83秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 83,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-66f9-690d",
     "name": "七歩成詩",
     "rank": "S",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "鍛造官に委任",
+    "target": "鍛造",
+    "description": "上品・珍品の装備を鍛造できる確率が上がる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "鍛造率増加%": [
+          4.5,
+          9
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 88.5秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 88.5,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-8a31-891a",
     "name": "虎痴",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "毎ターン",
+    "target": "敵単体・自身",
+    "description": "敵1人を指定し、その敵への全攻撃を武力依存で強化。撃破すると戦闘終了まで破陣を獲得。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "与ダメージ増加%": [
+          16.5,
+          33
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 95.5秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 95.5,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-5f35-90c3",
     "name": "大戟士",
     "rank": "S",
     "type": "兵種",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "槍兵編成・通常攻撃時",
+    "target": "自軍全体・敵単体",
+    "description": "槍兵を強化し全員の武力を上げ、通常攻撃時35%で追加兵刃攻撃。張郃の統率時は40%になり張郃に連撃を付与。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "武力": [
+          7,
+          14
+        ],
+        "兵刃率%": [
+          61,
+          122
+        ],
+        "張郃連撃%": [
+          22.5,
+          45
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 100.5秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 100.5,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-90dd-662d",
     "name": "湯池鉄城",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "2ターンごと",
+    "target": "自軍または敵2～3人",
+    "description": "通常攻撃不可で浄化不能。自軍の回復と、敵への兵刃攻撃および1ターンの燃焼を交互に行う。回復と燃焼は知力依存。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "回復率%": [
+          49,
+          98
+        ],
+        "兵刃率%": [
+          51,
+          102
+        ],
+        "燃焼率%": [
+          36,
+          72
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 108.5秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 108.5,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-66f9-4ec1",
     "name": "金城湯池",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.45,
+    "activationConditions": "発動時",
+    "target": "自身・敵全体",
+    "description": "洞察を得て敵全体を挑発し、統率に応じて自身の統率も上げる。効果は2ターン。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "統率": [
+          75,
+          150
+        ],
+        "発動率%": [
+          35,
+          45
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 114秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 114,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-7504-6c0f",
     "name": "花容月貌",
     "rank": "S",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "練兵使に委任",
+    "target": "練兵",
+    "description": "練兵による経験値を増やす。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "経験値増加%": [
+          3,
+          6
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 121.5秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 121.5,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-7a0b-6631",
     "name": "十面埋伏",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.4,
+    "activationConditions": "発動時",
+    "target": "敵2人・弱体中の敵",
+    "description": "2ターンの回復無効と逃亡を付与。逃亡は武力と知力の高い方に依存し防御を無視。続いて弱体中の敵に知力依存の計略攻撃。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "逃亡率%": [
+          37,
+          74
+        ],
+        "計略率%": [
+          48,
+          96
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 126秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 126,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-8340-5f67",
     "name": "王佐之才",
     "rank": "S",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "内政時",
+    "target": "自身",
+    "description": "政治を上昇させる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "政治": [
+          36,
+          72
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 133秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 133,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-8340-6538",
     "name": "十二奇策",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.45,
+    "activationConditions": "発動時",
+    "target": "敵1～2人・自軍全体",
+    "description": "敵の強化を解除し、自軍のアクティブ発動率を1ターン上げる。次のアクティブ発動後に敵1人へ計略攻撃。両効果とも知力依存。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "発動率上昇%": [
+          3,
+          6
+        ],
+        "計略率%": [
+          51,
+          102
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 142秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 142,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-5178-97cb",
     "name": "古の悪来",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "主将が通常攻撃の対象になった時",
+    "target": "敵攻撃者・自軍主将",
+    "description": "攻撃者に猛撃し与兵刃ダメージを1ターン下げ、その通常攻撃を肩代わりする。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "猛撃率%": [
+          40,
+          80
+        ],
+        "兵刃低下%": [
+          9,
+          18
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 147.5秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 147.5,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-5f90-6643",
     "name": "長駆直入",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "自軍が兵刃ダメージを与えた時",
+    "target": "自身・自軍",
+    "description": "自身の兵刃ダメージを最大5回まで累積強化。5回に達すると自軍の被害を武力依存で2ターン軽減。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "兵刃上昇%": [
+          3.5,
+          7
+        ],
+        "軽減率%": [
+          5,
+          10
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 153秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 153,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-590f-4faf-60c7",
     "name": "剛毅不屈",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "戦闘中・兵刃被弾時",
+    "target": "自身・敵2人",
+    "description": "自身の統率が上がり、兵刃ダメージを受けると統率依存の40%の抽選で敵2人に兵刃攻撃。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "統率": [
+          19,
+          38
+        ],
+        "兵刃率%": [
+          42,
+          84
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 158.5秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 158.5,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-937e-4f1a",
     "name": "精練策数",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.45,
+    "activationConditions": "1ターン準備",
+    "target": "敵2～3人",
+    "description": "知力依存の計略ダメージを与え、2ターン封印する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "計略率%": [
+          105,
+          210
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 164.5秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 164.5,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-9ec4-5fe0",
@@ -2747,171 +3274,325 @@
     "name": "鎮扼防拒",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "毎ターン",
+    "target": "自軍単体・攻撃者",
+    "description": "知力依存の50%の抽選で、自身以外の副将を優先し1ターン援護と休養を付与。休養は知力依存。通常攻撃を受けるたび攻撃者の強化解除を抽選。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "回復率%": [
+          96,
+          192
+        ],
+        "解除確率%": [
+          27.5,
+          55
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 172.5秒（2027-01-01）／末尾未確認：強化解除の続き",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 172.5,
+      "pending": "強化解除の続き"
+    }
   },
   {
     "id": "t-native-g-jp-5-738b-53cc",
     "name": "四境震駭",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "発動時",
+    "target": "敵単体を2回選択",
+    "description": "兵刃攻撃を2回行う。初撃の対象は次の兵刃被害が武力依存で増加し、2撃目の対象は1ターン砕心になる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "兵刃率%": [
+          89,
+          178
+        ],
+        "被害増加%": [
+          15,
+          30
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 177.5秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 177.5,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-738b-5143-59eb",
     "name": "垂心万物",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "奇数ターン",
+    "target": "自軍最高武力者・敵単体",
+    "description": "知力依存の抽選で次の行動開始まで兵刃攻撃を強化。連撃中でなければ敵1人への通常攻撃を1回行わせる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "効果確率%": [
+          35,
+          70
+        ],
+        "兵刃上昇%": [
+          10,
+          20
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 182.5秒（2027-01-01）／末尾未確認：連撃時の分岐",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 182.5,
+      "pending": "連撃時の分岐"
+    }
   },
   {
     "id": "t-native-g-jp-5-66f9-7d14",
     "name": "虎豹騎",
     "rank": "S",
     "type": "兵種",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "騎兵編成",
+    "target": "自軍全体",
+    "description": "騎兵を強化し武力が上がる。最初の3ターンは突撃発動率も上昇し、曹純の統率時は武力が発動率に影響。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "武力": [
+          20,
+          40
+        ],
+        "突撃発動上昇%": [
+          5,
+          10
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 188.5秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 188.5,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-4e8e-7981",
     "name": "確乎不抜",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "発動時",
+    "target": "自身・敵2人",
+    "description": "3ターン自身の武力を上げ、敵2人に一撃を与える。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "武力": [
+          28,
+          56
+        ],
+        "ダメージ率%": [
+          92,
+          184
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 196秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 196,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-697d-9032",
     "name": "臨戦先駆",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "発動時",
+    "target": "敵2人・自身",
+    "description": "敵に兵刃ダメージを与えた後、自身が1ターン虚弱になる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "兵刃率%": [
+          75,
+          150
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 204秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 204,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-9127-827e",
     "name": "暗渡陳倉",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.5,
+    "activationConditions": "1ターン準備",
+    "target": "敵単体",
+    "description": "知力依存の計略攻撃を行い、2ターン恐慌を付与。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "計略率%": [
+          260,
+          260
+        ],
+        "発動率%": [
+          25,
+          50
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 210秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 210,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-9f90-5fb3",
     "name": "掲棺決戦",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.5,
+    "activationConditions": "1ターン準備",
+    "target": "敵2～3人",
+    "description": "対象の強化を取り除いてから兵刃攻撃を行う。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "兵刃率%": [
+          127.5,
+          255
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 222.5秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 222.5,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-90ed-5609",
     "name": "十勝十敗",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "最初の2ターン・主将のアクティブか突撃発動時",
+    "target": "自軍主将・自軍単体",
+    "description": "開始2ターンは主将に洞察と被害軽減を付与。主将がアクティブか突撃を発動すると30%で自軍1人を知力依存で回復。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "軽減率%": [
+          25,
+          50
+        ],
+        "回復率%": [
+          25,
+          50
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 227秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 227,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-848b-742c",
@@ -3260,19 +3941,33 @@
     "name": "戮力上国",
     "rank": "S",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "主政官に委任",
+    "target": "建築施設",
+    "description": "施設の昇格にかかる時間を短縮する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "短縮率%": [
+          15,
+          30
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 235秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 235,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-9ec4-6708-82f1",
@@ -3469,19 +4164,33 @@
     "name": "機知頓才",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.4,
+    "activationConditions": "発動時",
+    "target": "敵2人",
+    "description": "統率と知力を2ターン30%下げ、知力依存の計略ダメージを与える。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "計略率%": [
+          78,
+          156
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-skills-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★5 名鑑・戦法詳細 242秒（2027-01-01）",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 242,
+      "pending": null
+    }
   },
   {
     "id": "t-native-g-jp-5-5c0f-55ac",

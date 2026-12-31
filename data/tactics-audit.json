@@ -108,5 +108,67 @@
   "uniqueNative": 249,
   "uniqueInherited": 188,
   "total": 350,
-  "described": 31
+  "described": 66,
+  "partialDetails": [
+    {
+      "name": "遼来遼来",
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 27.5,
+      "pending": "追加の発動率上昇（Lv.1は1.5%、Lv.10は画面外）"
+    },
+    {
+      "name": "神機莫測",
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 11.5,
+      "pending": "主将効果の続き"
+    },
+    {
+      "name": "機転先決",
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 5.5,
+      "pending": "軽減の後続条件"
+    },
+    {
+      "name": "先鋒共闘",
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 33.5,
+      "pending": "自身の速度上昇（Lv.1は10%、Lv.10は画面外）"
+    },
+    {
+      "name": "淵然難測",
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 49.5,
+      "pending": "その他の分岐"
+    },
+    {
+      "name": "計定謀決",
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 55,
+      "pending": "回復率"
+    },
+    {
+      "name": "死戦不退",
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 61,
+      "pending": "発動成功後の処理"
+    },
+    {
+      "name": "経天緯地",
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 66.5,
+      "pending": "心攻に続く条件"
+    },
+    {
+      "name": "鎮扼防拒",
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 172.5,
+      "pending": "強化解除の続き"
+    },
+    {
+      "name": "垂心万物",
+      "sourceId": "jp-wei-skills-20270101",
+      "second": 182.5,
+      "pending": "連撃時の分岐"
+    }
+  ]
 }

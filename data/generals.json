@@ -455,5 +455,666 @@
       "記事の2025年8月調整注記に基づき統御6。登場シーズン番号は未確認。",
       "速度は初期49・成長1.01を採用しLv.50は98.49。記事のLv.50表86.73と不一致。画像・調整注記を優先、現行ゲーム内での再確認は未完了。"
     ]
+  },
+  {
+    "id": "g-0010",
+    "name": "関羽",
+    "kana": "かんう",
+    "variant": "通常",
+    "faction": "蜀",
+    "rarity": 5,
+    "cost": 7,
+    "base": {
+      "strength": 97,
+      "intelligence": 79,
+      "leadership": 97,
+      "speed": 74,
+      "politics": 62,
+      "charm": 93
+    },
+    "growth": {
+      "strength": 2.68,
+      "intelligence": 1.05,
+      "leadership": 2.04,
+      "speed": 1.3,
+      "politics": 0.5,
+      "charm": 0.3
+    },
+    "aptitudes": {
+      "cavalry": "S",
+      "shield": "A",
+      "archer": "C",
+      "spear": "S",
+      "siege": "C"
+    },
+    "inherentTacticId": "t-0010-a",
+    "inheritedTacticId": "t-0004-b",
+    "introducedSeason": "S1",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0010"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0010-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0011",
+    "name": "周瑜",
+    "kana": "しゅうゆ",
+    "variant": "通常",
+    "faction": "呉",
+    "rarity": 5,
+    "cost": 6,
+    "base": {
+      "strength": 71,
+      "intelligence": 96,
+      "leadership": 95,
+      "speed": 42,
+      "politics": 86,
+      "charm": 93
+    },
+    "growth": {
+      "strength": 0.47,
+      "intelligence": 2.62,
+      "leadership": 1.66,
+      "speed": 0.67,
+      "politics": 1.68,
+      "charm": 0.96
+    },
+    "aptitudes": {
+      "cavalry": "B",
+      "shield": "A",
+      "archer": "S",
+      "spear": "A",
+      "siege": "C"
+    },
+    "inherentTacticId": "t-0011-a",
+    "inheritedTacticId": "t-0011-b",
+    "introducedSeason": "S1",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0011"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0011-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0012",
+    "name": "陸遜",
+    "kana": "りくそん",
+    "variant": "通常",
+    "faction": "呉",
+    "rarity": 5,
+    "cost": 7,
+    "base": {
+      "strength": 69,
+      "intelligence": 95,
+      "leadership": 94,
+      "speed": 39,
+      "politics": 87,
+      "charm": 90
+    },
+    "growth": {
+      "strength": 0.42,
+      "intelligence": 2.6,
+      "leadership": 1.88,
+      "speed": 0.72,
+      "politics": 1.27,
+      "charm": 0.9
+    },
+    "aptitudes": {
+      "cavalry": "C",
+      "shield": "B",
+      "archer": "S",
+      "spear": "A",
+      "siege": "A"
+    },
+    "inherentTacticId": "t-0012-a",
+    "inheritedTacticId": "t-0012-b",
+    "introducedSeason": "S1",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0012"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0012-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0013",
+    "name": "太史慈",
+    "kana": "たいしじ",
+    "variant": "通常",
+    "faction": "呉",
+    "rarity": 5,
+    "cost": 6,
+    "base": {
+      "strength": 93,
+      "intelligence": 69,
+      "leadership": 90,
+      "speed": 67,
+      "politics": 58,
+      "charm": 79
+    },
+    "growth": {
+      "strength": 2.09,
+      "intelligence": 1.01,
+      "leadership": 1.39,
+      "speed": 1.11,
+      "politics": 0.23,
+      "charm": 0.55
+    },
+    "aptitudes": {
+      "cavalry": "S",
+      "shield": "C",
+      "archer": "S",
+      "spear": "B",
+      "siege": "C"
+    },
+    "inherentTacticId": "t-0013-a",
+    "inheritedTacticId": "t-0013-b",
+    "introducedSeason": "S1",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0013"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0013-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0014",
+    "name": "夏侯淵",
+    "kana": "かこうえん",
+    "variant": "通常",
+    "faction": "魏",
+    "rarity": 5,
+    "cost": 5,
+    "base": {
+      "strength": 91,
+      "intelligence": 68,
+      "leadership": 90,
+      "speed": 75,
+      "politics": 61,
+      "charm": 80
+    },
+    "growth": {
+      "strength": 2.36,
+      "intelligence": 0.84,
+      "leadership": 1.28,
+      "speed": 1.33,
+      "politics": 0.21,
+      "charm": 0.35
+    },
+    "aptitudes": {
+      "cavalry": "S",
+      "shield": "B",
+      "archer": "S",
+      "spear": "B",
+      "siege": "A"
+    },
+    "inherentTacticId": "t-0014-a",
+    "inheritedTacticId": "t-0014-b",
+    "introducedSeason": "S1",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0014"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0014-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0015",
+    "name": "張遼",
+    "kana": "ちょうりょう",
+    "variant": "通常",
+    "faction": "魏",
+    "rarity": 5,
+    "cost": 7,
+    "base": {
+      "strength": 92,
+      "intelligence": 78,
+      "leadership": 95,
+      "speed": 78,
+      "politics": 58,
+      "charm": 78
+    },
+    "growth": {
+      "strength": 2.43,
+      "intelligence": 1.29,
+      "leadership": 2.01,
+      "speed": 1.99,
+      "politics": 0.51,
+      "charm": 1.39
+    },
+    "aptitudes": {
+      "cavalry": "S",
+      "shield": "A",
+      "archer": "B",
+      "spear": "S",
+      "siege": "B"
+    },
+    "inherentTacticId": "t-0015-a",
+    "inheritedTacticId": "t-0015-b",
+    "introducedSeason": "S2",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0015"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0015-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0016",
+    "name": "司馬懿",
+    "kana": "しばい",
+    "variant": "通常",
+    "faction": "魏",
+    "rarity": 5,
+    "cost": 7,
+    "base": {
+      "strength": 63,
+      "intelligence": 98,
+      "leadership": 98,
+      "speed": 39,
+      "politics": 93,
+      "charm": 87
+    },
+    "growth": {
+      "strength": 0.42,
+      "intelligence": 2.67,
+      "leadership": 2.06,
+      "speed": 0.82,
+      "politics": 1.75,
+      "charm": 1.4
+    },
+    "aptitudes": {
+      "cavalry": "A",
+      "shield": "S",
+      "archer": "A",
+      "spear": "S",
+      "siege": "A"
+    },
+    "inherentTacticId": "t-0016-a",
+    "inheritedTacticId": "t-0016-b",
+    "introducedSeason": "S2",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0016"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0016-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0017",
+    "name": "賈詡",
+    "kana": "かく",
+    "variant": "通常",
+    "faction": "魏",
+    "rarity": 5,
+    "cost": 7,
+    "base": {
+      "strength": 48,
+      "intelligence": 97,
+      "leadership": 88,
+      "speed": 43,
+      "politics": 85,
+      "charm": 57
+    },
+    "growth": {
+      "strength": 0.23,
+      "intelligence": 2.65,
+      "leadership": 1.77,
+      "speed": 0.62,
+      "politics": 1.2,
+      "charm": 0.9
+    },
+    "aptitudes": {
+      "cavalry": "S",
+      "shield": "A",
+      "archer": "S",
+      "spear": "C",
+      "siege": "A"
+    },
+    "inherentTacticId": "t-0017-a",
+    "inheritedTacticId": "t-0017-b",
+    "introducedSeason": "S3",
+    "playerUsable": true,
+    "sources": [
+      "src-g-0017"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0017-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "最新適用仕様の公式照合未完了"
+    },
+    "notes": []
+  },
+  {
+    "id": "g-0018",
+    "name": "程秉",
+    "kana": null,
+    "variant": "通常",
+    "faction": "呉",
+    "rarity": 2,
+    "cost": 5,
+    "base": {
+      "strength": 15,
+      "intelligence": 71,
+      "leadership": 16,
+      "speed": 19,
+      "politics": 72,
+      "charm": 65
+    },
+    "growth": {
+      "strength": 0.27,
+      "intelligence": 0.52,
+      "leadership": 0.31,
+      "speed": 0.42,
+      "politics": 0.42,
+      "charm": 0.12
+    },
+    "aptitudes": {
+      "cavalry": "B",
+      "shield": "B",
+      "archer": "B",
+      "spear": "B",
+      "siege": "B"
+    },
+    "inherentTacticId": "t-low-courage",
+    "inheritedTacticId": null,
+    "introducedSeason": null,
+    "playerUsable": true,
+    "sources": [
+      "wiki-low-wu"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0018-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "二次資料確認。最新ゲーム内・公式照合未完了"
+    },
+    "notes": [
+      "読み・登場時期・未記載の継承関係は未確認。"
+    ]
+  },
+  {
+    "id": "g-0019",
+    "name": "厳畯",
+    "kana": null,
+    "variant": "通常",
+    "faction": "呉",
+    "rarity": 2,
+    "cost": 4,
+    "base": {
+      "strength": 2,
+      "intelligence": 71,
+      "leadership": 28,
+      "speed": 26,
+      "politics": 84,
+      "charm": 72
+    },
+    "growth": {
+      "strength": 0.12,
+      "intelligence": 0.51,
+      "leadership": 0.3,
+      "speed": 0.41,
+      "politics": 0.42,
+      "charm": 0.12
+    },
+    "aptitudes": {
+      "cavalry": "B",
+      "shield": "B",
+      "archer": "B",
+      "spear": "B",
+      "siege": "C"
+    },
+    "inherentTacticId": "t-low-inspire",
+    "inheritedTacticId": "t-low-inspire",
+    "introducedSeason": null,
+    "playerUsable": true,
+    "sources": [
+      "wiki-low-wu"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0019-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "二次資料確認。最新ゲーム内・公式照合未完了"
+    },
+    "notes": [
+      "読み・登場時期・未記載の継承関係は未確認。"
+    ]
+  },
+  {
+    "id": "g-0020",
+    "name": "孫静",
+    "kana": null,
+    "variant": "通常",
+    "faction": "呉",
+    "rarity": 2,
+    "cost": 4,
+    "base": {
+      "strength": 53,
+      "intelligence": 73,
+      "leadership": 66,
+      "speed": 20,
+      "politics": 71,
+      "charm": 72
+    },
+    "growth": {
+      "strength": 0.24,
+      "intelligence": 0.56,
+      "leadership": 0.31,
+      "speed": 0.49,
+      "politics": 0.43,
+      "charm": 0.12
+    },
+    "aptitudes": {
+      "cavalry": "B",
+      "shield": "B",
+      "archer": "B",
+      "spear": "B",
+      "siege": "B"
+    },
+    "inherentTacticId": "t-low-aid",
+    "inheritedTacticId": "t-low-aid",
+    "introducedSeason": null,
+    "playerUsable": true,
+    "sources": [
+      "wiki-low-wu"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0020-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "二次資料確認。最新ゲーム内・公式照合未完了"
+    },
+    "notes": [
+      "読み・登場時期・未記載の継承関係は未確認。"
+    ]
+  },
+  {
+    "id": "g-0021",
+    "name": "胡質",
+    "kana": null,
+    "variant": "通常",
+    "faction": "魏",
+    "rarity": 2,
+    "cost": 3,
+    "base": {
+      "strength": 46,
+      "intelligence": 74,
+      "leadership": 73,
+      "speed": 31,
+      "politics": 80,
+      "charm": 50
+    },
+    "growth": {
+      "strength": 0.27,
+      "intelligence": 0.27,
+      "leadership": 0.66,
+      "speed": 0.36,
+      "politics": 0.1,
+      "charm": 0.1
+    },
+    "aptitudes": {
+      "cavalry": "B",
+      "shield": "B",
+      "archer": "C",
+      "spear": "C",
+      "siege": "C"
+    },
+    "inherentTacticId": "t-low-disrupt",
+    "inheritedTacticId": null,
+    "introducedSeason": null,
+    "playerUsable": true,
+    "sources": [
+      "wiki-low-wei"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0021-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "二次資料確認。最新ゲーム内・公式照合未完了"
+    },
+    "notes": [
+      "読み・登場時期・未記載の継承関係は未確認。"
+    ]
+  },
+  {
+    "id": "g-0022",
+    "name": "曹昂",
+    "kana": null,
+    "variant": "通常",
+    "faction": "魏",
+    "rarity": 2,
+    "cost": 3,
+    "base": {
+      "strength": 67,
+      "intelligence": 69,
+      "leadership": 74,
+      "speed": 34,
+      "politics": 68,
+      "charm": 77
+    },
+    "growth": {
+      "strength": 0.68,
+      "intelligence": 0.17,
+      "leadership": 0.31,
+      "speed": 0.15,
+      "politics": 0.1,
+      "charm": 0.1
+    },
+    "aptitudes": {
+      "cavalry": "B",
+      "shield": "C",
+      "archer": "C",
+      "spear": "B",
+      "siege": "C"
+    },
+    "inherentTacticId": "t-low-courage",
+    "inheritedTacticId": null,
+    "introducedSeason": null,
+    "playerUsable": true,
+    "sources": [
+      "wiki-low-wei"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "g-0022-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null,
+      "status": "二次資料確認。最新ゲーム内・公式照合未完了"
+    },
+    "notes": [
+      "読み・登場時期・未記載の継承関係は未確認。",
+      "資料のLv.10統率76.80と初期74・成長0.31からの76.79に差異。初期値と成長値を保持し、補正しない。"
+    ]
   }
 ]

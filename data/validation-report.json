@@ -1,933 +1,2069 @@
 {
   "checkedOn": "2026-12-31",
-  "generals": 9,
-  "tactics": 18,
-  "candidateRoster": 194,
+  "generals": 22,
+  "tactics": 37,
+  "candidateRoster": 251,
   "missingCandidates": [
     {
       "name": "40Y呂布",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-34-30-59-5442-5e03",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP馬超",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-99ac-8d85",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP関羽",
       "rarity": 5,
-      "source": "roster-5"
-    },
-    {
-      "name": "関羽",
-      "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-95a2-7fbd",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "馬超",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-99ac-8d85",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP許褚",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-8a31-891a",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "許褚",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-8a31-891a",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "典韋",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5178-97cb",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP典韋",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-5178-97cb",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "甘寧",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-7518-5be7",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "無双呂玲綺",
       "rarity": 5,
-      "source": "roster-5"
-    },
-    {
-      "name": "張遼",
-      "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-7121-53cc-5442-73b2-7dba",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "華雄",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-83ef-96c4",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "魏延",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9b4f-5ef6",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP龐徳",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-9f90-5fb3",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "龐徳",
       "rarity": 5,
-      "source": "roster-5"
-    },
-    {
-      "name": "夏侯淵",
-      "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9f90-5fb3",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP黄忠",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-9ec4-5fe0",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "黄忠",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9ec4-5fe0",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "呂玲綺",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5442-73b2-7dba",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "王双",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-738b-53cc",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "孫尚香",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5b6b-5c1a-9999",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "張苞",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "roster-5",
+      "id": "r-5-5f35-82de",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "孫策",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5b6b-7b56",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "関興",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-95a2-8208",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "祝融",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-795d-878d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "顔良",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9854-826f",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "無双関平",
       "rarity": 5,
-      "source": "roster-5"
-    },
-    {
-      "name": "太史慈",
-      "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-7121-53cc-95a2-5e73",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "夏侯惇",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-590f-4faf-60c7",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "徐晃",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5f90-6643",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "文醜",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-6587-919c",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "張郃",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5f35-90c3",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "孫堅",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5b6b-5805",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "姜維",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-59dc-7dad",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "馬岱",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-99ac-5cb1",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "孟獲",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5b5f-7372",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "楽進",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-697d-9032",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP楽進",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-697d-9032",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP孫堅",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-5b6b-5805",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "凌統",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-51cc-7d71",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "周泰",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5468-6cf0",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "高覧",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9ad8-89a7",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "無双曹丕",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-7121-53cc-66f9-4e15",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "関銀屏",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-95a2-9280-5c4f",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "馬雲騄",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-99ac-96f2-9a04",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "無双小喬",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-7121-53cc-5c0f-55ac",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP董卓",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-8463-5353",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "董卓",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-8463-5353",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP呂蒙",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-5442-8499",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "于禁",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-4e8e-7981",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "兀突骨",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5140-7a81-9aa8",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "公孫瓚",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-516c-5b6b-74da",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "鄧艾",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9127-827e",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "厳顔",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "roster-5",
+      "id": "r-5-53b3-9854",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "無双星彩",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-7121-53cc-661f-5f69",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP袁紹",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-8881-7d39",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "郝昭",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-90dd-662d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "呂蒙",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "roster-5",
+      "id": "r-5-5442-8499",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "高順",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9ad8-9806",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP張梁",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-5f35-6881",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "馬忠",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-99ac-5fe0",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "馬騰",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-99ac-9a30",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "董白",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-8463-767d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "袁術",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-8881-8853",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "袁紹",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-8881-7d39",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "木鹿大王",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-6728-9e7f-5927-738b",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "無双朱然",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-7121-53cc-6731-7136",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "曹純",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-66f9-7d14",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "黄蓋",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9ec4-84cb",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "麹義",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9eb9-7fa9",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "陳到",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9673-5230",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "曹仁",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-66f9-4ec1",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "王平",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-738b-5e73",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "程普",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-7a0b-666e",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP曹操",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "roster-5",
+      "id": "r-5-53-50-66f9-64cd",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP曹真",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-66f9-771f",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP周瑜",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-5468-745c",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "張氏",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5f35-6c0f",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP皇甫嵩",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-7687-752b-5d69",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP盧植",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-76e7-690d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "朶思大王",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-6736-601d-5927-738b",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "満寵",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-6e80-5bf5",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "陸抗",
       "rarity": 5,
-      "source": "roster-5"
-    },
-    {
-      "name": "周瑜",
-      "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9678-6297",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "鍾会",
       "rarity": 5,
-      "source": "roster-5"
-    },
-    {
-      "name": "陸遜",
-      "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-937e-4f1a",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "無双大喬",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-7121-53cc-5927-55ac",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP張宝",
       "rarity": 5,
-      "source": "roster-5"
-    },
-    {
-      "name": "司馬懿",
-      "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-5f35-5b9d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "徐庶",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5f90-5eb6",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "陳宮",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9673-5bae",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "魯粛",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9b6f-7c9b",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "無双甄姫",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-7121-53cc-7504-59eb",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "王異",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-738b-7570",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "程昱",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-7a0b-6631",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "張春華",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5f35-6625-83ef",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "張譲",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5f35-8b72",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "法正",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-6cd5-6b63",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "諸葛恪",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-8af8-845b-606a",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "龐統",
       "rarity": 5,
-      "source": "roster-5"
-    },
-    {
-      "name": "賈詡",
-      "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9f90-7d71",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP法正",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-6cd5-6b63",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP諸葛亮",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-8af8-845b-4eae",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "沮授",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-6cae-6388",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "王元姫",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-738b-5143-59eb",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "黄月英",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9ec4-6708-82f1",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP劉曄",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-5289-66c4",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "貂蝉",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-8c82-8749",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP貂蝉",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-8c82-8749",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "張角",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5f35-89d2",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "田豊",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-7530-8c4a",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "李儒",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-674e-5112",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "伊籍",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-4f0a-7c4d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "何氏",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "roster-5",
+      "id": "r-5-4f55-6c0f",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "荀攸",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-8340-6538",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP黄月英",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-9ec4-6708-82f1",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP荀彧",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-8340-5f67",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "華佗",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-83ef-4f57",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "許攸",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-8a31-6538",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP郭嘉",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-90ed-5609",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "左慈",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-5de6-6148",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "郭嘉",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-90ed-5609",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "蔡琰",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "roster-5",
+      "id": "r-5-8521-7430",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "SP歩練師",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-53-50-6b69-7df4-5e2b",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "于吉",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-4e8e-5409",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "鄒氏",
       "rarity": 5,
-      "source": "roster-5"
+      "source": "wiki-roster-5",
+      "id": "r-5-9112-6c0f",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "曹彰",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-66f9-5f70",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "陳武",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-9673-6b66",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "管亥",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-7ba1-4ea5",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "周倉",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5468-5009",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "紀霊",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-7d00-970a",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "韓当",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-97d3-5f53",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "蒋欽",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-848b-6b3d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "徐盛",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5f90-76db",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "董襲",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-8463-8972",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "胡車児",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-80e1-8eca-5150",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "文聘",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-6587-8058",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "張燕",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5f35-71d5",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "張梁",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5f35-6881",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "潘璋",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-6f58-748b",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "沙摩柯",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-6c99-6469-67ef",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "関平",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-95a2-5e73",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "臧覇",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-81e7-8987",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "張曼成",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5f35-66fc-6210",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "劉封",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5289-5c01",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "張繍",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5f35-7e4d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "張任",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5f35-4efb",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "丁奉",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-4e01-5949",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "郭汜",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-90ed-6c5c",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "李傕",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-674e-5095",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "曹洪",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-66f9-6d2a",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "韓遂",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-97d3-9042",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "曹真",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-66f9-771f",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "朱桓",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-6731-6853",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "李典",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-674e-5178",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "李厳",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-674e-53b3",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "廖化",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5ed6-5316",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "呂範",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5442-7bc4",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "郭淮",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-90ed-6dee",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "皇甫嵩",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-7687-752b-5d69",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "盧植",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-76e7-690d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "馬謖",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-99ac-8b16",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "諸葛瑾",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-8af8-845b-747e",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "馬鉄",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-99ac-9244",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "黄権",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-9ec4-6a29",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "費禕",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-8cbb-7995",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "董允",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-8463-5141",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "鍾繇",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-937e-7e47",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "張宝",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5f35-5b9d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "郭図",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-90ed-56f3",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "歩練師",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-6b69-7df4-5e2b",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "顧雍",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-9867-96cd",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "陳琳",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-9673-7433",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "審配",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5be9-914d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "楊脩",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-694a-8129",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "簡雍",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-7c21-96cd",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "王朗",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-738b-6717",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "劉表",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5289-8868",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "劉曄",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5289-66c4",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "馬良",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-99ac-826f",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "糜竺",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-7cdc-7afa",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "張魯",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5f35-9b6f",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "逢紀",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-9022-7d00",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     },
     {
       "name": "孔融",
       "rarity": 4,
-      "source": "roster-4"
+      "source": "wiki-roster-4",
+      "id": "r-4-5b54-878d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "馬鈞",
+      "rarity": 5,
+      "source": "wiki-roster-5",
+      "id": "r-5-99ac-921e",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "陳羣",
+      "rarity": 5,
+      "source": "wiki-roster-5",
+      "id": "r-5-9673-7fa3",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "曹植",
+      "rarity": 5,
+      "source": "wiki-roster-5",
+      "id": "r-5-66f9-690d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "蔡邕",
+      "rarity": 5,
+      "source": "wiki-roster-5",
+      "id": "r-5-8521-9095",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "曹丕",
+      "rarity": 5,
+      "source": "wiki-roster-5",
+      "id": "r-5-66f9-4e15",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "大喬",
+      "rarity": 5,
+      "source": "wiki-roster-5",
+      "id": "r-5-5927-55ac",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "司馬徽",
+      "rarity": 5,
+      "source": "wiki-roster-5",
+      "id": "r-5-53f8-99ac-5fbd",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "小喬",
+      "rarity": 5,
+      "source": "wiki-roster-5",
+      "id": "r-5-5c0f-55ac",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "虞翻",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-865e-7ffb",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "全琮",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-5168-742e",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "闞沢",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-95de-6ca2",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "潘濬",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-6f58-6fec",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "歩騭",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-6b69-9a2d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "孫皓",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-5b6b-7693",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "潘鳳",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-6f58-9cf3",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "何進",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-4f55-9032",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "丁原",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-4e01-539f",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "王允",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-738b-5141",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "劉繇",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-5289-7e47",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "董承",
+      "rarity": 2,
+      "source": "wiki-roster-low",
+      "id": "r-2-8463-627f",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "向朗",
+      "rarity": 2,
+      "source": "wiki-roster-low",
+      "id": "r-2-5411-6717",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "董厥",
+      "rarity": 2,
+      "source": "wiki-roster-low",
+      "id": "r-2-8463-53a5",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "死士",
+      "rarity": 1,
+      "source": "wiki-roster-low",
+      "id": "r-1-6b7b-58eb",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "衛兵",
+      "rarity": 1,
+      "source": "wiki-roster-low",
+      "id": "r-1-885b-5175",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "遊騎兵",
+      "rarity": 1,
+      "source": "wiki-roster-low",
+      "id": "r-1-904a-9a0e-5175",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "兵長",
+      "rarity": 1,
+      "source": "wiki-roster-low",
+      "id": "r-1-5175-9577",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "甄氏",
+      "rarity": 5,
+      "source": "wiki-roster-5",
+      "id": "r-5-7504-6c0f",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "荀彧",
+      "rarity": 5,
+      "source": "wiki-roster-5",
+      "id": "r-5-8340-5f67",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "張紘",
+      "rarity": 5,
+      "source": "wiki-roster-5",
+      "id": "r-5-5f35-7d18",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "張昭",
+      "rarity": 5,
+      "source": "wiki-roster-5",
+      "id": "r-5-5f35-662d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "車冑",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-8eca-5191",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "夏侯恩",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-590f-4faf-6069",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "曹休",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-66f9-4f11",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "向寵",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-5411-5bf5",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "呉懿",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-5449-61ff",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "傅士仁",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-5085-58eb-4ec1",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "朱然",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-6731-7136",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "陶謙",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-9676-8b19",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "宋憲",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-5b8b-61b2",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "卞喜",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-535e-559c",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "呂虔",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-5442-8654",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "華歆",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-83ef-6b46",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "毛玠",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-6bdb-73a0",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "董昭",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-8463-662d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "費詩",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-8cbb-8a69",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "劉禅",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-5289-7985",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "劉巴",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-5289-5df4",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "鄧芝",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-9127-829d",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "諸葛瞻",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-8af8-845b-77bb",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "孫乾",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-5b6b-4e7e",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "糜芳",
+      "rarity": 3,
+      "source": "wiki-roster-low",
+      "id": "r-3-7cdc-82b3",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
+    },
+    {
+      "name": "譙周",
+      "rarity": 2,
+      "source": "wiki-roster-low",
+      "id": "r-2-8b59-5468",
+      "checkedOn": "2026-12-31",
+      "status": "二次資料候補・最新公式照合未完了",
+      "playerUsable": null
     }
   ],
   "missingStats": [],
@@ -949,7 +2085,26 @@
     "t-0008-a",
     "t-0008-b",
     "t-0009-a",
-    "t-0009-b"
+    "t-0009-b",
+    "t-0010-a",
+    "t-0011-a",
+    "t-0011-b",
+    "t-0012-a",
+    "t-0012-b",
+    "t-0013-a",
+    "t-0013-b",
+    "t-0014-a",
+    "t-0014-b",
+    "t-0015-a",
+    "t-0015-b",
+    "t-0016-a",
+    "t-0016-b",
+    "t-0017-a",
+    "t-0017-b",
+    "t-low-courage",
+    "t-low-inspire",
+    "t-low-aid",
+    "t-low-disrupt"
   ],
   "complete": false,
   "errors": [],

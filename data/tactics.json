@@ -279,7 +279,8 @@
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
-      "src-g-0004"
+      "src-g-0004",
+      "src-g-0010"
     ],
     "checkedOn": "2026-12-31",
     "revisionId": "t-0004-b-r1",
@@ -647,5 +648,536 @@
       "validTo": null
     },
     "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0010-a",
+    "name": "雷名天下",
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.35,
+    "activationConditions": null,
+    "target": null,
+    "description": "準備後に敵へ兵刃ダメージと制御効果を与える。2026年8月の調整後の効果量は精査中。",
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0010"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0010-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了"
+  },
+  {
+    "id": "t-0011-a",
+    "name": "神火計",
+    "rank": "S",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": "アクティブ戦法の発動に応じて計略攻撃を行う。燃焼状態に関係する追加効果の数値は未確認。",
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0011"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0011-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了"
+  },
+  {
+    "id": "t-0011-b",
+    "name": "風助火勢",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0011"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0011-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0012-a",
+    "name": "火焼連営",
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": "敵へ燃焼を付与し、燃焼状態に応じて追加攻撃を行う。2026年6月の調整後の数値は精査中。",
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0012"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0012-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了"
+  },
+  {
+    "id": "t-0012-b",
+    "name": "燎原之火",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0012"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0012-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0013-a",
+    "name": "神射",
+    "rank": "S",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": "連撃を得て通常攻撃を補助する。2026年8月の武力低下追加を含む詳細条件は精査中。",
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0013"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0013-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了"
+  },
+  {
+    "id": "t-0013-b",
+    "name": "折衝禦侮",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0013"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0013-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0014-a",
+    "name": "疾風二連",
+    "rank": "S",
+    "type": "突撃",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": "通常攻撃後に追加の兵刃攻撃を行う。敵主将に命中した場合の追加効果・数値は未確認。",
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0014"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0014-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了"
+  },
+  {
+    "id": "t-0014-b",
+    "name": "万矢斉射",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0014"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0014-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0015-a",
+    "name": "遼来遼来",
+    "rank": "S",
+    "type": "パッシブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": "通常攻撃の敵主将への集中と突撃戦法を補助する。最新調整後の追加条件・数値は未確認。",
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0015"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0015-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了"
+  },
+  {
+    "id": "t-0015-b",
+    "name": "勇猛果断",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0015"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0015-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0016-a",
+    "name": "鷹視狼顧",
+    "rank": "S",
+    "type": "指揮",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": "前半に自身を強化し、後半に計略攻撃を行う。2024年4月以降の発動条件・効果量は精査中。",
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0016"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0016-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了"
+  },
+  {
+    "id": "t-0016-b",
+    "name": "神算鬼謀",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0016"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0016-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-0017-a",
+    "name": "神機莫測",
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": "混乱状態を利用して敵を妨害する。対象・状態解除・追加効果の詳細は未確認。",
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0017"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0017-a-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了"
+  },
+  {
+    "id": "t-0017-b",
+    "name": "偽書疑心",
+    "rank": null,
+    "type": null,
+    "activationRate": null,
+    "activationConditions": null,
+    "target": null,
+    "description": null,
+    "levelEffects": null,
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "src-g-0017"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-0017-b-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "名称と継承関係のみ確認"
+  },
+  {
+    "id": "t-low-courage",
+    "name": "壮胆",
+    "rank": null,
+    "type": "アクティブ",
+    "activationRate": null,
+    "activationConditions": "アクティブ戦法の抽選。準備の有無は未確認。",
+    "target": "味方単体",
+    "description": "味方1人に1ターンの洞察を付与する。発動率は戦法Lv.1で13%、Lv.10で25%。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          13,
+          25
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "未確認のため補間しない"
+    },
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "wiki-low-wu",
+      "wiki-low-wei"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-low-courage-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "公開wikiのLv.1・Lv.10の端点確認。ランク・中間レベル・最新日本版の公式照合は未確認。"
+  },
+  {
+    "id": "t-low-inspire",
+    "name": "初級鼓舞",
+    "rank": null,
+    "type": "アクティブ",
+    "activationRate": 0.4,
+    "activationConditions": "アクティブ戦法の抽選。準備の有無は未確認。",
+    "target": "味方単体",
+    "description": "味方1人の武力を2ターン上げる。上昇値は戦法Lv.1で10、Lv.10で20。",
+    "levelEffects": {
+      "endpoints": {
+        "strengthIncrease": [
+          10,
+          20
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "未確認のため補間しない"
+    },
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "wiki-low-wu"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-low-inspire-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "公開wikiのLv.1・Lv.10の端点確認。ランク・中間レベル・最新日本版の公式照合は未確認。"
+  },
+  {
+    "id": "t-low-aid",
+    "name": "初級応急",
+    "rank": null,
+    "type": "アクティブ",
+    "activationRate": 0.4,
+    "activationConditions": "アクティブ戦法の抽選。準備の有無は未確認。",
+    "target": "味方単体",
+    "description": "味方1人に2ターンの応急を付与。被ダメージ時50%で回復する。回復率は戦法Lv.1で20%、Lv.10で40%で知力の影響を受ける。",
+    "levelEffects": {
+      "endpoints": {
+        "recoveryPercent": [
+          20,
+          40
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "未確認のため補間しない"
+    },
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "wiki-low-wu"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-low-aid-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "公開wikiのLv.1・Lv.10の端点確認。ランク・中間レベル・最新日本版の公式照合は未確認。"
+  },
+  {
+    "id": "t-low-disrupt",
+    "name": "初級撹乱",
+    "rank": null,
+    "type": "アクティブ",
+    "activationRate": 0.4,
+    "activationConditions": "アクティブ戦法の抽選。準備の有無は未確認。",
+    "target": "敵単体",
+    "description": "敵1人の速度を2ターン下げる。低下値は戦法Lv.1で6、Lv.10で12。",
+    "levelEffects": {
+      "endpoints": {
+        "speedReduction": [
+          6,
+          12
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "未確認のため補間しない"
+    },
+    "structuredEffects": [],
+    "playerUsable": true,
+    "sources": [
+      "wiki-low-wei"
+    ],
+    "checkedOn": "2026-12-31",
+    "revisionId": "t-low-disrupt-r1",
+    "applicability": {
+      "region": "JP",
+      "season": null,
+      "scenario": null,
+      "validFrom": null,
+      "validTo": null
+    },
+    "verification": "公開wikiのLv.1・Lv.10の端点確認。ランク・中間レベル・最新日本版の公式照合は未確認。"
   }
 ]

@@ -1,8 +1,13 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import {STATS,ability,validateData,coverageReport} from '../core.mjs';
+import {approvedPortrait} from '../portraits.mjs';
 const read=async name=>JSON.parse(await readFile(new URL(`../data/${name}.json`,import.meta.url),'utf8'));
 const [generals,tactics,sources,roster,meta]=await Promise.all(['generals','tactics','sources','roster','meta'].map(read));
 const errors=validateData(generals,tactics,sources);
+const portraits=await read('portraits');
+for(const g of generals){const p=portraits[g.id];if(!p||p.generalId!==g.id)errors.push(`画像参照不正: ${g.id}`);else if(p.path!==null&&(!approvedPortrait(p)||meta.portraitPolicy==='hold'))errors.push(`画像登録の許諾・保留条件違反: ${g.id}`);}
+for(const id of Object.keys(portraits))if(!generals.some(g=>g.id===id))errors.push(`画像の武将参照不正: ${id}`);
+for(const r of roster)if(!r.id||!sources.some(s=>s.id===r.source))errors.push(`名簿出典/ID不正: ${r.name}`);
 if(new Set(roster.map(g=>`${g.rarity}:${g.name}`)).size!==roster.length)errors.push('参考名簿に重複があります。');
 for(const g of generals)for(const s of Object.keys(STATS))if(ability(g,s,50)>meta.chartMaximum)errors.push(`固定尺度超過: ${g.id}/${s}`);
 const report={checkedOn:meta.checkedOn,...coverageReport(generals,tactics,roster),errors,releaseBlockers:meta.releaseBlockers};

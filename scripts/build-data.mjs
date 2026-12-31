@@ -1,6 +1,10 @@
-import {mkdir,writeFile} from 'node:fs/promises';
+import {mkdir,writeFile,readFile} from 'node:fs/promises';
 import {officers,images,roster5,roster4,checkedOn} from '../data/reviewed.mjs';
 import {reviews} from '../data/tactic-reviews.mjs';
+import {additions,additionImages} from '../data/additions.mjs';
+import {lowRarity,lowTactics} from '../data/low-rarity.mjs';
+import {portraitReviews} from '../data/portrait-reviews.mjs';
+officers.push(...additions);Object.assign(images,additionImages);
 const root=new URL('../data/',import.meta.url);
 await mkdir(root,{recursive:true});
 const stats=['strength','intelligence','leadership','speed','politics','charm'];
@@ -25,8 +29,21 @@ for (const tactic of tactics) {
   tactic.verification='公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。';
   tactic.sourceImages=[review.image,review.extraImage].filter(Boolean).map(path=>'https://sangokushi-shinsen.com/wp-content/uploads/'+path);
 }
-const candidates=[...roster5.map(name=>({name,rarity:5,source:'roster-5'})),...roster4.map(name=>({name,rarity:4,source:'roster-4'}))];
+// 同じ戦法は同じ永続IDを参照する。趙雲・関羽の千軍一掃を統合。
+generals.find(g=>g.id==='g-0010').inheritedTacticId='t-0004-b';
+tactics.splice(tactics.findIndex(t=>t.id==='t-0010-b'),1);
+tactics.find(t=>t.id==='t-0004-b').sources.push('src-g-0010');
+for(const [id,name,faction,cost,base,growth,apt,inherentTacticId,inheritedTacticId]of lowRarity){
+ const source=faction==='魏'?'wiki-low-wei':'wiki-low-wu';
+ generals.push({id,name,kana:null,variant:'通常',faction,rarity:2,cost,base:Object.fromEntries(stats.map((s,i)=>[s,base[i]])),growth:Object.fromEntries(stats.map((s,i)=>[s,growth[i]])),aptitudes:Object.fromEntries(troops.map((s,i)=>[s,apt[i]])),inherentTacticId,inheritedTacticId,introducedSeason:null,playerUsable:true,sources:[source],checkedOn,revisionId:id+'-r1',applicability:{region:'JP',season:null,scenario:null,validFrom:null,validTo:null,status:'二次資料確認。最新ゲーム内・公式照合未完了'},notes:['読み・登場時期・未記載の継承関係は未確認。',...(id==='g-0022'?['資料のLv.10統率76.80と初期74・成長0.31からの76.79に差異。初期値と成長値を保持し、補正しない。']:[])]});
+}
+for(const[id,name,rate,target,description,endpoints,refs]of lowTactics)tactics.push({id,name,rank:null,type:'アクティブ',activationRate:rate,activationConditions:'アクティブ戦法の抽選。準備の有無は未確認。',target,description,levelEffects:{endpoints,intermediateLevels:null,interpolation:'未確認のため補間しない'},structuredEffects:[],playerUsable:true,sources:refs,checkedOn,revisionId:id+'-r1',applicability:{region:'JP',season:null,scenario:null,validFrom:null,validTo:null},verification:'公開wikiのLv.1・Lv.10の端点確認。ランク・中間レベル・最新日本版の公式照合は未確認。'});
+sources.push(...[['wiki-low-wu','星2武将(呉)'],['wiki-low-wei','星2武将(魏)'],['wiki-roster-5','全武将一覧/星5'],['wiki-roster-4','全武将一覧/星4'],['wiki-roster-low','全武将一覧/星3～1']].map(([id,path])=>({id,title:'shinsen-wiki：'+path,url:'https://wikiwiki.jp/shinsen-wiki/'+path,publisher:'shinsen-wiki / WIKIWIKI',kind:'secondary',checkedOn,method:id.startsWith('wiki-low')?'公開の個別欄を目視確認。数値などの事実と短い独自要約のみ。':'公開一覧の名前・レアリティのみ確認。数値表は転用しない。',scope:'編集型二次資料。記載漏れ・誤記・更新遅延の可能性あり。最新公式照合未完了。',rights:'本文・画像を転載しない。自動巡回・一括再利用の条件は未確認のため実施しない。'})));
+const extraRoster=JSON.parse(await readFile(new URL('roster-additions.json',root),'utf8'));
+const candidates=[...new Map([...roster5.map(name=>({name,rarity:5,source:'roster-5'})),...roster4.map(name=>({name,rarity:4,source:'roster-4'})),...extraRoster].map(r=>[r.rarity+':'+r.name,r])).values()].map(r=>({...r,id:'r-'+r.rarity+'-'+[...r.name].map(c=>c.codePointAt(0).toString(16)).join('-'),checkedOn,status:'二次資料候補・最新公式照合未完了',playerUsable:null}));
 sources.push({id:'roster-5',title:'真戦ナビ 星5武将能力ランキング',url:'https://sangokushi-shinsen.com/ranking-5-ability/',kind:'secondary',checkedOn,scope:'2026年11月7日。星5全148名との記述、内政13名を除く135名の名簿。'}, {id:'roster-4',title:'真戦ナビ 星4武将能力ランキング',url:'https://sangokushi-shinsen.com/ranking-4-ability/',kind:'secondary',checkedOn,scope:'2023年10月28日。星4全59名という当時の名簿。最新網羅性は未確認。'}, {id:'official-home',title:'三國志 真戦 公式サイト',url:'https://sangokushi.qookkagames.jp/prism-kldd0u80/',kind:'official',checkedOn,scope:'公開情報・季節紹介を調査。完全な日本版全武将名簿は取得できず。'}, {id:'official-formula',title:'公式掲載：戦闘中の属性数値の見方',url:'https://community.qookkagames.jp/m/s1/strategy_detail/7989',kind:'official-community',checkedOn,scope:'Lv.1初期値とレベル成長、装備などの補正の区別。別リージョン由来の記事との注記あり。'}, {id:'official-growth-conflict',title:'公式掲載：部隊戦闘力を上げる方法',url:'https://community.qookkagames.jp/m/s1/strategy_detail/7911',kind:'official-community',checkedOn,scope:'趙雲の成長値の例あり。ただしLv.50に成長値を50倍する例は、二次資料の49回分と一致しない。'}, {id:'official-terms',title:'公式利用規約',url:'https://sangokushi.qookkagames.jp/prism-klzxwamv/service',kind:'official',checkedOn,scope:'知的財産権、商業利用、コンテンツ利用の条項を確認。辞典DB公開への明示的許諾は未確認。'}, {id:'navi-privacy',title:'真戦ナビ プライバシーポリシー',url:'https://sangokushi-shinsen.com/privacy/',kind:'secondary',checkedOn,scope:'確認したページではデータ再利用の明示的許諾を発見できず。robots.txtは取得ツールで閲覧不可、自動巡回は実施しない。'});
 const meta={schemaVersion:'1.0.0',version:'1.0.0',status:'beta',checkedOn,region:'JP',coverage:'partial',totalPlayerGenerals:null,formula:{id:'linear-lv1-v1',expression:'base + growth * (level - 1)',status:'二次資料のLv.1とLv.50表との一致を確認。公式の成長回数・端数仕様は未確定。',rounding:'内部は百分の整数で計算し、表示は小数第2位。実ゲームの端数処理は未確認。',sources:['official-formula','official-growth-conflict','roster-5']},chartMaximum:300,releaseBlockers:['全プレイヤー使用可能武将の名簿照合が未完了','最新の日本版適用仕様・公式X発表との照合が未完了','全武将データの取得・再利用条件の追加確認が必要','全武将収録・最新公式仕様の確認後に正式リリースする']};
-for(const [file,value] of Object.entries({'generals.json':generals,'tactics.json':tactics,'sources.json':sources,'roster.json':candidates,'meta.json':meta})) await writeFile(new URL(file,root),JSON.stringify(value,null,2)+'\n');
+meta.version='1.1.0';meta.portraitPolicy='hold';
+const portraits=Object.fromEntries(generals.map(g=>[g.id,portraitReviews[g.id]??{generalId:g.id,status:'unregistered',path:null,alt:`${g.name}の武将イラスト`,rights:{status:'unconfirmed',sourceUrl:null,permission:null,checkedOn:null}}]));
+for(const [file,value] of Object.entries({'generals.json':generals,'tactics.json':tactics,'sources.json':sources,'roster.json':candidates,'meta.json':meta,'portraits.json':portraits})) await writeFile(new URL(file,root),JSON.stringify(value,null,2)+'\n');
 console.log(`生成: 武将${generals.length}、戦法${tactics.length}、名簿候補${candidates.length}。全武将網羅ではありません。`);

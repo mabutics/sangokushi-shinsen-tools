@@ -25,6 +25,6 @@ test('共有戦法は同じID。未確認の低レア武将情報を補完しな
  assert.equal(ts.filter(t=>t.name==='千軍一掃').length,1);
  for(const g of gs.filter(g=>g.rarity===2)){assert.match(g.kana,/^[ぁ-ん]+$/);assert.equal(g.introducedSeason,null);}
  assert.equal(gs.find(g=>g.name==='程秉').inheritedTacticId,null);
- assert.equal(ts.find(t=>t.name==='壮胆').activationRate,null);
+ assert.equal(ts.find(t=>t.name==='壮胆').activationRate,0.25);
 });
 test('画面用語はコストに統一',async()=>{const app=await readFile(new URL('../app.mjs',import.meta.url),'utf8');assert.doesNotMatch(app,/統御/);assert.match(app,/コスト/);});

@@ -11,6 +11,11 @@
     "level1": {
       "activationRatePercent": 100,
       "魅力": 12
+    },
+    "level10Second": 1,
+    "level10": {
+      "activationRatePercent": 100,
+      "魅力": 24
     }
   },
   {
@@ -26,6 +31,12 @@
       "activationRatePercent": 35,
       "計略率%": 53,
       "与ダメージ低下%": 8
+    },
+    "level10Second": 12.5,
+    "level10": {
+      "activationRatePercent": 35,
+      "計略率%": 106,
+      "与ダメージ低下%": 16
     }
   },
   {
@@ -40,6 +51,11 @@
     "level1": {
       "activationRatePercent": 30,
       "兵刃率%": 107
+    },
+    "level10Second": 16,
+    "level10": {
+      "activationRatePercent": 30,
+      "兵刃率%": 214
     }
   },
   {
@@ -53,6 +69,11 @@
     "description": "1ターン虚弱にする。すでに虚弱の対象には猛撃を行う。",
     "level1": {
       "activationRatePercent": 25,
+      "猛撃率%": 188
+    },
+    "level10Second": 20,
+    "level10": {
+      "activationRatePercent": 35,
       "猛撃率%": 188
     }
   },
@@ -69,6 +90,12 @@
       "activationRatePercent": 35,
       "兵刃率%": 150,
       "速度": 20
+    },
+    "level10Second": 24,
+    "level10": {
+      "activationRatePercent": 35,
+      "兵刃率%": 300,
+      "速度": 40
     }
   },
   {
@@ -83,6 +110,11 @@
     "level1": {
       "activationRatePercent": 100,
       "収益増加%": 1.5
+    },
+    "level10Second": 28.5,
+    "level10": {
+      "activationRatePercent": 100,
+      "収益増加%": 3
     }
   },
   {
@@ -98,6 +130,12 @@
       "activationRatePercent": 35,
       "兵刃率%": 75,
       "計略率%": 75
+    },
+    "level10Second": 33,
+    "level10": {
+      "activationRatePercent": 35,
+      "兵刃率%": 150,
+      "計略率%": 150
     }
   },
   {
@@ -112,6 +150,11 @@
     "level1": {
       "activationRatePercent": 50,
       "計略率%": 30
+    },
+    "level10Second": 36,
+    "level10": {
+      "activationRatePercent": 50,
+      "計略率%": 60
     }
   },
   {
@@ -126,6 +169,11 @@
     "level1": {
       "activationRatePercent": 50,
       "兵刃率%": 92.5
+    },
+    "level10Second": 40,
+    "level10": {
+      "activationRatePercent": 50,
+      "兵刃率%": 185
     }
   },
   {
@@ -140,6 +188,11 @@
     "level1": {
       "activationRatePercent": 100,
       "軽減率%": 12.5
+    },
+    "level10Second": 43.5,
+    "level10": {
+      "activationRatePercent": 100,
+      "軽減率%": 25
     }
   },
   {
@@ -155,6 +208,12 @@
       "activationRatePercent": 100,
       "武力": 14,
       "知力": 14
+    },
+    "level10Second": 48,
+    "level10": {
+      "activationRatePercent": 100,
+      "武力": 28,
+      "知力": 28
     }
   },
   {
@@ -169,6 +228,11 @@
     "level1": {
       "activationRatePercent": 30,
       "兵刃率%": 70
+    },
+    "level10Second": 51,
+    "level10": {
+      "activationRatePercent": 30,
+      "兵刃率%": 140
     }
   },
   {
@@ -182,6 +246,10 @@
     "description": "1ターン、敵の通常攻撃を自身に引き付ける。",
     "level1": {
       "activationRatePercent": 30
+    },
+    "level10Second": 54.5,
+    "level10": {
+      "activationRatePercent": 60
     }
   },
   {
@@ -196,6 +264,11 @@
     "level1": {
       "activationRatePercent": 50,
       "兵刃率%": 62.5
+    },
+    "level10Second": 57.5,
+    "level10": {
+      "activationRatePercent": 50,
+      "兵刃率%": 125
     }
   },
   {
@@ -210,6 +283,11 @@
     "level1": {
       "activationRatePercent": 25,
       "与ダメージ低下%": 7.5
+    },
+    "level10Second": 61,
+    "level10": {
+      "activationRatePercent": 25,
+      "与ダメージ低下%": 15
     }
   },
   {
@@ -224,6 +302,11 @@
     "level1": {
       "activationRatePercent": 100,
       "統率低下": 9
+    },
+    "level10Second": 65.5,
+    "level10": {
+      "activationRatePercent": 100,
+      "統率低下": 18
     }
   },
   {
@@ -238,6 +321,11 @@
     "level1": {
       "activationRatePercent": 100,
       "政治": 8
+    },
+    "level10Second": 68.5,
+    "level10": {
+      "activationRatePercent": 100,
+      "政治": 16
     }
   },
   {
@@ -252,6 +340,11 @@
     "level1": {
       "activationRatePercent": 100,
       "材料節減%": 1
+    },
+    "level10Second": 72,
+    "level10": {
+      "activationRatePercent": 100,
+      "材料節減%": 2
     }
   },
   {
@@ -266,6 +359,11 @@
     "level1": {
       "activationRatePercent": 100,
       "増産率%": 0.7
+    },
+    "level10Second": 75,
+    "level10": {
+      "activationRatePercent": 100,
+      "増産率%": 1.4
     }
   },
   {
@@ -280,6 +378,11 @@
     "level1": {
       "activationRatePercent": 40,
       "speedReduction": 6
+    },
+    "level10Second": 78.5,
+    "level10": {
+      "activationRatePercent": 40,
+      "speedReduction": 12
     }
   },
   {
@@ -293,6 +396,10 @@
     "description": "1ターン洞察を付与し、制御への耐性を与える。",
     "level1": {
       "activationRatePercent": 13
+    },
+    "level10Second": 82.5,
+    "level10": {
+      "activationRatePercent": 25
     }
   }
 ]

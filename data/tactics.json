@@ -1197,7 +1197,7 @@
     "name": "壮胆",
     "rank": "C",
     "type": "アクティブ",
-    "activationRate": null,
+    "activationRate": 0.25,
     "activationConditions": "発動時",
     "target": "自軍単体",
     "description": "1ターン洞察を付与し、制御への耐性を与える。",
@@ -1218,7 +1218,8 @@
       "wiki-low-wei",
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-low-courage-r1",
@@ -1229,12 +1230,17 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "魏★4以下 名鑑・戦法詳細 92秒（2027-01-01）／Lv.1確認。Lv.10は既存資料に基づく。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 92秒／Lv.10動画 82.5秒",
     "priorSummary": "味方1人に1ターンの洞察を付与する。発動率は戦法Lv.1で13%、Lv.10で25%。",
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 92,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 82.5,
+        "level": 10
+      }
     }
   },
   {
@@ -1329,7 +1335,7 @@
         ],
         "activationRatePercent": [
           40,
-          null
+          40
         ]
       },
       "interpolation": "linear"
@@ -1340,7 +1346,8 @@
       "wiki-low-wei",
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-low-disrupt-r1",
@@ -1351,12 +1358,17 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "魏★4以下 名鑑・戦法詳細 88秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 88秒／Lv.10動画 78.5秒",
     "priorSummary": "敵1人の速度を2ターン下げる。低下値は戦法Lv.1で6、Lv.10で12。",
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 88,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 78.5,
+        "level": 10
+      }
     }
   },
   {
@@ -4436,7 +4448,7 @@
     "name": "料事如神",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
+    "activationRate": 0.35,
     "activationConditions": "発動時",
     "target": "敵2人",
     "description": "知力依存の計略攻撃を行い、対象の与ダメージを2ターン下げる。",
@@ -4445,15 +4457,15 @@
       "endpoints": {
         "activationRatePercent": [
           35,
-          null
+          35
         ],
         "計略率%": [
           53,
-          null
+          106
         ],
         "与ダメージ低下%": [
           8,
-          null
+          16
         ]
       },
       "interpolation": "linear"
@@ -4462,15 +4474,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 22秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 22秒／Lv.10動画 12.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 22,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 12.5,
+        "level": 10
+      }
     }
   },
   {
@@ -4687,7 +4705,7 @@
     "name": "手起刀落",
     "rank": "A",
     "type": "突撃",
-    "activationRate": null,
+    "activationRate": 0.3,
     "activationConditions": "通常攻撃後",
     "target": "通常攻撃の対象",
     "description": "同じ相手に兵刃攻撃を加える。",
@@ -4696,11 +4714,11 @@
       "endpoints": {
         "activationRatePercent": [
           30,
-          null
+          30
         ],
         "兵刃率%": [
           107,
-          null
+          214
         ]
       },
       "interpolation": "linear"
@@ -4709,15 +4727,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 26秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 26秒／Lv.10動画 16秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 26,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 16,
+        "level": 10
+      }
     }
   },
   {
@@ -4725,7 +4749,7 @@
     "name": "挫志怒襲",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
+    "activationRate": 0.35,
     "activationConditions": "1ターン準備",
     "target": "敵2人",
     "description": "1ターン虚弱にする。すでに虚弱の対象には猛撃を行う。",
@@ -4734,11 +4758,11 @@
       "endpoints": {
         "activationRatePercent": [
           25,
-          null
+          35
         ],
         "猛撃率%": [
           188,
-          null
+          188
         ]
       },
       "interpolation": "linear"
@@ -4747,15 +4771,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 29.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 29.5秒／Lv.10動画 20秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 29.5,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 20,
+        "level": 10
+      }
     }
   },
   {
@@ -4763,7 +4793,7 @@
     "name": "驍勇善戦",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
+    "activationRate": 0.35,
     "activationConditions": "1ターン準備",
     "target": "敵単体・自身",
     "description": "兵刃攻撃を行い、自身の速度を2ターン上げる。",
@@ -4772,15 +4802,15 @@
       "endpoints": {
         "activationRatePercent": [
           35,
-          null
+          35
         ],
         "兵刃率%": [
           150,
-          null
+          300
         ],
         "速度": [
           20,
-          null
+          40
         ]
       },
       "interpolation": "linear"
@@ -4789,15 +4819,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 33.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 33.5秒／Lv.10動画 24秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 33.5,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 24,
+        "level": 10
+      }
     }
   },
   {
@@ -4805,7 +4841,7 @@
     "name": "頑鉄生輝",
     "rank": "A",
     "type": "内政",
-    "activationRate": null,
+    "activationRate": 1,
     "activationConditions": "製鉄官に委任",
     "target": "鉄鉱屯田",
     "description": "鉄鉱の屯田収益が増える。",
@@ -4814,11 +4850,11 @@
       "endpoints": {
         "activationRatePercent": [
           100,
-          null
+          100
         ],
         "収益増加%": [
           1.5,
-          null
+          3
         ]
       },
       "interpolation": "linear"
@@ -4827,15 +4863,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 37.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 37.5秒／Lv.10動画 28.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 37.5,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 28.5,
+        "level": 10
+      }
     }
   },
   {
@@ -4843,7 +4885,7 @@
     "name": "虎豹上将",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
+    "activationRate": 0.35,
     "activationConditions": "発動時",
     "target": "敵単体",
     "description": "兵刃攻撃と知力依存の計略攻撃を同じ相手に行う。",
@@ -4852,15 +4894,15 @@
       "endpoints": {
         "activationRatePercent": [
           35,
-          null
+          35
         ],
         "兵刃率%": [
           75,
-          null
+          150
         ],
         "計略率%": [
           75,
-          null
+          150
         ]
       },
       "interpolation": "linear"
@@ -4869,15 +4911,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 40.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 40.5秒／Lv.10動画 33秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 40.5,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 33,
+        "level": 10
+      }
     }
   },
   {
@@ -5455,7 +5503,7 @@
     "name": "唇槍舌戦",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
+    "activationRate": 0.5,
     "activationConditions": "発動時",
     "target": "敵全体",
     "description": "知力依存の計略攻撃を行い、1ターン挑発する。",
@@ -5464,11 +5512,11 @@
       "endpoints": {
         "activationRatePercent": [
           50,
-          null
+          50
         ],
         "計略率%": [
           30,
-          null
+          60
         ]
       },
       "interpolation": "linear"
@@ -5477,15 +5525,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 44.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 44.5秒／Lv.10動画 36秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 44.5,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 36,
+        "level": 10
+      }
     }
   },
   {
@@ -5493,7 +5547,7 @@
     "name": "避実撃虚",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
+    "activationRate": 0.5,
     "activationConditions": "発動時",
     "target": "敵の最低統率者",
     "description": "統率の最も低い敵を兵刃攻撃する。",
@@ -5502,11 +5556,11 @@
       "endpoints": {
         "activationRatePercent": [
           50,
-          null
+          50
         ],
         "兵刃率%": [
           92.5,
-          null
+          185
         ]
       },
       "interpolation": "linear"
@@ -5515,15 +5569,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 48.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 48.5秒／Lv.10動画 40秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 48.5,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 40,
+        "level": 10
+      }
     }
   },
   {
@@ -5531,7 +5591,7 @@
     "name": "御敵屏障",
     "rank": "A",
     "type": "指揮",
-    "activationRate": null,
+    "activationRate": 1,
     "activationConditions": "戦闘開始時",
     "target": "自軍2人",
     "description": "最初の4ターン、対象の被ダメージを軽減する。",
@@ -5540,11 +5600,11 @@
       "endpoints": {
         "activationRatePercent": [
           100,
-          null
+          100
         ],
         "軽減率%": [
           12.5,
-          null
+          25
         ]
       },
       "interpolation": "linear"
@@ -5553,15 +5613,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 52.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 52.5秒／Lv.10動画 43.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 52.5,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 43.5,
+        "level": 10
+      }
     }
   },
   {
@@ -5759,7 +5825,7 @@
     "name": "長者之風",
     "rank": "A",
     "type": "指揮",
-    "activationRate": null,
+    "activationRate": 1,
     "activationConditions": "戦闘中",
     "target": "自軍全体",
     "description": "武力と知力をともに上げる。",
@@ -5768,15 +5834,15 @@
       "endpoints": {
         "activationRatePercent": [
           100,
-          null
+          100
         ],
         "武力": [
           14,
-          null
+          28
         ],
         "知力": [
           14,
-          null
+          28
         ]
       },
       "interpolation": "linear"
@@ -5785,15 +5851,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 56秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 56秒／Lv.10動画 48秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 56,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 48,
+        "level": 10
+      }
     }
   },
   {
@@ -5858,7 +5930,7 @@
     "name": "重撃",
     "rank": "B",
     "type": "突撃",
-    "activationRate": null,
+    "activationRate": 0.3,
     "activationConditions": "通常攻撃後",
     "target": "通常攻撃の対象",
     "description": "同じ対象に追加の兵刃ダメージを与える。",
@@ -5867,11 +5939,11 @@
       "endpoints": {
         "activationRatePercent": [
           30,
-          null
+          30
         ],
         "兵刃率%": [
           70,
-          null
+          140
         ]
       },
       "interpolation": "linear"
@@ -5880,15 +5952,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 60.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 60.5秒／Lv.10動画 51秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 60.5,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 51,
+        "level": 10
+      }
     }
   },
   {
@@ -5896,7 +5974,7 @@
     "name": "挑発",
     "rank": "B",
     "type": "アクティブ",
-    "activationRate": null,
+    "activationRate": 0.6,
     "activationConditions": "発動時",
     "target": "敵全体",
     "description": "1ターン、敵の通常攻撃を自身に引き付ける。",
@@ -5905,7 +5983,7 @@
       "endpoints": {
         "activationRatePercent": [
           30,
-          null
+          60
         ]
       },
       "interpolation": "linear"
@@ -5914,15 +5992,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 64秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 64秒／Lv.10動画 54.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 64,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 54.5,
+        "level": 10
+      }
     }
   },
   {
@@ -5930,7 +6014,7 @@
     "name": "両断",
     "rank": "B",
     "type": "アクティブ",
-    "activationRate": null,
+    "activationRate": 0.5,
     "activationConditions": "発動時",
     "target": "敵単体",
     "description": "敵1人に兵刃攻撃を行う。",
@@ -5939,11 +6023,11 @@
       "endpoints": {
         "activationRatePercent": [
           50,
-          null
+          50
         ],
         "兵刃率%": [
           62.5,
-          null
+          125
         ]
       },
       "interpolation": "linear"
@@ -5952,15 +6036,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 66秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 66秒／Lv.10動画 57.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 66,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 57.5,
+        "level": 10
+      }
     }
   },
   {
@@ -6082,7 +6172,7 @@
     "name": "制圧",
     "rank": "B",
     "type": "アクティブ",
-    "activationRate": null,
+    "activationRate": 0.25,
     "activationConditions": "発動時",
     "target": "敵2人",
     "description": "対象の与ダメージを2ターン低下させる。",
@@ -6091,11 +6181,11 @@
       "endpoints": {
         "activationRatePercent": [
           25,
-          null
+          25
         ],
         "与ダメージ低下%": [
           7.5,
-          null
+          15
         ]
       },
       "interpolation": "linear"
@@ -6104,15 +6194,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 70秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 70秒／Lv.10動画 61秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 70,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 61,
+        "level": 10
+      }
     }
   },
   {
@@ -6120,7 +6216,7 @@
     "name": "破甲",
     "rank": "B",
     "type": "突撃",
-    "activationRate": null,
+    "activationRate": 1,
     "activationConditions": "通常攻撃後",
     "target": "通常攻撃の対象",
     "description": "2ターン、攻撃対象の統率を下げる。",
@@ -6129,11 +6225,11 @@
       "endpoints": {
         "activationRatePercent": [
           100,
-          null
+          100
         ],
         "統率低下": [
           9,
-          null
+          18
         ]
       },
       "interpolation": "linear"
@@ -6142,15 +6238,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 74.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 74.5秒／Lv.10動画 65.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 74.5,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 65.5,
+        "level": 10
+      }
     }
   },
   {
@@ -6158,7 +6260,7 @@
     "name": "簡政",
     "rank": "B",
     "type": "内政",
-    "activationRate": null,
+    "activationRate": 1,
     "activationConditions": "内政",
     "target": "自身",
     "description": "政治が上がる。",
@@ -6167,11 +6269,11 @@
       "endpoints": {
         "activationRatePercent": [
           100,
-          null
+          100
         ],
         "政治": [
           8,
-          null
+          16
         ]
       },
       "interpolation": "linear"
@@ -6180,15 +6282,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 78秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 78秒／Lv.10動画 68.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 78,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 68.5,
+        "level": 10
+      }
     }
   },
   {
@@ -6196,7 +6304,7 @@
     "name": "巧匠",
     "rank": "B",
     "type": "内政",
-    "activationRate": null,
+    "activationRate": 1,
     "activationConditions": "鍛造官に委任",
     "target": "鍛造",
     "description": "鍛造時に消費する材料を節約する。",
@@ -6205,11 +6313,11 @@
       "endpoints": {
         "activationRatePercent": [
           100,
-          null
+          100
         ],
         "材料節減%": [
           1,
-          null
+          2
         ]
       },
       "interpolation": "linear"
@@ -6218,15 +6326,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 82秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 82秒／Lv.10動画 72秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 82,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 72,
+        "level": 10
+      }
     }
   },
   {
@@ -6234,7 +6348,7 @@
     "name": "伐採",
     "rank": "B",
     "type": "内政",
-    "activationRate": null,
+    "activationRate": 1,
     "activationConditions": "木材官に委任",
     "target": "木材産出",
     "description": "木材の産出量を増やす。",
@@ -6243,11 +6357,11 @@
       "endpoints": {
         "activationRatePercent": [
           100,
-          null
+          100
         ],
         "増産率%": [
           0.7,
-          null
+          1.4
         ]
       },
       "interpolation": "linear"
@@ -6256,15 +6370,21 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 84秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 84秒／Lv.10動画 75秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 84,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 75,
+        "level": 10
+      }
     }
   },
   {
@@ -6766,7 +6886,7 @@
     "name": "有智高才",
     "rank": "A",
     "type": "内政",
-    "activationRate": null,
+    "activationRate": 1,
     "activationConditions": "内政",
     "target": "自身",
     "description": "魅力が上がる。",
@@ -6775,11 +6895,11 @@
       "endpoints": {
         "activationRatePercent": [
           100,
-          null
+          100
         ],
         "魅力": [
           12,
-          null
+          24
         ]
       },
       "interpolation": "linear"
@@ -6788,16 +6908,22 @@
     "sources": [
       "jp-screen-yang-20270101",
       "jp-tactics-20270101",
-      "jp-wei-low-20270101"
+      "jp-wei-low-20270101",
+      "jp-wei-low-max-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "魏★4以下 名鑑・戦法詳細 18秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 18秒／Lv.10動画 1秒",
     "introducedSeason": null,
     "priorSummary": "自身の魅力が上昇する。",
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
       "second": 18,
-      "level": 1
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wei-low-max-20270101",
+        "second": 1,
+        "level": 10
+      }
     }
   },
   {

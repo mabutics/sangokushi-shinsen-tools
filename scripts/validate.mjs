@@ -1,3 +1,5 @@
+import {effectErrors} from '../effects.mjs';
+import {decisions} from '../pipeline/policy.mjs';
 import {readFile,writeFile} from 'node:fs/promises';
 import {STATS,ability,validateData,coverageReport} from '../core.mjs';
 import {approvedPortrait} from '../portraits.mjs';
@@ -6,6 +8,12 @@ const [generals,tactics,sources,roster,meta]=await Promise.all(['generals','tact
 const errors=validateData(generals,tactics,sources);
 for(const g of generals)for(const [field,e]of Object.entries(g.fieldEvidence??{})){if(e.selectedSource!==null&&!sources.some(s=>s.id===e.selectedSource))errors.push('項目出典不正: '+g.id+'/'+field);for(const o of e.observations)if(!sources.some(s=>s.id===o.sourceId)||!/^\d{4}-\d{2}-\d{2}$/.test(o.checkedOn))errors.push('観測記録不正: '+g.id+'/'+field);}
 const coverage=await read('coverage');if(coverage.registered!==generals.length||coverage.knownRoster!==roster.length)errors.push('充足率レポートとデータ件数が不一致');
+for(const t of tactics)errors.push(...effectErrors(t));
+const conflicts=await read('conflicts');
+const checked=decisions({generals,sources,conflicts});
+if(checked.some((c,i)=>c.resolution!==conflicts[i].resolution||c.reason!==conflicts[i].reason)||
+   coverage.pending!==checked.filter(c=>c.resolution==='pending').length||
+   coverage.pending+coverage.resolved!==conflicts.length)errors.push('資料差の集計・採用根拠不整合');
 const portraits=await read('portraits');
 for(const g of generals){const p=portraits[g.id];if(!p||p.generalId!==g.id)errors.push(`画像参照不正: ${g.id}`);else if(p.path!==null&&(!approvedPortrait(p)||meta.portraitPolicy==='hold'))errors.push(`画像登録の許諾・保留条件違反: ${g.id}`);}
 for(const id of Object.keys(portraits))if(!generals.some(g=>g.id===id))errors.push(`画像の武将参照不正: ${id}`);

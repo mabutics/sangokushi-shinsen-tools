@@ -5,7 +5,7 @@ import './theme.mjs';
 import {STATS,TROOPS,searchTactics,ability,filterGenerals,ranking,coverageReport} from './core.mjs?v=1.26.0';
 const $=id=>document.getElementById(id);
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
-const effectLabels={extraAttack:'通常攻撃追加率（%）',leaderAttack:'主将時の追加率（%）',desertion:'逃亡ダメージ率（%）',repeatEvade:'再発動・回避率（%）',negate:'制御無効率（%）',duelChance:'力比べ確率（%）',resultChance:'強化・回復抽選率（%）',allUp:'全属性上昇率（%）',followChance:'連動率（%）',enemyDown:'敵の与ダメージ低下率（%）',defDown:'統率低下量',extend:'延長確率（%）',check:'行動前の判定確率（%）',counter:'反撃ダメージ率（%）',abdication:'禅譲確率（%）',gain:'能力獲得割合（%）',armyReduction:'自軍被ダメージ軽減（%）',strike:'1撃のダメージ率（%）',"activationRatePercent":"発動率（%）","strengthIncrease":"武力上昇値","speedReduction":"速度低下値","friendDamagePercent":"友軍の与ダメージ増加率（%）","selfReductionPercent":"自身の被ダメージ軽減率（%）","leaderRecoveryPercent":"主将時の回復換算率（%）","interruptPercent":"阻止確率（%）","baseDamagePercent":"基本ダメージ率（%）","leaderDamagePercent":"主将時基本ダメージ率（%）","duelAttacks":"決闘の通常攻撃回数","leaderReductionPercent":"主将時の軽減・低下率（%）","durationTurns":"持続ターン数","attributes":"戦闘属性上昇値","additionalChancePercent":"追加効果の抽選確率（%）","additionalAttributes":"追加戦闘属性上昇値","damageOrRecoveryPercent":"追加ダメージ・回復率（%）","normalAttackChancePercent":"通常攻撃後の抽選確率（%）","leaderInitialChancePercent":"主将初回行動前の抽選確率（%）","recoveryPercent":"回復率（%）","weaknessChancePercent":"虚弱の抽選確率（%）","leaderWeaknessChancePercent":"主将時の虚弱抽選確率（%）","damagePercent":"ダメージ率（%）","leadershipReductionPercent":"統率低下率（%）","leaderTurn6DamagePercent":"主将第6ターンのダメージ率（%）","yellowTurbanIncreasePercent":"黄巾軍への追加ダメージ率（%）","strategyReductionPercent":"計略与ダメージ低下率（%）"};
+import {displayLabel} from './effects.mjs?v=1.26.0';
 const fmt=x=>x===null||x===undefined?'未確認':x.toFixed(2);
 const sourceLink=s=>{if(['private-game','provided-reference'].includes(s.kind))return el('span',s.title);const a=el('a',s.title);const url=new URL(s.url);if(url.protocol!=='https:')throw new Error('出典URL不正');a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';return a;};
 function badge(name){const n=el('span',name??'勢力未確認','faction-badge');n.setAttribute('style',factionStyle(name));return n;}
@@ -43,7 +43,7 @@ function effectPanel(t){
     const level=Number(select.value);
     for(const [key,pair] of Object.entries(t.levelEffects.endpoints)){
       const value=tacticValue(pair,level);
-      const name=effectLabels[key]??key.replace(/%$/,'（%）');
+      const name=displayLabel(key);
       const result=value==null?'未確認':Number(value.toFixed(2))+(level>1&&level<10?'（計算値）':'');
       list.append(el('li',name+'：'+result+' ［'+pair.map(v=>v??'未確認').join(' → ')+'］'));
     }
@@ -92,7 +92,7 @@ function renderQuality(){
  const details=el('details');details.append(el('summary','参考名簿の未収録（'+report.missingCandidates.length+'人）'));report.missingCandidates.forEach(g=>details.append(el('p','星'+g.rarity+' '+g.name)));summary.append(details);box.append(summary);
  const calculation=el('section',undefined,'panel');calculation.append(el('h2','レベル計算と順位'),el('p',data.meta.formula.expression),el('p',data.meta.formula.status),el('p',data.meta.formula.rounding),el('p','初期値・成長値がある能力は暫定式で計算します。不足する能力はLv.50に限り一覧の掲載値を表示し、他レベルには逆算・補間しません。資料間の差異は武将詳細の項目別出典に表示します。'),el('p','標準競技順位（1・1・3）。順位の母集団は収録済み使用可能武将。未確認のカード・該当能力欠損を除外します。'),sourceList(data.meta.formula.sources));box.append(calculation);
  const missing=el('section',undefined,'panel');missing.append(el('h2','未確認項目'),el('p','初期値または成長値の欠損 '+report.missingStats.length+'項目。戦法詳細の未確認 '+report.incompleteTactics.length+'件。'),el('p','戦法説明 '+report.described+'件 / 両端値 '+report.paired+'件 / 補間可能 '+report.interpolable+'件 / 中間実測登録 '+report.measuredIntermediate+'件。事件戦法 '+report.eventCount+'件。戦法使用可否未確認 '+report.unknownTacticUsability+'件。'),el('p','漢陣営は日本版実装済みとして対象に含めます。個別武将の所属・適用日・海外版との差異は項目ごとに確認中です。'));box.append(missing);
- const legal=el('section',undefined,'panel');legal.append(el('h2','一括取得と更新'),el('p','真戦ナビとWikiの公開一覧から名称・数値・分類等の事実を抽出し、項目別に統合しています。記事本文・画像・ランキング評価文は保存・配信しません。三略庫は参照用途の指定を確認し、一括取り込みを保留しています。'),el('p','取得 → 正規化 → 差分 → 統合 → 検証を再実行できるスクリプトと保守手順を用意しています。変更は自動公開せず、出典・適用地域・不一致・画面を確認して公開します。'),sourceList(data.sources.map(s=>s.id)));box.append(legal);
+ const legal=el('section',undefined,'panel');legal.append(el('h2','一括取得と更新'),el('p','真戦ナビとWikiの公開一覧から名称・数値・分類等の事実を抽出し、項目別に統合しています。記事本文・画像・ランキング評価文は保存・配信しません。三略庫は参照用途の指定を確認し、一括取り込みを保留しています。'),el('p','取得 → 正規化 → 差分 → 統合 → 検証を再実行できるスクリプトと保守手順を用意しています。根拠・適用時期・整合性と画面を検証し、未解決の矛盾や削除は確認後に反映します。'),sourceList(data.sources.map(s=>s.id)));box.append(legal);
 }
 function resetFilters(){for(const id of ['query','faction','rarity','troop','grade'])$(id).value='';}
 function showView(next){view=next;for(const id of ['dictionary','compare','ranking','events','quality'])$(id).hidden=id!==view;$('filters').hidden=view==='events'||view==='compare'||view==='quality';document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));if(data)render();}

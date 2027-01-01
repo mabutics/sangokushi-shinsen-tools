@@ -7,4 +7,16 @@ with sync_playwright() as p:
   for v in ['compare','ranking','quality']:
    a.click('[data-view='+v+']');print(v,a.evaluate('document.body.scrollWidth'),a.inner_text('#'+v)[:45])
   a.click('[data-view=ranking]');a.fill('#level','1');a.press('#level','Enter');print(a.inner_text('#ranking-count'))
+  a.click('[data-view=events]')
+  a.fill('#event-query','リンホウケッ')
+  a.click('#event-results summary')
+  a.click('#event-results .tactic summary')
+  a.select_option('#event-results select','5')
+  assert '41.11' in a.inner_text('#event-results')
+  assert a.evaluate('document.body.scrollWidth<=innerWidth')
+  a.select_option('#event-type','兵種')
+  assert a.locator('#event-results details').count()==0
+  a.click('[data-view=quality]')
+  assert '戦法詳細の未確認 0件' in a.inner_text('#quality')
+  assert '解決済み 60件 / 要確認 3件' in a.inner_text('#quality')
   assert not errors, errors

@@ -836,5 +836,19 @@
     "kind": "official",
     "url": "https://x.com/ShinSen_SGS/status/1769604658576740414",
     "checkedOn": "2027-01-02"
+  },
+  {
+    "id": "jp-card-video-20270102",
+    "title": "日本版・戦法カード（提供動画）",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-02"
+  },
+  {
+    "id": "jp-card-image-20270102",
+    "title": "日本版・継承戦法カード（提供画像）",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-02"
   }
 ]

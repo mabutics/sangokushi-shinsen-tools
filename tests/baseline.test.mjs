@@ -9,6 +9,18 @@ test('1.25.0 全ID・履歴込み原本・Lv1～50順位と全効果10段階',()
   assert.equal(result.ranks,baseline.ranks);
   assert.equal(result.effects,baseline.effects);
   assert.equal(result.records[0],baseline.records[0]);
+  const journal=read('../master/revisions');
+  for(const x of t){
+    const id=x.sources.at(-1);
+    if(!['jp-card-video-20270102','jp-card-image-20270102'].includes(id))continue;
+    x.sources.pop();
+    x.checkedOn=x.sources.includes('jp-use-20270102')?'2027-01-02':'2027-01-01';
+    for(const h of journal.find(r=>r.id===id).changes.filter(c=>c.id===x.id)){
+      assert.equal(h.from,null);
+      assert.deepEqual(x[h.field],h.to);
+      delete x[h.field];
+    }
+  }
   for(const x of t.filter(t=>t.sources.includes('jp-use-20270102'))){
     assert.equal(x.playerUsable,true);
     x.playerUsable=null;x.sources.pop();x.checkedOn='2027-01-01';

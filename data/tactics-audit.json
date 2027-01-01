@@ -108,7 +108,7 @@
   "uniqueNative": 249,
   "uniqueInherited": 188,
   "total": 350,
-  "described": 327,
+  "described": 350,
   "reviewedDetails": [
     {
       "name": "遼来遼来",
@@ -177,19 +177,5 @@
       "reason": "連撃時の分岐"
     }
   ],
-  "partialDetails": [
-    {
-      "name": "雲聚影従",
-      "sourceId": "jp-qun-native-20270101",
-      "generalId": "g-jp-5-8463-767d",
-      "second": 98,
-      "level": 1,
-      "maximum": {
-        "sourceId": "jp-qun-native-20270101",
-        "second": 99,
-        "level": 10
-      },
-      "pending": "今回受ける通常攻撃の扱い（末尾が画面外）"
-    }
-  ]
+  "partialDetails": []
 }

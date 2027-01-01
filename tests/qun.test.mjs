@@ -26,7 +26,7 @@ test('群の未確認箇所・旧資料・共有戦法',()=>{
  const find=name=>ts.find(t=>t.name===name);
  assert.equal(find('威武併昭').kana,'いぶへいしょう');
  assert.equal(find('雲聚影従').kana,'うんしゅうえいじゅう');
- assert.match(find('雲聚影従').detailCapture.pending,/通常攻撃/);
+ assert.match(find('雲聚影従').description,/今回の通常攻撃をその友軍が引き受ける/);
  assert.ok(find('天下無双').previousDetail.description);
  assert.deepEqual(find('天下無双').levelEffects.endpoints.activationRatePercent,[25,35]);
  assert.deepEqual(group.filter(g=>g.inheritedTacticId===find('疾風豪雨').id).map(g=>g.name).sort(),['SP張宝','SP張梁'].sort());

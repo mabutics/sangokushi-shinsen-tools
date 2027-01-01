@@ -94,12 +94,14 @@ applyNative(merged,JSON.parse(await readFile(new URL('bulk/wu-native.json',root)
 applyInherited(merged,JSON.parse(await readFile(new URL('bulk/wu-inherited.json',root),'utf8')),'呉');
 applyNative(merged,JSON.parse(await readFile(new URL('bulk/qun-native.json',root),'utf8')),'群');
 applyInherited(merged,JSON.parse(await readFile(new URL('bulk/qun-inherited.json',root),'utf8')),'群');
+applyNative(merged,JSON.parse(await readFile(new URL('bulk/han-native.json',root),'utf8')),'漢');
+applyInherited(merged,JSON.parse(await readFile(new URL('bulk/han-inherited.json',root),'utf8')),'漢');
 audit.described=merged.tactics.filter(t=>t.description).length;
 audit.reviewedDetails=merged.tactics.filter(t=>t.detailCapture?.review).map(t=>({name:t.name,...t.detailCapture.review}));
 audit.partialDetails=merged.tactics.filter(t=>t.detailCapture?.pending).map(t=>({name:t.name,...t.detailCapture}));
 await writeFile(new URL('tactics-audit.json',root),JSON.stringify(audit,null,2)+'\n');
 generals.splice(0,generals.length,...merged.generals);tactics.splice(0,tactics.length,...merged.tactics);sources.splice(0,sources.length,...merged.sources);candidates.splice(0,candidates.length,...merged.roster);
-meta.checkedOn=snapshots.at(-1).checkedOn;meta.version='1.20.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
+meta.checkedOn=snapshots.at(-1).checkedOn;meta.version='1.21.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
 meta.formula.status+=' 初期値または成長値が欠損する能力は、Lv.50に限り資料掲載値を表示する。他Lvへの逆算・補間は行わない。';
 await writeFile(new URL('coverage.json',root),JSON.stringify(merged.coverage,null,2)+'\n');
 await writeFile(new URL('conflicts.json',root),JSON.stringify(merged.conflicts,null,2)+'\n');

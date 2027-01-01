@@ -1,0 +1,404 @@
+[
+  {
+    "name": "雄図待時",
+    "kana": "ゆうとたいじ",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "戦闘開始後",
+    "description": "最初の2ターンは統率に応じ通常攻撃の被害を軽減。3ターン目以降は固有アクティブの発動率が上がり、ダメージを与えるたび確率で破陣を付与。後半の各数値は武力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "通常攻撃軽減%": [
+        10,
+        20
+      ],
+      "固有発動増加%": [
+        4,
+        8
+      ],
+      "破陣確率%": [
+        15,
+        30
+      ],
+      "破陣%": [
+        10,
+        20
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP曹操",
+        "second": 10,
+        "level10Second": 12
+      }
+    ]
+  },
+  {
+    "name": "暴戻恣睢",
+    "kana": "ぼうれいしき",
+    "rank": "S",
+    "type": "突撃",
+    "effectCategory": "兵刃単体",
+    "target": "敵単体",
+    "activationConditions": "通常攻撃後",
+    "description": "攻撃した相手に兵刃ダメージを与え、1ターン混乱させる。",
+    "endpoints": {
+      "activationRatePercent": [
+        25,
+        35
+      ],
+      "兵刃%": [
+        196,
+        196
+      ]
+    },
+    "captures": [
+      {
+        "general": "董卓",
+        "second": 18.5,
+        "level10Second": 20
+      }
+    ]
+  },
+  {
+    "name": "雁行陣",
+    "kana": "がんこうじん",
+    "rank": "S",
+    "type": "陣法",
+    "effectCategory": "強化",
+    "target": "自軍全体",
+    "activationConditions": "毎ターン独立判定",
+    "description": "所持者の統率に応じて3効果を別々に判定。敵1人の被ダメージ低下を味方1人へ、自分以外の味方2人のデバフを敵1人へそれぞれ移す。さらに自軍で統率最低の武将が敵全体から統率を奪う（所持者の統率依存）。移した効果も奪取も1ターン。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "各効果確率%": [
+        17.5,
+        35
+      ],
+      "デバフ数": [
+        1,
+        2
+      ],
+      "統率奪取": [
+        5,
+        10
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP盧植",
+        "second": 25.5,
+        "level10Second": 27
+      }
+    ]
+  },
+  {
+    "name": "韜心惑敵",
+    "kana": "とうしんわくてき",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "制御",
+    "target": "敵全体",
+    "activationConditions": "1～4ターン目",
+    "description": "初ターンは敵ごとに砕心を独立判定し1ターン付与。2ターン目から3ターン、自身より知力の低い敵のアクティブ戦法のダメージを減らす。いずれも各敵との知力差に依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "砕心確率%": [
+        17.5,
+        35
+      ],
+      "アクティブ軽減%": [
+        15,
+        30
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP貂蝉",
+        "second": 40,
+        "level10Second": 42
+      }
+    ]
+  },
+  {
+    "name": "剛柔一体",
+    "kana": "ごうじゅういったい",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "target": "自軍単体・敵単体・自軍全体",
+    "activationConditions": "毎ターン開始時と行動時",
+    "description": "開始時に自軍で兵力最低の武将の被害軽減と敵軍で兵力最高の武将の与ダメージ低下を確率で付与（2ターン、重複可）。行動時は味方ごとに確率で回復無効耐性を1ターン付与。各数値は最高属性依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "味方軽減確率%": [
+        30,
+        60
+      ],
+      "敵弱体確率%": [
+        30,
+        60
+      ],
+      "軽減%": [
+        3,
+        6
+      ],
+      "回復無効耐性確率%": [
+        17.5,
+        35
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP董卓",
+        "second": 49,
+        "level10Second": 50.5
+      }
+    ]
+  },
+  {
+    "name": "整軍経武",
+    "kana": "せいぐんけいぶ",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "毎ターン",
+    "description": "奇数ターンは被害を軽減し、偶数ターンは統率・知力を強化。ともに自身の最高属性依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "軽減%": [
+        15,
+        30
+      ],
+      "統率・知力": [
+        15,
+        30
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP皇甫嵩",
+        "second": 58.5,
+        "level10Second": 60
+      }
+    ]
+  },
+  {
+    "name": "速乗其利",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃ダメージ率%": [
+        92.5,
+        185
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP朱儁",
+        "second": 66,
+        "level10Second": 67.5
+      }
+    ]
+  },
+  {
+    "name": "経術政要",
+    "kana": "けいじゅつせいよう",
+    "rank": "S",
+    "type": "内政",
+    "effectCategory": "内政",
+    "target": "自身",
+    "activationConditions": "内政",
+    "description": "自身の政治を強化する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "政治": [
+        15,
+        30
+      ]
+    },
+    "captures": [
+      {
+        "general": "蔡邕",
+        "second": 71.5,
+        "level10Second": 73
+      }
+    ]
+  },
+  {
+    "name": "合軍集衆",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "回復率%": [
+        62,
+        124
+      ]
+    },
+    "captures": [
+      {
+        "general": "袁紹",
+        "second": 78,
+        "level10Second": 79
+      }
+    ]
+  },
+  {
+    "name": "竭力佐謀",
+    "endpoints": {
+      "activationRatePercent": [
+        30,
+        55
+      ],
+      "知力低下%": [
+        20,
+        20
+      ],
+      "上昇判定%": [
+        70,
+        70
+      ],
+      "発動率上昇%": [
+        100,
+        100
+      ]
+    },
+    "captures": [
+      {
+        "general": "張譲",
+        "second": 84.5,
+        "level10Second": 85.5
+      }
+    ]
+  },
+  {
+    "name": "刮骨療毒",
+    "kana": "かっこつりょうどく",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "治療",
+    "target": "自軍単体",
+    "activationConditions": "発動時",
+    "description": "兵力損失が最も大きい味方の弱体を解除し、知力に応じて回復。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "回復率%": [
+        128,
+        256
+      ]
+    },
+    "captures": [
+      {
+        "general": "華佗",
+        "second": 89.5,
+        "level10Second": 90.5
+      }
+    ]
+  },
+  {
+    "name": "智計破謀",
+    "kana": "ちけいはぼう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略単体",
+    "target": "敵単体",
+    "activationConditions": "発動時",
+    "description": "無作為の敵1人に知力依存の計略攻撃を行い、砕心を1ターン付与。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "計略%": [
+        118,
+        236
+      ]
+    },
+    "captures": [
+      {
+        "general": "何氏",
+        "second": 94.5,
+        "level10Second": 95
+      }
+    ]
+  },
+  {
+    "name": "傾国傾城",
+    "kana": "けいこくけいせい",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "制御",
+    "target": "敵1～2人・味方2人",
+    "activationConditions": "1ターン準備",
+    "description": "敵1～2人を混乱させ、確率で味方2人の被害を軽減。持続2ターン。使用者が女性なら必ず敵2人が対象。",
+    "endpoints": {
+      "activationRatePercent": [
+        25,
+        40
+      ],
+      "軽減確率%": [
+        50,
+        50
+      ],
+      "軽減%": [
+        8,
+        16
+      ]
+    },
+    "captures": [
+      {
+        "general": "貂蝉",
+        "second": 99.5,
+        "level10Second": 100.5
+      }
+    ]
+  },
+  {
+    "name": "昏迷乱擾",
+    "endpoints": {
+      "activationRatePercent": [
+        55,
+        55
+      ],
+      "各属性奪取": [
+        19,
+        38
+      ]
+    },
+    "captures": [
+      {
+        "general": "蔡琰",
+        "second": 105.5,
+        "level10Second": 106.5
+      }
+    ]
+  }
+]

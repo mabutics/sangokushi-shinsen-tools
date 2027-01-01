@@ -763,8 +763,31 @@
     "checkedOn": "2027-01-01"
   },
   {
+    "id": "jp-dongbai-tail-20270101",
+    "title": "董白・戦法強化画面（説明末尾）",
+    "checkedOn": "2027-01-01",
+    "kind": "private-game",
+    "url": null
+  },
+  {
     "id": "jp-qun-inherited-20270101",
     "title": "日本版名鑑・群★5継承戦法詳細",
+    "kind": "private-game",
+    "url": null,
+    "scope": "Lv.1・10の発動率と効果量",
+    "checkedOn": "2027-01-01"
+  },
+  {
+    "id": "jp-han-native-20270101",
+    "title": "日本版名鑑・漢★5固有戦法詳細",
+    "kind": "private-game",
+    "url": null,
+    "scope": "Lv.1・10の発動率と効果量",
+    "checkedOn": "2027-01-01"
+  },
+  {
+    "id": "jp-han-inherited-20270101",
+    "title": "日本版名鑑・漢★5継承戦法詳細",
     "kind": "private-game",
     "url": null,
     "scope": "Lv.1・10の発動率と効果量",

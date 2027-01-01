@@ -1,0 +1,448 @@
+[
+  {
+    "name": "天意靖乱",
+    "kana": "てんいせいらん",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "target": "自軍全体・敵軍",
+    "activationConditions": "毎ターン開始・終了時と被弾時",
+    "description": "開始時に統率依存の確率で敵全体を威嚇し、陣法以外の戦法1つを1ターン無効化。終了時は敵2～3人に防御無視の計略攻撃（基礎＋威嚇回数分、統率差依存）。味方が最大兵力の6%を超すダメージを受けると同じ確率で敵1人を無作為に威嚇。主将なら最初の3ターン、確率で自軍の計略被害を自身の統率に応じ軽減。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "威嚇%": [
+        6,
+        12
+      ],
+      "基礎計略%": [
+        5,
+        10
+      ],
+      "威嚇毎計略%": [
+        5,
+        10
+      ],
+      "主将軽減確率%": [
+        17.5,
+        35
+      ]
+    },
+    "general": "SP曹操",
+    "second": 2.5,
+    "level10Second": 4
+  },
+  {
+    "name": "酒池肉林",
+    "kana": "しゅちにくりん",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "target": "自軍男性・敵全体",
+    "activationConditions": "毎ターン",
+    "description": "味方男性の離反と武力を戦闘終了まで累積強化。5ターン目から毎ターン敵全体に兵刃攻撃。主将時は倍率上昇。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "離反%": [
+        2,
+        4
+      ],
+      "武力": [
+        10,
+        10
+      ],
+      "兵刃%": [
+        30,
+        60
+      ],
+      "主将兵刃%": [
+        40,
+        80
+      ]
+    },
+    "general": "董卓",
+    "second": 15.5,
+    "level10Second": 16.5
+  },
+  {
+    "name": "国の柱石",
+    "kana": "くにのちゅうせき",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "target": "自軍全体",
+    "activationConditions": "戦闘中",
+    "description": "自身の統率の一部を自軍全体の統率に加算し、離反と心攻も付与。敵の指揮・パッシブ戦法1つごとに味方2～3人の兵刃被害を軽減。いずれも統率依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "統率参照%": [
+        10,
+        20
+      ],
+      "離反・心攻%": [
+        5,
+        10
+      ],
+      "兵刃軽減%": [
+        1.5,
+        3
+      ]
+    },
+    "general": "SP盧植",
+    "second": 22,
+    "level10Second": 23
+  },
+  {
+    "name": "舞癒",
+    "kana": "ぶゆ",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "target": "自軍単体・敵単体",
+    "activationConditions": "回復時と3ターン目以降の行動後",
+    "description": "自身が回復すると確率で味方1人を回復（知力依存、毎ターン最大5回）。味方が回復すると知力・魅力依存の確率でその被害を軽減（知力依存、最大5重、2ターン、再発動で延長）。3ターン目から行動後に敵1人へ自身の超過回復量に応じた計略攻撃を行い集計をリセット。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "回復確率%": [
+        20,
+        40
+      ],
+      "回復率%": [
+        34,
+        68
+      ],
+      "軽減確率%": [
+        20,
+        40
+      ],
+      "被害軽減%": [
+        1.5,
+        3
+      ],
+      "計略%": [
+        34,
+        68
+      ]
+    },
+    "general": "SP貂蝉",
+    "second": 35.5,
+    "level10Second": 37
+  },
+  {
+    "name": "相国奪療",
+    "kana": "しょうこくだつりょう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "敵または自身の回復時",
+    "description": "敵の回復の一部を確率で自分に移す。自身が回復を受けると確率で統率・知力を強化（最大99重）。各数値は統率依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "移転確率%": [
+        25,
+        50
+      ],
+      "移転割合%": [
+        6,
+        12
+      ],
+      "強化確率%": [
+        25,
+        50
+      ],
+      "統率・知力": [
+        2.5,
+        5
+      ]
+    },
+    "general": "SP董卓",
+    "second": 44.5,
+    "level10Second": 46
+  },
+  {
+    "name": "扶危定傾",
+    "kana": "ふきていけい",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "target": "自軍全体・主将",
+    "activationConditions": "初ターンと毎ターン",
+    "description": "初ターンは最高属性に応じ味方全体の被害を軽減し、主将なら基礎値上昇。毎ターン統率依存の確率で味方主将の弱体を解除し、武力・知力・統率を知力に応じ強化（2ターン、重複可）。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "軽減%": [
+        19.5,
+        39
+      ],
+      "主将軽減%": [
+        21,
+        42
+      ],
+      "解除確率%": [
+        20,
+        40
+      ],
+      "属性上昇%": [
+        1.5,
+        3
+      ]
+    },
+    "general": "SP皇甫嵩",
+    "second": 55,
+    "level10Second": 56.5
+  },
+  {
+    "name": "囲師必闕",
+    "kana": "いしひっけつ",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "デバフ",
+    "target": "敵全体",
+    "activationConditions": "潰走・逃亡時と2ターン目",
+    "description": "潰走・逃亡中の敵最大2人の計略与ダメージを統率に応じ低下。主将なら効果増加。毎ターン初期量の3分の1ずつ減り3ターンで終了。2ターン目に敵全体へ防御無視の逃亡を2ターン付与（武力と知力の高い方に依存）。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "strategyReductionPercent": [
+        19.5,
+        39
+      ],
+      "damagePercent": [
+        60,
+        120
+      ],
+      "leaderReductionPercent": [
+        22.5,
+        45
+      ]
+    },
+    "general": "SP朱儁",
+    "second": 62,
+    "level10Second": 63.5
+  },
+  {
+    "name": "暁知良木",
+    "kana": "ぎょうちりょうぼく",
+    "rank": "S",
+    "type": "内政",
+    "effectCategory": "内政",
+    "target": "自身",
+    "activationConditions": "木材官に委任",
+    "description": "木材官として任命すると木材の産出量が増える。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "木材産出%": [
+        1.5,
+        3
+      ]
+    },
+    "general": "蔡邕",
+    "second": 69,
+    "level10Second": 70
+  },
+  {
+    "name": "累世立名",
+    "kana": "るいせいりつめい",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃複数",
+    "target": "敵全体・自軍全体",
+    "activationConditions": "1ターン準備",
+    "description": "敵全体を兵刃攻撃し、知力依存の燃焼を2ターン付与。主将なら味方全体の統率も3ターン上げる（重複可）。",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "兵刃%": [
+        63,
+        126
+      ],
+      "燃焼%": [
+        38,
+        76
+      ],
+      "統率": [
+        40,
+        80
+      ]
+    },
+    "general": "袁紹",
+    "second": 75.5,
+    "level10Second": 76.5
+  },
+  {
+    "name": "銅臭政治",
+    "kana": "どうしゅうせいじ",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "計略複数",
+    "target": "敵2人・味方主将・自身",
+    "activationConditions": "主将回復時と奇数ターン",
+    "description": "副将時は味方主将の回復を一部減らし同量を自身が回復。奇数ターンは敵2人に計略攻撃し、自身より知力が低い対象には追加攻撃。両方とも知力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "回復移転%": [
+        10,
+        20
+      ],
+      "計略%": [
+        45,
+        90
+      ],
+      "追加計略%": [
+        60,
+        120
+      ]
+    },
+    "general": "張譲",
+    "second": 81,
+    "level10Second": 82.5
+  },
+  {
+    "name": "青嚢",
+    "kana": "せいのう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "治療",
+    "target": "自軍2人",
+    "activationConditions": "開始後4ターン",
+    "description": "味方2人の統率を上げ、応急で被弾ごとに確率で回復。統率の増加量と回復率は知力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "統率": [
+        20,
+        40
+      ],
+      "応急確率%": [
+        50,
+        50
+      ],
+      "回復率%": [
+        48,
+        96
+      ]
+    },
+    "general": "華佗",
+    "second": 87,
+    "level10Second": 87.5
+  },
+  {
+    "name": "帷幄専権",
+    "kana": "いあくせんけん",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略複数",
+    "target": "敵2人・自身",
+    "activationConditions": "発動時",
+    "description": "戦闘終了まで心攻を重複獲得。敵2人に計略攻撃し、自身より武力が高い対象にはさらに計略攻撃。両方とも知力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        70,
+        70
+      ],
+      "心攻%": [
+        5,
+        5
+      ],
+      "計略%": [
+        64,
+        128
+      ],
+      "追加計略%": [
+        49,
+        98
+      ]
+    },
+    "general": "何氏",
+    "second": 91.5,
+    "level10Second": 92.5
+  },
+  {
+    "name": "羞花閉月",
+    "kana": "しゅうかへいげつ",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "制御",
+    "target": "敵単体",
+    "activationConditions": "発動時",
+    "description": "敵1人に自身の被害の一部を肩代わりさせる（知力依存）。敵の最高武力なら混乱、最高知力なら砕心、それ以外なら虚弱と回復無効を付与。持続1ターン。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        75
+      ],
+      "肩代わり%": [
+        12.5,
+        25
+      ]
+    },
+    "general": "貂蝉",
+    "second": 97,
+    "level10Second": 98
+  },
+  {
+    "name": "胡笳余音",
+    "kana": "こかよいん",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "治療",
+    "target": "自軍2人",
+    "activationConditions": "発動時",
+    "description": "味方2人を治療。自身と友軍1人に与ダメージ増加と被ダメージ軽減を独立判定で2ターン付与。治療と増減量は知力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "治療率%": [
+        61,
+        122
+      ],
+      "判定確率%": [
+        50,
+        50
+      ],
+      "与ダメージ増加%": [
+        13,
+        26
+      ],
+      "被害軽減%": [
+        13,
+        26
+      ]
+    },
+    "general": "蔡琰",
+    "second": 103,
+    "level10Second": 104
+  }
+]

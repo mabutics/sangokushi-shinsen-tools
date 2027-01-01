@@ -13,7 +13,7 @@ test('魏★5 名鑑40人の版・固有戦法・効果量',()=>{
   assert.ok(t.sources.includes(t.detailCapture.sourceId));
  }
  assert.equal(ts.filter(t=>t.detailCapture?.pending&&group.some(g=>g.inherentTacticId===t.id)).length,0);
- assert.equal(ts.filter(t=>t.description).length,327);
+ assert.equal(ts.filter(t=>t.description).length,350);
 });
 test('発動率とダメージ率を混同せず、画面外を補間しない',()=>{
  for(const [name,a,b] of [['金城湯池',35,45],['疾風二連',30,60],['暗渡陳倉',25,50]]){
@@ -37,5 +37,5 @@ test('再収録の出典・主将分岐・通常攻撃・偶数ターン',()=>{
  assert.deepEqual(get('経天緯地')['主将時心攻%'],[10,20]);
  assert.deepEqual(get('弱能制強')['計略率%'],[53,106]);
  assert.deepEqual(get('垂心万物')['回復率%'],[43,86]);
- assert.deepEqual(read('tactics-audit').partialDetails.map(t=>t.name).sort(),['雲聚影従']);
+ assert.deepEqual(read('tactics-audit').partialDetails.map(t=>t.name).sort(),[]);
 });

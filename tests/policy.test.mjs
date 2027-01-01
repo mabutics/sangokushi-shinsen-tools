@@ -14,10 +14,10 @@ test('過去の差異を維持し未解決のみを集計',()=>{
  assert.equal(conflicts.length,63);
  assert.equal(new Set(conflicts.map(c=>c.generalId)).size,47);
  assert.deepEqual(conflicts.filter(c=>c.resolution==='pending').map(c=>c.name+c.field).sort(),
- ['40Y呂布aptitudes.cavalry','40Y呂布aptitudes.spear','無双朱然reportedLevels.50.charm'].sort());
+ ['無双朱然reportedLevels.50.charm'].sort());
  assert.equal(conflicts.filter(c=>c.resolution==='resolved'&&c.field.startsWith('level50.')).length,22);
  assert.deepEqual(decisions({generals,sources,conflicts:conflicts.map(c=>({...c,resolution:c.previousResolution}))}),conflicts);
- assert.equal(read('validation-report').conflictCount,3);
+ assert.equal(read('validation-report').conflictCount,1);
 });
 test('使用可と継承は独立。保護対象の変更を拒否',()=>{
  const [r]=read('../master/revisions');
@@ -28,5 +28,16 @@ test('使用可と継承は独立。保護対象の変更を拒否',()=>{
    for(const change of [c,{...c,from:true,to:null},{...c,from:true,to:false},{...c,field:'id'}])
      assert.throws(()=>applyChange({tactics,sources},r,change));
  }
- assert.equal(read('history').history.length,3);
+ assert.equal(read('history').history.length,6);
+});
+
+test('再確認は値を変えず、旧資料と新しい根拠を保持',()=>{
+ const rows=conflicts.filter(c=>c.originalSelectedSource);
+ assert.deepEqual(rows.map(c=>c.basis[0].rank).sort(),[1,1,3]);
+ for(const c of rows){
+   assert.ok(c.observations.some(o=>o.sourceId===c.originalSelectedSource));
+   assert.equal(c.basis[0].sourceId,c.selectedSource);
+ }
+ const r=read('../master/revisions')[1];
+ assert.throws(()=>applyChange({generals,sources,conflicts},r,{...r.changes[0],to:'S'}));
 });

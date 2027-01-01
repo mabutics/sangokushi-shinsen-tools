@@ -20,8 +20,8 @@
   "inheritanceUnknown": 0,
   "tacticsVideo": 250,
   "tacticsScreen": 4,
-  "pending": 3,
-  "resolved": 60,
+  "pending": 1,
+  "resolved": 62,
   "formulaStatus": "provisional",
   "decisions": [
     {
@@ -63,14 +63,14 @@
     {
       "generalId": "g-jp-5-34-30-59-5442-5e03",
       "field": "aptitudes.cavalry",
-      "resolution": "pending",
-      "reason": "画面・ユーザーの確定根拠不足または同順位の矛盾"
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
     },
     {
       "generalId": "g-jp-5-34-30-59-5442-5e03",
       "field": "aptitudes.spear",
-      "resolution": "pending",
-      "reason": "画面・ユーザーの確定根拠不足または同順位の矛盾"
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
     },
     {
       "generalId": "g-jp-5-5178-97cb",

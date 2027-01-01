@@ -35,5 +35,61 @@
         "to": true
       }
     ]
+  },
+  {
+    "id": "jp-40y-20270102",
+    "region": "JP",
+    "effectiveOn": null,
+    "status": "game-screen",
+    "reason": "日本版の詳細画面で適性を確認。補正込みの能力は採用しない。",
+    "source": {
+      "id": "jp-40y-20270102",
+      "title": "日本版・40Y呂布 兵種適性",
+      "kind": "private-game",
+      "url": null,
+      "checkedOn": "2027-01-02"
+    },
+    "changes": [
+      {
+        "operation": "confirm",
+        "collection": "generals",
+        "id": "g-jp-5-34-30-59-5442-5e03",
+        "field": "aptitudes.cavalry",
+        "from": "A",
+        "to": "A"
+      },
+      {
+        "operation": "confirm",
+        "collection": "generals",
+        "id": "g-jp-5-34-30-59-5442-5e03",
+        "field": "aptitudes.spear",
+        "from": "S",
+        "to": "S"
+      }
+    ]
+  },
+  {
+    "id": "jp-zhuran-x-20270102",
+    "region": "JP",
+    "effectiveOn": null,
+    "status": "official-image",
+    "reason": "提供済みの攻略画像とユーザー提示の投稿URLを関連付け。ゲーム画面未確認。",
+    "source": {
+      "id": "jp-zhuran-x-20270102",
+      "title": "公式X・無双朱然の攻略画像（投稿URLは提供情報）",
+      "kind": "official",
+      "url": "https://x.com/ShinSen_SGS/status/1769604658576740414",
+      "checkedOn": "2027-01-02"
+    },
+    "changes": [
+      {
+        "operation": "confirm",
+        "collection": "generals",
+        "id": "g-jp-5-7121-53cc-6731-7136",
+        "field": "reportedLevels.50.charm",
+        "from": 123.51,
+        "to": 123.51
+      }
+    ]
   }
 ]

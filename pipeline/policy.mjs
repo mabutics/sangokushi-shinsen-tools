@@ -23,7 +23,7 @@ export function decisions({generals,sources,conflicts}){
     const fields=calc?['base.'+key,'growth.'+key]:[c.field];
     const proof=fields.map(field=>{
       const e=g.fieldEvidence[field];
-      const best=preferred(e.observations,sources);
+      const best=preferred(c.originalSelectedSource && !calc ? [...c.observations].reverse().concat(e.observations) : e.observations,sources);
       const current=field.split('.').reduce((v,k)=>v[k],g);
       if(best&&best.value!==current)throw Error('採用値と優先根拠が不一致 '+g.name+field);
       return best;

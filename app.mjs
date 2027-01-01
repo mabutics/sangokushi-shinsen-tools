@@ -1,11 +1,11 @@
-import {loadDictionary,globalRank} from './repository.mjs?v=1.26.0';
-import {inheritedFrom,tacticValue} from './core.mjs?v=1.26.0';
+import {loadDictionary,globalRank} from './repository.mjs?v=1.26.1';
+import {inheritedFrom,tacticValue} from './core.mjs?v=1.26.1';
 import {factionStyle} from './factions.mjs';
 import './theme.mjs';
-import {STATS,TROOPS,searchTactics,ability,filterGenerals,ranking,coverageReport} from './core.mjs?v=1.26.0';
+import {STATS,TROOPS,searchTactics,ability,filterGenerals,ranking,coverageReport} from './core.mjs?v=1.26.1';
 const $=id=>document.getElementById(id);
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
-import {displayLabel} from './effects.mjs?v=1.26.0';
+import {displayLabel} from './effects.mjs?v=1.26.1';
 const fmt=x=>x===null||x===undefined?'未確認':x.toFixed(2);
 const sourceLink=s=>{if(['private-game','provided-reference'].includes(s.kind))return el('span',s.title);const a=el('a',s.title);const url=new URL(s.url);if(url.protocol!=='https:')throw new Error('出典URL不正');a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';return a;};
 function badge(name){const n=el('span',name??'勢力未確認','faction-badge');n.setAttribute('style',factionStyle(name));return n;}

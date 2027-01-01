@@ -34,6 +34,25 @@ export function applyChange(db,revision,change){
   const {collection,id,field,from,to}=change;
   assert(region==='JP'&&reason?.trim()&&/^\d{4}-\d{2}-\d{2}$/.test(source.checkedOn));
   assert(effectiveOn===null||(/^\d{4}-\d{2}-\d{2}$/.test(effectiveOn)&&effectiveOn<=source.checkedOn),'予告は適用不可');
+  if(change.operation==='confirm'){
+    assert(collection==='generals'&&from===to&&to!=null);
+    const row=db.generals.find(g=>g.id===id);
+    const c=db.conflicts.find(c=>c.generalId===id&&c.field===field);
+    assert(row&&c&&c.selected===to&&row.fieldEvidence[field]);
+    assert.equal(field.split('.').reduce((v,k)=>v[k],row),to);
+    assert(source.checkedOn>=row.checkedOn&&db.sources.includes(source));
+    assert((source.kind==='private-game'&&status==='game-screen')||
+      (source.kind==='official'&&status==='official-image'&&source.url));
+    assert(!c.observations.some(o=>o.sourceId===source.id));
+    const before={selected:c.selected,selectedSource:c.selectedSource};
+    c.observations=[...c.observations];
+    c.observations.push({sourceId:source.id,value:to,region,status,checkedOn:source.checkedOn,sourceName:row.name});
+    if(c.observations.every(o=>priority(o,db.sources)>=priority({status},db.sources))){
+      c.originalSelectedSource??=c.selectedSource;
+      c.selectedSource=source.id;
+    }
+    return before;
+  }
   if(change.operation==='add'){
     assert(['generals','tactics'].includes(collection)&&from===null&&id===to.id);
     assert(/^[gt]-[a-z0-9-]+$/.test(id)&&id.startsWith(collection==='generals'?'g-':'t-'));

@@ -1,6 +1,6 @@
 # 三國志 真戦 攻略支援ツール
 
-[公開アプリ](https://mabutics.github.io/sangokushi-shinsen-tools/) ｜ 1.26.0 ベータ ｜ 日本版・非公式
+[公開アプリ](https://mabutics.github.io/sangokushi-shinsen-tools/) ｜ 1.26.1 ベータ ｜ 日本版・非公式
 
 武将を漢字・かな・戦法名で検索し、Lv.1～50の能力と順位を比較できます。事件戦法タブでは戦法名・タイプから効果を確認できます。参考名簿263人、戦法402件（うち事件52件）。日本版全体の母数は未確定です。
 

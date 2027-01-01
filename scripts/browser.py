@@ -18,5 +18,5 @@ with sync_playwright() as p:
   assert a.locator('#event-results details').count()==0
   a.click('[data-view=quality]')
   assert '戦法詳細の未確認 0件' in a.inner_text('#quality')
-  assert '解決済み 60件 / 要確認 3件' in a.inner_text('#quality')
+  assert '解決済み 62件 / 要確認 1件' in a.inner_text('#quality')
   assert not errors, errors

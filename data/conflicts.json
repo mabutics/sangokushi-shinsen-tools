@@ -224,7 +224,7 @@
     "name": "40Y呂布",
     "field": "aptitudes.cavalry",
     "selected": "A",
-    "selectedSource": "jp-x-40y",
+    "selectedSource": "jp-40y-20270102",
     "observations": [
       {
         "value": "S",
@@ -241,16 +241,25 @@
         "region": "JP",
         "status": "official-image",
         "sourceName": "40Y呂布"
+      },
+      {
+        "sourceId": "jp-40y-20270102",
+        "value": "A",
+        "region": "JP",
+        "status": "game-screen",
+        "checkedOn": "2027-01-02",
+        "sourceName": "40Y呂布"
       }
     ],
-    "resolution": "pending",
+    "resolution": "resolved",
+    "originalSelectedSource": "jp-x-40y",
     "previousResolution": "pending",
-    "reason": "画面・ユーザーの確定根拠不足または同順位の矛盾",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
     "basis": [
       {
-        "sourceId": "jp-x-40y",
-        "checkedOn": "2027-01-01",
-        "rank": 3
+        "sourceId": "jp-40y-20270102",
+        "checkedOn": "2027-01-02",
+        "rank": 1
       }
     ]
   },
@@ -259,7 +268,7 @@
     "name": "40Y呂布",
     "field": "aptitudes.spear",
     "selected": "S",
-    "selectedSource": "jp-x-40y",
+    "selectedSource": "jp-40y-20270102",
     "observations": [
       {
         "value": "A",
@@ -276,16 +285,25 @@
         "region": "JP",
         "status": "official-image",
         "sourceName": "40Y呂布"
+      },
+      {
+        "sourceId": "jp-40y-20270102",
+        "value": "S",
+        "region": "JP",
+        "status": "game-screen",
+        "checkedOn": "2027-01-02",
+        "sourceName": "40Y呂布"
       }
     ],
-    "resolution": "pending",
+    "resolution": "resolved",
+    "originalSelectedSource": "jp-x-40y",
     "previousResolution": "pending",
-    "reason": "画面・ユーザーの確定根拠不足または同順位の矛盾",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
     "basis": [
       {
-        "sourceId": "jp-x-40y",
-        "checkedOn": "2027-01-01",
-        "rank": 3
+        "sourceId": "jp-40y-20270102",
+        "checkedOn": "2027-01-02",
+        "rank": 1
       }
     ]
   },
@@ -587,7 +605,7 @@
     "name": "無双朱然",
     "field": "reportedLevels.50.charm",
     "selected": 123.51,
-    "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136",
+    "selectedSource": "jp-zhuran-x-20270102",
     "observations": [
       {
         "value": 113.51,
@@ -604,15 +622,24 @@
         "region": "JP",
         "status": "official-image",
         "sourceName": "無双朱然"
+      },
+      {
+        "sourceId": "jp-zhuran-x-20270102",
+        "value": 123.51,
+        "region": "JP",
+        "status": "official-image",
+        "checkedOn": "2027-01-02",
+        "sourceName": "無双朱然"
       }
     ],
     "resolution": "pending",
+    "originalSelectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136",
     "previousResolution": "pending",
     "reason": "画面・ユーザーの確定根拠不足または同順位の矛盾",
     "basis": [
       {
-        "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136",
-        "checkedOn": "2027-01-01",
+        "sourceId": "jp-zhuran-x-20270102",
+        "checkedOn": "2027-01-02",
         "rank": 3
       }
     ]

@@ -41,7 +41,61 @@
       "from": null,
       "to": true,
       "before": null
+    },
+    {
+      "revision": "jp-40y-20270102",
+      "sourceId": "jp-40y-20270102",
+      "checkedOn": "2027-01-02",
+      "effectiveOn": null,
+      "region": "JP",
+      "reason": "日本版の詳細画面で適性を確認。補正込みの能力は採用しない。",
+      "operation": "confirm",
+      "collection": "generals",
+      "id": "g-jp-5-34-30-59-5442-5e03",
+      "field": "aptitudes.cavalry",
+      "from": "A",
+      "to": "A",
+      "before": {
+        "selected": "A",
+        "selectedSource": "jp-x-40y"
+      }
+    },
+    {
+      "revision": "jp-40y-20270102",
+      "sourceId": "jp-40y-20270102",
+      "checkedOn": "2027-01-02",
+      "effectiveOn": null,
+      "region": "JP",
+      "reason": "日本版の詳細画面で適性を確認。補正込みの能力は採用しない。",
+      "operation": "confirm",
+      "collection": "generals",
+      "id": "g-jp-5-34-30-59-5442-5e03",
+      "field": "aptitudes.spear",
+      "from": "S",
+      "to": "S",
+      "before": {
+        "selected": "S",
+        "selectedSource": "jp-x-40y"
+      }
+    },
+    {
+      "revision": "jp-zhuran-x-20270102",
+      "sourceId": "jp-zhuran-x-20270102",
+      "checkedOn": "2027-01-02",
+      "effectiveOn": null,
+      "region": "JP",
+      "reason": "提供済みの攻略画像とユーザー提示の投稿URLを関連付け。ゲーム画面未確認。",
+      "operation": "confirm",
+      "collection": "generals",
+      "id": "g-jp-5-7121-53cc-6731-7136",
+      "field": "reportedLevels.50.charm",
+      "from": 123.51,
+      "to": 123.51,
+      "before": {
+        "selected": 123.51,
+        "selectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136"
+      }
     }
   ],
-  "checksum": "24ecc6e872bf25e61459fd47efea9c1782cc672fb9ae5a7663737e6591984347"
+  "checksum": "b70db05e80de7555348a3823e106a6aa0cf79b00b42f8d80e5ac8f971242fc41"
 }

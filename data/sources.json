@@ -822,5 +822,19 @@
     "kind": "private-game",
     "url": null,
     "checkedOn": "2027-01-02"
+  },
+  {
+    "id": "jp-40y-20270102",
+    "title": "日本版・40Y呂布 兵種適性",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-02"
+  },
+  {
+    "id": "jp-zhuran-x-20270102",
+    "title": "公式X・無双朱然の攻略画像（投稿URLは提供情報）",
+    "kind": "official",
+    "url": "https://x.com/ShinSen_SGS/status/1769604658576740414",
+    "checkedOn": "2027-01-02"
   }
 ]

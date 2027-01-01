@@ -1,0 +1,757 @@
+[
+  {
+    "general": "SP孫堅",
+    "second": 3,
+    "level10Second": 4,
+    "name": "敵兵掃討",
+    "kana": "てきへいそうとう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "activationConditions": "友軍が機能性強化を獲得時",
+    "target": "友軍",
+    "description": "統率依存の確率で強化を1ターン延長。主将時は確率上昇。3回発動ごとに友軍1人を損失兵力に応じて回復し、知力が武力を上回れば心攻、それ以外なら離反を1ターン付与。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "延長確率%": [
+        17.5,
+        35
+      ],
+      "主将延長確率%": [
+        20,
+        40
+      ],
+      "回復率%": [
+        20,
+        40
+      ],
+      "心攻または離反%": [
+        5,
+        10
+      ]
+    }
+  },
+  {
+    "general": "SP呂蒙",
+    "second": 8.5,
+    "level10Second": 9,
+    "name": "遡江揺櫓",
+    "kana": "そこうようろ",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "制御",
+    "activationConditions": "毎ターン・与被ダメージ時",
+    "target": "自身・敵単体",
+    "description": "毎ターン確率で自身の弱体を解除（主将時は確率上昇）。与ダメージ時は確率で無作為の敵1人に砕心か恐慌を1ターン付与（毎ターン最大1回）。被弾時は確率で対応する種類のダメージを敵1人に与える（対応属性依存）。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "解除確率%": [
+        25,
+        50
+      ],
+      "制御確率%": [
+        17.5,
+        35
+      ],
+      "反撃確率%": [
+        30,
+        60
+      ],
+      "ダメージ率%": [
+        25,
+        50
+      ],
+      "主将解除加算%": [
+        5,
+        10
+      ]
+    }
+  },
+  {
+    "general": "孫尚香",
+    "second": 13.5,
+    "level10Second": 14.5,
+    "name": "弓腰姫",
+    "kana": "きゅうようき",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "兵刃単体",
+    "activationConditions": "通常攻撃前",
+    "target": "敵単体・自身",
+    "description": "敵1人に兵刃攻撃。有益な機能性状態があれば状態数に応じて兵刃倍率を加算し、武力も上げる。発動後に付いた有益な機能性状態だけを数え、最大5重。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "兵刃%": [
+        61,
+        122
+      ],
+      "状態毎加算%": [
+        10,
+        20
+      ],
+      "武力": [
+        9,
+        18
+      ]
+    }
+  },
+  {
+    "general": "張紘",
+    "second": 17.5,
+    "level10Second": 18.5,
+    "name": "和気生財",
+    "kana": "わきせいざい",
+    "rank": "S",
+    "type": "内政",
+    "effectCategory": "内政",
+    "activationConditions": "税務官任命時",
+    "target": "自身",
+    "description": "銅貨の生産量を増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "銅貨増加%": [
+        1.5,
+        3
+      ]
+    }
+  },
+  {
+    "general": "張昭",
+    "second": 20.5,
+    "level10Second": 21,
+    "name": "経世済民",
+    "kana": "けいせいさいみん",
+    "rank": "S",
+    "type": "内政",
+    "effectCategory": "内政",
+    "activationConditions": "主政官任命時",
+    "target": "自身",
+    "description": "全資源の産出量を増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "資源増加%": [
+        1.3,
+        2.5
+      ]
+    }
+  },
+  {
+    "general": "陸遜",
+    "second": 24,
+    "level10Second": 25,
+    "name": "火焼連営",
+    "kana": "かしょうれんえい",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略単体",
+    "activationConditions": "発動時",
+    "target": "敵単体・敵全体",
+    "description": "無作為に2～3回、敵1人に3ターンの燃焼を付与（主将時強化）。既に燃焼中なら敵全体に計略攻撃し別の敵を燃焼させる。各ダメージは知力依存。同ターンに2回焼き払われた燃焼対象は30%で1ターン恐慌。",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "燃焼%": [
+        41,
+        82
+      ],
+      "主将燃焼%": [
+        49,
+        98
+      ],
+      "全体計略%": [
+        31,
+        62
+      ],
+      "恐慌確率%": [
+        30,
+        30
+      ]
+    }
+  },
+  {
+    "general": "SP歩練師",
+    "second": 27.5,
+    "level10Second": 28,
+    "name": "賢淑の徳",
+    "kana": "けんしゅくのとく",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "activationConditions": "戦闘中・3ターン目以降",
+    "target": "自軍主将・敵単体",
+    "description": "主将の機能性状態の種類ごとに主将の知力と統率が上昇。3ターン目から毎ターン確率で敵1人に状態数に比例した計略攻撃を1回行う。能力上昇と判定は知力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "種類毎上昇%": [
+        1.5,
+        3
+      ],
+      "攻撃確率%": [
+        25,
+        50
+      ],
+      "状態毎計略%": [
+        12.5,
+        25
+      ]
+    }
+  },
+  {
+    "general": "SP周瑜",
+    "second": 30,
+    "level10Second": 30.5,
+    "name": "江天長焔",
+    "kana": "こうてんちょうえん",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "計略単体",
+    "activationConditions": "毎ターン開始時・自身の行動時",
+    "target": "敵全体・敵単体",
+    "description": "ターン開始時に敵全体に長焔を1層付与。燃焼か水溺中なら50%でさらに1層追加。層ごとに被計略ダメージ増加。自身の番に無作為の敵1人に知力依存の計略攻撃。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "追加確率%": [
+        50,
+        50
+      ],
+      "層毎増加%": [
+        2,
+        4
+      ],
+      "計略%": [
+        50,
+        100
+      ]
+    }
+  },
+  {
+    "general": "馬忠",
+    "second": 35.5,
+    "level10Second": 36,
+    "name": "暗箭難防",
+    "kana": "あんせんなんぼう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃複数",
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "兵刃攻撃後、速度依存の確率で敵1人を2ターン捕獲（消去不可）。行動・ダメージ付与・指揮とパッシブの使用・回復・味方からの選択が不能。捕獲は同時に1人まで。既に捕獲中なら代わりに兵刃攻撃。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃%": [
+        130,
+        260
+      ],
+      "捕獲確率%": [
+        30,
+        60
+      ],
+      "代替兵刃%": [
+        265,
+        530
+      ]
+    }
+  },
+  {
+    "general": "凌統",
+    "second": 40.5,
+    "level10Second": 41,
+    "name": "国士将風",
+    "kana": "こくししょうふう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "activationConditions": "開始から3ターン",
+    "target": "自身・友軍単体",
+    "description": "自身と友軍1人に先攻と必中を付与し、速度に応じて与ダメージを上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "与ダメージ増加%": [
+        10,
+        20
+      ]
+    }
+  },
+  {
+    "general": "魯粛",
+    "second": 42.5,
+    "level10Second": 43,
+    "name": "済貧施恵",
+    "kana": "さいびんしけい",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "activationConditions": "2～5ターン目",
+    "target": "自軍主将・最低兵力の自軍単体",
+    "description": "2ターン目に自身の属性の一部を主将へ移す。3～5ターン目は兵力最低の味方1人を回復し、被ダメージを1ターン軽減。回復と軽減は知力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "属性移譲%": [
+        20,
+        40
+      ],
+      "回復率%": [
+        142,
+        284
+      ],
+      "軽減%": [
+        13,
+        26
+      ]
+    }
+  },
+  {
+    "general": "孫権",
+    "second": 44.5,
+    "level10Second": 45,
+    "name": "坐断東南",
+    "kana": "ざだんとうなん",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "activationConditions": "自身または友軍1人の通常攻撃時",
+    "target": "自身",
+    "description": "確率で連撃・洞察・先攻・必中・破陣から異なる状態を優先して無作為に1つ得る（2ターン）。主将時は初ターンの行動前にも確率で連撃・洞察・必中から1つ得る（1ターン）。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "normalAttackChancePercent": [
+        37.5,
+        75
+      ],
+      "leaderInitialChancePercent": [
+        37.5,
+        75
+      ]
+    }
+  },
+  {
+    "general": "甘寧",
+    "second": 48,
+    "level10Second": 48.5,
+    "name": "錦帆百翎",
+    "kana": "きんぱんひゃくれい",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "activationConditions": "戦闘中",
+    "target": "自身・友軍2人",
+    "description": "会心率と会心ダメージを上げる（会心発生時の兵刃ダメージ増加は100%）。主将時は友軍2人の会心率・会心ダメージ・離反も強化。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "会心率%": [
+        25,
+        50
+      ],
+      "会心ダメージ%": [
+        15,
+        30
+      ],
+      "友軍会心率%": [
+        5,
+        10
+      ],
+      "友軍会心ダメージ%": [
+        7.5,
+        15
+      ],
+      "友軍離反%": [
+        7.5,
+        15
+      ]
+    }
+  },
+  {
+    "general": "周泰",
+    "second": 51,
+    "level10Second": 51.5,
+    "name": "肉身鉄壁",
+    "kana": "にくしんてっぺき",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "activationConditions": "戦闘中",
+    "target": "友軍",
+    "description": "友軍の被害の一部を肩代わりし、主将分は割合が高い。引き受けた兵刃ダメージを統率に応じ軽減。兵力70%以上の友軍は統率依存で与ダメージ上昇。主将が孫権なら上昇幅が増す。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "肩代わり%": [
+        15,
+        30
+      ],
+      "主将分%": [
+        30,
+        60
+      ],
+      "与ダメージ増加%": [
+        12,
+        18
+      ],
+      "孫権主将時%": [
+        20,
+        30
+      ]
+    }
+  },
+  {
+    "general": "呂蒙",
+    "second": 54,
+    "level10Second": 54.5,
+    "name": "白衣渡江",
+    "kana": "びゃくえとこう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "制御",
+    "activationConditions": "初ターン・与ダメージ時",
+    "target": "自軍全体・敵単体",
+    "description": "初ターンに自軍全員が防御を1回獲得。兵刃ダメージ時は確率で敵1人に封印を2ターン、計略ダメージ時は確率で敵1人に砕心を1ターン付与。各効果は毎ターン1回まで。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "封印確率%": [
+        25,
+        50
+      ],
+      "砕心確率%": [
+        25,
+        50
+      ]
+    }
+  },
+  {
+    "general": "太史慈",
+    "second": 57,
+    "level10Second": 57.5,
+    "name": "神射",
+    "kana": "しんしゃ",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "activationConditions": "戦闘中・通常攻撃時",
+    "target": "自身・通常攻撃対象",
+    "description": "連撃により毎ターン2回通常攻撃する。攻撃対象の統率と武力を2ターン下げる（累積可）。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "統率と武力低下": [
+        5,
+        25
+      ]
+    }
+  },
+  {
+    "general": "孫堅",
+    "second": 59.5,
+    "level10Second": 60,
+    "name": "江東猛虎",
+    "kana": "こうとうもうこ",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "制御",
+    "activationConditions": "発動時",
+    "target": "敵2人・自身",
+    "description": "兵刃攻撃と2ターンの挑発を与える。主将時は武力に応じて通常攻撃による被ダメージを2ターン軽減。",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "兵刃%": [
+        63,
+        126
+      ],
+      "主将軽減%": [
+        10,
+        20
+      ]
+    }
+  },
+  {
+    "general": "陸抗",
+    "second": 61.5,
+    "level10Second": 62,
+    "name": "籌策帷幕",
+    "kana": "ちゅうさくいばく",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "援護",
+    "activationConditions": "戦闘中",
+    "target": "自軍主将",
+    "description": "主将の心攻と鬼謀の発生率を知力依存で上げ、鬼謀ダメージも強化。心攻は計略ダメージに応じ回復し、鬼謀は計略ダメージが100%増える。副将時は主将の被害の一部も肩代わり。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "心攻%": [
+        7,
+        14
+      ],
+      "鬼謀率%": [
+        7,
+        14
+      ],
+      "鬼謀ダメージ増加%": [
+        20,
+        20
+      ],
+      "肩代わり%": [
+        15,
+        30
+      ]
+    }
+  },
+  {
+    "general": "周瑜",
+    "second": 65.5,
+    "level10Second": 66,
+    "name": "神火計",
+    "kana": "しんかけい",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "計略複数",
+    "activationConditions": "自身のアクティブ発動時",
+    "target": "敵全体",
+    "description": "確率で知力依存の全体計略攻撃。燃焼中の敵には知力と双方の知力差に応じ追加計略攻撃。主将時は計略ダメージ後に確率で1ターンの燃焼（知力依存）を付与。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "攻撃確率%": [
+        40,
+        80
+      ],
+      "全体計略%": [
+        34,
+        68
+      ],
+      "追加計略%": [
+        34,
+        34
+      ],
+      "主将燃焼確率%": [
+        25,
+        50
+      ],
+      "燃焼%": [
+        34,
+        34
+      ]
+    }
+  },
+  {
+    "general": "黄蓋",
+    "second": 70,
+    "level10Second": 70.5,
+    "name": "苦肉計",
+    "kana": "くにくけい",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "制御",
+    "activationConditions": "発動時",
+    "target": "自身・敵単体",
+    "description": "自身が兵刃ダメージを受け、敵1人を燃焼（知力依存）と混乱にし、自身の被兵刃ダメージも軽減。状態と軽減は2ターン。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "自傷%": [
+        40,
+        40
+      ],
+      "燃焼%": [
+        61,
+        122
+      ],
+      "軽減%": [
+        15,
+        30
+      ]
+    }
+  },
+  {
+    "general": "程普",
+    "second": 72.5,
+    "level10Second": 73,
+    "name": "勇烈持重",
+    "kana": "ゆうれつじちょう",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "activationConditions": "被弾時・毎ターン1回まで",
+    "target": "自身・敵単体",
+    "description": "確率で自身の弱体を解除し、敵1人に1ターンの恐慌を付与。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "判定確率%": [
+        20,
+        35
+      ]
+    }
+  },
+  {
+    "general": "孫策",
+    "second": 75,
+    "level10Second": 75.5,
+    "name": "江東小覇王",
+    "kana": "こうとうしょうはおう",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "activationConditions": "毎ターン",
+    "target": "敵単体・自軍単体",
+    "description": "武力依存の確率で敵1人を兵刃攻撃し、自軍の最低兵力武将を武力依存で回復。主将なら2ターン目まで敵1人の被ダメージも増加。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "判定確率%": [
+        25,
+        50
+      ],
+      "兵刃%": [
+        96,
+        192
+      ],
+      "回復率%": [
+        28,
+        56
+      ],
+      "被ダメージ増加%": [
+        15,
+        30
+      ]
+    }
+  },
+  {
+    "general": "諸葛恪",
+    "second": 79.5,
+    "level10Second": 80,
+    "name": "揮兵謀勝",
+    "kana": "きへいぼうしょう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "activationConditions": "自軍の防御消費・期限切れ時と最初の3ターン",
+    "target": "自軍・敵単体",
+    "description": "防御が消費されるたび味方1人を知力依存で回復。未消費で切れると自軍最高武力の1人が敵1人に兵刃攻撃。最初の3ターンは毎ターン知力依存の確率で自軍2～3人に防御1回を1ターン付与（主将時は確率上昇）。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "回復率%": [
+        47,
+        94
+      ],
+      "兵刃%": [
+        47,
+        94
+      ],
+      "防御確率%": [
+        30,
+        60
+      ],
+      "主将防御確率%": [
+        35,
+        70
+      ]
+    }
+  },
+  {
+    "general": "大喬",
+    "second": 83,
+    "level10Second": 83.5,
+    "name": "国色",
+    "kana": "こくしょく",
+    "rank": "S",
+    "type": "内政",
+    "effectCategory": "内政",
+    "activationConditions": "貿易官任命時",
+    "target": "自身",
+    "description": "貿易率を上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "貿易率上昇%": [
+        1.5,
+        3
+      ]
+    }
+  },
+  {
+    "general": "小喬",
+    "second": 86,
+    "level10Second": 86.5,
+    "name": "天香",
+    "kana": "てんこう",
+    "rank": "S",
+    "type": "内政",
+    "effectCategory": "内政",
+    "activationConditions": "内政",
+    "target": "自身",
+    "description": "自身の魅力を高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "魅力上昇%": [
+        13.5,
+        27
+      ]
+    }
+  }
+]

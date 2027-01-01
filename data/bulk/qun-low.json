@@ -1,0 +1,472 @@
+[
+  {
+    "general": "胡車児",
+    "name": "驍健神脚",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 2.5,
+    "level10Second": 4,
+    "activationConditions": "発動時",
+    "target": "敵単体・自身",
+    "description": "敵を1ターン封印し、自身は2ターン必中を得る。既に封印中の敵には速度依存の兵刃ダメージを与える。",
+    "endpoints": {
+      "activationRatePercent": [
+        25,
+        45
+      ],
+      "兵刃ダメージ率%": [
+        156,
+        156
+      ]
+    }
+  },
+  {
+    "general": "逢紀",
+    "name": "腹背受敵",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 7,
+    "level10Second": 8.5,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "自身と敵軍で最も知力が高い武将がそれぞれ敵1人に知力依存の計略攻撃を行う。",
+    "endpoints": {
+      "activationRatePercent": [
+        45,
+        45
+      ],
+      "計略ダメージ率%": [
+        59,
+        118
+      ]
+    }
+  },
+  {
+    "general": "紀霊",
+    "name": "威武堂々",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 10.5,
+    "level10Second": 11.5,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "2ターン挑発か封印を付与し、確率でこの戦法を再発動する。",
+    "endpoints": {
+      "activationRatePercent": [
+        30,
+        45
+      ],
+      "再発動率%": [
+        37.5,
+        75
+      ]
+    }
+  },
+  {
+    "general": "張繍",
+    "name": "暗中飛躍",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 13.5,
+    "level10Second": 14.5,
+    "activationConditions": "1ターン準備",
+    "target": "敵主将",
+    "description": "敵の主将を狙って兵刃攻撃する。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃ダメージ率%": [
+        136,
+        272
+      ]
+    }
+  },
+  {
+    "general": "郭汜",
+    "name": "専横略奪",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 16,
+    "level10Second": 17,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "毎回対象を選び直して2回兵刃攻撃する。恐慌中の相手には2ターン回復無効を付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        45,
+        45
+      ],
+      "兵刃ダメージ率%": [
+        51,
+        102
+      ]
+    }
+  },
+  {
+    "general": "張魯",
+    "name": "養馬有道",
+    "rank": "A",
+    "type": "内政",
+    "second": 20,
+    "level10Second": 21,
+    "activationConditions": "調馬官に委任",
+    "target": "調馬材料",
+    "description": "調馬に使う材料を節約する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "材料削減率%": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "general": "韓遂",
+    "name": "暗蔵玄機",
+    "rank": "A",
+    "type": "突撃",
+    "second": 23,
+    "level10Second": 24,
+    "activationConditions": "通常攻撃後",
+    "target": "通常攻撃の対象",
+    "description": "兵刃で追撃し、相手が敵主将なら知力依存の計略攻撃を追加する。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "兵刃ダメージ率%": [
+        72,
+        144
+      ],
+      "計略ダメージ率%": [
+        46,
+        92
+      ]
+    }
+  },
+  {
+    "general": "張燕",
+    "name": "勇壮飛燕",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 25.5,
+    "level10Second": 26.5,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "敵1人に2〜4回の兵刃攻撃を行う。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "兵刃ダメージ率%": [
+        42,
+        84
+      ]
+    }
+  },
+  {
+    "general": "張曼成",
+    "name": "神上使",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 28.5,
+    "level10Second": 29.5,
+    "activationConditions": "1ターン準備",
+    "target": "敵全体",
+    "description": "武力に応じた潰走を敵全員に2ターン付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "潰走ダメージ率%": [
+        34,
+        68
+      ]
+    }
+  },
+  {
+    "general": "李傕",
+    "name": "暴政劫掠",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 31,
+    "level10Second": 32,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "兵刃攻撃し、1ターン恐慌を付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃ダメージ率%": [
+        86,
+        172
+      ]
+    }
+  },
+  {
+    "general": "審配",
+    "name": "座守孤城",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 35,
+    "level10Second": 36,
+    "activationConditions": "発動時",
+    "target": "自軍2人",
+    "description": "知力に応じて味方2人の兵力を回復する。",
+    "endpoints": {
+      "activationRatePercent": [
+        45,
+        45
+      ],
+      "回復率%": [
+        58,
+        116
+      ]
+    }
+  },
+  {
+    "general": "張梁",
+    "name": "一挙殲滅",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 37.5,
+    "level10Second": 38.5,
+    "activationConditions": "1ターン準備",
+    "target": "敵単体",
+    "description": "兵刃攻撃し、対象が砂嵐状態なら2ターン混乱させる。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "兵刃ダメージ率%": [
+        167.5,
+        335
+      ]
+    }
+  },
+  {
+    "general": "馬鉄",
+    "name": "相馬眼",
+    "rank": "A",
+    "type": "内政",
+    "second": 40.5,
+    "level10Second": 41.5,
+    "activationConditions": "調馬官に委任",
+    "target": "調馬",
+    "description": "良馬が産出される確率を高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "良馬産出率上昇%": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "general": "郭図",
+    "name": "進言",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 43,
+    "level10Second": 44,
+    "activationConditions": "発動時",
+    "target": "友軍単体",
+    "description": "2ターン友軍1人のアクティブ戦法発動率と知力を上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "アクティブ発動率上昇%": [
+        4,
+        8
+      ],
+      "知力上昇": [
+        20,
+        40
+      ]
+    }
+  },
+  {
+    "general": "管亥",
+    "name": "天下大吉",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 46,
+    "level10Second": 47,
+    "activationConditions": "発動時",
+    "target": "自身",
+    "description": "2ターン洞察と離反を得る。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "離反率%": [
+        21,
+        42
+      ]
+    }
+  },
+  {
+    "general": "張宝",
+    "name": "妖術",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 50,
+    "level10Second": 51,
+    "activationConditions": "1ターン準備",
+    "target": "敵全体・自身",
+    "description": "敵全員に知力依存の砂嵐を付与し、自身は防御を1回分得る。持続は2ターン。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "砂嵐ダメージ率%": [
+        36,
+        72
+      ]
+    }
+  },
+  {
+    "general": "宋憲",
+    "name": "践踏",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 53,
+    "level10Second": 54,
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "敵2人を兵刃で攻撃する。",
+    "endpoints": {
+      "activationRatePercent": [
+        30,
+        30
+      ],
+      "兵刃ダメージ率%": [
+        77.5,
+        155
+      ]
+    }
+  },
+  {
+    "general": "潘鳳",
+    "name": "大斧上将",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 55.5,
+    "level10Second": 56.5,
+    "activationConditions": "発動時",
+    "target": "敵最高武力の武将・自身",
+    "description": "敵の武力が最も高い武将を兵刃攻撃し、自身は1ターン破陣を得る。",
+    "endpoints": {
+      "activationRatePercent": [
+        25,
+        25
+      ],
+      "兵刃ダメージ率%": [
+        123,
+        246
+      ]
+    }
+  },
+  {
+    "general": "死士",
+    "name": "勇武",
+    "rank": "D",
+    "type": "パッシブ",
+    "second": 58.5,
+    "level10Second": 59.5,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "自身の武力を高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "武力上昇": [
+        8.5,
+        17
+      ]
+    }
+  },
+  {
+    "general": "衛兵",
+    "name": "固陣",
+    "rank": "D",
+    "type": "パッシブ",
+    "second": 61,
+    "level10Second": 62.5,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "自身の統率を高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "統率上昇": [
+        8.5,
+        17
+      ]
+    }
+  },
+  {
+    "general": "遊騎兵",
+    "name": "迅速",
+    "rank": "D",
+    "type": "パッシブ",
+    "second": 65,
+    "level10Second": 66.5,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "自身の速度を高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "速度上昇": [
+        8.5,
+        17
+      ]
+    }
+  },
+  {
+    "general": "兵長",
+    "name": "勇武",
+    "rank": "D",
+    "type": "パッシブ",
+    "second": 68,
+    "level10Second": 69.5,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "自身の武力を高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "武力上昇": [
+        8.5,
+        17
+      ]
+    }
+  }
+]

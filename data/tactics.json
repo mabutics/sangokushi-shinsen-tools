@@ -600,20 +600,42 @@
   {
     "id": "t-0005-b",
     "name": "臥薪嘗胆",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.45,
+    "activationConditions": "発動時",
+    "target": "敵2人",
+    "description": "兵刃攻撃に加え確率で1ターン恐慌を付与。自身の連撃・洞察・先攻・必中・破陣の状態数に応じて付与率が上がる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          45,
+          45
+        ],
+        "兵刃%": [
+          48,
+          96
+        ],
+        "基本恐慌確率%": [
+          25,
+          25
+        ],
+        "状態毎加算%": [
+          5,
+          10
+        ]
+      }
+    },
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
       "src-g-0005",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0005-b-r1",
     "applicability": {
       "region": "JP",
@@ -622,7 +644,20 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "名称と継承関係のみ確認"
+    "verification": "呉★5継承（2027-01-01）孫権 Lv.1 35秒・Lv.10 36秒",
+    "kana": "がしんしょうたん",
+    "effectCategory": "兵刃複数",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-0005",
+      "second": 35,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 36
+      }
+    }
   },
   {
     "id": "t-0006-a",
@@ -1313,20 +1348,38 @@
   {
     "id": "t-0011-b",
     "name": "風助火勢",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.5,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "計略攻撃を行い、対象が燃焼中なら追加の計略攻撃。いずれも知力依存。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          50,
+          50
+        ],
+        "計略%": [
+          77,
+          154
+        ],
+        "燃焼時追加%": [
+          114,
+          228
+        ]
+      }
+    },
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
       "src-g-0011",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0011-b-r1",
     "applicability": {
       "region": "JP",
@@ -1335,7 +1388,33 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "名称と継承関係のみ確認"
+    "verification": "呉★5継承（2027-01-01）周瑜 Lv.1 53秒・Lv.10 53.5秒／黄蓋 Lv.1 56秒・Lv.10 56.5秒",
+    "kana": "ふうじょかせい",
+    "effectCategory": "計略単体",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-0011",
+      "second": 53,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 53.5
+      }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-wu-inherited-20270101",
+        "generalId": "g-jp-5-9ec4-84cb",
+        "second": 56,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-wu-inherited-20270101",
+          "level": 10,
+          "second": 56.5
+        }
+      }
+    ]
   },
   {
     "id": "t-0012-a",
@@ -1415,20 +1494,38 @@
   {
     "id": "t-0012-b",
     "name": "燎原之火",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.35,
+    "activationConditions": "1ターン準備",
+    "target": "敵全体",
+    "description": "火攻に続き2ターンの燃焼を付与。両方とも知力依存。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "火攻%": [
+          51,
+          102
+        ],
+        "燃焼%": [
+          36,
+          72
+        ]
+      }
+    },
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
       "src-g-0012",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0012-b-r1",
     "applicability": {
       "region": "JP",
@@ -1437,7 +1534,20 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "名称と継承関係のみ確認"
+    "verification": "呉★5継承（2027-01-01）陸遜 Lv.1 18.5秒・Lv.10 19秒",
+    "kana": "りょうげんのひ",
+    "effectCategory": "計略複数",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-0012",
+      "second": 18.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 19
+      }
+    }
   },
   {
     "id": "t-0013-a",
@@ -1530,7 +1640,8 @@
     "sources": [
       "src-g-0013",
       "jp-tactics-20270101",
-      "jp-wei-inherited-20270101"
+      "jp-wei-inherited-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-0013-b-r1",
@@ -1541,7 +1652,7 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "魏★5継承（2027-01-01）典韋 Lv.1 102.5秒・Lv.10 104秒",
+    "verification": "魏★5継承（2027-01-01）典韋 Lv.1 102.5秒・Lv.10 104秒／呉★5継承（2027-01-01）太史慈 Lv.1 46秒・Lv.10 46.5秒",
     "kana": "せっしょうぎょぶ",
     "effectCategory": "強化",
     "detailCapture": {
@@ -1554,7 +1665,20 @@
         "level": 10,
         "second": 104
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-wu-inherited-20270101",
+        "generalId": "g-0013",
+        "second": 46,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-wu-inherited-20270101",
+          "level": 10,
+          "second": 46.5
+        }
+      }
+    ]
   },
   {
     "id": "t-0014-a",
@@ -12232,92 +12356,231 @@
   {
     "id": "t-jp-8d74-6e6f-8e0f-706b",
     "name": "赴湯踏火",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "指揮",
+    "activationRate": 1,
+    "activationConditions": "2～6ターン目",
+    "target": "自軍2～3人",
+    "description": "毎ターン統率依存の確率で防御を1回付与し、2ターン厳密状態にする。厳密中は防御回数を累積でき、防御の有効期間が8ターン延びる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "付与確率%": [
+          25,
+          50
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "呉★5継承（2027-01-01）SP孫堅 Lv.1 4秒・Lv.10 4.5秒",
+    "kana": "ふとうとうか",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-jp-5-53-50-5b6b-5805",
+      "second": 4,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 4.5
+      }
+    }
   },
   {
     "id": "t-jp-76ca-5176-91d1-9f13",
     "name": "益其金鼓",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.5,
+    "activationConditions": "発動時・通常攻撃を受ける直前",
+    "target": "敵全体・自軍単体",
+    "description": "1ターン敵全体を挑発し、自身が通常攻撃を受ける直前に無作為の味方1人を治療。武力と知力の高い方に依存。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          50,
+          50
+        ],
+        "治療率%": [
+          37.5,
+          75
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "呉★5継承（2027-01-01）SP呂蒙 Lv.1 7.5秒・Lv.10 8秒",
+    "kana": "えきききんこ",
+    "effectCategory": "制御",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-jp-5-53-50-5442-8499",
+      "second": 7.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 8
+      }
+    }
   },
   {
     "id": "t-jp-7d50-76df",
     "name": "結盟",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.55,
+    "activationConditions": "発動時",
+    "target": "異性の友軍1人・自身",
+    "description": "2ターン異性の友軍を選ぶ。魅力依存の60%判定で知力の高い相手を優先。対象の回復や機能性強化を確率で自身も得る（回復率50%）。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          30,
+          55
+        ],
+        "高知力優先%": [
+          60,
+          60
+        ],
+        "同効果獲得%": [
+          45,
+          90
+        ],
+        "回復率%": [
+          50,
+          50
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "呉★5継承（2027-01-01）孫尚香 Lv.1 10秒・Lv.10 11秒",
+    "kana": "けつめい",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-jp-5-5b6b-5c1a-9999",
+      "second": 10,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 11
+      }
+    }
   },
   {
     "id": "t-jp-667a-8a08",
     "name": "智計",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.55,
+    "activationConditions": "発動時",
+    "target": "敵2人",
+    "description": "知力に応じて対象の武力と知力を2ターン下げる。最大2重。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          55,
+          55
+        ],
+        "武力と知力低下": [
+          19,
+          38
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "呉★5継承（2027-01-01）張紘 Lv.1 12.5秒・Lv.10 13秒",
+    "kana": "ちけい",
+    "effectCategory": "デバフ",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-jp-5-5f35-7d18",
+      "second": 12.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 13
+      }
+    }
   },
   {
     "id": "t-jp-5175-92d2",
     "name": "兵鋒",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.4,
+    "activationConditions": "発動時",
+    "target": "自身・友軍1人",
+    "description": "自身と友軍1人に1ターンの連撃を付与。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          25,
+          40
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "呉★5継承（2027-01-01）張昭 Lv.1 15秒・Lv.10 16秒",
+    "kana": "へいほう",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-jp-5-5f35-662d",
+      "second": 15,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 16
+      }
+    }
   },
   {
     "id": "t-jp-4e07-8ecd-596a-5e25",
@@ -12600,11 +12863,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wei-inherited-20270101"
+      "jp-wei-inherited-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "魏★5継承（2027-01-01）SP劉曄 Lv.1 44.5秒・Lv.10 46秒",
+    "verification": "魏★5継承（2027-01-01）SP劉曄 Lv.1 44.5秒・Lv.10 46秒／呉★5継承（2027-01-01）諸葛恪 Lv.1 63秒・Lv.10 64秒",
     "kana": "いんりせいけん",
     "effectCategory": "強化",
     "detailCapture": {
@@ -12617,7 +12881,20 @@
         "level": 10,
         "second": 46
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-wu-inherited-20270101",
+        "generalId": "g-jp-5-8af8-845b-606a",
+        "second": 63,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-wu-inherited-20270101",
+          "level": 10,
+          "second": 64
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-4e0a-5175-7834-8b00",
@@ -12835,11 +13112,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wei-inherited-20270101"
+      "jp-wei-inherited-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "魏★5継承（2027-01-01）陳羣 Lv.1 64.5秒・Lv.10 66秒",
+    "verification": "魏★5継承（2027-01-01）陳羣 Lv.1 64.5秒・Lv.10 66秒／呉★5継承（2027-01-01）孫堅 Lv.1 48.5秒・Lv.10 49秒",
     "kana": "どんぺいざえい",
     "effectCategory": "制御",
     "detailCapture": {
@@ -12852,7 +13130,20 @@
         "level": 10,
         "second": 66
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-wu-inherited-20270101",
+        "generalId": "g-jp-5-5b6b-5805",
+        "second": 48.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-wu-inherited-20270101",
+          "level": 10,
+          "second": 49
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-5b88-800c-5fc5-56fa",
@@ -12942,11 +13233,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wei-inherited-20270101"
+      "jp-wei-inherited-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "魏★5継承（2027-01-01）郝昭 Lv.1 81秒・Lv.10 82.5秒",
+    "verification": "魏★5継承（2027-01-01）郝昭 Lv.1 81秒・Lv.10 82.5秒／呉★5継承（2027-01-01）凌統 Lv.1 30秒・Lv.10 30.5秒",
     "kana": "おうかやくば",
     "effectCategory": "強化",
     "detailCapture": {
@@ -12959,7 +13251,20 @@
         "level": 10,
         "second": 82.5
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-wu-inherited-20270101",
+        "generalId": "g-jp-5-51cc-7d71",
+        "second": 30,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-wu-inherited-20270101",
+          "level": 10,
+          "second": 30.5
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-516b-9580-91d1-9396-306e-9663",
@@ -13032,11 +13337,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wei-inherited-20270101"
+      "jp-wei-inherited-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "魏★5継承（2027-01-01）甄氏 Lv.1 87.5秒・Lv.10 89秒",
+    "verification": "魏★5継承（2027-01-01）甄氏 Lv.1 87.5秒・Lv.10 89秒／呉★5継承（2027-01-01）大喬 Lv.1 67.5秒・Lv.10 68.5秒",
     "kana": "みわく",
     "effectCategory": "制御",
     "detailCapture": {
@@ -13049,7 +13355,20 @@
         "level": 10,
         "second": 89
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-wu-inherited-20270101",
+        "generalId": "g-jp-5-5927-55ac",
+        "second": 67.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-wu-inherited-20270101",
+          "level": 10,
+          "second": 68.5
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-56db-9762-695a-6b4c",
@@ -13414,11 +13733,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-shu-inherited-20270101"
+      "jp-shu-inherited-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "蜀★5継承（2027-01-01）SP諸葛亮 Lv.1 38.5秒・Lv.10 39.5秒",
+    "verification": "蜀★5継承（2027-01-01）SP諸葛亮 Lv.1 38.5秒・Lv.10 39.5秒／呉★5継承（2027-01-01）SP周瑜 Lv.1 22.5秒・Lv.10 23.5秒",
     "kana": "えんちくふうひ",
     "effectCategory": "計略単体",
     "detailCapture": {
@@ -13431,7 +13751,20 @@
         "level": 10,
         "second": 39.5
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-wu-inherited-20270101",
+        "generalId": "g-jp-5-53-50-5468-745c",
+        "second": 22.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-wu-inherited-20270101",
+          "level": 10,
+          "second": 23.5
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-6a5f-5909-5236-52dd",
@@ -13512,11 +13845,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-shu-inherited-20270101"
+      "jp-shu-inherited-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "蜀★5継承（2027-01-01）厳顔 Lv.1 45.5秒・Lv.10 46.5秒",
+    "verification": "蜀★5継承（2027-01-01）厳顔 Lv.1 45.5秒・Lv.10 46.5秒／呉★5継承（2027-01-01）周泰 Lv.1 40.5秒・Lv.10 41.5秒",
     "kana": "ふんせんりきとう",
     "effectCategory": "治療",
     "detailCapture": {
@@ -13529,7 +13863,20 @@
         "level": 10,
         "second": 46.5
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-wu-inherited-20270101",
+        "generalId": "g-jp-5-5468-6cf0",
+        "second": 40.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-wu-inherited-20270101",
+          "level": 10,
+          "second": 41.5
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-58eb-4e89-5148-8d74",
@@ -13743,38 +14090,100 @@
   {
     "id": "t-jp-6df1-8a08-9060-7565",
     "name": "深計遠略",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "指揮",
+    "activationRate": 1,
+    "activationConditions": "戦闘中",
+    "target": "自軍主将・自軍単体",
+    "description": "主将の通常攻撃を計略ダメージに変換。主将が計略ダメージを与えると、その量と主将の知力に応じ味方1人を治療。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "計略%": [
+          60,
+          120
+        ],
+        "与ダメージに対する回復率%": [
+          6,
+          12
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "呉★5継承（2027-01-01）SP歩練師 Lv.1 20.5秒・Lv.10 21秒",
+    "kana": "しんけいえんりゃく",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-jp-5-53-50-6b69-7df4-5e2b",
+      "second": 20.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 21
+      }
+    }
   },
   {
     "id": "t-jp-624d-6c17-7165-767a",
     "name": "才気煥発",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "指揮",
+    "activationRate": 1,
+    "activationConditions": "準備戦法の発動前",
+    "target": "自軍全体",
+    "description": "準備戦法を発動する前に75%の確率で会心・鬼謀を得る。2ターン持続し最大2重。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "獲得確率%": [
+          75,
+          75
+        ],
+        "会心と鬼謀%": [
+          7.5,
+          15
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "呉★5継承（2027-01-01）馬忠 Lv.1 26秒・Lv.10 27秒",
+    "kana": "さいきかんぱつ",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-jp-5-99ac-5fe0",
+      "second": 26,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 27
+      }
+    }
   },
   {
     "id": "t-jp-5947-8a08-826f-8b00",
@@ -13806,11 +14215,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-shu-inherited-20270101"
+      "jp-shu-inherited-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "蜀★5継承（2027-01-01）蒋琬 Lv.1 85.5秒・Lv.10 86秒",
+    "verification": "蜀★5継承（2027-01-01）蒋琬 Lv.1 85.5秒・Lv.10 86秒／呉★5継承（2027-01-01）魯粛 Lv.1 32秒・Lv.10 32.5秒",
     "kana": "きけいりょうぼう",
     "effectCategory": "強化",
     "detailCapture": {
@@ -13823,61 +14233,171 @@
         "level": 10,
         "second": 86
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-wu-inherited-20270101",
+        "generalId": "g-jp-5-9b6f-7c9b",
+        "second": 32,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-wu-inherited-20270101",
+          "level": 10,
+          "second": 32.5
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-767e-9a0e-52ab-55b6",
     "name": "百騎劫営",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "突撃",
+    "activationRate": 0.4,
+    "activationConditions": "通常攻撃後",
+    "target": "敵単体・敵主将",
+    "description": "敵1人を兵刃攻撃し、さらに50%の確率で敵主将にも兵刃攻撃。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          40
+        ],
+        "兵刃%": [
+          81,
+          162
+        ],
+        "追加確率%": [
+          50,
+          50
+        ],
+        "主将への兵刃%": [
+          60,
+          120
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "呉★5継承（2027-01-01）甘寧 Lv.1 37.5秒・Lv.10 38.5秒",
+    "kana": "ひゃっきこうえい",
+    "effectCategory": "兵刃単体",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-jp-5-7518-5be7",
+      "second": 37.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 38.5
+      }
+    }
   },
   {
     "id": "t-jp-522e-76ee-76f8-5f85",
     "name": "刮目相待",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "パッシブ",
+    "activationRate": 1,
+    "activationConditions": "開始から4ターン目まで",
+    "target": "自身・敵全体",
+    "description": "最初の3ターンは通常攻撃ができず回避が上昇。4ターン目に知力を上げ、知力依存の計略攻撃を敵全体に行う。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "回避上昇%": [
+          15,
+          30
+        ],
+        "知力": [
+          34,
+          68
+        ],
+        "計略%": [
+          90,
+          180
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "呉★5継承（2027-01-01）呂蒙 Lv.1 43秒・Lv.10 43.5秒",
+    "kana": "かつもくそうたい",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-jp-5-5442-8499",
+      "second": 43,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 43.5
+      }
+    }
   },
   {
     "id": "t-jp-4e57-52dd-9577-99c6",
     "name": "乗勝長駆",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "パッシブ",
+    "activationRate": 1,
+    "activationConditions": "毎ターン",
+    "target": "自身",
+    "description": "毎ターン与ダメージが増え、効果が累積する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "与ダメージ増加%": [
+          5.5,
+          11
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "呉★5継承（2027-01-01）陸抗 Lv.1 51秒・Lv.10 51.5秒",
+    "kana": "じょうしょうちょうく",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-jp-5-9678-6297",
+      "second": 51,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 51.5
+      }
+    }
   },
   {
     "id": "t-jp-75be-98a8-8c6a-96e8",
@@ -14129,11 +14649,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wei-inherited-20270101"
+      "jp-wei-inherited-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "魏★5継承（2027-01-01）于禁 Lv.1 133.5秒・Lv.10 135秒",
+    "verification": "魏★5継承（2027-01-01）于禁 Lv.1 133.5秒・Lv.10 135秒／呉★5継承（2027-01-01）程普 Lv.1 58.5秒・Lv.10 59秒",
     "kana": "こくてきせいしょう",
     "effectCategory": "計略単体",
     "detailCapture": {
@@ -14146,7 +14667,20 @@
         "level": 10,
         "second": 135
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-wu-inherited-20270101",
+        "generalId": "g-jp-5-7a0b-666e",
+        "second": 58.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-wu-inherited-20270101",
+          "level": 10,
+          "second": 59
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-92d2-77e2-9663",
@@ -14344,20 +14878,51 @@
   {
     "id": "t-jp-7834-9663-7815-5805",
     "name": "破陣砕堅",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.35,
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "武力に応じて戦闘属性を2ターン下げ、その後に兵刃攻撃。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "戦闘属性低下": [
+          40,
+          80
+        ],
+        "兵刃%": [
+          79,
+          158
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "呉★5継承（2027-01-01）孫策 Lv.1 60.5秒・Lv.10 61.5秒",
+    "kana": "はじんさいけん",
+    "effectCategory": "兵刃複数",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-jp-5-5b6b-7b56",
+      "second": 60.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 61.5
+      }
+    }
   },
   {
     "id": "t-jp-8a98-6575-6df1-5165",
@@ -14586,20 +15151,47 @@
   {
     "id": "t-jp-660f-8ff7-4e71-64fe",
     "name": "昏迷乱擾",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.55,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "知力に応じて敵1人から武力・統率・知力・速度を奪う。2ターン持続し最大2重。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          55,
+          55
+        ],
+        "各属性奪取": [
+          19,
+          38
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "呉★5継承（2027-01-01）小喬 Lv.1 69.5秒・Lv.10 70.5秒",
+    "kana": "こんめいらんじょう",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-wu-inherited-20270101",
+      "generalId": "g-jp-5-5c0f-55ac",
+      "second": 69.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-inherited-20270101",
+        "level": 10,
+        "second": 70.5
+      }
+    }
   },
   {
     "id": "t-jp-4ec1-8005-7121-6575",

@@ -1,8 +1,9 @@
 [
   {
     "name": "乱世の奸雄",
-    "kana": "らんせのかんゆう",
-    "review": false
+    "kana": "らんせいのかんゆう",
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "黄巾平定",
@@ -27,7 +28,8 @@
   {
     "name": "神機莫測",
     "kana": "しんきばくそく",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "壮胆",
@@ -72,7 +74,8 @@
   {
     "name": "淵然難測",
     "kana": "えんぜんなんそく",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "計定謀決",
@@ -97,7 +100,8 @@
   {
     "name": "弱能制強",
     "kana": "じゃくのうせいきょう",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "清流雅望",
@@ -162,12 +166,14 @@
   {
     "name": "精練策数",
     "kana": "せいれんさくすう",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "鎮扼防拒",
-    "kana": "ちんやくぼうきょ",
-    "review": true
+    "kana": "ちんあくぼうきょ",
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "四境震駭",
@@ -201,8 +207,9 @@
   },
   {
     "name": "十勝十敗",
-    "kana": "じっしょうじっぱい",
-    "review": true
+    "kana": "じゅっしょうじゅっぱい",
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "戮力上国",
@@ -217,7 +224,8 @@
   {
     "name": "料事如神",
     "kana": "りょうじじょしん",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "機略縦横",
@@ -232,7 +240,8 @@
   {
     "name": "取磨寸鉄",
     "kana": "しゅますんてつ",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "廬江上甲",
@@ -257,7 +266,8 @@
   {
     "name": "驍健神脚",
     "kana": "ぎょうけんしんきゃく",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "腹背受敵",
@@ -287,7 +297,8 @@
   {
     "name": "驍勇善戦",
     "kana": "ぎょうゆうぜんせん",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "頑鉄生輝",
@@ -307,7 +318,8 @@
   {
     "name": "騎虎之勢",
     "kana": "きこのいきおい",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "奮突",
@@ -347,7 +359,8 @@
   {
     "name": "短兵相見",
     "kana": "たんぺいそうけん",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "枯木逢春",
@@ -362,7 +375,8 @@
   {
     "name": "不辱使命",
     "kana": "ふじょくしめい",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "専横略奪",
@@ -387,7 +401,8 @@
   {
     "name": "神上使",
     "kana": "しんじょうし",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "暴政劫掠",
@@ -462,7 +477,8 @@
   {
     "name": "御敵屏障",
     "kana": "ぎょてきへいしょう",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "白眉",
@@ -472,7 +488,8 @@
   {
     "name": "射石飲羽",
     "kana": "しゃせきいんう",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "枝葉扶蘇",
@@ -512,7 +529,8 @@
   {
     "name": "守正出鋒",
     "kana": "しゅせいしゅっぽう",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "長者之風",
@@ -567,7 +585,8 @@
   {
     "name": "毒気",
     "kana": "どっき",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "践踏",
@@ -607,7 +626,8 @@
   {
     "name": "急調馬",
     "kana": "きゅうちょうば",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "天運",
@@ -642,7 +662,8 @@
   {
     "name": "殿後",
     "kana": "でんご",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "奮発",
@@ -671,8 +692,9 @@
   },
   {
     "name": "大斧上将",
-    "kana": "たいふじょうしょう",
-    "review": true
+    "kana": "だいふじょうしょう",
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "還撃",
@@ -712,7 +734,8 @@
   {
     "name": "初級激昂",
     "kana": "しょきゅうげきこう",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "初級制圧",
@@ -742,17 +765,20 @@
   {
     "name": "天威嘯陣",
     "kana": "てんいしょうじん",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "受禅称帝",
     "kana": "じゅぜんしょうてい",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "坐釣鯨鰲",
     "kana": "ざちょうげいごう",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "軍神の子",
@@ -762,17 +788,20 @@
   {
     "name": "鬼神の娘",
     "kana": "きしんのむすめ",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "玉肌花貌",
-    "kana": "ぎょっきかぼう",
-    "review": true
+    "kana": "ぎょくきかぼう",
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "伏盾反撃",
     "kana": "ふくじゅんはんげき",
-    "review": true
+    "review": false,
+    "userCheckedOn": "2027-01-02"
   },
   {
     "name": "儚くも強き花",

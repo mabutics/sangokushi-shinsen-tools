@@ -52,9 +52,9 @@
       "second": 22,
       "pending": null
     },
-    "kana": "らんせのかんゆう",
-    "kanaStatus": "editorial",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kana": "らんせいのかんゆう",
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-0001-b",
@@ -2254,8 +2254,8 @@
       }
     },
     "kana": "しんきばくそく",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-0017-b",
@@ -3595,8 +3595,8 @@
       }
     },
     "kana": "えんぜんなんそく",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-5-53-50-5289-66c4",
@@ -3840,8 +3840,8 @@
       }
     },
     "kana": "じゃくのうせいきょう",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-5-9673-7fa3",
@@ -4415,8 +4415,8 @@
       "pending": null
     },
     "kana": "せいれんさくすう",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-5-53-50-9ec4-5fe0",
@@ -6801,9 +6801,9 @@
         "reason": "強化解除の続き"
       }
     },
-    "kana": "ちんやくぼうきょ",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kana": "ちんあくぼうきょ",
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-5-738b-53cc",
@@ -7156,9 +7156,9 @@
       "second": 227,
       "pending": null
     },
-    "kana": "じっしょうじっぱい",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kana": "じゅっしょうじゅっぱい",
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-5-848b-742c",
@@ -9001,8 +9001,8 @@
       }
     },
     "kana": "りょうじじょしん",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-4-9ec4-6a29",
@@ -9142,8 +9142,8 @@
       }
     },
     "kana": "しゅますんてつ",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-4-9673-6b66",
@@ -9389,8 +9389,8 @@
       }
     },
     "kana": "ぎょうけんしんきゃく",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-4-9022-7d00",
@@ -9675,8 +9675,8 @@
       }
     },
     "kana": "ぎょうゆうぜんせん",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-4-937e-7e47",
@@ -9875,8 +9875,8 @@
       }
     },
     "kana": "きこのいきおい",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-4-95a2-5e73",
@@ -10259,8 +10259,8 @@
       }
     },
     "kana": "たんぺいそうけん",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-4-9867-96cd",
@@ -10404,8 +10404,8 @@
       }
     },
     "kana": "ふじょくしめい",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-4-90ed-6c5c",
@@ -10643,8 +10643,8 @@
       }
     },
     "kana": "しんじょうし",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-4-674e-5095",
@@ -11352,8 +11352,8 @@
       }
     },
     "kana": "ぎょてきへいしょう",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-4-99ac-826f",
@@ -11446,8 +11446,8 @@
       }
     },
     "kana": "しゃせきいんう",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-4-674e-53b3",
@@ -11826,8 +11826,8 @@
       }
     },
     "kana": "しゅせいしゅっぽう",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-4-674e-5178",
@@ -12343,8 +12343,8 @@
       }
     },
     "kana": "どっき",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-3-5b8b-61b2",
@@ -12719,8 +12719,8 @@
       }
     },
     "kana": "きゅうちょうば",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-3-5289-7985",
@@ -13052,8 +13052,8 @@
       }
     },
     "kana": "でんご",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-3-5168-742e",
@@ -13333,9 +13333,9 @@
         "level": 10
       }
     },
-    "kana": "たいふじょうしょう",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kana": "だいふじょうしょう",
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-3-4f55-9032",
@@ -13710,8 +13710,8 @@
       }
     },
     "kana": "しょきゅうげきこう",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-2-5411-6717",
@@ -14028,8 +14028,8 @@
     "playerUsable": true,
     "introducedSeason": null,
     "kana": "てんいしょうじん",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-66f9-4e15",
@@ -14085,8 +14085,8 @@
     ],
     "displayTarget": "自身",
     "kana": "じゅぜんしょうてい",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-6731-7136",
@@ -14142,8 +14142,8 @@
       }
     ],
     "kana": "ざちょうげいごう",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-95a2-5e73",
@@ -14222,8 +14222,8 @@
     "description": "自身の武力が部隊最高なら、武力に応じた兵刃攻撃を行う。それ以外は戦闘終了まで自身の武力が上がり、武力首位の友軍に1ターンの反撃と固有アクティブ戦法の発動率上昇（8%、自身が主将なら15%）を付与。",
     "type": "指揮",
     "kana": "きしんのむすめ",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-7504-59eb",
@@ -14254,9 +14254,9 @@
     "activationConditions": "ターンの奇偶で切替",
     "target": "自身",
     "description": "奇数ターンはアクティブ戦法を使うと再発動を抽選。偶数ターンは回避を得る。どちらの確率も魅力に依存。",
-    "kana": "ぎょっきかぼう",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kana": "ぎょくきかぼう",
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-661f-5f69",
@@ -14292,8 +14292,8 @@
     "target": "自身・主将・敵2人",
     "description": "自身と主将に兵力の10%を基準とするシールドを1ターン付与し、残っている間は制御を確率で無効化。吸収量と無効化率は統率に依存。次ターンの行動前に自身の盾が残れば敵2人に兵刃攻撃。",
     "kana": "ふくじゅんはんげき",
-    "kanaStatus": "review",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaStatus": "user-confirmed",
+    "kanaSource": "ユーザー確認（2027-01-02）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-5927-55ac",

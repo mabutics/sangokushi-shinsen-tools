@@ -1,0 +1,552 @@
+[
+  {
+    "general": "黄権",
+    "name": "機略縦横",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 2,
+    "level10Second": 3.5,
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "知力に応じた燃焼と中毒を2ターン付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        45,
+        45
+      ],
+      "ダメージ率%": [
+        29,
+        58
+      ]
+    }
+  },
+  {
+    "general": "糜竺",
+    "name": "随機応変",
+    "rank": "A",
+    "type": "内政",
+    "second": 8.5,
+    "level10Second": 10,
+    "activationConditions": "内政",
+    "target": "自身",
+    "description": "政治が上がる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "政治": [
+        12,
+        24
+      ]
+    }
+  },
+  {
+    "general": "董允",
+    "name": "取磨寸鉄",
+    "rank": "A",
+    "type": "内政",
+    "second": 13,
+    "level10Second": 14.5,
+    "activationConditions": "製鉄官に委任",
+    "target": "鉄鉱産出",
+    "description": "鉄鉱の産出量を増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "増産率%": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "general": "周倉",
+    "name": "矢志不移",
+    "rank": "A",
+    "type": "パッシブ",
+    "second": 17,
+    "level10Second": 18.5,
+    "activationConditions": "戦闘開始時・第3ターン以降",
+    "target": "自身",
+    "description": "最初の2ターンは50%の確率で範囲攻撃になり、第3ターン以降は毎ターン武力が上がる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "範囲攻撃率%": [
+        50,
+        100
+      ],
+      "毎ターンの武力上昇": [
+        7.5,
+        15
+      ]
+    }
+  },
+  {
+    "general": "劉封",
+    "name": "騎虎之勢",
+    "rank": "A",
+    "type": "指揮",
+    "second": 21.5,
+    "level10Second": 23,
+    "activationConditions": "友軍が通常攻撃を受けた時",
+    "target": "被弾した友軍・敵2人",
+    "description": "確率で被弾した友軍を1ターン回復無効にし、敵2人に兵刃ダメージを与える。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "被弾時の発生確率%": [
+        20,
+        35
+      ],
+      "兵刃率%": [
+        36,
+        72
+      ]
+    }
+  },
+  {
+    "general": "関平",
+    "name": "奮突",
+    "rank": "A",
+    "type": "パッシブ",
+    "second": 26.5,
+    "level10Second": 27.5,
+    "activationConditions": "通常攻撃後",
+    "target": "自身・攻撃対象",
+    "description": "自身の兵刃ダメージを最大3回まで累積強化。さらに35%で攻撃対象を1ターン封印する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "兵刃上昇%": [
+        6,
+        12
+      ]
+    }
+  },
+  {
+    "general": "費禕",
+    "name": "着眼大局",
+    "rank": "A",
+    "type": "内政",
+    "second": 30,
+    "level10Second": 31.5,
+    "activationConditions": "貿易官に委任",
+    "target": "貿易",
+    "description": "貿易率を引き上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "貿易率上昇%": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "general": "簡雍",
+    "name": "妙書銘石",
+    "rank": "A",
+    "type": "内政",
+    "second": 34,
+    "level10Second": 35.5,
+    "activationConditions": "採石官に委任",
+    "target": "石材産出",
+    "description": "石材の産出量を増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "増産率%": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "general": "馬謖",
+    "name": "才器過人",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 37.5,
+    "level10Second": 39,
+    "activationConditions": "発動時",
+    "target": "自軍2人",
+    "description": "2ターン、対象の与計略ダメージを増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "計略上昇%": [
+        13.5,
+        27
+      ]
+    }
+  },
+  {
+    "general": "廖化",
+    "name": "詐降",
+    "rank": "A",
+    "type": "指揮",
+    "second": 41,
+    "level10Second": 42.5,
+    "activationConditions": "戦闘開始後",
+    "target": "自身",
+    "description": "第1ターンは混乱し、第2ターンから3ターンにわたり知力依存の休養を得る。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "治療率%": [
+        80,
+        160
+      ]
+    }
+  },
+  {
+    "general": "馬良",
+    "name": "白眉",
+    "rank": "A",
+    "type": "パッシブ",
+    "second": 46,
+    "level10Second": 47.5,
+    "activationConditions": "戦闘中",
+    "target": "自身",
+    "description": "アクティブ戦法の発動率が上がる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "アクティブ発動率上昇%": [
+        6,
+        12
+      ]
+    }
+  },
+  {
+    "general": "沙摩柯",
+    "name": "射石飲羽",
+    "rank": "A",
+    "type": "突撃",
+    "second": 49.5,
+    "level10Second": 51,
+    "activationConditions": "通常攻撃後",
+    "target": "攻撃対象",
+    "description": "1ターン、対象の統率を下げて砕心を付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "統率低下": [
+        75,
+        150
+      ]
+    }
+  },
+  {
+    "general": "李厳",
+    "name": "枝葉扶蘇",
+    "rank": "A",
+    "type": "内政",
+    "second": 53.5,
+    "level10Second": 55.5,
+    "activationConditions": "木材官に委任",
+    "target": "木材産出",
+    "description": "木材の産出量を増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "増産率%": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "general": "向寵",
+    "name": "談心",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 58.5,
+    "level10Second": 60,
+    "activationConditions": "発動時",
+    "target": "自軍単体",
+    "description": "3ターン混乱に対する耐性を付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        23,
+        45
+      ]
+    }
+  },
+  {
+    "general": "呉懿",
+    "name": "刺傷",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 62,
+    "level10Second": 63,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "武力依存の潰走を3ターン付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "潰走率%": [
+        35,
+        70
+      ]
+    }
+  },
+  {
+    "general": "傅士仁",
+    "name": "護衛",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 65,
+    "level10Second": 66.5,
+    "activationConditions": "発動時",
+    "target": "自軍主将",
+    "description": "2ターン、主将が受けるダメージの一部を肩代わりする。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "肩代わり率%": [
+        10,
+        20
+      ]
+    }
+  },
+  {
+    "general": "費詩",
+    "name": "急調馬",
+    "rank": "B",
+    "type": "内政",
+    "second": 69,
+    "level10Second": 70,
+    "activationConditions": "調馬官に委任",
+    "target": "調馬",
+    "description": "調馬にかかる時間を短縮する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "短縮率%": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "general": "劉禅",
+    "name": "天運",
+    "rank": "B",
+    "type": "内政",
+    "second": 74,
+    "level10Second": 75,
+    "activationConditions": "内政",
+    "target": "自身",
+    "description": "魅力が上がる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "魅力": [
+        8,
+        16
+      ]
+    }
+  },
+  {
+    "general": "劉巴",
+    "name": "採掘",
+    "rank": "B",
+    "type": "内政",
+    "second": 77.5,
+    "level10Second": 78.5,
+    "activationConditions": "採石官に委任",
+    "target": "石材産出",
+    "description": "石材の産出量を増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "増産率%": [
+        0.7,
+        1.4
+      ]
+    }
+  },
+  {
+    "general": "鄧芝",
+    "name": "博聞",
+    "rank": "B",
+    "type": "内政",
+    "second": 81,
+    "level10Second": 82,
+    "activationConditions": "貿易官に委任",
+    "target": "貿易",
+    "description": "貿易率を引き上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "貿易率上昇%": [
+        0.7,
+        1.4
+      ]
+    }
+  },
+  {
+    "general": "諸葛瞻",
+    "name": "鋳匠",
+    "rank": "B",
+    "type": "内政",
+    "second": 84,
+    "level10Second": 85.5,
+    "activationConditions": "製鉄官に委任",
+    "target": "鉄鉱産出",
+    "description": "鉄鉱の産出量を増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "増産率%": [
+        0.7,
+        1.4
+      ]
+    }
+  },
+  {
+    "general": "孫乾",
+    "name": "火計",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 87.5,
+    "level10Second": 89,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "敵1人に計略攻撃を行う。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "計略率%": [
+        75,
+        150
+      ]
+    }
+  },
+  {
+    "general": "糜芳",
+    "name": "識破",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 92.5,
+    "level10Second": 93.5,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "強化を解除し、2ターン知力を下げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        25,
+        25
+      ],
+      "知力低下": [
+        9,
+        18
+      ]
+    }
+  },
+  {
+    "general": "譙周",
+    "name": "初級撹乱",
+    "rank": "C",
+    "type": "アクティブ",
+    "second": 95.5,
+    "level10Second": 97,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "敵1人の速度を2ターン下げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "speedReduction": [
+        6,
+        12
+      ]
+    }
+  },
+  {
+    "general": "向朗",
+    "name": "初級制圧",
+    "rank": "C",
+    "type": "アクティブ",
+    "second": 99,
+    "level10Second": 100,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "2ターン統率を下げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "統率低下": [
+        6,
+        12
+      ]
+    }
+  },
+  {
+    "general": "董厥",
+    "name": "初級制圧",
+    "rank": "C",
+    "type": "アクティブ",
+    "second": 102,
+    "level10Second": 104,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "2ターン統率を下げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "統率低下": [
+        6,
+        12
+      ]
+    }
+  }
+]

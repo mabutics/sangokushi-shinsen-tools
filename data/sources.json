@@ -657,5 +657,13 @@
     "kind": "private-game",
     "url": null,
     "scope": "21人の戦法Lv.10と発動率"
+  },
+  {
+    "id": "jp-shu-low-20270101",
+    "checkedOn": "2027-01-01",
+    "title": "日本版名鑑・蜀★4以下の戦法詳細",
+    "kind": "private-game",
+    "url": null,
+    "scope": "Lv.1とLv.10の効果・発動率"
   }
 ]

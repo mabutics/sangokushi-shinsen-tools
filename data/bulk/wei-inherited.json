@@ -1,0 +1,1100 @@
+[
+  {
+    "name": "竭力佐謀",
+    "kana": "けつりょくさぼう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "強化",
+    "activationConditions": "発動時",
+    "target": "敵最高知力の武将・自身",
+    "description": "1ターン敵の最高知力武将の知力を下げる。確率で当ターンの自身の固有以外のアクティブ戦法の発動率を上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        30,
+        55
+      ],
+      "知力低下%": [
+        20,
+        20
+      ],
+      "上昇判定%": [
+        70,
+        70
+      ],
+      "発動率上昇%": [
+        100,
+        100
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP荀彧",
+        "second": 5.5,
+        "level10Second": 7
+      }
+    ]
+  },
+  {
+    "name": "偽書疑心",
+    "kana": "ぎしょぎしん",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略単体",
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "知力依存の計略攻撃後、対象が混乱中なら仲間1人を攻撃させる。味方討ちの種類は対象の武力と知力の高い方で決まる。未混乱なら1ターン混乱を付与。",
+    "endpoints": {
+      "activationRatePercent": [
+        45,
+        45
+      ],
+      "計略ダメージ率%": [
+        103,
+        206
+      ],
+      "味方討ちダメージ率%": [
+        93,
+        186
+      ]
+    },
+    "captures": [
+      {
+        "general": "賈詡",
+        "second": 11.5,
+        "level10Second": 13
+      }
+    ]
+  },
+  {
+    "name": "神算鬼謀",
+    "kana": "しんさんきぼう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "計略複数",
+    "activationConditions": "第2・4・6・8ターン",
+    "target": "敵2人",
+    "description": "偶数ターンに知力に応じた計略攻撃を行う。後半ほど威力が高まる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "第2ターン%": [
+        45,
+        90
+      ],
+      "第4ターン%": [
+        60,
+        120
+      ],
+      "第6ターン%": [
+        67.5,
+        135
+      ],
+      "第8ターン%": [
+        82.5,
+        165
+      ]
+    },
+    "captures": [
+      {
+        "general": "司馬懿",
+        "second": 17.5,
+        "level10Second": 18.5
+      }
+    ]
+  },
+  {
+    "name": "夢中弑臣",
+    "kana": "むちゅうしいしん",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "activationConditions": "戦闘開始時",
+    "target": "自軍副将・自身",
+    "description": "最初の2ターンは副将の被ダメージを軽減。第3ターンから戦闘終了まで自身が確率で反撃する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "副将被ダメージ軽減%": [
+        5,
+        10
+      ],
+      "反撃確率%": [
+        25,
+        50
+      ],
+      "反撃ダメージ率%": [
+        75,
+        150
+      ]
+    },
+    "captures": [
+      {
+        "general": "曹操",
+        "second": 22,
+        "level10Second": 23
+      }
+    ]
+  },
+  {
+    "name": "勇猛果断",
+    "kana": "ゆうもうかだん",
+    "rank": "S",
+    "type": "突撃",
+    "effectCategory": "強化",
+    "activationConditions": "通常攻撃後",
+    "target": "自身",
+    "description": "防御を1回分得て、次に発動するアクティブ戦法の威力を高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        45,
+        45
+      ],
+      "ダメージ上昇%": [
+        40,
+        80
+      ]
+    },
+    "captures": [
+      {
+        "general": "張遼",
+        "second": 26,
+        "level10Second": 27.5
+      }
+    ]
+  },
+  {
+    "name": "止戈為武",
+    "kana": "しかいぶ",
+    "rank": "S",
+    "type": "突撃",
+    "effectCategory": "兵刃単体",
+    "activationConditions": "通常攻撃後",
+    "target": "通常攻撃の対象",
+    "description": "兵刃で1回追撃し、1ターン封印する。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃ダメージ率%": [
+        97.5,
+        195
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP楽進",
+        "second": 30,
+        "level10Second": 31
+      }
+    ]
+  },
+  {
+    "name": "募兵奮戦",
+    "kana": "かへいふんせん",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "activationConditions": "第2・4・5・6ターン",
+    "target": "自身・敵全体",
+    "description": "第2・4・6ターンに武力依存の回復と武力上昇を得る。第5ターンは敵全員を兵刃攻撃する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "回復率%": [
+        144,
+        288
+      ],
+      "武力上昇%": [
+        5,
+        10
+      ],
+      "兵刃ダメージ率%": [
+        36,
+        72
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP典韋",
+        "second": 33,
+        "level10Second": 34.5
+      }
+    ]
+  },
+  {
+    "name": "万軍奪帥",
+    "kana": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "デバフ",
+    "activationConditions": "発動後1ターン冷却",
+    "target": "敵最高速度の武将",
+    "description": "2ターン速度を下げ、襲撃・破壊・回復無効・砕心・封印の付与を個別に判定する。",
+    "endpoints": {
+      "activationRatePercent": [
+        60,
+        60
+      ],
+      "速度低下%": [
+        42.5,
+        85
+      ],
+      "各状態の付与率%": [
+        22.5,
+        45
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP許褚",
+        "second": 37.5,
+        "level10Second": 39
+      }
+    ]
+  },
+  {
+    "name": "上兵破謀",
+    "kana": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略単体",
+    "activationConditions": "発動時",
+    "target": "敵最低兵力・最高武力・最低知力の武将",
+    "description": "兵力最少、武力最高、知力最低の各条件に該当する敵にそれぞれ1回、知力依存の計略攻撃を行う。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "計略ダメージ率%": [
+        64,
+        128
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP曹真",
+        "second": 41,
+        "level10Second": 42.5
+      }
+    ]
+  },
+  {
+    "name": "因利制権",
+    "kana": "いんりせいけん",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "強化",
+    "activationConditions": "発動後1ターン冷却",
+    "target": "自軍2〜3人",
+    "description": "速度と統率の高い方に応じて1ターン回避率を上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        30,
+        55
+      ],
+      "回避率上昇%": [
+        12.5,
+        25
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP劉曄",
+        "second": 44.5,
+        "level10Second": 46
+      }
+    ]
+  },
+  {
+    "name": "忠勇義烈",
+    "kana": "ちゅうゆうぎれつ",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "activationConditions": "毎ターン",
+    "target": "自身",
+    "description": "武力依存のアクティブ戦法発動率上昇、武力・統率・知力の上昇、離反を個別に抽選。各効果は1ターン続く。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "各効果の獲得率%": [
+        30,
+        60
+      ],
+      "発動率上昇%": [
+        3,
+        6
+      ],
+      "能力上昇": [
+        22.5,
+        45
+      ],
+      "離反率%": [
+        14,
+        28
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP龐徳",
+        "second": 49,
+        "level10Second": 50.5
+      }
+    ]
+  },
+  {
+    "name": "一致百慮",
+    "kana": "いっちひゃくりょ",
+    "rank": "S",
+    "type": "突撃",
+    "effectCategory": "計略単体",
+    "activationConditions": "通常攻撃後",
+    "target": "通常攻撃の対象・自身",
+    "description": "知力依存の計略で1回追撃し、自身のアクティブ戦法発動率を1ターン上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "計略ダメージ率%": [
+        72.5,
+        145
+      ],
+      "発動率上昇%": [
+        7.5,
+        15
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP郭嘉",
+        "second": 52.5,
+        "level10Second": 54
+      }
+    ]
+  },
+  {
+    "name": "職人趣向",
+    "kana": "しょくにんしゅこう",
+    "rank": "S",
+    "type": "内政",
+    "effectCategory": "内政",
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "自身の魅力を高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "魅力上昇": [
+        15,
+        30
+      ]
+    },
+    "captures": [
+      {
+        "general": "馬鈞",
+        "second": 56.5,
+        "level10Second": 58
+      }
+    ]
+  },
+  {
+    "name": "至善極地",
+    "kana": null,
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "activationConditions": "戦闘中",
+    "target": "自身",
+    "description": "武力・知力・統率・速度・魅力を上げる。毎ターン各能力に応じて個別に判定し、成功した能力の上昇量を1ターン倍にする。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "各能力上昇": [
+        18,
+        36
+      ],
+      "倍増確率%": [
+        18,
+        36
+      ]
+    },
+    "captures": [
+      {
+        "general": "王異",
+        "second": 60,
+        "level10Second": 61.5
+      }
+    ]
+  },
+  {
+    "name": "鈍兵挫鋭",
+    "kana": "どんぺいざえい",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "制御",
+    "activationConditions": "開始から3ターン",
+    "target": "敵1人",
+    "description": "虚弱を付与し、対象が与えるダメージを確率で無効化する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "無効化率%": [
+        32.5,
+        65
+      ]
+    },
+    "captures": [
+      {
+        "general": "陳羣",
+        "second": 64.5,
+        "level10Second": 66
+      }
+    ]
+  },
+  {
+    "name": "守而必固",
+    "kana": "しゅじひっこ",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "制御",
+    "activationConditions": "戦闘開始時",
+    "target": "敵主将・自身",
+    "description": "4ターン敵主将を挑発し、自身の統率を上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "統率上昇": [
+        30,
+        60
+      ]
+    },
+    "captures": [
+      {
+        "general": "曹植",
+        "second": 68,
+        "level10Second": 69.5
+      },
+      {
+        "general": "程昱",
+        "second": 92,
+        "level10Second": 94
+      }
+    ]
+  },
+  {
+    "name": "万夫不当",
+    "kana": "ばんぷふとう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃複数",
+    "activationConditions": "1ターン準備",
+    "target": "敵全体",
+    "description": "準備後に敵全員を兵刃攻撃する。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃ダメージ率%": [
+        123,
+        246
+      ]
+    },
+    "captures": [
+      {
+        "general": "許褚",
+        "second": 72,
+        "level10Second": 74
+      }
+    ]
+  },
+  {
+    "name": "大戟士",
+    "kana": "たいげきし",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "武力": [
+        7,
+        14
+      ],
+      "兵刃率%": [
+        61,
+        122
+      ],
+      "張郃連撃%": [
+        22.5,
+        45
+      ]
+    },
+    "captures": [
+      {
+        "general": "張郃",
+        "second": 76.5,
+        "level10Second": 78.5
+      }
+    ]
+  },
+  {
+    "name": "横戈躍馬",
+    "kana": "おうかやくば",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "activationConditions": "戦闘開始時",
+    "target": "敵味方全体",
+    "description": "最初の3ターンは双方の与計略ダメージを下げる。第3ターンから終了まで速度に応じて自軍全員の与兵刃ダメージを上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "与計略ダメージ低下%": [
+        15,
+        30
+      ],
+      "与兵刃ダメージ上昇%": [
+        10,
+        20
+      ]
+    },
+    "captures": [
+      {
+        "general": "郝昭",
+        "second": 81,
+        "level10Second": 82.5
+      }
+    ]
+  },
+  {
+    "name": "八門金鎖の陣",
+    "kana": "はちもんきんさのじん",
+    "rank": "S",
+    "type": "陣法",
+    "effectCategory": "強化",
+    "activationConditions": "開始から3ターン",
+    "target": "敵2人・自軍主将",
+    "description": "知力に応じて敵2人の与ダメージを抑え、自軍主将に先攻を付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "与ダメージ低下%": [
+        15,
+        30
+      ]
+    },
+    "captures": [
+      {
+        "general": "曹仁",
+        "second": 84,
+        "level10Second": 85.5
+      }
+    ]
+  },
+  {
+    "name": "魅惑",
+    "kana": "みわく",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "制御",
+    "activationConditions": "通常攻撃を受けた時",
+    "target": "攻撃者",
+    "description": "確率で攻撃者に混乱・砕心・虚弱のいずれかを1ターン付与。自身が女性なら知力も確率に影響する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "付与率%": [
+        22.5,
+        45
+      ]
+    },
+    "captures": [
+      {
+        "general": "甄氏",
+        "second": 87.5,
+        "level10Second": 89
+      }
+    ]
+  },
+  {
+    "name": "四面楚歌",
+    "kana": "しめんそか",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略複数",
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "2ターン知力依存の中毒を付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "中毒ダメージ率%": [
+        72,
+        144
+      ]
+    },
+    "captures": [
+      {
+        "general": "荀彧",
+        "second": 95.5,
+        "level10Second": 97
+      }
+    ]
+  },
+  {
+    "name": "奇策妙計",
+    "kana": "きさくみょうけい",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略複数",
+    "activationConditions": "1ターン準備",
+    "target": "敵全体",
+    "description": "知力に応じた計略攻撃を敵全員に行う。",
+    "endpoints": {
+      "activationRatePercent": [
+        45,
+        45
+      ],
+      "計略ダメージ率%": [
+        88,
+        176
+      ]
+    },
+    "captures": [
+      {
+        "general": "荀攸",
+        "second": 99,
+        "level10Second": 100.5
+      },
+      {
+        "general": "張春華",
+        "second": 161,
+        "level10Second": 162.5
+      }
+    ]
+  },
+  {
+    "name": "折衝禦侮",
+    "kana": "せっしょうぎょぶ",
+    "rank": "S",
+    "type": "突撃",
+    "effectCategory": "強化",
+    "activationConditions": "通常攻撃後",
+    "target": "敵ランダム1人・自軍主将",
+    "description": "敵1人の統率と知力を2ターン下げる。自身が副将なら自軍主将に2回分の防御を2ターン付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        25,
+        45
+      ],
+      "統率・知力低下": [
+        100,
+        100
+      ]
+    },
+    "captures": [
+      {
+        "general": "典韋",
+        "second": 102.5,
+        "level10Second": 104
+      }
+    ]
+  },
+  {
+    "name": "合軍集衆",
+    "kana": "ごうぐんしゅうしゅう",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "治療",
+    "activationConditions": "毎ターン",
+    "target": "自身",
+    "description": "休養により毎ターン回復する。統率と知力の高い方が回復量に影響する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "回復率%": [
+        62,
+        124
+      ]
+    },
+    "captures": [
+      {
+        "general": "徐晃",
+        "second": 107,
+        "level10Second": 108.5
+      }
+    ]
+  },
+  {
+    "name": "絶地反撃",
+    "kana": "ぜっちはんげき",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "activationConditions": "兵刃被弾時・第5ターン",
+    "target": "自身・敵全体",
+    "description": "兵刃被弾ごとに武力上昇を最大10回蓄積。第5ターンに蓄積数に応じた兵刃攻撃を敵全員に行う。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "武力上昇": [
+        3,
+        6
+      ],
+      "基本ダメージ率%": [
+        60,
+        120
+      ],
+      "1回ごとの加算%": [
+        7,
+        14
+      ]
+    },
+    "captures": [
+      {
+        "general": "夏侯惇",
+        "second": 111,
+        "level10Second": 112.5
+      }
+    ]
+  },
+  {
+    "name": "文武両道",
+    "kana": "ぶんぶりょうどう",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "activationConditions": "ダメージを与えた時",
+    "target": "自身",
+    "description": "計略で知力、兵刃で武力がそれぞれ最大5回上昇。5回に達すると知力側は心攻10%、武力側は離反10%を得る。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "各能力上昇": [
+        15,
+        30
+      ]
+    },
+    "captures": [
+      {
+        "general": "鍾会",
+        "second": 115,
+        "level10Second": 116.5
+      },
+      {
+        "general": "鄧艾",
+        "second": 141.5,
+        "level10Second": 143
+      }
+    ]
+  },
+  {
+    "name": "破軍威勝",
+    "kana": "はぐんいしょう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃単体",
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "武力に応じて対象の統率を2ターン下げ、続けて兵刃攻撃を行う。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "統率低下": [
+        35,
+        70
+      ],
+      "兵刃ダメージ率%": [
+        114,
+        228
+      ]
+    },
+    "captures": [
+      {
+        "general": "満寵",
+        "second": 118.5,
+        "level10Second": 120
+      },
+      {
+        "general": "王双",
+        "second": 123,
+        "level10Second": 124
+      }
+    ]
+  },
+  {
+    "name": "速乗其利",
+    "kana": "そくじょうきり",
+    "rank": "S",
+    "type": "突撃",
+    "effectCategory": "兵刃単体",
+    "activationConditions": "通常攻撃後",
+    "target": "通常攻撃の対象",
+    "description": "兵刃で1回追撃し、1ターン砕心を付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃ダメージ率%": [
+        92.5,
+        185
+      ]
+    },
+    "captures": [
+      {
+        "general": "王元姫",
+        "second": 126.5,
+        "level10Second": 127.5
+      }
+    ]
+  },
+  {
+    "name": "虎豹騎",
+    "kana": "こひょうき",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "武力": [
+        20,
+        40
+      ],
+      "突撃発動上昇%": [
+        5,
+        10
+      ]
+    },
+    "captures": [
+      {
+        "general": "曹純",
+        "second": 130,
+        "level10Second": 131.5
+      }
+    ]
+  },
+  {
+    "name": "克敵制勝",
+    "kana": "こくてきせいしょう",
+    "rank": "S",
+    "type": "突撃",
+    "effectCategory": "計略単体",
+    "activationConditions": "通常攻撃後",
+    "target": "通常攻撃の対象",
+    "description": "知力依存の計略で追撃。相手が潰走・中毒・燃焼のいずれかなら85%で1ターン虚弱を付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "計略ダメージ率%": [
+        90,
+        180
+      ]
+    },
+    "captures": [
+      {
+        "general": "于禁",
+        "second": 133.5,
+        "level10Second": 135
+      }
+    ]
+  },
+  {
+    "name": "鋒矢陣",
+    "kana": "ほうしじん",
+    "rank": "S",
+    "type": "陣法",
+    "effectCategory": "強化",
+    "activationConditions": "戦闘中",
+    "target": "自軍全体",
+    "description": "主将は与ダメージと被ダメージが増え、副将は両方が減る。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "主将与ダメージ上昇%": [
+        15,
+        30
+      ],
+      "主将被ダメージ上昇%": [
+        20,
+        20
+      ],
+      "副将与ダメージ低下%": [
+        15,
+        15
+      ],
+      "副将被ダメージ低下%": [
+        12.5,
+        25
+      ]
+    },
+    "captures": [
+      {
+        "general": "楽進",
+        "second": 137.5,
+        "level10Second": 139
+      }
+    ]
+  },
+  {
+    "name": "万矢斉射",
+    "kana": "ばんしせいしゃ",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃複数",
+    "activationConditions": "1ターン準備",
+    "target": "敵全体",
+    "description": "敵全員に兵刃攻撃し、75%で武力依存の潰走を1ターン付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "兵刃ダメージ率%": [
+        70,
+        140
+      ],
+      "潰走ダメージ率%": [
+        60,
+        120
+      ]
+    },
+    "captures": [
+      {
+        "general": "夏侯淵",
+        "second": 145.5,
+        "level10Second": 147
+      }
+    ]
+  },
+  {
+    "name": "暫避其鋒",
+    "kana": "ざんぴきほう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "activationConditions": "開始から3ターン",
+    "target": "自軍最高知力・最高武力の武将",
+    "description": "知力が最高の味方は被兵刃、武力が最高の味方は被計略ダメージが減る。どちらも知力に依存する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "各軽減率%": [
+        20,
+        40
+      ]
+    },
+    "captures": [
+      {
+        "general": "龐徳",
+        "second": 151,
+        "level10Second": 152
+      }
+    ]
+  },
+  {
+    "name": "沈砂決水",
+    "kana": "ちんさけっすい",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略複数",
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "2ターン水溺を付与し、対象が受ける計略ダメージを増やす。両効果とも知力に依存する。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "水溺ダメージ率%": [
+        70,
+        140
+      ],
+      "計略被ダメージ増加%": [
+        25,
+        25
+      ]
+    },
+    "captures": [
+      {
+        "general": "郭嘉",
+        "second": 154,
+        "level10Second": 155
+      }
+    ]
+  },
+  {
+    "name": "意気衝天",
+    "kana": "いきしょうてん",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "制御",
+    "activationConditions": "開始から2ターン",
+    "target": "敵2人",
+    "description": "毎ターン確率で敵2人を封印し、通常攻撃を妨げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "封印率%": [
+        45,
+        90
+      ]
+    },
+    "captures": [
+      {
+        "general": "曹丕",
+        "second": 157.5,
+        "level10Second": 158.5
+      }
+    ]
+  }
+]

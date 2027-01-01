@@ -593,20 +593,42 @@
   {
     "id": "t-0008-b",
     "name": "声東撃西",
-    "rank": null,
-    "type": null,
+    "rank": "A",
+    "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "知力に応じた計略攻撃で敵2人にダメージを与え、速度を下げる。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          null
+        ],
+        "計略ダメージ率%": [
+          87.5,
+          null
+        ],
+        "速度低下": [
+          15,
+          null
+        ],
+        "durationTurns": [
+          2,
+          null
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
       "src-g-0008",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-inherited-low-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0008-b-r1",
     "applicability": {
       "region": "JP",
@@ -615,7 +637,16 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "名称と継承関係のみ確認"
+    "verification": "日本版名鑑・継承戦法詳細（2027-01-01）Lv.1確認済み、Lv.10未確認",
+    "kana": "せいとうげきせい",
+    "effectCategory": "計略複数",
+    "detailCapture": {
+      "generalId": "g-0008",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    }
   },
   {
     "id": "t-0009-a",
@@ -10772,163 +10803,406 @@
   {
     "id": "t-jp-4ec1-8005-7121-6575",
     "name": "仁者無敵",
-    "rank": null,
-    "type": null,
+    "rank": "A",
+    "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "敵2人に砕心か封印を付与する。持続は1〜2ターン。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          20,
+          null
+        ],
+        "2ターン持続する確率%": [
+          30,
+          null
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-inherited-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "日本版名鑑・継承戦法詳細（2027-01-01）Lv.1確認済み、Lv.10未確認",
+    "kana": "じんしゃむてき",
+    "effectCategory": "制御",
+    "detailCapture": {
+      "generalId": "g-jp-4-6b69-7df4-5e2b",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    }
   },
   {
     "id": "t-jp-98a8-58f0-9db4-5533",
     "name": "風声鶴唳",
-    "rank": null,
-    "type": null,
+    "rank": "A",
+    "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "敵2人を計略攻撃し、砂嵐を付与する。どちらのダメージも知力に依存する。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          45,
+          null
+        ],
+        "計略ダメージ率%": [
+          52.5,
+          null
+        ],
+        "砂嵐ダメージ率%": [
+          60,
+          null
+        ],
+        "砂嵐持続ターン数": [
+          1,
+          null
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-inherited-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "日本版名鑑・継承戦法詳細（2027-01-01）Lv.1確認済み、Lv.10未確認",
+    "kana": "ふうせいかくれい",
+    "effectCategory": "計略複数",
+    "detailCapture": {
+      "generalId": "g-jp-4-9022-7d00",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    }
   },
   {
     "id": "t-jp-5f37-653b",
     "name": "強攻",
-    "rank": null,
-    "type": null,
+    "rank": "A",
+    "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "発動時",
+    "target": "自身",
+    "description": "自身に連撃を付与する。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          25,
+          null
+        ],
+        "durationTurns": [
+          1,
+          null
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-inherited-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "日本版名鑑・継承戦法詳細（2027-01-01）Lv.1確認済み、Lv.10未確認",
+    "kana": "きょうこう",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "generalId": "g-jp-4-7d00-970a",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    }
   },
   {
     "id": "t-jp-5043-65d7-606f-9f13",
     "name": "偃旗息鼓",
-    "rank": null,
-    "type": null,
+    "rank": "A",
+    "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "1ターン準備",
+    "target": "自軍2人・敵単体",
+    "description": "味方2人の与計略ダメージを高め、敵1人に知力依存の計略攻撃を行う。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          null
+        ],
+        "与計略ダメージ増加%": [
+          12.5,
+          null
+        ],
+        "強化持続ターン数": [
+          1,
+          null
+        ],
+        "計略ダメージ率%": [
+          105,
+          null
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-inherited-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "日本版名鑑・継承戦法詳細（2027-01-01）Lv.1確認済み、Lv.10未確認",
+    "kana": "えんきそくこ",
+    "effectCategory": "計略単体",
+    "detailCapture": {
+      "generalId": "g-jp-4-8cbb-7995",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    }
   },
   {
     "id": "t-jp-767e-932c-6210-92fc",
     "name": "百錬成鋼",
-    "rank": null,
-    "type": null,
+    "rank": "A",
+    "type": "パッシブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "自身の武力・統率・知力・速度を同じ値だけ上げる。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          null
+        ],
+        "各能力上昇": [
+          18,
+          null
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-inherited-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "日本版名鑑・継承戦法詳細（2027-01-01）Lv.1確認済み、Lv.10未確認",
+    "kana": "ひゃくれんせいこう",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "generalId": "g-jp-4-5442-7bc4",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    }
   },
   {
     "id": "t-jp-99c6-6563",
     "name": "駆散",
-    "rank": null,
-    "type": null,
+    "rank": "A",
+    "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "発動時",
+    "target": "敵全体・自身",
+    "description": "敵全員の強化を解除し、自身の知力を上げる。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          30,
+          null
+        ],
+        "知力上昇": [
+          14,
+          null
+        ],
+        "durationTurns": [
+          3,
+          null
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-inherited-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "日本版名鑑・継承戦法詳細（2027-01-01）Lv.1確認済み、Lv.10未確認",
+    "kana": "くさん",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "generalId": "g-jp-4-99ac-9244",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    }
   },
   {
     "id": "t-jp-540d-6587-96f7-9707",
     "name": "名文雷震",
-    "rank": null,
-    "type": null,
+    "rank": "A",
+    "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "発動時",
+    "target": "その他単体",
+    "description": "知力に応じた計略攻撃を行い、対象が受ける計略ダメージを増やす。友軍を攻撃する場合もある。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          50,
+          null
+        ],
+        "友軍を対象にする確率%": [
+          5,
+          null
+        ],
+        "計略ダメージ率%": [
+          85,
+          null
+        ],
+        "計略被ダメージ増加%": [
+          9,
+          null
+        ],
+        "durationTurns": [
+          2,
+          null
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-inherited-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "日本版名鑑・継承戦法詳細（2027-01-01）Lv.1確認済み、Lv.10未確認",
+    "kana": "めいぶんらいしん",
+    "effectCategory": "計略単体",
+    "detailCapture": {
+      "generalId": "g-jp-4-9673-7433",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    }
   },
   {
     "id": "t-jp-6d44-5316",
     "name": "浄化",
-    "rank": null,
-    "type": null,
+    "rank": "A",
+    "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "発動時",
+    "target": "自軍2人",
+    "description": "味方2人の武力・知力・速度を上げ、弱体状態を解除する。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          30,
+          null
+        ],
+        "各能力上昇": [
+          12,
+          null
+        ],
+        "durationTurns": [
+          2,
+          null
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-inherited-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "日本版名鑑・継承戦法詳細（2027-01-01）Lv.1確認済み、Lv.10未確認",
+    "kana": "じょうか",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "generalId": "g-jp-4-674e-53b3",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    }
   },
   {
     "id": "t-jp-8ffd-50b7",
     "name": "追傷",
-    "rank": null,
-    "type": null,
+    "rank": "B",
+    "type": "突撃",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "通常攻撃後",
+    "target": "敵単体",
+    "description": "通常攻撃の相手に回復無効を付与する。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          25,
+          null
+        ],
+        "durationTurns": [
+          2,
+          null
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-inherited-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "日本版名鑑・継承戦法詳細（2027-01-01）Lv.1確認済み、Lv.10未確認",
+    "kana": "ついしょう",
+    "effectCategory": "制御",
+    "detailCapture": {
+      "generalId": "g-jp-3-6f58-9cf3",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    }
   }
 ]

@@ -1,0 +1,163 @@
+[
+  {
+    "general": "潘鳳",
+    "name": "追傷",
+    "kana": "ついしょう",
+    "rank": "B",
+    "type": "突撃",
+    "activationConditions": "通常攻撃後",
+    "target": "敵単体",
+    "effectCategory": "制御",
+    "description": "通常攻撃の相手に回復無効を付与する。",
+    "level1": {
+      "activationRatePercent": 25,
+      "durationTurns": 2
+    }
+  },
+  {
+    "general": "陳琳",
+    "name": "名文雷震",
+    "kana": "めいぶんらいしん",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationConditions": "発動時",
+    "target": "その他単体",
+    "effectCategory": "計略単体",
+    "description": "知力に応じた計略攻撃を行い、対象が受ける計略ダメージを増やす。友軍を攻撃する場合もある。",
+    "level1": {
+      "activationRatePercent": 50,
+      "友軍を対象にする確率%": 5,
+      "計略ダメージ率%": 85,
+      "計略被ダメージ増加%": 9,
+      "durationTurns": 2
+    }
+  },
+  {
+    "general": "馬鉄",
+    "name": "駆散",
+    "kana": "くさん",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationConditions": "発動時",
+    "target": "敵全体・自身",
+    "effectCategory": "強化",
+    "description": "敵全員の強化を解除し、自身の知力を上げる。",
+    "level1": {
+      "activationRatePercent": 30,
+      "知力上昇": 14,
+      "durationTurns": 3
+    }
+  },
+  {
+    "general": "呂範",
+    "name": "百錬成鋼",
+    "kana": "ひゃくれんせいこう",
+    "rank": "A",
+    "type": "パッシブ",
+    "activationConditions": "常時",
+    "target": "自身",
+    "effectCategory": "強化",
+    "description": "自身の武力・統率・知力・速度を同じ値だけ上げる。",
+    "level1": {
+      "activationRatePercent": 100,
+      "各能力上昇": 18
+    }
+  },
+  {
+    "general": "李厳",
+    "name": "浄化",
+    "kana": "じょうか",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationConditions": "発動時",
+    "target": "自軍2人",
+    "effectCategory": "強化",
+    "description": "味方2人の武力・知力・速度を上げ、弱体状態を解除する。",
+    "level1": {
+      "activationRatePercent": 30,
+      "各能力上昇": 12,
+      "durationTurns": 2
+    }
+  },
+  {
+    "general": "朱儁",
+    "name": "声東撃西",
+    "kana": "せいとうげきせい",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "effectCategory": "計略複数",
+    "description": "知力に応じた計略攻撃で敵2人にダメージを与え、速度を下げる。",
+    "level1": {
+      "activationRatePercent": 40,
+      "計略ダメージ率%": 87.5,
+      "速度低下": 15,
+      "durationTurns": 2
+    }
+  },
+  {
+    "general": "紀霊",
+    "name": "強攻",
+    "kana": "きょうこう",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationConditions": "発動時",
+    "target": "自身",
+    "effectCategory": "強化",
+    "description": "自身に連撃を付与する。",
+    "level1": {
+      "activationRatePercent": 25,
+      "durationTurns": 1
+    }
+  },
+  {
+    "general": "逢紀",
+    "name": "風声鶴唳",
+    "kana": "ふうせいかくれい",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "effectCategory": "計略複数",
+    "description": "敵2人を計略攻撃し、砂嵐を付与する。どちらのダメージも知力に依存する。",
+    "level1": {
+      "activationRatePercent": 45,
+      "計略ダメージ率%": 52.5,
+      "砂嵐ダメージ率%": 60,
+      "砂嵐持続ターン数": 1
+    }
+  },
+  {
+    "general": "費禕",
+    "name": "偃旗息鼓",
+    "kana": "えんきそくこ",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationConditions": "1ターン準備",
+    "target": "自軍2人・敵単体",
+    "effectCategory": "計略単体",
+    "description": "味方2人の与計略ダメージを高め、敵1人に知力依存の計略攻撃を行う。",
+    "level1": {
+      "activationRatePercent": 40,
+      "与計略ダメージ増加%": 12.5,
+      "強化持続ターン数": 1,
+      "計略ダメージ率%": 105
+    }
+  },
+  {
+    "general": "歩練師",
+    "name": "仁者無敵",
+    "kana": "じんしゃむてき",
+    "rank": "A",
+    "type": "アクティブ",
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "effectCategory": "制御",
+    "description": "敵2人に砕心か封印を付与する。持続は1〜2ターン。",
+    "level1": {
+      "activationRatePercent": 20,
+      "2ターン持続する確率%": 30
+    }
+  }
+]

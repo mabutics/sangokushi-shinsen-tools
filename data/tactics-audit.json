@@ -108,7 +108,7 @@
   "uniqueNative": 249,
   "uniqueInherited": 188,
   "total": 350,
-  "described": 170,
+  "described": 180,
   "reviewedDetails": [
     {
       "name": "遼来遼来",
@@ -177,5 +177,86 @@
       "reason": "連撃時の分岐"
     }
   ],
-  "partialDetails": []
+  "partialDetails": [
+    {
+      "name": "声東撃西",
+      "generalId": "g-0008",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    },
+    {
+      "name": "仁者無敵",
+      "generalId": "g-jp-4-6b69-7df4-5e2b",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    },
+    {
+      "name": "風声鶴唳",
+      "generalId": "g-jp-4-9022-7d00",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    },
+    {
+      "name": "強攻",
+      "generalId": "g-jp-4-7d00-970a",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    },
+    {
+      "name": "偃旗息鼓",
+      "generalId": "g-jp-4-8cbb-7995",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    },
+    {
+      "name": "百錬成鋼",
+      "generalId": "g-jp-4-5442-7bc4",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    },
+    {
+      "name": "駆散",
+      "generalId": "g-jp-4-99ac-9244",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    },
+    {
+      "name": "名文雷震",
+      "generalId": "g-jp-4-9673-7433",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    },
+    {
+      "name": "浄化",
+      "generalId": "g-jp-4-674e-53b3",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    },
+    {
+      "name": "追傷",
+      "generalId": "g-jp-3-6f58-9cf3",
+      "sourceId": "jp-inherited-low-20270101",
+      "level": 1,
+      "maximum": null,
+      "pending": "Lv.10"
+    }
+  ]
 }

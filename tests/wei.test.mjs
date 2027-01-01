@@ -13,7 +13,7 @@ test('魏★5 名鑑40人の版・固有戦法・効果量',()=>{
   assert.ok(t.sources.includes(t.detailCapture.sourceId));
  }
  assert.equal(ts.filter(t=>t.detailCapture?.pending).length,0);
- assert.equal(ts.filter(t=>t.description).length,66);
+ assert.equal(ts.filter(t=>t.description).length,84);
 });
 test('発動率とダメージ率を混同せず、画面外を補間しない',()=>{
  for(const [name,a,b] of [['金城湯池',35,45],['疾風二連',30,60],['暗渡陳倉',25,50]]){

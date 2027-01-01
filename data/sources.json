@@ -641,5 +641,13 @@
     "url": null,
     "checkedOn": "2027-01-01",
     "scope": "説明下段とLv.1・10の効果量を再照合"
+  },
+  {
+    "id": "jp-wei-low-20270101",
+    "checkedOn": "2027-01-01",
+    "title": "日本版名鑑・魏★4以下の戦法詳細",
+    "kind": "private-game",
+    "url": null,
+    "scope": "Lv.1、固有・継承の表示を確認。Lv.10は既存資料のみ"
   }
 ]

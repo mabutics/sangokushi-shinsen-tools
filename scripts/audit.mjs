@@ -25,7 +25,8 @@ for(const g of gs){
 }
 const repeated=group(gs.filter(g=>keys.every(k=>g.reportedLevels?.[50]?.[k]!=null)),g=>keys.map(k=>g.reportedLevels[50][k]).join('/'));
 const fields={rank:'ランク',type:'種別',activationRate:'発動率',activationConditions:'条件',target:'対象',description:'説明',levelEffects:'レベル効果',playerUsable:'使用可否'};
-const lacking=t=>t?.detailCapture?.pending?'末尾未確認：'+t.detailCapture.pending:t?Object.entries(fields).filter(([k])=>empty(t[k])).map(([,v])=>v).join('、')||'なし':'参照なし';
+const lacks=(t,k)=>k==='activationRate'&&t.levelEffects?.endpoints.activationRatePercent?.every(Number.isFinite)?false:empty(t[k]);
+const lacking=t=>t?.detailCapture?.level===1&&Object.values(t.levelEffects.endpoints).some(pair=>pair[1]==null)?'Lv.10未確認：'+Object.entries(t.levelEffects.endpoints).filter(([,p])=>p[1]==null).map(([k])=>k==='activationRatePercent'?'発動率':k).join('、'):t?.detailCapture?.pending?'末尾未確認：'+t.detailCapture.pending:t?Object.entries(fields).filter(([k])=>lacks(t,k)).map(([,v])=>v).join('、')||'なし':'参照なし';
 const optional=g=>g.introducedSeason==null;
 const report=['# 武将DB監査 '+meta.checkedOn+' / '+meta.version,'',
 '再実行は node scripts/build-data.mjs → node scripts/validate.mjs → node scripts/audit.mjs --write。未確認と0を区別する。名簿外の未発見武将は集計できない。','',
@@ -41,7 +42,7 @@ const report=['# 武将DB監査 '+meta.checkedOn+' / '+meta.version,'',
 '## 後続工程と任意項目','',
 '継承なし '+gs.filter(g=>g.inheritanceStatus==='none').length+'件、未確認 '+gs.filter(g=>g.inheritanceStatus==='unknown').length+'件。初回実装時期の未記録 '+gs.filter(optional).length+'件は完成判定外。現行の利用・獲得条件は別途管理する。','',
 '戦法 '+ts.length+'件。以下の欠損数は戦法単位で、非該当の可能性を含む。レベル効果は中間レベルまで確定したことを意味しない。','',
-...Object.entries(fields).map(([k,v])=>'- '+v+' '+ts.filter(t=>empty(t[k])).length+'件'),'',
+...Object.entries(fields).map(([k,v])=>'- '+v+' '+ts.filter(t=>lacks(t,k)).length+'件'),'',
 '## 武将別の全件明細','',
 '|武将|読み|必須欠損|資料差|初回実装（任意）|継承|固有戦法の未記録欄|',
 '|---|---|---|---|---|---|---|',

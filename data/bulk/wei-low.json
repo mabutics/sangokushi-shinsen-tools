@@ -1,0 +1,298 @@
+[
+  {
+    "general": "楊脩",
+    "name": "有智高才",
+    "rank": "A",
+    "type": "内政",
+    "second": 18,
+    "activationConditions": "内政",
+    "target": "自身",
+    "description": "魅力が上がる。",
+    "level1": {
+      "activationRatePercent": 100,
+      "魅力": 12
+    }
+  },
+  {
+    "general": "劉曄",
+    "name": "料事如神",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 22,
+    "activationConditions": "発動時",
+    "target": "敵2人",
+    "description": "知力依存の計略攻撃を行い、対象の与ダメージを2ターン下げる。",
+    "level1": {
+      "activationRatePercent": 35,
+      "計略率%": 53,
+      "与ダメージ低下%": 8
+    }
+  },
+  {
+    "general": "文聘",
+    "name": "手起刀落",
+    "rank": "A",
+    "type": "突撃",
+    "second": 26,
+    "activationConditions": "通常攻撃後",
+    "target": "通常攻撃の対象",
+    "description": "同じ相手に兵刃攻撃を加える。",
+    "level1": {
+      "activationRatePercent": 30,
+      "兵刃率%": 107
+    }
+  },
+  {
+    "general": "曹彰",
+    "name": "挫志怒襲",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 29.5,
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "1ターン虚弱にする。すでに虚弱の対象には猛撃を行う。",
+    "level1": {
+      "activationRatePercent": 25,
+      "猛撃率%": 188
+    }
+  },
+  {
+    "general": "曹洪",
+    "name": "驍勇善戦",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 33.5,
+    "activationConditions": "1ターン準備",
+    "target": "敵単体・自身",
+    "description": "兵刃攻撃を行い、自身の速度を2ターン上げる。",
+    "level1": {
+      "activationRatePercent": 35,
+      "兵刃率%": 150,
+      "速度": 20
+    }
+  },
+  {
+    "general": "鍾繇",
+    "name": "頑鉄生輝",
+    "rank": "A",
+    "type": "内政",
+    "second": 37.5,
+    "activationConditions": "製鉄官に委任",
+    "target": "鉄鉱屯田",
+    "description": "鉄鉱の屯田収益が増える。",
+    "level1": {
+      "activationRatePercent": 100,
+      "収益増加%": 1.5
+    }
+  },
+  {
+    "general": "曹真",
+    "name": "虎豹上将",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 40.5,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "兵刃攻撃と知力依存の計略攻撃を同じ相手に行う。",
+    "level1": {
+      "activationRatePercent": 35,
+      "兵刃率%": 75,
+      "計略率%": 75
+    }
+  },
+  {
+    "general": "王朗",
+    "name": "唇槍舌戦",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 44.5,
+    "activationConditions": "発動時",
+    "target": "敵全体",
+    "description": "知力依存の計略攻撃を行い、1ターン挑発する。",
+    "level1": {
+      "activationRatePercent": 50,
+      "計略率%": 30
+    }
+  },
+  {
+    "general": "臧覇",
+    "name": "避実撃虚",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 48.5,
+    "activationConditions": "発動時",
+    "target": "敵の最低統率者",
+    "description": "統率の最も低い敵を兵刃攻撃する。",
+    "level1": {
+      "activationRatePercent": 50,
+      "兵刃率%": 92.5
+    }
+  },
+  {
+    "general": "郭淮",
+    "name": "御敵屏障",
+    "rank": "A",
+    "type": "指揮",
+    "second": 52.5,
+    "activationConditions": "戦闘開始時",
+    "target": "自軍2人",
+    "description": "最初の4ターン、対象の被ダメージを軽減する。",
+    "level1": {
+      "activationRatePercent": 100,
+      "軽減率%": 12.5
+    }
+  },
+  {
+    "general": "李典",
+    "name": "長者之風",
+    "rank": "A",
+    "type": "指揮",
+    "second": 56,
+    "activationConditions": "戦闘中",
+    "target": "自軍全体",
+    "description": "武力と知力をともに上げる。",
+    "level1": {
+      "activationRatePercent": 100,
+      "武力": 14,
+      "知力": 14
+    }
+  },
+  {
+    "general": "車冑",
+    "name": "重撃",
+    "rank": "B",
+    "type": "突撃",
+    "second": 60.5,
+    "activationConditions": "通常攻撃後",
+    "target": "通常攻撃の対象",
+    "description": "同じ対象に追加の兵刃ダメージを与える。",
+    "level1": {
+      "activationRatePercent": 30,
+      "兵刃率%": 70
+    }
+  },
+  {
+    "general": "夏侯恩",
+    "name": "挑発",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 64,
+    "activationConditions": "発動時",
+    "target": "敵全体",
+    "description": "1ターン、敵の通常攻撃を自身に引き付ける。",
+    "level1": {
+      "activationRatePercent": 30
+    }
+  },
+  {
+    "general": "曹休",
+    "name": "両断",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 66,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "敵1人に兵刃攻撃を行う。",
+    "level1": {
+      "activationRatePercent": 50,
+      "兵刃率%": 62.5
+    }
+  },
+  {
+    "general": "卞喜",
+    "name": "制圧",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 70,
+    "activationConditions": "発動時",
+    "target": "敵2人",
+    "description": "対象の与ダメージを2ターン低下させる。",
+    "level1": {
+      "activationRatePercent": 25,
+      "与ダメージ低下%": 7.5
+    }
+  },
+  {
+    "general": "呂虔",
+    "name": "破甲",
+    "rank": "B",
+    "type": "突撃",
+    "second": 74.5,
+    "activationConditions": "通常攻撃後",
+    "target": "通常攻撃の対象",
+    "description": "2ターン、攻撃対象の統率を下げる。",
+    "level1": {
+      "activationRatePercent": 100,
+      "統率低下": 9
+    }
+  },
+  {
+    "general": "華歆",
+    "name": "簡政",
+    "rank": "B",
+    "type": "内政",
+    "second": 78,
+    "activationConditions": "内政",
+    "target": "自身",
+    "description": "政治が上がる。",
+    "level1": {
+      "activationRatePercent": 100,
+      "政治": 8
+    }
+  },
+  {
+    "general": "毛玠",
+    "name": "巧匠",
+    "rank": "B",
+    "type": "内政",
+    "second": 82,
+    "activationConditions": "鍛造官に委任",
+    "target": "鍛造",
+    "description": "鍛造時に消費する材料を節約する。",
+    "level1": {
+      "activationRatePercent": 100,
+      "材料節減%": 1
+    }
+  },
+  {
+    "general": "董昭",
+    "name": "伐採",
+    "rank": "B",
+    "type": "内政",
+    "second": 84,
+    "activationConditions": "木材官に委任",
+    "target": "木材産出",
+    "description": "木材の産出量を増やす。",
+    "level1": {
+      "activationRatePercent": 100,
+      "増産率%": 0.7
+    }
+  },
+  {
+    "general": "胡質",
+    "name": "初級撹乱",
+    "rank": "C",
+    "type": "アクティブ",
+    "second": 88,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "敵1人の速度を2ターン下げる。",
+    "level1": {
+      "activationRatePercent": 40,
+      "speedReduction": 6
+    }
+  },
+  {
+    "general": "曹昂",
+    "name": "壮胆",
+    "rank": "C",
+    "type": "アクティブ",
+    "second": 92,
+    "activationConditions": "発動時",
+    "target": "自軍単体",
+    "description": "1ターン洞察を付与し、制御への耐性を与える。",
+    "level1": {
+      "activationRatePercent": 13
+    }
+  }
+]

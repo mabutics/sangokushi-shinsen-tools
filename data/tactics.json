@@ -1198,17 +1198,17 @@
     "rank": "C",
     "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": "アクティブ戦法の抽選。準備の有無は未確認。",
-    "target": "味方単体",
-    "description": "味方1人に1ターンの洞察を付与する。発動率は戦法Lv.1で13%、Lv.10で25%。",
+    "activationConditions": "発動時",
+    "target": "自軍単体",
+    "description": "1ターン洞察を付与し、制御への耐性を与える。",
     "levelEffects": {
+      "intermediateLevels": null,
       "endpoints": {
         "activationRatePercent": [
           13,
           25
         ]
       },
-      "intermediateLevels": null,
       "interpolation": "linear"
     },
     "structuredEffects": [],
@@ -1217,7 +1217,8 @@
       "wiki-low-wu",
       "wiki-low-wei",
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-low-courage-r1",
@@ -1228,7 +1229,13 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "公開wikiのLv.1・Lv.10の端点確認。ランク・中間レベル・最新日本版の公式照合は未確認。"
+    "verification": "魏★4以下 名鑑・戦法詳細 92秒（2027-01-01）／Lv.1確認。Lv.10は既存資料に基づく。",
+    "priorSummary": "味方1人に1ターンの洞察を付与する。発動率は戦法Lv.1で13%、Lv.10で25%。",
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 92,
+      "level": 1
+    }
   },
   {
     "id": "t-low-inspire",
@@ -1310,17 +1317,21 @@
     "rank": "C",
     "type": "アクティブ",
     "activationRate": 0.4,
-    "activationConditions": "アクティブ戦法の抽選。準備の有無は未確認。",
+    "activationConditions": "発動時",
     "target": "敵単体",
-    "description": "敵1人の速度を2ターン下げる。低下値は戦法Lv.1で6、Lv.10で12。",
+    "description": "敵1人の速度を2ターン下げる。",
     "levelEffects": {
+      "intermediateLevels": null,
       "endpoints": {
         "speedReduction": [
           6,
           12
+        ],
+        "activationRatePercent": [
+          40,
+          null
         ]
       },
-      "intermediateLevels": null,
       "interpolation": "linear"
     },
     "structuredEffects": [],
@@ -1328,7 +1339,8 @@
     "sources": [
       "wiki-low-wei",
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-low-disrupt-r1",
@@ -1339,7 +1351,13 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "公開wikiのLv.1・Lv.10の端点確認。ランク・中間レベル・最新日本版の公式照合は未確認。"
+    "verification": "魏★4以下 名鑑・戦法詳細 88秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "priorSummary": "敵1人の速度を2ターン下げる。低下値は戦法Lv.1で6、Lv.10で12。",
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 88,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-8340-5f67",
@@ -4419,18 +4437,41 @@
     "rank": "A",
     "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "発動時",
+    "target": "敵2人",
+    "description": "知力依存の計略攻撃を行い、対象の与ダメージを2ターン下げる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          null
+        ],
+        "計略率%": [
+          53,
+          null
+        ],
+        "与ダメージ低下%": [
+          8,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 22秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 22,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-4-9ec4-6a29",
@@ -4647,18 +4688,37 @@
     "rank": "A",
     "type": "突撃",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "通常攻撃後",
+    "target": "通常攻撃の対象",
+    "description": "同じ相手に兵刃攻撃を加える。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          30,
+          null
+        ],
+        "兵刃率%": [
+          107,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 26秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 26,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-4-66f9-5f70",
@@ -4666,18 +4726,37 @@
     "rank": "A",
     "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "1ターン虚弱にする。すでに虚弱の対象には猛撃を行う。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          25,
+          null
+        ],
+        "猛撃率%": [
+          188,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 29.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 29.5,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-4-66f9-6d2a",
@@ -4685,18 +4764,41 @@
     "rank": "A",
     "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "1ターン準備",
+    "target": "敵単体・自身",
+    "description": "兵刃攻撃を行い、自身の速度を2ターン上げる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          null
+        ],
+        "兵刃率%": [
+          150,
+          null
+        ],
+        "速度": [
+          20,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 33.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 33.5,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-4-937e-7e47",
@@ -4704,18 +4806,37 @@
     "rank": "A",
     "type": "内政",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "製鉄官に委任",
+    "target": "鉄鉱屯田",
+    "description": "鉄鉱の屯田収益が増える。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          null
+        ],
+        "収益増加%": [
+          1.5,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 37.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 37.5,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-4-66f9-771f",
@@ -4723,18 +4844,41 @@
     "rank": "A",
     "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "兵刃攻撃と知力依存の計略攻撃を同じ相手に行う。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          null
+        ],
+        "兵刃率%": [
+          75,
+          null
+        ],
+        "計略率%": [
+          75,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 40.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 40.5,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-4-5468-5009",
@@ -5312,18 +5456,37 @@
     "rank": "A",
     "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "発動時",
+    "target": "敵全体",
+    "description": "知力依存の計略攻撃を行い、1ターン挑発する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          50,
+          null
+        ],
+        "計略率%": [
+          30,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 44.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 44.5,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-4-81e7-8987",
@@ -5331,18 +5494,37 @@
     "rank": "A",
     "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "発動時",
+    "target": "敵の最低統率者",
+    "description": "統率の最も低い敵を兵刃攻撃する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          50,
+          null
+        ],
+        "兵刃率%": [
+          92.5,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 48.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 48.5,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-4-90ed-6dee",
@@ -5350,18 +5532,37 @@
     "rank": "A",
     "type": "指揮",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "戦闘開始時",
+    "target": "自軍2人",
+    "description": "最初の4ターン、対象の被ダメージを軽減する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          null
+        ],
+        "軽減率%": [
+          12.5,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 52.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 52.5,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-4-99ac-826f",
@@ -5559,18 +5760,41 @@
     "rank": "A",
     "type": "指揮",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "戦闘中",
+    "target": "自軍全体",
+    "description": "武力と知力をともに上げる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          null
+        ],
+        "武力": [
+          14,
+          null
+        ],
+        "知力": [
+          14,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 56秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 56,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-4-5f35-5b9d",
@@ -5635,18 +5859,37 @@
     "rank": "B",
     "type": "突撃",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "通常攻撃後",
+    "target": "通常攻撃の対象",
+    "description": "同じ対象に追加の兵刃ダメージを与える。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          30,
+          null
+        ],
+        "兵刃率%": [
+          70,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 60.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 60.5,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-3-590f-4faf-6069",
@@ -5654,18 +5897,33 @@
     "rank": "B",
     "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "発動時",
+    "target": "敵全体",
+    "description": "1ターン、敵の通常攻撃を自身に引き付ける。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          30,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 64秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 64,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-3-66f9-4f11",
@@ -5673,18 +5931,37 @@
     "rank": "B",
     "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "敵1人に兵刃攻撃を行う。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          50,
+          null
+        ],
+        "兵刃率%": [
+          62.5,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 66秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 66,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-3-5411-5bf5",
@@ -5806,18 +6083,37 @@
     "rank": "B",
     "type": "アクティブ",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "発動時",
+    "target": "敵2人",
+    "description": "対象の与ダメージを2ターン低下させる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          25,
+          null
+        ],
+        "与ダメージ低下%": [
+          7.5,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 70秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 70,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-3-5442-8654",
@@ -5825,18 +6121,37 @@
     "rank": "B",
     "type": "突撃",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "通常攻撃後",
+    "target": "通常攻撃の対象",
+    "description": "2ターン、攻撃対象の統率を下げる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          null
+        ],
+        "統率低下": [
+          9,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 74.5秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 74.5,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-3-83ef-6b46",
@@ -5844,18 +6159,37 @@
     "rank": "B",
     "type": "内政",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "内政",
+    "target": "自身",
+    "description": "政治が上がる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          null
+        ],
+        "政治": [
+          8,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 78秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 78,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-3-6bdb-73a0",
@@ -5863,18 +6197,37 @@
     "rank": "B",
     "type": "内政",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "鍛造官に委任",
+    "target": "鍛造",
+    "description": "鍛造時に消費する材料を節約する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          null
+        ],
+        "材料節減%": [
+          1,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 82秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 82,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-3-8463-662d",
@@ -5882,18 +6235,37 @@
     "rank": "B",
     "type": "内政",
     "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationConditions": "木材官に委任",
+    "target": "木材産出",
+    "description": "木材の産出量を増やす。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          null
+        ],
+        "増産率%": [
+          0.7,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 84秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 84,
+      "level": 1
+    }
   },
   {
     "id": "t-native-g-jp-3-8cbb-8a69",
@@ -6395,18 +6767,38 @@
     "rank": "A",
     "type": "内政",
     "activationRate": null,
-    "activationConditions": null,
+    "activationConditions": "内政",
     "target": "自身",
-    "description": "自身の魅力が上昇する。",
-    "levelEffects": null,
+    "description": "魅力が上がる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          null
+        ],
+        "魅力": [
+          12,
+          null
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-screen-yang-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wei-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "名鑑のLv.1表示。上昇量は未確認。",
-    "introducedSeason": null
+    "verification": "魏★4以下 名鑑・戦法詳細 18秒（2027-01-01）／Lv.1確認。Lv.10未確認の項目は補間対象外。",
+    "introducedSeason": null,
+    "priorSummary": "自身の魅力が上昇する。",
+    "detailCapture": {
+      "sourceId": "jp-wei-low-20270101",
+      "second": 18,
+      "level": 1
+    }
   },
   {
     "name": "天威嘯陣",

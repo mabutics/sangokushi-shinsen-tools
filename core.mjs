@@ -48,10 +48,24 @@ export function validateData(generals,tactics,sources){
   for(const t of tactics)add(nullableNumber(t.activationRate,0,1),`発動率不正: ${t.id}`);
   return errors;
 }
+export function tacticMetrics(tactics){
+ const paired=t=>{
+   const pairs=Object.values(t.levelEffects?.endpoints??{});
+   return pairs.length>0&&pairs.every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite));
+ };
+ const eventCount=tactics.filter(t=>t.acquisition==='event').length;
+ return {total:tactics.length,eventCount,generalTactics:tactics.length-eventCount,
+   described:tactics.filter(t=>t.description?.trim()).length,
+   paired:tactics.filter(paired).length,
+   interpolable:tactics.filter(t=>paired(t)&&t.levelEffects.interpolation==='linear').length,
+   measuredIntermediate:tactics.filter(t=>Object.keys(t.levelEffects?.intermediateLevels??{}).length).length,
+   unknownTacticUsability:tactics.filter(t=>t.playerUsable==null).length,
+   incompleteTactics:tactics.filter(t=>!t.description?.trim()||!t.activationConditions||!t.target||t.activationRate==null||!paired(t)).map(t=>t.id)};
+}
 export function coverageReport(generals,tactics,roster){
 const names=new Set(generals.map(g=>g.rarity+':'+g.name));
 const missingStats=generals.flatMap(g=>Object.keys(STATS).filter(s=>g.base[s]===null||g.growth[s]===null).map(s=>({id:g.id,stat:s})));
-return {generals:generals.length,tactics:tactics.length,candidateRoster:roster.length,missingCandidates:roster.filter(r=>!names.has(r.rarity+':'+r.name)),missingStats,incompleteTactics:tactics.filter(t=>t.activationConditions===null||t.target===null||t.levelEffects===null||t.levelEffects.intermediateLevels===null).map(t=>t.id),globalTotal:null,globalCoverage:null,statsComplete:generals.filter(g=>Object.keys(STATS).every(s=>g.base[s]!==null&&g.growth[s]!==null)).length,lv50Complete:generals.filter(g=>Object.keys(STATS).every(s=>ability(g,s,50)!==null)).length,metadataComplete:generals.filter(g=>g.cost!==null&&g.faction!==null&&Object.keys(TROOPS).every(k=>g.aptitudes[k]!==null)).length,fullyVerified:0,conflictCount:generals.reduce((n,g)=>n+(g.verification?.conflictCount??0),0),unknownPlayerUsability:generals.filter(g=>g.playerUsable===null).length,complete:false};
+return {generals:generals.length,tactics:tactics.length,candidateRoster:roster.length,missingCandidates:roster.filter(r=>!names.has(r.rarity+':'+r.name)),missingStats,...tacticMetrics(tactics),globalTotal:null,globalCoverage:null,statsComplete:generals.filter(g=>Object.keys(STATS).every(s=>g.base[s]!==null&&g.growth[s]!==null)).length,lv50Complete:generals.filter(g=>Object.keys(STATS).every(s=>ability(g,s,50)!==null)).length,metadataComplete:generals.filter(g=>g.cost!==null&&g.faction!==null&&Object.keys(TROOPS).every(k=>g.aptitudes[k]!==null)).length,fullyVerified:generals.filter(g=>g.verification?.latestJapaneseRules===true).length,conflictCount:generals.reduce((n,g)=>n+(g.verification?.conflictCount??0),0),unknownPlayerUsability:generals.filter(g=>g.playerUsable===null).length,complete:false};
 }
 
 export function inheritedFrom(generals,id){return id?generals.filter(g=>g.inheritedTacticId===id):[];}

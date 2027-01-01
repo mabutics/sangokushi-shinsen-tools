@@ -1,3 +1,4 @@
+import {tacticMetrics} from '../core.mjs';
 import {applyEvents} from '../pipeline/events.mjs';
 import {applyNative} from '../pipeline/shu-native.mjs';
 import {applyInherited} from '../pipeline/wei-inherited.mjs';
@@ -115,14 +116,13 @@ for(const {name,kana,review,userCheckedOn} of readings){
 }
 const events=JSON.parse(await readFile(new URL('bulk/events.json',root),'utf8'));
 applyEvents(merged,events);
-audit.eventCount=events.length;
+Object.assign(audit,tacticMetrics(merged.tactics));
 audit.kanaReview=merged.tactics.filter(t=>t.kanaStatus==='review').map(({id,name,kana})=>({id,name,kana}));
-audit.described=merged.tactics.filter(t=>t.description).length;
 audit.reviewedDetails=merged.tactics.filter(t=>t.detailCapture?.review).map(t=>({name:t.name,...t.detailCapture.review}));
 audit.partialDetails=merged.tactics.filter(t=>t.detailCapture?.pending).map(t=>({name:t.name,...t.detailCapture}));
 await writeFile(new URL('tactics-audit.json',root),JSON.stringify(audit,null,2)+'\n');
 generals.splice(0,generals.length,...merged.generals);tactics.splice(0,tactics.length,...merged.tactics);sources.splice(0,sources.length,...merged.sources);candidates.splice(0,candidates.length,...merged.roster);
-meta.checkedOn=snapshots.at(-1).checkedOn;meta.version='1.25.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
+meta.checkedOn=[...generals,...tactics].map(x=>x.checkedOn).sort().at(-1);meta.version='1.25.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
 meta.formula.status+=' 初期値または成長値が欠損する能力は、Lv.50に限り資料掲載値を表示する。他Lvへの逆算・補間は行わない。';
 await writeFile(new URL('coverage.json',root),JSON.stringify(merged.coverage,null,2)+'\n');
 await writeFile(new URL('conflicts.json',root),JSON.stringify(merged.conflicts,null,2)+'\n');

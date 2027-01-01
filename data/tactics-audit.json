@@ -107,9 +107,15 @@
   "unknown": [],
   "uniqueNative": 249,
   "uniqueInherited": 188,
-  "total": 350,
+  "total": 402,
   "described": 402,
   "eventCount": 52,
+  "generalTactics": 350,
+  "paired": 402,
+  "interpolable": 402,
+  "measuredIntermediate": 0,
+  "unknownTacticUsability": 3,
+  "incompleteTactics": [],
   "kanaReview": [],
   "reviewedDetails": [
     {

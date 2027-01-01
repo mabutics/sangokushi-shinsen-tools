@@ -120,12 +120,16 @@
     "name": "神機妙算",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": "対象となる敵がアクティブ戦法を発動するとき。",
+    "activationRate": 1,
+    "activationConditions": "敵のアクティブ戦法発動時",
     "target": "敵軍2人",
-    "description": "対象の敵がアクティブ戦法を発動すると、25～35%の確率で阻止し、知力依存の計略ダメージを与える。知力差でダメージがさらに増え、主将時は基本ダメージ率が最大128%になる。",
+    "description": "確率で発動を阻止し知力依存の計略攻撃。知力差で威力が増し、主将時は基本倍率が上昇。",
     "levelEffects": {
       "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
         "interruptPercent": [
           25,
           35
@@ -135,7 +139,7 @@
           100
         ],
         "leaderDamagePercent": [
-          null,
+          128,
           128
         ]
       },
@@ -146,9 +150,10 @@
     "playerUsable": true,
     "sources": [
       "src-g-0002",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0002-a-r1",
     "applicability": {
       "region": "JP",
@@ -157,10 +162,49 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "verification": "蜀★5固有（2027-01-01）諸葛亮 Lv.1 28.5秒・Lv.10 29.5秒",
     "sourceImages": [
       "https://sangokushi-shinsen.com/wp-content/uploads/2022/10/image-118-2.jpg"
-    ]
+    ],
+    "previousDetail": {
+      "description": "対象の敵がアクティブ戦法を発動すると、25～35%の確率で阻止し、知力依存の計略ダメージを与える。知力差でダメージがさらに増え、主将時は基本ダメージ率が最大128%になる。",
+      "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+      "levelEffects": {
+        "endpoints": {
+          "interruptPercent": [
+            25,
+            35
+          ],
+          "baseDamagePercent": [
+            100,
+            100
+          ],
+          "leaderDamagePercent": [
+            null,
+            128
+          ]
+        },
+        "intermediateLevels": null,
+        "interpolation": "linear"
+      },
+      "activationRate": null,
+      "activationConditions": "対象となる敵がアクティブ戦法を発動するとき。",
+      "target": "敵軍2人",
+      "checkedOn": "2026-12-31"
+    },
+    "kana": "しんきみょうさん",
+    "effectCategory": "制御",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-0002",
+      "second": 28.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 29.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-0002-b",
@@ -269,12 +313,16 @@
     "name": "一身是胆",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": "戦闘中。最大兵力7%相当の被ダメージ、または制御無効化のたびに追加効果を抽選。",
-    "target": "自身。主将の追加効果は敵または自軍の単体。",
-    "description": "洞察を得て武力・知力・速度・統率が20～40上がる。条件を満たすたび、武力依存35～70%の確率で戦闘属性が3.5～7上昇（最大7回）。主将は7回発動後、毎ターン7回、敵単体への兵刃攻撃または味方単体の回復を行う。",
+    "activationRate": 1,
+    "activationConditions": "戦闘中",
+    "target": "自身",
+    "description": "洞察と武力・知力・速度・統率上昇を得る。最大兵力の7%相当の被害または制御無効化ごとに武力依存の確率で戦闘属性を最大7回強化。主将は7回達成後、毎ターン7回、敵単体への兵刃攻撃か自軍単体の回復を行う。",
     "levelEffects": {
       "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
         "attributes": [
           20,
           40
@@ -299,9 +347,10 @@
     "playerUsable": true,
     "sources": [
       "src-g-0004",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0004-a-r1",
     "applicability": {
       "region": "JP",
@@ -310,10 +359,53 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "verification": "蜀★5固有（2027-01-01）趙雲 Lv.1 96秒・Lv.10 96.5秒",
     "sourceImages": [
       "https://sangokushi-shinsen.com/wp-content/uploads/2022/10/image-184.png"
-    ]
+    ],
+    "previousDetail": {
+      "description": "洞察を得て武力・知力・速度・統率が20～40上がる。条件を満たすたび、武力依存35～70%の確率で戦闘属性が3.5～7上昇（最大7回）。主将は7回発動後、毎ターン7回、敵単体への兵刃攻撃または味方単体の回復を行う。",
+      "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+      "levelEffects": {
+        "endpoints": {
+          "attributes": [
+            20,
+            40
+          ],
+          "additionalChancePercent": [
+            35,
+            70
+          ],
+          "additionalAttributes": [
+            3.5,
+            7
+          ],
+          "damageOrRecoveryPercent": [
+            16.5,
+            33
+          ]
+        },
+        "intermediateLevels": null,
+        "interpolation": "linear"
+      },
+      "activationRate": null,
+      "activationConditions": "戦闘中。最大兵力7%相当の被ダメージ、または制御無効化のたびに追加効果を抽選。",
+      "target": "自身。主将の追加効果は敵または自軍の単体。",
+      "checkedOn": "2026-12-31"
+    },
+    "kana": "いっしんしたん",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-0004",
+      "second": 96,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 96.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-0004-b",
@@ -419,14 +511,22 @@
     "rank": "S",
     "type": "指揮",
     "activationRate": 1,
-    "activationConditions": "毎ターン。主将時は虚弱の確率が増加。",
-    "target": "自軍2～3人、敵単体",
-    "description": "毎ターン、自軍2～3人を知力依存の回復率34～68%で回復する。旧画像では回復対象の被ダメージを知力依存4%軽減（1ターン）する効果も記載。敵単体に5～10%の確率で虚弱を与え、主将時は12.5～25%になる（1ターン）。対象人数は2024年12月の調整注記を優先。",
+    "activationConditions": "毎ターン",
+    "target": "自軍2～3人・敵単体",
+    "description": "知力依存で兵力を回復し被ダメージを1ターン軽減。敵1人に確率で虚弱を1ターン付与し、主将なら付与率上昇。",
     "levelEffects": {
       "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
         "recoveryPercent": [
           34,
           68
+        ],
+        "被ダメージ軽減%": [
+          4,
+          4
         ],
         "weaknessChancePercent": [
           5,
@@ -444,9 +544,10 @@
     "playerUsable": true,
     "sources": [
       "src-g-0006",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0006-a-r1",
     "applicability": {
       "region": "JP",
@@ -455,10 +556,49 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "verification": "蜀★5固有（2027-01-01）劉備 Lv.1 14秒・Lv.10 16秒",
     "sourceImages": [
       "https://sangokushi-shinsen.com/wp-content/uploads/2023/09/人徳載世.jpg"
-    ]
+    ],
+    "previousDetail": {
+      "description": "毎ターン、自軍2～3人を知力依存の回復率34～68%で回復する。旧画像では回復対象の被ダメージを知力依存4%軽減（1ターン）する効果も記載。敵単体に5～10%の確率で虚弱を与え、主将時は12.5～25%になる（1ターン）。対象人数は2024年12月の調整注記を優先。",
+      "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+      "levelEffects": {
+        "endpoints": {
+          "recoveryPercent": [
+            34,
+            68
+          ],
+          "weaknessChancePercent": [
+            5,
+            10
+          ],
+          "leaderWeaknessChancePercent": [
+            12.5,
+            25
+          ]
+        },
+        "intermediateLevels": null,
+        "interpolation": "linear"
+      },
+      "activationRate": 1,
+      "activationConditions": "毎ターン。主将時は虚弱の確率が増加。",
+      "target": "自軍2～3人、敵単体",
+      "checkedOn": "2026-12-31"
+    },
+    "kana": "じんとくさいせい",
+    "effectCategory": "治療",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-0006",
+      "second": 14,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 16,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-0006-b",
@@ -493,11 +633,15 @@
     "rank": "S",
     "type": "パッシブ",
     "activationRate": 1,
-    "activationConditions": "第2・第4ターン。自身が主将なら第6ターンにも追加攻撃。",
-    "target": "敵軍全体",
-    "description": "第2・第4ターンに敵全体へ兵刃ダメージ52～104%。封印または砕心中の敵は統率が25～50%低下（2ターン）。主将時は第6ターンにも敵全体へ兵刃ダメージ44～88%。",
+    "activationConditions": "2・4ターン目と主将時6ターン目",
+    "target": "敵全体",
+    "description": "2・4ターン目に兵刃攻撃し封印か砕心中の敵は統率も2ターン低下。主将なら6ターン目にも全体兵刃攻撃。",
     "levelEffects": {
       "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
         "damagePercent": [
           52,
           104
@@ -518,9 +662,10 @@
     "playerUsable": true,
     "sources": [
       "src-g-0007",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0007-a-r1",
     "applicability": {
       "region": "JP",
@@ -529,10 +674,49 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "verification": "蜀★5固有（2027-01-01）張飛 Lv.1 99.5秒・Lv.10 100.5秒",
     "sourceImages": [
       "https://sangokushi-shinsen.com/wp-content/uploads/2022/08/image-6-1024x109.png"
-    ]
+    ],
+    "previousDetail": {
+      "description": "第2・第4ターンに敵全体へ兵刃ダメージ52～104%。封印または砕心中の敵は統率が25～50%低下（2ターン）。主将時は第6ターンにも敵全体へ兵刃ダメージ44～88%。",
+      "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+      "levelEffects": {
+        "endpoints": {
+          "damagePercent": [
+            52,
+            104
+          ],
+          "leadershipReductionPercent": [
+            25,
+            50
+          ],
+          "leaderTurn6DamagePercent": [
+            44,
+            88
+          ]
+        },
+        "intermediateLevels": null,
+        "interpolation": "linear"
+      },
+      "activationRate": 1,
+      "activationConditions": "第2・第4ターン。自身が主将なら第6ターンにも追加攻撃。",
+      "target": "敵軍全体",
+      "checkedOn": "2026-12-31"
+    },
+    "kana": "えんひとほうこう",
+    "effectCategory": "兵刃複数",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-0007",
+      "second": 99.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 100.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-0007-b",
@@ -793,17 +977,43 @@
     "rank": "S",
     "type": "アクティブ",
     "activationRate": 0.35,
-    "activationConditions": null,
-    "target": null,
-    "description": "準備後に敵へ兵刃ダメージと制御効果を与える。2026年8月の調整後の効果量は精査中。",
-    "levelEffects": null,
+    "activationConditions": "1ターン準備",
+    "target": "敵全体・自身",
+    "description": "全体に兵刃攻撃し自身の与兵刃ダメージを2ターン増加。封印と砕心をそれぞれ独立判定で敵全員に1ターン付与。主将時は付与率上昇。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "兵刃%": [
+          90,
+          180
+        ],
+        "与兵刃増加%": [
+          18,
+          36
+        ],
+        "付与率%": [
+          50,
+          50
+        ],
+        "主将付与率%": [
+          65,
+          65
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
       "src-g-0010",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0010-a-r1",
     "applicability": {
       "region": "JP",
@@ -812,7 +1022,29 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了"
+    "verification": "蜀★5固有（2027-01-01）関羽 Lv.1 33秒・Lv.10 34秒",
+    "previousDetail": {
+      "description": "準備後に敵へ兵刃ダメージと制御効果を与える。2026年8月の調整後の効果量は精査中。",
+      "verification": "要約のみ確認。条件・対象・レベル別効果量の精査未完了",
+      "levelEffects": null,
+      "activationRate": 0.35,
+      "activationConditions": null,
+      "target": null,
+      "checkedOn": "2026-12-31"
+    },
+    "kana": "らいめいてんか",
+    "effectCategory": "兵刃複数",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-0010",
+      "second": 33,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 34,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-0011-a",
@@ -1751,57 +1983,170 @@
     "name": "樊城水攻",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.5,
+    "activationConditions": "発動回数に応じ追加",
+    "target": "敵軍",
+    "description": "水溺を敵2人に2ターン付与（主将時強化）。2回目以降は先に敵2～3人の被兵刃ダメージを1ターン増加。3回目以降は確率で敵全員の水溺を解除せず即時精算。以上は武力依存。4回発動後は水溺中の敵に兵刃攻撃。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          50,
+          50
+        ],
+        "水溺%": [
+          48,
+          96
+        ],
+        "主将水溺%": [
+          54,
+          108
+        ],
+        "被兵刃増加%": [
+          10,
+          20
+        ],
+        "精算確率%": [
+          40,
+          40
+        ],
+        "兵刃%": [
+          104,
+          208
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）SP関羽 Lv.1 6秒・Lv.10 7.5秒",
+    "introducedSeason": null,
+    "kana": "はんじょうすいこう",
+    "effectCategory": "兵刃複数",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-53-50-95a2-7fbd",
+      "second": 6,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 7.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-9f90-7d71",
     "name": "連環計",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.45,
+    "activationConditions": "1ターン準備",
+    "target": "敵全体",
+    "description": "2ターンの鉄鎖連環を付与し全体に計略攻撃。被弾時に他の敵へダメージが伝わり、龐統はダメージに応じて回復。各倍率は知力依存。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          45,
+          45
+        ],
+        "伝播%": [
+          7.5,
+          15
+        ],
+        "回復%": [
+          2.5,
+          5
+        ],
+        "計略%": [
+          78,
+          156
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）龐統 Lv.1 19.5秒・Lv.10 22秒",
+    "introducedSeason": null,
+    "kana": "れんかんけい",
+    "effectCategory": "計略複数",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-9f90-7d71",
+      "second": 19.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 22,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-99ac-8d85",
     "name": "縦横疾駆",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "戦闘中",
+    "target": "自身",
+    "description": "武力を上げ範囲攻撃を得る。主将なら通常攻撃時に武力依存の確率で敵の最低統率武将を狙う。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "武力": [
+          17,
+          34
+        ],
+        "範囲攻撃%": [
+          27,
+          54
+        ],
+        "選択確率%": [
+          17,
+          34
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）馬超 Lv.1 25秒・Lv.10 26秒",
+    "introducedSeason": null,
+    "kana": "じゅうおうしっく",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-99ac-8d85",
+      "second": 25,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 26,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-5b6b-5805",
@@ -2963,266 +3308,776 @@
     "name": "定軍討将",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "1ターン準備",
+    "target": "敵全体・自軍全体",
+    "description": "敵全体に兵刃攻撃し武力依存で与ダメージを2ターン低下。続いて味方全員に2ターンの砕心耐性を付与。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "兵刃%": [
+          98,
+          196
+        ],
+        "与ダメージ低下%": [
+          16,
+          32
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）SP黄忠 Lv.1 35.5秒・Lv.10 36.5秒",
+    "introducedSeason": null,
+    "kana": "ていぐんとうしょう",
+    "effectCategory": "兵刃複数",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-53-50-9ec4-5fe0",
+      "second": 35.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 36.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-6cd5-6b63",
     "name": "虚実奇略",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "戦闘中",
+    "target": "自軍",
+    "description": "主将の兵種適性がAなら戦闘属性、Sなら固有アクティブ発動率を上げる。毎ターン確率で2～3人に剛毅を1ターン付与し、確率で弱体を無効化。各値は知力依存。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "戦闘属性%": [
+          4,
+          8
+        ],
+        "発動率加算%": [
+          4,
+          8
+        ],
+        "剛毅付与%": [
+          25,
+          50
+        ],
+        "無効化%": [
+          17.5,
+          35
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）SP法正 Lv.1 39秒・Lv.10 40.5秒",
+    "introducedSeason": null,
+    "kana": "きょじつきりゃく",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-53-50-6cd5-6b63",
+      "second": 39,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 40.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-8af8-845b-4eae",
     "name": "錦嚢妙計",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "毎ターン",
+    "target": "友軍単体",
+    "description": "奇偶別の知力依存判定で固有アクティブ発動率を1ターン引き上げ、確率で準備1ターンを省略。主将時は省略率が上がり発動時に自軍最低兵力の1人を知力依存で回復。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "奇数%": [
+          16,
+          32
+        ],
+        "偶数%": [
+          37.5,
+          75
+        ],
+        "発動率加算%": [
+          100,
+          100
+        ],
+        "省略%": [
+          17.5,
+          35
+        ],
+        "主将回復%": [
+          50,
+          100
+        ],
+        "主将省略%": [
+          50,
+          100
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）SP諸葛亮 Lv.1 45秒・Lv.10 45.5秒",
+    "introducedSeason": null,
+    "kana": "きんのうみょうけい",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-53-50-8af8-845b-4eae",
+      "second": 45,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 45.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-4f0a-7c4d",
     "name": "能弁機敏",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "自身の付与効果",
+    "target": "自身",
+    "description": "燃焼・水溺・中毒・潰走・砂嵐・逃亡のダメージと休養・応急の回復量を増やす。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "ダメージ増加%": [
+          45,
+          90
+        ],
+        "回復増加%": [
+          15,
+          30
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）伊籍 Lv.1 51.5秒・Lv.10 52.5秒",
+    "introducedSeason": null,
+    "kana": "のうべんきびん",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-4f0a-7c4d",
+      "second": 51.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 52.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-53b3-9854",
     "name": "誓守無降",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "1ターン準備",
+    "target": "自軍2人・敵主将",
+    "description": "2ターン洞察を付与。2ターン以内に計略ダメージを受けると敵主将に2ターン砕心を付与。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          25,
+          35
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）厳顔 Lv.1 54秒・Lv.10 55秒",
+    "introducedSeason": null,
+    "kana": "せいしゅむこう",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-53b3-9854",
+      "second": 54,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 55,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-5f35-82de",
     "name": "槍舞如風",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "発動時・同ターン通常攻撃時",
+    "target": "自軍2～3人・攻撃対象",
+    "description": "1ターン防御を2回付与。同ターンの通常攻撃時に兵刃攻撃と掠陣を追加。対象に掠陣を既に2回付与していた場合は解除し自身の武力を上げる（累積可）。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "兵刃%": [
+          120,
+          240
+        ],
+        "武力": [
+          20,
+          40
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）張苞 Lv.1 56.5秒・Lv.10 57.5秒",
+    "introducedSeason": null,
+    "kana": "そうぶじょふう",
+    "effectCategory": "兵刃単体",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-5f35-82de",
+      "second": 56.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 57.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-95a2-8208",
     "name": "刀出如霆",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.4,
+    "activationConditions": "1ターン準備",
+    "target": "自身・友軍1人・敵単体",
+    "description": "自身と友軍（張苞優先）に離反を2ターン付与。敵単体への兵刃攻撃と掠陣付与を3回行う。掠陣が2重になると解除し被兵刃ダメージを増やす（累積可）。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          40
+        ],
+        "離反%": [
+          15,
+          30
+        ],
+        "兵刃%": [
+          90,
+          180
+        ],
+        "被兵刃増加%": [
+          15,
+          30
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）関興 Lv.1 61.5秒・Lv.10 62.5秒",
+    "introducedSeason": null,
+    "kana": "とうしゅつじょてい",
+    "effectCategory": "兵刃単体",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-95a2-8208",
+      "second": 61.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 62.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-99ac-5cb1",
     "name": "秘策誅逆",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "主将の与ダメージ300以上・指定ターン",
+    "target": "敵軍",
+    "description": "主将が300以上与えると確率で敵1人の最終ダメージを2ターン低下（統率依存、最大3重）。最初の2ターンは統率依存の確率で主将が全体に兵刃攻撃（主将統率依存）。6ターン目に自身が敵単体へ軽減付与回数に応じた兵刃攻撃。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "軽減付与%": [
+          25,
+          50
+        ],
+        "軽減%": [
+          7.5,
+          15
+        ],
+        "全体攻撃確率%": [
+          25,
+          50
+        ],
+        "全体兵刃%": [
+          12.5,
+          25
+        ],
+        "単体基本%": [
+          100,
+          100
+        ],
+        "付与毎加算%": [
+          12.5,
+          25
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）馬岱 Lv.1 66.5秒・Lv.10 67秒",
+    "introducedSeason": null,
+    "kana": "ひさくちゅうぎゃく",
+    "effectCategory": "デバフ",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-99ac-5cb1",
+      "second": 66.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 67,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-95a2-9280-5c4f",
     "name": "将門虎女",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.6,
+    "activationConditions": "発動時",
+    "target": "敵2人",
+    "description": "兵刃攻撃後、虎嗔を付与。次ターンの追加兵刃倍率は被弾ごとに最大3回増加。3回被弾で即時精算して虎嗔終了、恐慌1ターンと自身の与兵刃増加（累積可）。3ターン目以降は発動ごとに発動率上昇。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          60,
+          60
+        ],
+        "兵刃%": [
+          64,
+          128
+        ],
+        "追加%": [
+          10,
+          20
+        ],
+        "被弾毎加算%": [
+          15,
+          30
+        ],
+        "与兵刃増加%": [
+          4,
+          8
+        ],
+        "発動率加算%": [
+          4,
+          8
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）関銀屏 Lv.1 71秒・Lv.10 72秒",
+    "introducedSeason": null,
+    "kana": "しょうもんこじょ",
+    "effectCategory": "兵刃複数",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-95a2-9280-5c4f",
+      "second": 71,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 72,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-99ac-96f2-9a04",
     "name": "鴛鴦鳳姿",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "通常攻撃時",
+    "target": "自身・敵単体",
+    "description": "敵の最低兵力武将を狙い、相手の損失兵力に応じて通常攻撃を強化。確率で1ターン回復無効を付与。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "通常攻撃増加%": [
+          40,
+          80
+        ],
+        "回復無効確率%": [
+          35,
+          70
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）馬雲騄 Lv.1 76.5秒・Lv.10 77.5秒",
+    "introducedSeason": null,
+    "kana": "しちょうほうし",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-99ac-96f2-9a04",
+      "second": 76.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 77.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-9673-5230",
     "name": "白耳兵",
     "rank": "S",
     "type": "兵種",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "槍兵・通常攻撃後",
+    "target": "自軍全体",
+    "description": "槍兵を白耳兵に変え心攻を付与。通常攻撃後に確率で同じ対象へ知力依存の計略攻撃。陳到が統率すると威力上昇。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "心攻%": [
+          12,
+          12
+        ],
+        "追撃確率%": [
+          20,
+          45
+        ],
+        "計略%": [
+          55,
+          110
+        ],
+        "陳到統率時%": [
+          65,
+          130
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）陳到 Lv.1 80秒・Lv.10 81.5秒",
+    "introducedSeason": null,
+    "kana": "はくじへい",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-9673-5230",
+      "second": 80,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 81.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-59dc-7dad",
     "name": "義胆雄心",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "毎ターン",
+    "target": "敵軍",
+    "description": "奇数は1人に兵刃攻撃と武力低下、偶数は2人に知力依存の計略攻撃と知力低下。低下は2ターンで、主将時は自身の対応属性も影響。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "兵刃%": [
+          92,
+          184
+        ],
+        "武力低下": [
+          32,
+          64
+        ],
+        "計略%": [
+          38,
+          76
+        ],
+        "知力低下": [
+          17,
+          34
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）姜維 Lv.1 83.5秒・Lv.10 84.5秒",
+    "introducedSeason": null,
+    "kana": "ぎたんゆうしん",
+    "effectCategory": "計略複数",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-59dc-7dad",
+      "second": 83.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 84.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-9b4f-5ef6",
     "name": "奇兵近道",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "準備戦法発動時・指定ターン",
+    "target": "自身",
+    "description": "武力依存の確率で準備を1ターン短縮。最初の4ターンは武力依存でアクティブ戦法のダメージ増加。5ターン目に兵力半分未満なら離反、それ以外はアクティブ発動率上昇が終戦まで続く。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "短縮確率%": [
+          75,
+          75
+        ],
+        "ダメージ増加%": [
+          15,
+          30
+        ],
+        "離反%": [
+          22.5,
+          45
+        ],
+        "発動率加算%": [
+          3,
+          6
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）魏延 Lv.1 87秒・Lv.10 88秒",
+    "introducedSeason": null,
+    "kana": "きへいこんどう",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-9b4f-5ef6",
+      "second": 87,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 88,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-9ec4-5fe0",
     "name": "百歩穿楊",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "1ターン準備",
+    "target": "自身・敵全体",
+    "description": "会心率を2ターン上げてから全体に兵刃攻撃。会心時は兵刃ダメージが100%増加。制御中の対象には高い倍率を使う。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "会心率加算%": [
+          12.5,
+          25
+        ],
+        "兵刃%": [
+          90,
+          180
+        ],
+        "制御時%": [
+          120,
+          240
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）黄忠 Lv.1 93秒・Lv.10 94.5秒",
+    "introducedSeason": null,
+    "kana": "ひゃっぽせんよう",
+    "effectCategory": "兵刃複数",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-9ec4-5fe0",
+      "second": 93,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 94.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-6b69-7df4-5e2b",
@@ -4139,57 +4994,146 @@
     "name": "平明之治",
     "rank": "S",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "採石官任命時",
+    "target": "自身",
+    "description": "石材の産出量を増やす。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "石材増加%": [
+          1.5,
+          3
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）蒋琬 Lv.1 103秒・Lv.10 104秒",
+    "introducedSeason": null,
+    "kana": "へいめいのち",
+    "effectCategory": "内政",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-848b-742c",
+      "second": 103,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 104,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-738b-5e73",
     "name": "無當飛軍",
     "rank": "S",
     "type": "兵種",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "弓兵・初ターン",
+    "target": "自軍全体・敵軍",
+    "description": "弓兵を無當飛軍に変え味方の統率・速度を強化。初ターンに敵2人（王平が首領なら全員）に知力依存の中毒を3ターン付与。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "統率と速度": [
+          11,
+          22
+        ],
+        "中毒%": [
+          40,
+          80
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）王平 Lv.1 105.5秒・Lv.10 106.5秒",
+    "introducedSeason": null,
+    "kana": "むとうひぐん",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-738b-5e73",
+      "second": 105.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 106.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-5f90-5eb6",
     "name": "知者不惑",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "発動時",
+    "target": "敵2人",
+    "description": "燃焼・中毒（知力依存）と潰走（武力依存）の付与を個別に判定。各状態は2ターン続く。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "各付与確率%": [
+          30,
+          60
+        ],
+        "ダメージ率%": [
+          70,
+          70
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）徐庶 Lv.1 108.5秒・Lv.10 109.5秒",
+    "introducedSeason": null,
+    "kana": "ちしゃふわく",
+    "effectCategory": "計略複数",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-5f90-5eb6",
+      "second": 108.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 109.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-9ec4-84cb",
@@ -4515,76 +5459,228 @@
     "name": "蘭心蕙質",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "戦闘中・被弾時",
+    "target": "自軍・敵軍",
+    "description": "味方全員の統率を各自の知力に応じ強化。自身は初期7層で各層ごとに与・被ダメージ低下。被弾で1層消費し確率で自軍1人を回復。初めて4層になると敵味方の与兵刃が低下。回復判定・回復量・与兵刃低下は知力依存。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "統率": [
+          10,
+          20
+        ],
+        "層毎低下%": [
+          5,
+          10
+        ],
+        "回復確率%": [
+          50,
+          50
+        ],
+        "回復率%": [
+          111,
+          222
+        ],
+        "与兵刃低下%": [
+          10,
+          20
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）SP黄月英 Lv.1 111.5秒・Lv.10 112秒",
+    "introducedSeason": null,
+    "kana": "らんしんけいしつ",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-53-50-9ec4-6708-82f1",
+      "second": 111.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 112,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-5f35-6c0f",
     "name": "奮矛英姿",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "通常攻撃後",
+    "target": "自身・攻撃対象",
+    "description": "対象の統率を奪い自身の武力へ変換。終戦まで持続。4回目の通常攻撃は威力が上がり敵全員を攻撃。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "統率変換": [
+          7.5,
+          15
+        ],
+        "ダメージ増加%": [
+          50,
+          100
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）張氏 Lv.1 116秒・Lv.10 117秒",
+    "introducedSeason": null,
+    "kana": "ふんむえいし",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-5f35-6c0f",
+      "second": 116,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 117,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-9ec4-6708-82f1",
     "name": "工神",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "開戦後5ターン",
+    "target": "自軍全体",
+    "description": "最初の3ターンは先攻と与ダメージ上昇。4・5ターン目は全員の与ダメージ低下。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "主将増加%": [
+          15,
+          30
+        ],
+        "副将増加%": [
+          7.5,
+          15
+        ],
+        "低下%": [
+          15,
+          15
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）黄月英 Lv.1 119.5秒・Lv.10 120.5秒",
+    "introducedSeason": null,
+    "kana": "こうじん",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-9ec4-6708-82f1",
+      "second": 119.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 120.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-6cd5-6b63",
     "name": "以逸待労",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "発動時",
+    "target": "自軍2人",
+    "description": "兵力を回復し次の3回の被ダメージを順に軽減。次の制御付与を確率で無効化。いずれも知力依存。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "回復率%": [
+          77,
+          154
+        ],
+        "初回軽減%": [
+          25,
+          50
+        ],
+        "2回目軽減%": [
+          18.8,
+          37.5
+        ],
+        "3回目軽減%": [
+          12.5,
+          25
+        ],
+        "制御無効%": [
+          25,
+          40
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-shu-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "蜀★5固有（2027-01-01）法正 Lv.1 122秒・Lv.10 123秒",
+    "introducedSeason": null,
+    "kana": "いいつたいろう",
+    "effectCategory": "治療",
+    "detailCapture": {
+      "sourceId": "jp-shu-native-20270101",
+      "generalId": "g-jp-5-6cd5-6b63",
+      "second": 122,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-shu-native-20270101",
+        "second": 123,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-8af8-845b-606a",
@@ -10098,8 +11194,9 @@
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
     "verification": "魏★5継承（2027-01-01）SP許褚 Lv.1 37.5秒・Lv.10 39秒",
-    "kana": null,
+    "kana": "まんぐんだっすい",
     "effectCategory": "デバフ",
+    "kanaSource": "ユーザー指定（2027-01-01）",
     "detailCapture": {
       "sourceId": "jp-wei-inherited-20270101",
       "generalId": "g-jp-5-53-50-8a31-891a",
@@ -10358,8 +11455,9 @@
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
     "verification": "魏★5継承（2027-01-01）SP曹真 Lv.1 41秒・Lv.10 42.5秒",
-    "kana": null,
+    "kana": "じょうへいはぼう",
     "effectCategory": "計略単体",
+    "kanaSource": "ユーザー指定（2027-01-01）",
     "detailCapture": {
       "sourceId": "jp-wei-inherited-20270101",
       "generalId": "g-jp-5-53-50-66f9-771f",
@@ -10501,8 +11599,9 @@
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
     "verification": "魏★5継承（2027-01-01）王異 Lv.1 60秒・Lv.10 61.5秒",
-    "kana": null,
+    "kana": "しぜんきょくち",
     "effectCategory": "強化",
+    "kanaSource": "ユーザー指定（2027-01-01）",
     "detailCapture": {
       "sourceId": "jp-wei-inherited-20270101",
       "generalId": "g-jp-5-738b-7570",

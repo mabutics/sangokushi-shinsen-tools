@@ -230,7 +230,7 @@
   },
   {
     "name": "万軍奪帥",
-    "kana": null,
+    "kana": "まんぐんだっすい",
     "rank": "S",
     "type": "アクティブ",
     "effectCategory": "デバフ",
@@ -257,11 +257,12 @@
         "second": 37.5,
         "level10Second": 39
       }
-    ]
+    ],
+    "kanaSource": "ユーザー指定（2027-01-01）"
   },
   {
     "name": "上兵破謀",
-    "kana": null,
+    "kana": "じょうへいはぼう",
     "rank": "S",
     "type": "アクティブ",
     "effectCategory": "計略単体",
@@ -284,7 +285,8 @@
         "second": 41,
         "level10Second": 42.5
       }
-    ]
+    ],
+    "kanaSource": "ユーザー指定（2027-01-01）"
   },
   {
     "name": "因利制権",
@@ -412,7 +414,7 @@
   },
   {
     "name": "至善極地",
-    "kana": null,
+    "kana": "しぜんきょくち",
     "rank": "S",
     "type": "パッシブ",
     "effectCategory": "強化",
@@ -439,7 +441,8 @@
         "second": 60,
         "level10Second": 61.5
       }
-    ]
+    ],
+    "kanaSource": "ユーザー指定（2027-01-01）"
   },
   {
     "name": "鈍兵挫鋭",

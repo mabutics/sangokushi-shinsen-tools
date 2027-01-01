@@ -1,8 +1,9 @@
-export function applyWeiInherited({generals,tactics,sources},rows){
-  const sourceId='jp-wei-inherited-20270101',checkedOn='2027-01-01';
-  const group=generals.filter(g=>g.faction==='魏'&&g.rarity===5&&g.inheritedTacticId);
+export function applyInherited({generals,tactics,sources},rows,faction='魏'){
+  if(!['魏','蜀'].includes(faction))throw Error('対象外');
+  const sourceId=faction==='魏'?'jp-wei-inherited-20270101':'jp-shu-inherited-20270101',checkedOn='2027-01-01';
+  const group=generals.filter(g=>g.faction===faction&&g.rarity===5&&g.inheritedTacticId);
   const seen=new Set(),ids=new Set();
-  sources.push({id:sourceId,title:'日本版名鑑・魏★5継承戦法詳細',kind:'private-game',url:null,scope:'Lv.1・10の発動率と効果量',checkedOn});
+  sources.push({id:sourceId,title:'日本版名鑑・'+faction+'★5継承戦法詳細',kind:'private-game',url:null,scope:'Lv.1・10の発動率と効果量',checkedOn});
   for(const {captures,endpoints,...fields} of rows){
     const logs=captures.map(({general,second,level10Second})=>{
       const g=group.find(x=>x.name===general);
@@ -27,11 +28,11 @@ export function applyWeiInherited({generals,tactics,sources},rows){
     t.levelEffects={intermediateLevels:null,...t.levelEffects,interpolation:'linear',endpoints:{...t.levelEffects?.endpoints,...endpoints}};
     t.checkedOn=checkedOn;
     t.sources.push(sourceId);
-    t.verification=(t.detailCapture?t.verification+'／':'')+'魏★5継承（'+checkedOn+'）'+captures.map(c=>c.general+' Lv.1 '+c.second+'秒・Lv.10 '+c.level10Second+'秒').join('／');
+    t.verification=(t.detailCapture?t.verification+'／':'')+faction+'★5継承（'+checkedOn+'）'+captures.map(c=>c.general+' Lv.1 '+c.second+'秒・Lv.10 '+c.level10Second+'秒').join('／');
     for(const log of logs){
       if(t.detailCapture)(t.additionalCaptures??=[]).push(log);
       else t.detailCapture=log;
     }
   }
-  if(seen.size!==group.length)throw Error('魏★5継承の照合漏れ');
+  if(seen.size!==group.length)throw Error(faction+'★5継承の照合漏れ');
 }

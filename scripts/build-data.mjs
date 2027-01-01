@@ -1,5 +1,5 @@
 import {applyShuNative} from '../pipeline/shu-native.mjs';
-import {applyWeiInherited} from '../pipeline/wei-inherited.mjs';
+import {applyInherited} from '../pipeline/wei-inherited.mjs';
 import {mergeBulk} from '../pipeline/merge.mjs';
 import {mkdir,writeFile,readFile} from 'node:fs/promises';
 import {officers,images,roster5,roster4,checkedOn} from '../data/reviewed.mjs';
@@ -87,14 +87,15 @@ for(const {general,level1,level10,...fields} of JSON.parse(await readFile(new UR
   t.sources.push(sourceId,maximumId);
 }
 for(const t of merged.tactics)if(t.levelEffects)t.levelEffects.interpolation='linear';
-applyWeiInherited(merged,JSON.parse(await readFile(new URL('bulk/wei-inherited.json',root),'utf8')));
+applyInherited(merged,JSON.parse(await readFile(new URL('bulk/wei-inherited.json',root),'utf8')));
 applyShuNative(merged,JSON.parse(await readFile(new URL('bulk/shu-native.json',root),'utf8')));
+applyInherited(merged,JSON.parse(await readFile(new URL('bulk/shu-inherited.json',root),'utf8')),'蜀');
 audit.described=merged.tactics.filter(t=>t.description).length;
 audit.reviewedDetails=merged.tactics.filter(t=>t.detailCapture?.review).map(t=>({name:t.name,...t.detailCapture.review}));
 audit.partialDetails=merged.tactics.filter(t=>t.detailCapture?.pending).map(t=>({name:t.name,...t.detailCapture}));
 await writeFile(new URL('tactics-audit.json',root),JSON.stringify(audit,null,2)+'\n');
 generals.splice(0,generals.length,...merged.generals);tactics.splice(0,tactics.length,...merged.tactics);sources.splice(0,sources.length,...merged.sources);candidates.splice(0,candidates.length,...merged.roster);
-meta.checkedOn=snapshots.at(-1).checkedOn;meta.version='1.15.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
+meta.checkedOn=snapshots.at(-1).checkedOn;meta.version='1.16.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
 meta.formula.status+=' 初期値または成長値が欠損する能力は、Lv.50に限り資料掲載値を表示する。他Lvへの逆算・補間は行わない。';
 await writeFile(new URL('coverage.json',root),JSON.stringify(merged.coverage,null,2)+'\n');
 await writeFile(new URL('conflicts.json',root),JSON.stringify(merged.conflicts,null,2)+'\n');

@@ -721,5 +721,13 @@
     "url": null,
     "scope": "Lv.1・10の発動率と効果量",
     "checkedOn": "2027-01-01"
+  },
+  {
+    "id": "jp-shu-inherited-20270101",
+    "title": "日本版名鑑・蜀★5継承戦法詳細",
+    "kind": "private-game",
+    "url": null,
+    "scope": "Lv.1・10の発動率と効果量",
+    "checkedOn": "2027-01-01"
   }
 ]

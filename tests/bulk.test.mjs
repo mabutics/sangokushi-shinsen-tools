@@ -144,3 +144,15 @@ test('無双朱然の参考倍率と発動率を区別する',()=>{
  assert.match(t.description,/25%は参考値/);
  assert.ok(t.sources.includes('jp-musou-zhuran-20270101'));
 });
+
+test('無双曹丕の指揮戦法と禅譲の確率は別管理',()=>{
+ const g=gs.find(x=>x.name==='無双曹丕');
+ const t=ts.find(x=>x.id===g.inherentTacticId);
+ assert.equal(t.name,'受禅称帝');
+ assert.equal(t.activationRate,1);
+ assert.deepEqual(t.levelEffects.endpoints,{abdication:[24,48],gain:[8,16],armyReduction:[6,12],strike:[104,208],activationRatePercent:[100,100]});
+ assert.match(t.description,/称帝後は禅譲を受けない/);
+ assert.ok(t.sources.includes('jp-musou-caopi-20270101'));
+ assert.equal(t.displayTarget,'自身');
+ assert.equal(t.applicableTroops.length,5);
+});

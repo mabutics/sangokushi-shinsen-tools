@@ -13586,7 +13586,7 @@
   {
     "id": "t-native-g-jp-5-7121-53cc-66f9-4e15",
     "rank": null,
-    "activationRate": null,
+    "activationRate": 1,
     "levelEffects": {
       "endpoints": {
         "abdication": [
@@ -13604,6 +13604,10 @@
         "strike": [
           104,
           208
+        ],
+        "activationRatePercent": [
+          100,
+          100
         ]
       },
       "intermediateLevels": null,
@@ -13611,16 +13615,26 @@
     },
     "playerUsable": true,
     "sources": [
-      "jp-x-musou-20270101-g-jp-5-7121-53cc-66f9-4e15"
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-66f9-4e15",
+      "jp-musou-caopi-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "公式X提供画像の要約。適用時期未確認。",
+    "verification": "公式X提供画像の要約。適用時期未確認。 提供表で発動率100%・強化・目標「自身」・全兵種適用を確認。禅譲確率24～48%は別判定。称帝後の禅譲停止は提供文による。",
     "name": "受禅称帝",
     "type": "指揮",
     "activationConditions": "称帝前に友軍2人のいずれかがアクティブ戦法を発動すると禅譲の抽選。3回で称帝。",
     "target": "自身・自軍全体・ランダムな敵単体",
-    "description": "禅譲のたびに味方1人の武力・知力・統率・速度の一部を獲得。自身が主将なら自軍全体の被ダメージも2ターン軽減する（知力依存）。称帝時に自身の弱体を解除し、対象と兵刃・計略の別を毎回抽選して3回攻撃する（武力依存）。この攻撃で敵将を倒すと称帝効果が再発動。"
+    "description": "禅譲のたびに味方1人の武力・知力・統率・速度の一部を獲得。自身が主将なら自軍全体の被ダメージも2ターン軽減する（知力依存）。称帝時に自身の弱体を解除し、対象と兵刃・計略の別を毎回抽選して3回攻撃する（武力依存）。この攻撃で敵将を倒すと称帝効果が再発動。称帝後は禅譲を受けない。",
+    "effectCategory": "強化",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "displayTarget": "自身"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-6731-7136",

@@ -19,5 +19,388 @@
   "inheritanceNone": 23,
   "inheritanceUnknown": 0,
   "tacticsVideo": 250,
-  "tacticsScreen": 4
+  "tacticsScreen": 4,
+  "pending": 3,
+  "resolved": 60,
+  "formulaStatus": "provisional",
+  "decisions": [
+    {
+      "generalId": "g-0008",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-0008",
+      "field": "base.speed",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-0009",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-0009",
+      "field": "growth.speed",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-0015",
+      "field": "level50.charm",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-0022",
+      "field": "level50.leadership",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-34-30-59-5442-5e03",
+      "field": "aptitudes.cavalry",
+      "resolution": "pending",
+      "reason": "画面・ユーザーの確定根拠不足または同順位の矛盾"
+    },
+    {
+      "generalId": "g-jp-5-34-30-59-5442-5e03",
+      "field": "aptitudes.spear",
+      "resolution": "pending",
+      "reason": "画面・ユーザーの確定根拠不足または同順位の矛盾"
+    },
+    {
+      "generalId": "g-jp-5-5178-97cb",
+      "field": "aptitudes.cavalry",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-53-50-5178-97cb",
+      "field": "aptitudes.cavalry",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-738b-53cc",
+      "field": "aptitudes.siege",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-795d-878d",
+      "field": "base.leadership",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-590f-4faf-60c7",
+      "field": "aptitudes.shield",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-697d-9032",
+      "field": "level50.charm",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-51cc-7d71",
+      "field": "aptitudes.shield",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-53-50-5442-8499",
+      "field": "level50.leadership",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-5442-8499",
+      "field": "base.strength",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-7121-53cc-6731-7136",
+      "field": "reportedLevels.50.charm",
+      "resolution": "pending",
+      "reason": "画面・ユーザーの確定根拠不足または同順位の矛盾"
+    },
+    {
+      "generalId": "g-jp-5-7a0b-666e",
+      "field": "level50.intelligence",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-53-50-66f9-771f",
+      "field": "level50.speed",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-5f35-6c0f",
+      "field": "level50.charm",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-738b-7570",
+      "field": "base.speed",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-9f90-7d71",
+      "field": "level50.leadership",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-9f90-7d71",
+      "field": "level50.speed",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-738b-5143-59eb",
+      "field": "aptitudes.siege",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-90ed-5609",
+      "field": "level50.leadership",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-53-50-6b69-7df4-5e2b",
+      "field": "level50.politics",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-53-50-6b69-7df4-5e2b",
+      "field": "level50.charm",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-5468-5009",
+      "field": "aptitudes.cavalry",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-5f35-4efb",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-90ed-6c5c",
+      "field": "base.charm",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-674e-5095",
+      "field": "aptitudes.siege",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-674e-53b3",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-5442-7bc4",
+      "field": "level50.speed",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-7687-752b-5d69",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-76e7-690d",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-937e-7e47",
+      "field": "aptitudes.shield",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-937e-7e47",
+      "field": "aptitudes.siege",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-9673-7433",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-5289-8868",
+      "field": "base.charm",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-5289-8868",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-5289-66c4",
+      "field": "level50.politics",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-7cdc-7afa",
+      "field": "level50.intelligence",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-4-5b54-878d",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-66f9-4e15",
+      "field": "level50.intelligence",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-3-4f55-9032",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-3-4e01-539f",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-3-738b-5141",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-3-5289-7e47",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-2-8463-627f",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-2-5411-6717",
+      "field": "level50.strength",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-2-5411-6717",
+      "field": "level50.intelligence",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-2-5411-6717",
+      "field": "level50.leadership",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-2-5411-6717",
+      "field": "level50.speed",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-2-5411-6717",
+      "field": "level50.politics",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-2-5411-6717",
+      "field": "level50.charm",
+      "resolution": "resolved",
+      "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-7504-6c0f",
+      "field": "aptitudes.cavalry",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-7504-6c0f",
+      "field": "aptitudes.shield",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-7504-6c0f",
+      "field": "aptitudes.archer",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-5-7504-6c0f",
+      "field": "aptitudes.siege",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-3-5449-61ff",
+      "field": "aptitudes.archer",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-3-5449-61ff",
+      "field": "aptitudes.spear",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    },
+    {
+      "generalId": "g-jp-3-9676-8b19",
+      "field": "faction",
+      "resolution": "resolved",
+      "reason": "下位資料より優先。ゲーム画面確認済み"
+    }
+  ]
 }

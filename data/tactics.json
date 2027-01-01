@@ -13808,13 +13808,14 @@
       },
       "interpolation": "linear"
     },
-    "playerUsable": null,
+    "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-qun-low-20270101"
+      "jp-qun-low-20270101",
+      "jp-use-20270102"
     ],
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "verification": "群★4以下 死士（2027-01-01）Lv.1 58.5秒・Lv.10 59.5秒／群★4以下 兵長（2027-01-01）Lv.1 68秒・Lv.10 69.5秒",
     "introducedSeason": null,
     "detailCapture": {
@@ -13868,13 +13869,14 @@
       },
       "interpolation": "linear"
     },
-    "playerUsable": null,
+    "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-qun-low-20270101"
+      "jp-qun-low-20270101",
+      "jp-use-20270102"
     ],
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "verification": "群★4以下 衛兵（2027-01-01）Lv.1 61秒・Lv.10 62.5秒",
     "introducedSeason": null,
     "detailCapture": {
@@ -13915,13 +13917,14 @@
       },
       "interpolation": "linear"
     },
-    "playerUsable": null,
+    "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-qun-low-20270101"
+      "jp-qun-low-20270101",
+      "jp-use-20270102"
     ],
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "verification": "群★4以下 遊騎兵（2027-01-01）Lv.1 65秒・Lv.10 66.5秒",
     "introducedSeason": null,
     "detailCapture": {

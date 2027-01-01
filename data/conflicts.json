@@ -31,7 +31,16 @@
         "sourceName": "朱儁"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-0008",
@@ -65,7 +74,16 @@
         "sourceName": "朱儁"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-0009",
@@ -99,7 +117,16 @@
         "sourceName": "SP朱儁"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-0009",
@@ -133,7 +160,16 @@
         "sourceName": "SP朱儁"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-0015",
@@ -142,8 +178,22 @@
     "selected": 146.11,
     "reported": 98.58,
     "sourceId": "bulk-wiki-5",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-0022",
@@ -152,8 +202,22 @@
     "selected": 89.19,
     "reported": 89.24,
     "sourceId": "bulk-wiki-low",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-34-30-59-5442-5e03",
@@ -179,7 +243,16 @@
         "sourceName": "40Y呂布"
       }
     ],
-    "resolution": "pending"
+    "resolution": "pending",
+    "previousResolution": "pending",
+    "reason": "画面・ユーザーの確定根拠不足または同順位の矛盾",
+    "basis": [
+      {
+        "sourceId": "jp-x-40y",
+        "checkedOn": "2027-01-01",
+        "rank": 3
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-34-30-59-5442-5e03",
@@ -205,7 +278,16 @@
         "sourceName": "40Y呂布"
       }
     ],
-    "resolution": "pending"
+    "resolution": "pending",
+    "previousResolution": "pending",
+    "reason": "画面・ユーザーの確定根拠不足または同順位の矛盾",
+    "basis": [
+      {
+        "sourceId": "jp-x-40y",
+        "checkedOn": "2027-01-01",
+        "rank": 3
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-5178-97cb",
@@ -231,7 +313,16 @@
         "sourceName": "典韋"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-53-50-5178-97cb",
@@ -257,7 +348,16 @@
         "sourceName": "SP典韋"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-738b-53cc",
@@ -283,7 +383,16 @@
         "sourceName": "王双"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-795d-878d",
@@ -309,7 +418,16 @@
         "sourceName": "祝融"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-590f-4faf-60c7",
@@ -335,7 +453,16 @@
         "sourceName": "夏侯惇"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-697d-9032",
@@ -344,8 +471,22 @@
     "selected": 80.19,
     "reported": 83.19,
     "sourceId": "bulk-wiki-5",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-51cc-7d71",
@@ -371,7 +512,16 @@
         "sourceName": "凌統"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-53-50-5442-8499",
@@ -380,8 +530,22 @@
     "selected": 202.23,
     "reported": 202.03,
     "sourceId": "bulk-wiki-5",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-5442-8499",
@@ -407,7 +571,16 @@
         "sourceName": "呂蒙"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-7121-53cc-6731-7136",
@@ -433,7 +606,16 @@
         "sourceName": "無双朱然"
       }
     ],
-    "resolution": "pending"
+    "resolution": "pending",
+    "previousResolution": "pending",
+    "reason": "画面・ユーザーの確定根拠不足または同順位の矛盾",
+    "basis": [
+      {
+        "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136",
+        "checkedOn": "2027-01-01",
+        "rank": 3
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-7a0b-666e",
@@ -442,8 +624,22 @@
     "selected": 149.56,
     "reported": 149.46,
     "sourceId": "bulk-wiki-5",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-53-50-66f9-771f",
@@ -452,8 +648,22 @@
     "selected": 95.2,
     "reported": 151.01,
     "sourceId": "bulk-wiki-5",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-5f35-6c0f",
@@ -462,8 +672,22 @@
     "selected": 73.03,
     "reported": 68.13,
     "sourceId": "bulk-wiki-5",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-738b-7570",
@@ -489,7 +713,16 @@
         "sourceName": "王異"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-9f90-7d71",
@@ -498,8 +731,22 @@
     "selected": 171.24,
     "reported": 150.17,
     "sourceId": "bulk-wiki-5",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-9f90-7d71",
@@ -508,8 +755,22 @@
     "selected": 72.71,
     "reported": 141.84,
     "sourceId": "bulk-wiki-5",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-738b-5143-59eb",
@@ -535,7 +796,16 @@
         "sourceName": "王元姫"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-90ed-5609",
@@ -544,8 +814,22 @@
     "selected": 157.58,
     "reported": 157.38,
     "sourceId": "bulk-wiki-5",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-53-50-6b69-7df4-5e2b",
@@ -554,8 +838,22 @@
     "selected": 150.4,
     "reported": 116.1,
     "sourceId": "bulk-wiki-5",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-53-50-6b69-7df4-5e2b",
@@ -564,8 +862,22 @@
     "selected": 148.49,
     "reported": 142.61,
     "sourceId": "bulk-wiki-5",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-5468-5009",
@@ -591,7 +903,16 @@
         "sourceName": "周倉"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-5f35-4efb",
@@ -617,7 +938,16 @@
         "sourceName": "張任"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-90ed-6c5c",
@@ -643,7 +973,16 @@
         "sourceName": "郭汜"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-674e-5095",
@@ -669,7 +1008,16 @@
         "sourceName": "李傕"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-674e-53b3",
@@ -695,7 +1043,16 @@
         "sourceName": "李厳"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-5442-7bc4",
@@ -704,8 +1061,22 @@
     "selected": 104.71,
     "reported": 103.24,
     "sourceId": "bulk-wiki-4",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-7687-752b-5d69",
@@ -731,7 +1102,16 @@
         "sourceName": "皇甫嵩"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-76e7-690d",
@@ -757,7 +1137,16 @@
         "sourceName": "盧植"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-937e-7e47",
@@ -783,7 +1172,16 @@
         "sourceName": "鍾繇"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-937e-7e47",
@@ -809,7 +1207,16 @@
         "sourceName": "鍾繇"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-9673-7433",
@@ -835,7 +1242,16 @@
         "sourceName": "陳琳"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-5289-8868",
@@ -861,7 +1277,16 @@
         "sourceName": "劉表"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-5289-8868",
@@ -887,7 +1312,16 @@
         "sourceName": "劉表"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-5289-66c4",
@@ -896,8 +1330,22 @@
     "selected": 99.95,
     "reported": 99.05,
     "sourceId": "bulk-wiki-4",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-7cdc-7afa",
@@ -906,8 +1354,22 @@
     "selected": 135.33,
     "reported": 153.33,
     "sourceId": "bulk-wiki-4",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-4-5b54-878d",
@@ -933,7 +1395,16 @@
         "sourceName": "孔融"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-66f9-4e15",
@@ -942,8 +1413,22 @@
     "selected": 173.65,
     "reported": 176.65,
     "sourceId": "bulk-wiki-5",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-3-4f55-9032",
@@ -969,7 +1454,16 @@
         "sourceName": "何進"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-3-4e01-539f",
@@ -995,7 +1489,16 @@
         "sourceName": "丁原"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-3-738b-5141",
@@ -1021,7 +1524,16 @@
         "sourceName": "王允"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-3-5289-7e47",
@@ -1047,7 +1559,16 @@
         "sourceName": "劉繇"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-2-8463-627f",
@@ -1073,7 +1594,16 @@
         "sourceName": "董承"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-2-5411-6717",
@@ -1082,8 +1612,22 @@
     "selected": 25.84,
     "reported": 100.32,
     "sourceId": "bulk-wiki-low",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-2-5411-6717",
@@ -1092,8 +1636,22 @@
     "selected": 98.01,
     "reported": 77.33,
     "sourceId": "bulk-wiki-low",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-2-5411-6717",
@@ -1102,8 +1660,22 @@
     "selected": 42.7,
     "reported": 89.24,
     "sourceId": "bulk-wiki-low",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-2-5411-6717",
@@ -1112,8 +1684,22 @@
     "selected": 47.13,
     "reported": 41.35,
     "sourceId": "bulk-wiki-low",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-2-5411-6717",
@@ -1122,8 +1708,22 @@
     "selected": 93.6,
     "reported": 72.9,
     "sourceId": "bulk-wiki-low",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-2-5411-6717",
@@ -1132,8 +1732,22 @@
     "selected": 74.88,
     "reported": 81.9,
     "sourceId": "bulk-wiki-low",
-    "resolution": "pending",
-    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。"
+    "resolution": "resolved",
+    "rule": "初期値と成長値がある場合は暫定式を優先。掲載Lv.50から逆算しない。",
+    "previousResolution": "pending",
+    "reason": "初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      },
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-7504-6c0f",
@@ -1159,7 +1773,16 @@
         "sourceName": "甄氏"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-7504-6c0f",
@@ -1185,7 +1808,16 @@
         "sourceName": "甄氏"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-7504-6c0f",
@@ -1211,7 +1843,16 @@
         "sourceName": "甄氏"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-5-7504-6c0f",
@@ -1237,7 +1878,16 @@
         "sourceName": "甄氏"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-3-5449-61ff",
@@ -1263,7 +1913,16 @@
         "sourceName": "呉懿"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-3-5449-61ff",
@@ -1289,7 +1948,16 @@
         "sourceName": "呉懿"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   },
   {
     "generalId": "g-jp-3-9676-8b19",
@@ -1315,6 +1983,15 @@
         "sourceName": "陶謙"
       }
     ],
-    "resolution": "pending"
+    "resolution": "resolved",
+    "previousResolution": "pending",
+    "reason": "下位資料より優先。ゲーム画面確認済み",
+    "basis": [
+      {
+        "sourceId": "jp-game-low-20270101",
+        "checkedOn": "2027-01-01",
+        "rank": 1
+      }
+    ]
   }
 ]

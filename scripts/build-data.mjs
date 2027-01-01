@@ -1,3 +1,5 @@
+import {replay} from '../pipeline/master.mjs';
+import {classify} from '../pipeline/policy.mjs';
 import {tacticMetrics} from '../core.mjs';
 import {applyEvents} from '../pipeline/events.mjs';
 import {applyNative} from '../pipeline/shu-native.mjs';
@@ -116,6 +118,10 @@ for(const {name,kana,review,userCheckedOn} of readings){
 }
 const events=JSON.parse(await readFile(new URL('bulk/events.json',root),'utf8'));
 applyEvents(merged,events);
+const journal=JSON.parse(await readFile(new URL('../master/revisions.json',root),'utf8'));
+const ledger=replay(merged,journal);
+classify(merged);
+await writeFile(new URL('history.json',root),JSON.stringify(ledger,null,2)+'\n');
 Object.assign(audit,tacticMetrics(merged.tactics));
 audit.kanaReview=merged.tactics.filter(t=>t.kanaStatus==='review').map(({id,name,kana})=>({id,name,kana}));
 audit.reviewedDetails=merged.tactics.filter(t=>t.detailCapture?.review).map(t=>({name:t.name,...t.detailCapture.review}));

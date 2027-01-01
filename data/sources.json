@@ -815,5 +815,12 @@
     "url": null,
     "checkedOn": "2027-01-02",
     "scope": "事件戦法のLv.1・10。交換条件・登場時期は未確認。"
+  },
+  {
+    "id": "jp-use-20270102",
+    "title": "日本版・固有戦法の使用可否（ユーザー確認）",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-02"
   }
 ]

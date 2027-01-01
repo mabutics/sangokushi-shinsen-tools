@@ -1,0 +1,47 @@
+{
+  "history": [
+    {
+      "revision": "jp-use-20270102",
+      "sourceId": "jp-use-20270102",
+      "checkedOn": "2027-01-02",
+      "effectiveOn": null,
+      "region": "JP",
+      "reason": "ゲーム内で固有戦法として使用可能。継承・自由装着の可否は変更しない。",
+      "collection": "tactics",
+      "id": "t-native-g-jp-1-6b7b-58eb",
+      "field": "playerUsable",
+      "from": null,
+      "to": true,
+      "before": null
+    },
+    {
+      "revision": "jp-use-20270102",
+      "sourceId": "jp-use-20270102",
+      "checkedOn": "2027-01-02",
+      "effectiveOn": null,
+      "region": "JP",
+      "reason": "ゲーム内で固有戦法として使用可能。継承・自由装着の可否は変更しない。",
+      "collection": "tactics",
+      "id": "t-native-g-jp-1-885b-5175",
+      "field": "playerUsable",
+      "from": null,
+      "to": true,
+      "before": null
+    },
+    {
+      "revision": "jp-use-20270102",
+      "sourceId": "jp-use-20270102",
+      "checkedOn": "2027-01-02",
+      "effectiveOn": null,
+      "region": "JP",
+      "reason": "ゲーム内で固有戦法として使用可能。継承・自由装着の可否は変更しない。",
+      "collection": "tactics",
+      "id": "t-native-g-jp-1-904a-9a0e-5175",
+      "field": "playerUsable",
+      "from": null,
+      "to": true,
+      "before": null
+    }
+  ],
+  "checksum": "24ecc6e872bf25e61459fd47efea9c1782cc672fb9ae5a7663737e6591984347"
+}

@@ -62,10 +62,10 @@ export function tacticMetrics(tactics){
    unknownTacticUsability:tactics.filter(t=>t.playerUsable==null).length,
    incompleteTactics:tactics.filter(t=>!t.description?.trim()||!t.activationConditions||!t.target||t.activationRate==null||!paired(t)).map(t=>t.id)};
 }
-export function coverageReport(generals,tactics,roster){
+export function coverageReport(generals,tactics,roster,coverage={}){
 const names=new Set(generals.map(g=>g.rarity+':'+g.name));
 const missingStats=generals.flatMap(g=>Object.keys(STATS).filter(s=>g.base[s]===null||g.growth[s]===null).map(s=>({id:g.id,stat:s})));
-return {generals:generals.length,tactics:tactics.length,candidateRoster:roster.length,missingCandidates:roster.filter(r=>!names.has(r.rarity+':'+r.name)),missingStats,...tacticMetrics(tactics),globalTotal:null,globalCoverage:null,statsComplete:generals.filter(g=>Object.keys(STATS).every(s=>g.base[s]!==null&&g.growth[s]!==null)).length,lv50Complete:generals.filter(g=>Object.keys(STATS).every(s=>ability(g,s,50)!==null)).length,metadataComplete:generals.filter(g=>g.cost!==null&&g.faction!==null&&Object.keys(TROOPS).every(k=>g.aptitudes[k]!==null)).length,fullyVerified:generals.filter(g=>g.verification?.latestJapaneseRules===true).length,conflictCount:generals.reduce((n,g)=>n+(g.verification?.conflictCount??0),0),unknownPlayerUsability:generals.filter(g=>g.playerUsable===null).length,complete:false};
+return {generals:generals.length,tactics:tactics.length,candidateRoster:roster.length,missingCandidates:roster.filter(r=>!names.has(r.rarity+':'+r.name)),missingStats,...tacticMetrics(tactics),globalTotal:null,globalCoverage:null,statsComplete:generals.filter(g=>Object.keys(STATS).every(s=>g.base[s]!==null&&g.growth[s]!==null)).length,lv50Complete:generals.filter(g=>Object.keys(STATS).every(s=>ability(g,s,50)!==null)).length,metadataComplete:generals.filter(g=>g.cost!==null&&g.faction!==null&&Object.keys(TROOPS).every(k=>g.aptitudes[k]!==null)).length,fullyVerified:generals.filter(g=>g.verification?.latestJapaneseRules===true).length,resolved:coverage.resolved??0,conflictCount:coverage.pending??generals.reduce((n,g)=>n+(g.verification?.conflictCount??0),0),unknownPlayerUsability:generals.filter(g=>g.playerUsable===null).length,complete:false};
 }
 
 export function inheritedFrom(generals,id){return id?generals.filter(g=>g.inheritedTacticId===id):[];}

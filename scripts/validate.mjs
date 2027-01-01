@@ -12,7 +12,7 @@ for(const id of Object.keys(portraits))if(!generals.some(g=>g.id===id))errors.pu
 for(const r of roster)if(!r.id||!sources.some(s=>s.id===r.source))errors.push(`名簿出典/ID不正: ${r.name}`);
 if(new Set(roster.map(g=>`${g.rarity}:${g.name}`)).size!==roster.length)errors.push('参考名簿に重複があります。');
 for(const g of generals)for(const s of Object.keys(STATS))if(ability(g,s,50)>meta.chartMaximum)errors.push(`固定尺度超過: ${g.id}/${s}`);
-const report={checkedOn:meta.checkedOn,...coverageReport(generals,tactics,roster),errors,releaseBlockers:meta.releaseBlockers};
+const report={checkedOn:meta.checkedOn,...coverageReport(generals,tactics,roster,coverage),errors,releaseBlockers:meta.releaseBlockers};
 await writeFile(new URL('../data/validation-report.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({...report,missingCandidates:`${report.missingCandidates.length}人（詳細はdata/validation-report.json）`},null,2));
 if(errors.length)process.exitCode=1;

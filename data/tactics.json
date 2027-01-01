@@ -1219,7 +1219,8 @@
       "jp-game-low-20270101",
       "jp-tactics-20270101",
       "jp-wei-low-20270101",
-      "jp-wei-low-max-20270101"
+      "jp-wei-low-max-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-low-courage-r1",
@@ -1230,7 +1231,7 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 92秒／Lv.10動画 82.5秒",
+    "verification": "魏★4以下 名鑑・戦法詳細（2027-01-01）Lv.1動画 92秒／Lv.10動画 82.5秒／呉★4以下 程秉（2027-01-01）Lv.1 66.5秒・Lv.10 68秒",
     "priorSummary": "味方1人に1ターンの洞察を付与する。発動率は戦法Lv.1で13%、Lv.10で25%。",
     "detailCapture": {
       "sourceId": "jp-wei-low-20270101",
@@ -1241,7 +1242,20 @@
         "second": 82.5,
         "level": 10
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-wu-low-20270101",
+        "generalId": "g-0018",
+        "second": 66.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-wu-low-20270101",
+          "second": 68,
+          "level": 10
+        }
+      }
+    ]
   },
   {
     "id": "t-low-inspire",
@@ -1253,13 +1267,17 @@
     "target": "味方単体",
     "description": "味方1人の武力を2ターン上げる。上昇値は戦法Lv.1で10、Lv.10で20。",
     "levelEffects": {
+      "intermediateLevels": null,
       "endpoints": {
         "strengthIncrease": [
           10,
           20
+        ],
+        "activationRatePercent": [
+          40,
+          40
         ]
       },
-      "intermediateLevels": null,
       "interpolation": "linear"
     },
     "structuredEffects": [],
@@ -1267,7 +1285,8 @@
     "sources": [
       "wiki-low-wu",
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-low-inspire-r1",
@@ -1278,7 +1297,18 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "公開wikiのLv.1・Lv.10の端点確認。ランク・中間レベル・最新日本版の公式照合は未確認。"
+    "verification": "公開wikiのLv.1・Lv.10の端点確認。ランク・中間レベル・最新日本版の公式照合は未確認。／呉★4以下 厳畯（2027-01-01）Lv.1 69.5秒・Lv.10 71秒",
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-0019",
+      "second": 69.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 71,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-low-aid",
@@ -1290,13 +1320,17 @@
     "target": "味方単体",
     "description": "味方1人に2ターンの応急を付与。被ダメージ時50%で回復する。回復率は戦法Lv.1で20%、Lv.10で40%で知力の影響を受ける。",
     "levelEffects": {
+      "intermediateLevels": null,
       "endpoints": {
         "recoveryPercent": [
           20,
           40
+        ],
+        "activationRatePercent": [
+          40,
+          40
         ]
       },
-      "intermediateLevels": null,
       "interpolation": "linear"
     },
     "structuredEffects": [],
@@ -1304,7 +1338,8 @@
     "sources": [
       "wiki-low-wu",
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-low-aid-r1",
@@ -1315,7 +1350,18 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "公開wikiのLv.1・Lv.10の端点確認。ランク・中間レベル・最新日本版の公式照合は未確認。"
+    "verification": "公開wikiのLv.1・Lv.10の端点確認。ランク・中間レベル・最新日本版の公式照合は未確認。／呉★4以下 孫静（2027-01-01）Lv.1 73秒・Lv.10 74.5秒",
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-0020",
+      "second": 73,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 74.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-low-disrupt",
@@ -4642,76 +4688,188 @@
     "name": "廬江上甲",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "発動時",
+    "target": "自身・友軍単体",
+    "description": "2ターン自身の統率を上げ、友軍1人の被ダメージの一部を肩代わりする。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "統率上昇": [
+          22,
+          44
+        ],
+        "肩代わり%": [
+          20,
+          40
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 陳武（2027-01-01）Lv.1 1.5秒・Lv.10 3秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-4-9673-6b66",
+      "second": 1.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 3,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-6731-6853",
     "name": "千里馳援",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.4,
+    "activationConditions": "発動時",
+    "target": "自身・友軍全体",
+    "description": "1ターン自身の統率を上げて友軍全員を援護する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          40
+        ],
+        "統率上昇": [
+          20,
+          40
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 朱桓（2027-01-01）Lv.1 6秒・Lv.10 7秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-4-6731-6853",
+      "second": 6,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 7,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-97d3-5f53",
     "name": "左右開弓",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "発動時",
+    "target": "自身・敵単体",
+    "description": "会心率を上げて兵刃攻撃し、相手が騎兵なら武力依存の潰走を2ターン付与する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "会心率上昇%": [
+          6.5,
+          13
+        ],
+        "兵刃ダメージ率%": [
+          90,
+          180
+        ],
+        "潰走ダメージ率%": [
+          45,
+          90
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 韓当（2027-01-01）Lv.1 9.5秒・Lv.10 10.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-4-97d3-5f53",
+      "second": 9.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 10.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-6b69-7df4-5e2b",
     "name": "細致入微",
     "rank": "A",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "鍛造官に委任",
+    "target": "鍛造材料",
+    "description": "鍛造時に必要な材料を節約する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "材料削減率%": [
+          2,
+          4
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 歩練師（2027-01-01）Lv.1 12秒・Lv.10 13.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-4-6b69-7df4-5e2b",
+      "second": 12,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 13.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-80e1-8eca-5150",
@@ -5338,114 +5496,276 @@
     "name": "自癒",
     "rank": "A",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "休養状態になり兵力を回復する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "回復率%": [
+          50,
+          100
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 董襲（2027-01-01）Lv.1 15.5秒・Lv.10 16.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-4-8463-8972",
+      "second": 15.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 16.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-848b-6b3d",
     "name": "天降火雨",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.5,
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "兵刃攻撃に加え、知力に応じた燃焼を1ターン付与する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          50,
+          50
+        ],
+        "兵刃ダメージ率%": [
+          59,
+          118
+        ],
+        "燃焼ダメージ率%": [
+          33,
+          66
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 蒋欽（2027-01-01）Lv.1 19.5秒・Lv.10 20.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-4-848b-6b3d",
+      "second": 19.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 20.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-4e01-5949",
     "name": "短兵相見",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.4,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "1ターン統率を下げてから兵刃攻撃する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          40
+        ],
+        "統率低下": [
+          15,
+          30
+        ],
+        "兵刃ダメージ率%": [
+          105,
+          210
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 丁奉（2027-01-01）Lv.1 23秒・Lv.10 24秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-4-4e01-5949",
+      "second": 23,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 24,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-9867-96cd",
     "name": "枯木逢春",
     "rank": "A",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "木材官に委任",
+    "target": "木材屯田",
+    "description": "屯田で得る木材を増やす。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "収益増加率%": [
+          1.5,
+          3
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 顧雍（2027-01-01）Lv.1 26秒・Lv.10 27秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-4-9867-96cd",
+      "second": 26,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 27,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-5442-7bc4",
     "name": "明察秋毫",
     "rank": "A",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "自身の政治を高める。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "政治上昇": [
+          12,
+          24
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 呂範（2027-01-01）Lv.1 29秒・Lv.10 30秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-4-5442-7bc4",
+      "second": 29,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 30,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-6f58-748b",
     "name": "不辱使命",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.4,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "兵刃攻撃し、確率で1ターン恐慌を付与する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          40
+        ],
+        "兵刃ダメージ率%": [
+          110,
+          220
+        ],
+        "恐慌付与率%": [
+          15,
+          30
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 潘璋（2027-01-01）Lv.1 32秒・Lv.10 33秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-4-6f58-748b",
+      "second": 32,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 33,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-90ed-6c5c",
@@ -6039,38 +6359,88 @@
     "name": "有備無患",
     "rank": "A",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "練兵使に委任",
+    "target": "練兵",
+    "description": "練兵による獲得経験値を増やす。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "経験値増加率%": [
+          1,
+          2
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 諸葛瑾（2027-01-01）Lv.1 36.5秒・Lv.10 37.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-4-8af8-845b-747e",
+      "second": 36.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 37.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-5f90-76db",
     "name": "偽城計",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.75,
+    "activationConditions": "発動時",
+    "target": "自身",
+    "description": "2ターン混乱への耐性を得て武力を上げる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          75,
+          75
+        ],
+        "武力上昇": [
+          34,
+          68
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 徐盛（2027-01-01）Lv.1 39.5秒・Lv.10 41秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-4-5f90-76db",
+      "second": 39.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 41,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-90ed-56f3",
@@ -6533,19 +6903,48 @@
     "name": "毒気",
     "rank": "B",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "1ターン準備",
+    "target": "敵単体",
+    "description": "計略攻撃し、2ターン知力依存の中毒ダメージを毎ターン与える。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "計略ダメージ率%": [
+          50,
+          100
+        ],
+        "中毒ダメージ率%": [
+          25,
+          50
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 朱然（2027-01-01）Lv.1 42.5秒・Lv.10 43.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-3-6731-7136",
+      "second": 42.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 43.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-5b8b-61b2",
@@ -7118,114 +7517,268 @@
     "name": "殿後",
     "rank": "B",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.25,
+    "activationConditions": "発動時",
+    "target": "自身",
+    "description": "2ターン武力を上げ、副将なら統率も上げる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          25,
+          25
+        ],
+        "武力上昇": [
+          15,
+          30
+        ],
+        "副将時の統率上昇": [
+          20,
+          40
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 虞翻（2027-01-01）Lv.1 45.5秒・Lv.10 47秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-3-865e-7ffb",
+      "second": 45.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 47,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-5168-742e",
     "name": "奮発",
     "rank": "B",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "武力と速度を同じ値だけ上げる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "武力・速度上昇": [
+          12.5,
+          25
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 全琮（2027-01-01）Lv.1 50秒・Lv.10 51秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-3-5168-742e",
+      "second": 50,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 51,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-95de-6ca2",
     "name": "放火",
     "rank": "B",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "知力依存の燃焼を3ターン付与する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "燃焼ダメージ率%": [
+          35,
+          70
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 闞沢（2027-01-01）Lv.1 53秒・Lv.10 54秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-3-95de-6ca2",
+      "second": 53,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 54,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-6f58-6fec",
     "name": "伐採精通",
     "rank": "B",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "木材官に委任",
+    "target": "木材屯田",
+    "description": "木材の屯田収益を高める。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "収益増加率%": [
+          1,
+          2
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 潘濬（2027-01-01）Lv.1 55.5秒・Lv.10 56.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-3-6f58-6fec",
+      "second": 55.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 56.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-6b69-9a2d",
     "name": "採掘精通",
     "rank": "B",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "製鉄官に委任",
+    "target": "鉄鉱屯田",
+    "description": "鉄鉱の屯田収益を高める。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "収益増加率%": [
+          1,
+          2
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 歩騭（2027-01-01）Lv.1 59秒・Lv.10 60.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-3-6b69-9a2d",
+      "second": 59,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 60.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-5b6b-7693",
     "name": "巻添",
     "rank": "B",
     "type": "突撃",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "通常攻撃後",
+    "target": "敵単体",
+    "description": "追加で兵刃攻撃する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "兵刃ダメージ率%": [
+          60,
+          120
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-wu-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "呉★4以下 孫皓（2027-01-01）Lv.1 62.5秒・Lv.10 63.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-wu-low-20270101",
+      "generalId": "g-jp-3-5b6b-7693",
+      "second": 62.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-wu-low-20270101",
+        "second": 63.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-6f58-9cf3",

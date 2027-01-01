@@ -1,0 +1,492 @@
+[
+  {
+    "general": "陳武",
+    "name": "廬江上甲",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 1.5,
+    "level10Second": 3,
+    "activationConditions": "発動時",
+    "target": "自身・友軍単体",
+    "description": "2ターン自身の統率を上げ、友軍1人の被ダメージの一部を肩代わりする。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "統率上昇": [
+        22,
+        44
+      ],
+      "肩代わり%": [
+        20,
+        40
+      ]
+    }
+  },
+  {
+    "general": "朱桓",
+    "name": "千里馳援",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 6,
+    "level10Second": 7,
+    "activationConditions": "発動時",
+    "target": "自身・友軍全体",
+    "description": "1ターン自身の統率を上げて友軍全員を援護する。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "統率上昇": [
+        20,
+        40
+      ]
+    }
+  },
+  {
+    "general": "韓当",
+    "name": "左右開弓",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 9.5,
+    "level10Second": 10.5,
+    "activationConditions": "発動時",
+    "target": "自身・敵単体",
+    "description": "会心率を上げて兵刃攻撃し、相手が騎兵なら武力依存の潰走を2ターン付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "会心率上昇%": [
+        6.5,
+        13
+      ],
+      "兵刃ダメージ率%": [
+        90,
+        180
+      ],
+      "潰走ダメージ率%": [
+        45,
+        90
+      ]
+    }
+  },
+  {
+    "general": "歩練師",
+    "name": "細致入微",
+    "rank": "A",
+    "type": "内政",
+    "second": 12,
+    "level10Second": 13.5,
+    "activationConditions": "鍛造官に委任",
+    "target": "鍛造材料",
+    "description": "鍛造時に必要な材料を節約する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "材料削減率%": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "general": "董襲",
+    "name": "自癒",
+    "rank": "A",
+    "type": "パッシブ",
+    "second": 15.5,
+    "level10Second": 16.5,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "休養状態になり兵力を回復する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "回復率%": [
+        50,
+        100
+      ]
+    }
+  },
+  {
+    "general": "蒋欽",
+    "name": "天降火雨",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 19.5,
+    "level10Second": 20.5,
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "兵刃攻撃に加え、知力に応じた燃焼を1ターン付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "兵刃ダメージ率%": [
+        59,
+        118
+      ],
+      "燃焼ダメージ率%": [
+        33,
+        66
+      ]
+    }
+  },
+  {
+    "general": "丁奉",
+    "name": "短兵相見",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 23,
+    "level10Second": 24,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "1ターン統率を下げてから兵刃攻撃する。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "統率低下": [
+        15,
+        30
+      ],
+      "兵刃ダメージ率%": [
+        105,
+        210
+      ]
+    }
+  },
+  {
+    "general": "顧雍",
+    "name": "枯木逢春",
+    "rank": "A",
+    "type": "内政",
+    "second": 26,
+    "level10Second": 27,
+    "activationConditions": "木材官に委任",
+    "target": "木材屯田",
+    "description": "屯田で得る木材を増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "収益増加率%": [
+        1.5,
+        3
+      ]
+    }
+  },
+  {
+    "general": "呂範",
+    "name": "明察秋毫",
+    "rank": "A",
+    "type": "内政",
+    "second": 29,
+    "level10Second": 30,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "自身の政治を高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "政治上昇": [
+        12,
+        24
+      ]
+    }
+  },
+  {
+    "general": "潘璋",
+    "name": "不辱使命",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 32,
+    "level10Second": 33,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "兵刃攻撃し、確率で1ターン恐慌を付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "兵刃ダメージ率%": [
+        110,
+        220
+      ],
+      "恐慌付与率%": [
+        15,
+        30
+      ]
+    }
+  },
+  {
+    "general": "諸葛瑾",
+    "name": "有備無患",
+    "rank": "A",
+    "type": "内政",
+    "second": 36.5,
+    "level10Second": 37.5,
+    "activationConditions": "練兵使に委任",
+    "target": "練兵",
+    "description": "練兵による獲得経験値を増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "経験値増加率%": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "general": "徐盛",
+    "name": "偽城計",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 39.5,
+    "level10Second": 41,
+    "activationConditions": "発動時",
+    "target": "自身",
+    "description": "2ターン混乱への耐性を得て武力を上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        75,
+        75
+      ],
+      "武力上昇": [
+        34,
+        68
+      ]
+    }
+  },
+  {
+    "general": "朱然",
+    "name": "毒気",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 42.5,
+    "level10Second": 43.5,
+    "activationConditions": "1ターン準備",
+    "target": "敵単体",
+    "description": "計略攻撃し、2ターン知力依存の中毒ダメージを毎ターン与える。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "計略ダメージ率%": [
+        50,
+        100
+      ],
+      "中毒ダメージ率%": [
+        25,
+        50
+      ]
+    }
+  },
+  {
+    "general": "虞翻",
+    "name": "殿後",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 45.5,
+    "level10Second": 47,
+    "activationConditions": "発動時",
+    "target": "自身",
+    "description": "2ターン武力を上げ、副将なら統率も上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        25,
+        25
+      ],
+      "武力上昇": [
+        15,
+        30
+      ],
+      "副将時の統率上昇": [
+        20,
+        40
+      ]
+    }
+  },
+  {
+    "general": "全琮",
+    "name": "奮発",
+    "rank": "B",
+    "type": "パッシブ",
+    "second": 50,
+    "level10Second": 51,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "武力と速度を同じ値だけ上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "武力・速度上昇": [
+        12.5,
+        25
+      ]
+    }
+  },
+  {
+    "general": "闞沢",
+    "name": "放火",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 53,
+    "level10Second": 54,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "知力依存の燃焼を3ターン付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "燃焼ダメージ率%": [
+        35,
+        70
+      ]
+    }
+  },
+  {
+    "general": "潘濬",
+    "name": "伐採精通",
+    "rank": "B",
+    "type": "内政",
+    "second": 55.5,
+    "level10Second": 56.5,
+    "activationConditions": "木材官に委任",
+    "target": "木材屯田",
+    "description": "木材の屯田収益を高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "収益増加率%": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "general": "歩騭",
+    "name": "採掘精通",
+    "rank": "B",
+    "type": "内政",
+    "second": 59,
+    "level10Second": 60.5,
+    "activationConditions": "製鉄官に委任",
+    "target": "鉄鉱屯田",
+    "description": "鉄鉱の屯田収益を高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "収益増加率%": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "general": "孫皓",
+    "name": "巻添",
+    "rank": "B",
+    "type": "突撃",
+    "second": 62.5,
+    "level10Second": 63.5,
+    "activationConditions": "通常攻撃後",
+    "target": "敵単体",
+    "description": "追加で兵刃攻撃する。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃ダメージ率%": [
+        60,
+        120
+      ]
+    }
+  },
+  {
+    "general": "程秉",
+    "name": "壮胆",
+    "rank": "C",
+    "type": "アクティブ",
+    "second": 66.5,
+    "level10Second": 68,
+    "activationConditions": "発動時",
+    "target": "自軍単体",
+    "description": "1ターン洞察を付与し、制御への耐性を与える。",
+    "endpoints": {
+      "activationRatePercent": [
+        13,
+        25
+      ]
+    }
+  },
+  {
+    "general": "厳畯",
+    "name": "初級鼓舞",
+    "rank": "C",
+    "type": "アクティブ",
+    "second": 69.5,
+    "level10Second": 71,
+    "activationConditions": "発動時",
+    "target": "自軍単体",
+    "description": "2ターン武力を上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "strengthIncrease": [
+        10,
+        20
+      ]
+    }
+  },
+  {
+    "general": "孫静",
+    "name": "初級応急",
+    "rank": "C",
+    "type": "アクティブ",
+    "second": 73,
+    "level10Second": 74.5,
+    "activationConditions": "発動時",
+    "target": "自軍単体",
+    "description": "2ターン応急を付与し、被弾時に50%の確率で知力依存の回復が発生する。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "recoveryPercent": [
+        20,
+        40
+      ]
+    }
+  }
+]

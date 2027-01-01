@@ -1,3 +1,4 @@
+import {project} from '../pipeline/publish.mjs';
 import {replay} from '../pipeline/master.mjs';
 import {classify} from '../pipeline/policy.mjs';
 import {tacticMetrics} from '../core.mjs';
@@ -128,10 +129,12 @@ audit.reviewedDetails=merged.tactics.filter(t=>t.detailCapture?.review).map(t=>(
 audit.partialDetails=merged.tactics.filter(t=>t.detailCapture?.pending).map(t=>({name:t.name,...t.detailCapture}));
 await writeFile(new URL('tactics-audit.json',root),JSON.stringify(audit,null,2)+'\n');
 generals.splice(0,generals.length,...merged.generals);tactics.splice(0,tactics.length,...merged.tactics);sources.splice(0,sources.length,...merged.sources);candidates.splice(0,candidates.length,...merged.roster);
-meta.checkedOn=[...generals,...tactics].map(x=>x.checkedOn).sort().at(-1);meta.version='1.25.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
+meta.checkedOn=[...generals,...tactics].map(x=>x.checkedOn).sort().at(-1);meta.version='1.26.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
 meta.formula.status+=' 初期値または成長値が欠損する能力は、Lv.50に限り資料掲載値を表示する。他Lvへの逆算・補間は行わない。';
 await writeFile(new URL('coverage.json',root),JSON.stringify(merged.coverage,null,2)+'\n');
 await writeFile(new URL('conflicts.json',root),JSON.stringify(merged.conflicts,null,2)+'\n');
 const portraits=Object.fromEntries(generals.map(g=>[g.id,portraitReviews[g.id]??{generalId:g.id,status:'unregistered',path:null,alt:`${g.name}の武将イラスト`,rights:{status:'unconfirmed',sourceUrl:null,permission:null,checkedOn:null}}]));
 for(const [file,value] of Object.entries({'generals.json':generals,'tactics.json':tactics,'sources.json':sources,'roster.json':candidates,'meta.json':meta,'portraits.json':portraits})) await writeFile(new URL(file,root),JSON.stringify(value,null,2)+'\n');
 console.log(`生成: 武将${generals.length}、戦法${tactics.length}、名簿候補${candidates.length}。全武将網羅ではありません。`);
+
+await writeFile(new URL('dictionary.json',root),project({...merged,meta}));

@@ -22,13 +22,14 @@ function matches(g,q){
  }
  return terms.some(t=>t.includes(q));
 }
+const terms=new WeakMap();
 export function searchTactics(tactics,q){
  const n=normalize(q);
- return n?tactics.filter(t=>normalize(t.name).includes(n)||normalize(t.kana).includes(n)):[];
+ return n?tactics.filter(t=>{if(!terms.has(t))terms.set(t,[normalize(t.name),normalize(t.kana)]);return terms.get(t).some(v=>v.includes(n));}):[];
 }
 export function filterGenerals(generals,{q='',faction='',rarity='',troop='',grade=''}={},tactics=[]){const n=normalize(q);const ids=new Set(searchTactics(tactics,n).map(t=>t.id));return generals.filter(g=>g.playerUsable!==false&&(matches(g,n)||ids.has(g.inherentTacticId)||ids.has(g.inheritedTacticId))&&(!faction||g.faction===faction)&&(!rarity||g.rarity===Number(rarity))&&(!troop||!grade||g.aptitudes[troop]===grade));}
 // 標準競技順位。1,1,3。表示小数2桁の同値は同順位。
-export function ranking(generals,key,level,mode='ability'){checkLevel(level);return generals.filter(g=>g.playerUsable===true).map(g=>({general:g,value:value(g,key,level,mode)})).filter(r=>r.value!==null&&Number.isFinite(r.value)).sort((a,b)=>b.value-a.value||a.general.id.localeCompare(b.general.id)).map((r,i,rows)=>({...r,rank:rows.findIndex(p=>Math.round(p.value*100)===Math.round(r.value*100))+1}));}
+export function ranking(generals,key,level,mode='ability'){checkLevel(level);let rank=0,last;return generals.filter(g=>g.playerUsable===true).map(g=>({general:g,value:value(g,key,level,mode)})).filter(r=>r.value!==null&&Number.isFinite(r.value)).sort((a,b)=>b.value-a.value||a.general.id.localeCompare(b.general.id)).map((r,i)=>{const n=Math.round(r.value*100);if(n!==last)rank=i+1;last=n;return {...r,rank};});}
 export function validateData(generals,tactics,sources){
   const errors=[],ids=new Set(),tids=new Set(tactics.map(t=>t.id)),sids=new Set(sources.map(s=>s.id));
   const add=(ok,msg)=>{if(!ok)errors.push(msg);};

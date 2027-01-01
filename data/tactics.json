@@ -3000,10 +3000,11 @@
       "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "群★5固有（2027-01-01）SP馬超 Lv.1 2.5秒・Lv.10 3.5秒／読み未確認（画面に表示なし）",
+    "verification": "群★5固有（2027-01-01）SP馬超 Lv.1 2.5秒・Lv.10 3.5秒",
     "introducedSeason": null,
-    "kana": null,
+    "kana": "いぶへいしょう",
     "effectCategory": "強化",
+    "kanaSource": "ユーザー指定（2027-01-01）",
     "detailCapture": {
       "sourceId": "jp-qun-native-20270101",
       "generalId": "g-jp-5-53-50-99ac-8d85",
@@ -8264,6 +8265,7 @@
     "introducedSeason": null,
     "kana": "うんしゅうえいじゅう",
     "effectCategory": "強化",
+    "kanaSource": "ユーザー指定（2027-01-01）",
     "detailCapture": {
       "sourceId": "jp-qun-native-20270101",
       "generalId": "g-jp-5-8463-767d",
@@ -13097,21 +13099,43 @@
   {
     "id": "t-native-g-jp-5-7121-53cc-6731-7136",
     "rank": null,
-    "activationRate": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "防御消費1回あたりの倍率（Lv.1参考値）%": [
+          25,
+          52
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136",
-      "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136-correction"
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136-correction",
+      "jp-musou-zhuran-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "公式Xの訂正後の戦法名を採用。効果は提供画像のLv.10を要約。",
+    "verification": "公式Xの訂正後の戦法名を採用。効果は提供画像のLv.10を要約。 Lv.1係数25%は提供文の参考値（ゲーム内未照合）。発動率・対象・適用兵種は提供表。Lv.2〜9は参考値からの線形補間。",
     "name": "坐釣鯨鰲",
     "type": "パッシブ",
     "activationConditions": "毎ターンの行動時と、自身の防御効果が消費された時。",
-    "target": "自身・燃焼中の敵",
-    "description": "戦闘中は通常攻撃ができず、解除もできない。行動時に燃焼中の敵がいなければ、1ターン有効なダメージ無効化を1回得る。自身の防御効果を消費すると燃焼中の敵に兵刃ダメージ。Lv.10のダメージ率は52%に戦闘中の防御消費累計を掛けた値。",
+    "target": "敵軍複数（3人）のうち燃焼中の敵・自身（防御）",
+    "description": "戦闘中は通常攻撃ができず、解除もできない。行動時に燃焼中の敵がいなければ、1ターン有効なダメージ無効化を1回得る。自身の防御効果を消費すると燃焼中の敵に兵刃ダメージ。兵刃ダメージ率は戦闘中の自身の防御消費累計回数×係数（Lv.1 25%は参考値、Lv.10 52%は公式X画像で確認）。Lv.2〜9は暫定値。",
+    "effectCategory": "兵刃複数",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
     "nameHistory": [
       {
         "name": "鯨鰲釣り",

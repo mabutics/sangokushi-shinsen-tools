@@ -459,6 +459,14 @@
     "checkedOn": "2027-01-01"
   },
   {
+    "id": "jp-musou-zhuran-20270101",
+    "title": "無双朱然・提供資料（戦法表と効果の補足）",
+    "kind": "provided-reference",
+    "url": null,
+    "checkedOn": "2027-01-01",
+    "scope": "Lv.1係数25%は提供文の参考値（ゲーム内未照合）。発動率・対象・適用兵種は提供表。Lv.2〜9は参考値からの線形補間。"
+  },
+  {
     "id": "jp-x-musou-20270101-g-jp-5-7121-53cc-95a2-5e73",
     "title": "かず天・無双武将解説（無双関平）",
     "kind": "secondary",

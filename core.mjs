@@ -37,7 +37,7 @@ export function validateData(generals,tactics,sources){
    people.set(person,g.kana);
   }
   const nullableNumber=(x,min,max)=>x===null||(typeof x==='number'&&Number.isFinite(x)&&x>=min&&x<=max);
-  for(const s of sources){add((s.kind==='private-game'&&s.url===null)||/^https:\/\//.test(s.url),`出典URL不正: ${s.id}`);}
+  for(const s of sources){add((['private-game','provided-reference'].includes(s.kind)&&s.url===null)||/^https:\/\//.test(s.url),`出典URL不正: ${s.id}`);}
   for(const row of [...generals,...tactics]){add(typeof row.id==='string'&&row.id.length>0&&!ids.has(row.id),`ID重複/不正: ${row.id}`);ids.add(row.id);add(typeof row.name==='string'&&row.name.length>0,`名前欠損: ${row.id}`);add((typeof row.playerUsable==='boolean'||row.playerUsable===null),`使用可否不正: ${row.id}`);add(/^\d{4}-\d{2}-\d{2}$/.test(row.checkedOn),`確認日欠損: ${row.id}`);add(Array.isArray(row.sources)&&row.sources.length>0&&row.sources.every(s=>sids.has(s)),`出典参照不正: ${row.id}`);}
   for(const g of generals){add(g.faction===null||['魏','蜀','呉','群','漢'].includes(g.faction),'勢力不正: '+g.id);for(const key of Object.keys(STATS)){add(nullableNumber(g.base?.[key],0,300),`初期値不正: ${g.id}/${key}`);add(nullableNumber(g.growth?.[key],0,10),`成長値不正: ${g.id}/${key}`);}for(const key of Object.keys(TROOPS))add(g.aptitudes?.[key]===null||['S','A','B','C'].includes(g.aptitudes?.[key]),`適性不正: ${g.id}/${key}`);add(g.inherentTacticId===null||tids.has(g.inherentTacticId),`固有戦法参照不正: ${g.id}`);add(g.inheritedTacticId===null||tids.has(g.inheritedTacticId),`継承戦法参照不正: ${g.id}`);add(nullableNumber(g.cost,1,10),`コスト不正: ${g.id}`);add(nullableNumber(g.rarity,1,5)&&Number.isInteger(g.rarity),`レアリティ不正: ${g.id}`);}
   for(const t of tactics)add(nullableNumber(t.activationRate,0,1),`発動率不正: ${t.id}`);

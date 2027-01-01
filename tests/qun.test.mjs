@@ -24,7 +24,8 @@ test('群★5 31人の固有・継承の出典と確認位置',()=>{
 });
 test('群の未確認箇所・旧資料・共有戦法',()=>{
  const find=name=>ts.find(t=>t.name===name);
- assert.equal(find('威武併昭').kana,null);
+ assert.equal(find('威武併昭').kana,'いぶへいしょう');
+ assert.equal(find('雲聚影従').kana,'うんしゅうえいじゅう');
  assert.match(find('雲聚影従').detailCapture.pending,/通常攻撃/);
  assert.ok(find('天下無双').previousDetail.description);
  assert.deepEqual(find('天下無双').levelEffects.endpoints.activationRatePercent,[25,35]);

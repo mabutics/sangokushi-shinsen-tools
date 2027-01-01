@@ -136,3 +136,11 @@ test('周年呂布の初期値・成長値から全レベルを計算しLv.50を
   assert.equal(g.fieldEvidence['base.'+k].selectedSource,'jp-40y-base-20270101');
  }
 });
+
+test('無双朱然の参考倍率と発動率を区別する',()=>{
+ const t=ts.find(x=>x.name==='坐釣鯨鰲');
+ assert.equal(t.activationRate,1);
+ assert.deepEqual(t.levelEffects.endpoints['防御消費1回あたりの倍率（Lv.1参考値）%'],[25,52]);
+ assert.match(t.description,/25%は参考値/);
+ assert.ok(t.sources.includes('jp-musou-zhuran-20270101'));
+});

@@ -97,11 +97,42 @@
         "name": "坐釣鯨鰲",
         "type": "パッシブ",
         "activationConditions": "毎ターンの行動時と、自身の防御効果が消費された時。",
-        "target": "自身・燃焼中の敵",
-        "description": "戦闘中は通常攻撃ができず、解除もできない。行動時に燃焼中の敵がいなければ、1ターン有効なダメージ無効化を1回得る。自身の防御効果を消費すると燃焼中の敵に兵刃ダメージ。Lv.10のダメージ率は52%に戦闘中の防御消費累計を掛けた値。"
+        "target": "敵軍複数（3人）のうち燃焼中の敵・自身（防御）",
+        "description": "戦闘中は通常攻撃ができず、解除もできない。行動時に燃焼中の敵がいなければ、1ターン有効なダメージ無効化を1回得る。自身の防御効果を消費すると燃焼中の敵に兵刃ダメージ。兵刃ダメージ率は戦闘中の自身の防御消費累計回数×係数（Lv.1 25%は参考値、Lv.10 52%は公式X画像で確認）。Lv.2〜9は暫定値。",
+        "activationRate": 1,
+        "effectCategory": "兵刃複数",
+        "applicableTroops": [
+          "騎兵",
+          "盾兵",
+          "弓兵",
+          "槍兵",
+          "兵器"
+        ],
+        "levelEffects": {
+          "endpoints": {
+            "activationRatePercent": [
+              100,
+              100
+            ],
+            "防御消費1回あたりの倍率（Lv.1参考値）%": [
+              25,
+              52
+            ]
+          },
+          "intermediateLevels": null,
+          "interpolation": "linear"
+        }
       },
       "correction": "https://x.com/ShinSen_SGS/status/1770410002240737679",
-      "imageName": "鯨鰲釣り"
+      "imageName": "鯨鰲釣り",
+      "supplement": {
+        "id": "jp-musou-zhuran-20270101",
+        "title": "無双朱然・提供資料（戦法表と効果の補足）",
+        "kind": "provided-reference",
+        "url": null,
+        "checkedOn": "2027-01-01",
+        "scope": "Lv.1係数25%は提供文の参考値（ゲーム内未照合）。発動率・対象・適用兵種は提供表。Lv.2〜9は参考値からの線形補間。"
+      }
     },
     {
       "name": "無双関平",

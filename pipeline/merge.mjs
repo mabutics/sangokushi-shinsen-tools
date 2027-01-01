@@ -89,6 +89,11 @@ export function mergeBulk(input){
      t.nameHistory=[{name:card.imageName,sourceId:id,status:'superseded'},{name:t.name,sourceId:correction,status:'corrected'}];
      t.verification='公式Xの訂正後の戦法名を採用。効果は提供画像のLv.10を要約。';
     }
+    if(card.supplement){
+     sources.push(card.supplement);
+     t.sources.push(card.supplement.id);
+     t.verification+=' '+card.supplement.scope;
+    }
     if(wikiSkill!==skill.name){
      t.verification+=' Wiki表記「'+wikiSkill+'」との差異あり。現行ゲーム内表記は要確認。';
      conflicts.push({generalId:g.id,name,field:'inherentTacticName',selected:skill.name,selectedSource:id,observations:[{sourceId:id,value:skill.name,checkedOn},{sourceId:wiki,value:wikiSkill,checkedOn}],resolution:'pending'});

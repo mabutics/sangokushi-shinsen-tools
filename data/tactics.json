@@ -536,6 +536,7 @@
     "target": "自軍全体・敵軍全体",
     "description": "第2ターンに味方全体へ砂嵐耐性を与え、敵全体を2ターンの逃亡にする。毎ターン44～88%の防御無視ダメージを、武力・知力の高い方に応じて与える。黄巾軍へのダメージ率は20%増す。",
     "levelEffects": {
+      "intermediateLevels": null,
       "endpoints": {
         "damagePercent": [
           44,
@@ -548,9 +549,12 @@
         "yellowTurbanIncreasePercent": [
           20,
           20
+        ],
+        "activationRatePercent": [
+          100,
+          100
         ]
       },
-      "intermediateLevels": null,
       "interpolation": "linear"
     },
     "structuredEffects": [],
@@ -558,7 +562,8 @@
     "sources": [
       "src-g-0008",
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
     "revisionId": "t-0008-a-r1",
@@ -569,10 +574,21 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。／漢★4以下 朱儁（2027-01-01）Lv.1 3.5秒・Lv.10 5.5秒",
     "sourceImages": [
       "https://sangokushi-shinsen.com/wp-content/uploads/2023/12/image-4-4.jpg"
-    ]
+    ],
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-0008",
+      "second": 3.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 5.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-0008-b",
@@ -6272,152 +6288,356 @@
     "name": "定軍安民",
     "rank": "A",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "毎ターン",
+    "target": "自軍ランダム1人",
+    "description": "統率に応じて毎ターン自軍から無作為に選んだ武将を回復する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "回復率%": [
+          43,
+          86
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 張允（2027-01-01）Lv.1 8秒・Lv.10 9秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-4-5f35-5141",
+      "second": 8,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 9,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-6df3-4e8e-74ca",
     "name": "烏巣遺恨",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.4,
+    "activationConditions": "発動時",
+    "target": "敵全体",
+    "description": "自身の損失兵力に応じて敵全員に兵刃ダメージを与える。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          40
+        ],
+        "兵刃ダメージ率%": [
+          30,
+          60
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 淳于瓊（2027-01-01）Lv.1 11.5秒・Lv.10 12.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-4-6df3-4e8e-74ca",
+      "second": 11.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 12.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-9b91-4fe1",
     "name": "識主先知",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.4,
+    "activationConditions": "発動時",
+    "target": "自身・敵全体",
+    "description": "自身の知力を1ターン上げ、敵全員に計略攻撃する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          40
+        ],
+        "知力上昇%": [
+          5,
+          10
+        ],
+        "計略ダメージ率%": [
+          33,
+          66
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 鮑信（2027-01-01）Lv.1 15秒・Lv.10 16秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-4-9b91-4fe1",
+      "second": 15,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 16,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-5b54-878d",
     "name": "謙譲",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.4,
+    "activationConditions": "発動時",
+    "target": "自軍単体",
+    "description": "知力に応じて自軍1人の被ダメージを3ターン軽減する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          40
+        ],
+        "被ダメージ軽減率%": [
+          11,
+          22
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 孔融（2027-01-01）Lv.1 19秒・Lv.10 20秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-4-5b54-878d",
+      "second": 19,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 20,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-7687-752b-5d69",
     "name": "後発制人",
     "rank": "A",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "通常攻撃を受けた時",
+    "target": "攻撃者",
+    "description": "通常攻撃を仕掛けた相手に反撃する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "反撃ダメージ率%": [
+          26,
+          52
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 皇甫嵩（2027-01-01）Lv.1 22.5秒・Lv.10 23.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-4-7687-752b-5d69",
+      "second": 22.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 23.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-5f35-4efb",
     "name": "落鳳",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "敵1人を兵刃攻撃し、1ターン砕心を付与する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "兵刃ダメージ率%": [
+          125,
+          250
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 張任（2027-01-01）Lv.1 25.5秒・Lv.10 26.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-4-5f35-4efb",
+      "second": 25.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 26.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-76e7-690d",
     "name": "五穀豊穣",
     "rank": "A",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "兵糧官に委任",
+    "target": "糧食屯田",
+    "description": "屯田で得られる糧食を増やす。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "収益増加率%": [
+          1.5,
+          3
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 盧植（2027-01-01）Lv.1 28.5秒・Lv.10 29.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-4-76e7-690d",
+      "second": 28.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 29.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-9673-7433",
     "name": "豊作日和",
     "rank": "A",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "兵糧官に委任",
+    "target": "糧食産出",
+    "description": "糧食の産出量を高める。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "産出量増加率%": [
+          1,
+          2
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 陳琳（2027-01-01）Lv.1 31.5秒・Lv.10 32.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-4-9673-7433",
+      "second": 31.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 32.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-738b-6717",
@@ -6868,57 +7088,132 @@
     "name": "飲恨遺仇",
     "rank": "A",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.5,
+    "activationConditions": "発動時",
+    "target": "敵最高武力の武将",
+    "description": "敵の中で武力が最も高い武将を兵刃攻撃する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          50,
+          50
+        ],
+        "兵刃ダメージ率%": [
+          84,
+          168
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 許貢（2027-01-01）Lv.1 36.5秒・Lv.10 37.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-4-8a31-8ca2",
+      "second": 36.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 37.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-5289-865e",
     "name": "恩徳衆心",
     "rank": "A",
     "type": "突撃",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.5,
+    "activationConditions": "通常攻撃後",
+    "target": "自軍ランダム1人",
+    "description": "自軍から無作為に選んだ武将の兵力を知力に応じて回復する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          50,
+          50
+        ],
+        "回復率%": [
+          54,
+          108
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 劉虞（2027-01-01）Lv.1 41.5秒・Lv.10 42.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-4-5289-865e",
+      "second": 41.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 42.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-5289-5cb1",
     "name": "守正出鋒",
     "rank": "A",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "武力に応じて自身の通常攻撃ダメージを高める。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "通常攻撃ダメージ上昇%": [
+          15,
+          30
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 劉岱（2027-01-01）Lv.1 45秒・Lv.10 46秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-4-5289-5cb1",
+      "second": 45,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 46,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-674e-5178",
@@ -7017,38 +7312,88 @@
     "name": "閉境自安",
     "rank": "A",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "戦闘開始時",
+    "target": "敵2人",
+    "description": "開始から4ターン、敵2人の与ダメージを下げる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "与ダメージ低下%": [
+          12.5,
+          25
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 劉璋（2027-01-01）Lv.1 48.5秒・Lv.10 49.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-4-5289-748b",
+      "second": 48.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 49.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-4-5289-8868",
     "name": "争分奪秒",
     "rank": "A",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "調馬官に委任",
+    "target": "調馬",
+    "description": "調馬にかかる時間を短縮する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "時間短縮率%": [
+          5,
+          10
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 劉表（2027-01-01）Lv.1 52.5秒・Lv.10 54秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-4-5289-8868",
+      "second": 52.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 54,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-8eca-5191",
@@ -7403,19 +7748,44 @@
     "name": "救援",
     "rank": "B",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.4,
+    "activationConditions": "発動時",
+    "target": "自軍単体",
+    "description": "2ターン応急を付与。被ダメージごとに50%の確率で知力に応じて兵力を回復する。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          40
+        ],
+        "回復率%": [
+          37.5,
+          75
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 陶謙（2027-01-01）Lv.1 58秒・Lv.10 59.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-3-9676-8b19",
+      "second": 58,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 59.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-535e-559c",
@@ -8262,152 +8632,352 @@
     "name": "還撃",
     "rank": "B",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "発動時",
+    "target": "自身",
+    "description": "1ターン反撃状態になる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "反撃ダメージ率%": [
+          30,
+          60
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 何進（2027-01-01）Lv.1 61.5秒・Lv.10 63秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-3-4f55-9032",
+      "second": 61.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 63,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-4e01-539f",
     "name": "猛撃",
     "rank": "B",
     "type": "突撃",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.45,
+    "activationConditions": "通常攻撃後",
+    "target": "自身",
+    "description": "2ターン会心率を上げる。会心時は兵刃ダメージが100%増える。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          45,
+          45
+        ],
+        "会心率上昇%": [
+          7.5,
+          15
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 丁原（2027-01-01）Lv.1 64.5秒・Lv.10 66秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-3-4e01-539f",
+      "second": 64.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 66,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-738b-5141",
     "name": "採石精通",
     "rank": "B",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "採石官に委任",
+    "target": "石材屯田",
+    "description": "屯田で得られる石材を増やす。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "収益増加率%": [
+          1,
+          2
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 王允（2027-01-01）Lv.1 68.5秒・Lv.10 70秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-3-738b-5141",
+      "second": 68.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 70,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-5289-7e47",
     "name": "農耕精通",
     "rank": "B",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "兵糧官に委任",
+    "target": "糧食屯田",
+    "description": "屯田で得られる糧食を増やす。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "収益増加率%": [
+          1,
+          2
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 劉繇（2027-01-01）Lv.1 73秒・Lv.10 74秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-3-5289-7e47",
+      "second": 73,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 74,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-5b54-4f37",
     "name": "政運",
     "rank": "B",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "自身の政治と魅力を同じ値だけ高める。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "政治・魅力上昇": [
+          5,
+          10
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 孔伷（2027-01-01）Lv.1 78秒・Lv.10 79秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-3-5b54-4f37",
+      "second": 78,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 79,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-5f35-9088",
     "name": "智定",
     "rank": "B",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "自身の知力と統率を同じ値だけ高める。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "知力・統率上昇": [
+          10,
+          20
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 張邈（2027-01-01）Lv.1 81.5秒・Lv.10 82.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-3-5f35-9088",
+      "second": 81.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 82.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-3-5f35-694a",
     "name": "奮進",
     "rank": "B",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.3,
+    "activationConditions": "発動時",
+    "target": "自身",
+    "description": "1ターン自身の与ダメージを増やす。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          30,
+          30
+        ],
+        "与ダメージ上昇%": [
+          10,
+          20
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 張楊（2027-01-01）Lv.1 85秒・Lv.10 86秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-3-5f35-694a",
+      "second": 85,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 86,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-2-8463-627f",
     "name": "初級激昂",
     "rank": "C",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.4,
+    "activationConditions": "発動時",
+    "target": "自軍単体",
+    "description": "自軍1人の速度を2ターン上げる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          40
+        ],
+        "速度上昇": [
+          10,
+          20
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-low-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "漢★4以下 董承（2027-01-01）Lv.1 90秒・Lv.10 91.5秒",
+    "introducedSeason": null,
+    "detailCapture": {
+      "sourceId": "jp-han-low-20270101",
+      "generalId": "g-jp-2-8463-627f",
+      "second": 90,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-han-low-20270101",
+        "second": 91.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-2-5411-6717",
@@ -8436,10 +9006,11 @@
     "sources": [
       "jp-game-low-20270101",
       "jp-tactics-20270101",
-      "jp-shu-low-20270101"
+      "jp-shu-low-20270101",
+      "jp-han-low-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "蜀★4以下 向朗（2027-01-01）Lv.1 99秒・Lv.10 100秒／蜀★4以下 董厥（2027-01-01）Lv.1 102秒・Lv.10 104秒",
+    "verification": "蜀★4以下 向朗（2027-01-01）Lv.1 99秒・Lv.10 100秒／蜀★4以下 董厥（2027-01-01）Lv.1 102秒・Lv.10 104秒／漢★4以下 魏攸（2027-01-01）Lv.1 94秒・Lv.10 95.5秒",
     "introducedSeason": null,
     "detailCapture": {
       "sourceId": "jp-shu-low-20270101",
@@ -8461,6 +9032,17 @@
         "maximum": {
           "sourceId": "jp-shu-low-20270101",
           "second": 104,
+          "level": 10
+        }
+      },
+      {
+        "sourceId": "jp-han-low-20270101",
+        "generalId": "g-jp-2-9b4f-6538",
+        "second": 94,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-han-low-20270101",
+          "second": 95.5,
           "level": 10
         }
       }

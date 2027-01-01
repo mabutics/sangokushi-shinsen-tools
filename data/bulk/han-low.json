@@ -1,0 +1,518 @@
+[
+  {
+    "general": "朱儁",
+    "name": "黄巾平定",
+    "rank": "A",
+    "type": "指揮",
+    "second": 3.5,
+    "level10Second": 5.5,
+    "activationConditions": "第2ターン",
+    "target": "自軍全体・敵全体",
+    "description": "自軍に砂嵐耐性を付与。敵全員を2ターン逃亡状態にし、武力か知力の高い方を使って防御無視のダメージを与える。黄巾軍にはダメージ率が20%上がる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "damagePercent": [
+        44,
+        88
+      ],
+      "durationTurns": [
+        2,
+        2
+      ],
+      "yellowTurbanIncreasePercent": [
+        20,
+        20
+      ]
+    }
+  },
+  {
+    "general": "張允",
+    "name": "定軍安民",
+    "rank": "A",
+    "type": "指揮",
+    "second": 8,
+    "level10Second": 9,
+    "activationConditions": "毎ターン",
+    "target": "自軍ランダム1人",
+    "description": "統率に応じて毎ターン自軍から無作為に選んだ武将を回復する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "回復率%": [
+        43,
+        86
+      ]
+    }
+  },
+  {
+    "general": "淳于瓊",
+    "name": "烏巣遺恨",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 11.5,
+    "level10Second": 12.5,
+    "activationConditions": "発動時",
+    "target": "敵全体",
+    "description": "自身の損失兵力に応じて敵全員に兵刃ダメージを与える。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "兵刃ダメージ率%": [
+        30,
+        60
+      ]
+    }
+  },
+  {
+    "general": "鮑信",
+    "name": "識主先知",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 15,
+    "level10Second": 16,
+    "activationConditions": "発動時",
+    "target": "自身・敵全体",
+    "description": "自身の知力を1ターン上げ、敵全員に計略攻撃する。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "知力上昇%": [
+        5,
+        10
+      ],
+      "計略ダメージ率%": [
+        33,
+        66
+      ]
+    }
+  },
+  {
+    "general": "孔融",
+    "name": "謙譲",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 19,
+    "level10Second": 20,
+    "activationConditions": "発動時",
+    "target": "自軍単体",
+    "description": "知力に応じて自軍1人の被ダメージを3ターン軽減する。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "被ダメージ軽減率%": [
+        11,
+        22
+      ]
+    }
+  },
+  {
+    "general": "皇甫嵩",
+    "name": "後発制人",
+    "rank": "A",
+    "type": "パッシブ",
+    "second": 22.5,
+    "level10Second": 23.5,
+    "activationConditions": "通常攻撃を受けた時",
+    "target": "攻撃者",
+    "description": "通常攻撃を仕掛けた相手に反撃する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "反撃ダメージ率%": [
+        26,
+        52
+      ]
+    }
+  },
+  {
+    "general": "張任",
+    "name": "落鳳",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 25.5,
+    "level10Second": 26.5,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "敵1人を兵刃攻撃し、1ターン砕心を付与する。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃ダメージ率%": [
+        125,
+        250
+      ]
+    }
+  },
+  {
+    "general": "盧植",
+    "name": "五穀豊穣",
+    "rank": "A",
+    "type": "内政",
+    "second": 28.5,
+    "level10Second": 29.5,
+    "activationConditions": "兵糧官に委任",
+    "target": "糧食屯田",
+    "description": "屯田で得られる糧食を増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "収益増加率%": [
+        1.5,
+        3
+      ]
+    }
+  },
+  {
+    "general": "陳琳",
+    "name": "豊作日和",
+    "rank": "A",
+    "type": "内政",
+    "second": 31.5,
+    "level10Second": 32.5,
+    "activationConditions": "兵糧官に委任",
+    "target": "糧食産出",
+    "description": "糧食の産出量を高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "産出量増加率%": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "general": "許貢",
+    "name": "飲恨遺仇",
+    "rank": "A",
+    "type": "アクティブ",
+    "second": 36.5,
+    "level10Second": 37.5,
+    "activationConditions": "発動時",
+    "target": "敵最高武力の武将",
+    "description": "敵の中で武力が最も高い武将を兵刃攻撃する。",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "兵刃ダメージ率%": [
+        84,
+        168
+      ]
+    }
+  },
+  {
+    "general": "劉虞",
+    "name": "恩徳衆心",
+    "rank": "A",
+    "type": "突撃",
+    "second": 41.5,
+    "level10Second": 42.5,
+    "activationConditions": "通常攻撃後",
+    "target": "自軍ランダム1人",
+    "description": "自軍から無作為に選んだ武将の兵力を知力に応じて回復する。",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "回復率%": [
+        54,
+        108
+      ]
+    }
+  },
+  {
+    "general": "劉岱",
+    "name": "守正出鋒",
+    "rank": "A",
+    "type": "パッシブ",
+    "second": 45,
+    "level10Second": 46,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "武力に応じて自身の通常攻撃ダメージを高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "通常攻撃ダメージ上昇%": [
+        15,
+        30
+      ]
+    }
+  },
+  {
+    "general": "劉璋",
+    "name": "閉境自安",
+    "rank": "A",
+    "type": "指揮",
+    "second": 48.5,
+    "level10Second": 49.5,
+    "activationConditions": "戦闘開始時",
+    "target": "敵2人",
+    "description": "開始から4ターン、敵2人の与ダメージを下げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "与ダメージ低下%": [
+        12.5,
+        25
+      ]
+    }
+  },
+  {
+    "general": "劉表",
+    "name": "争分奪秒",
+    "rank": "A",
+    "type": "内政",
+    "second": 52.5,
+    "level10Second": 54,
+    "activationConditions": "調馬官に委任",
+    "target": "調馬",
+    "description": "調馬にかかる時間を短縮する。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "時間短縮率%": [
+        5,
+        10
+      ]
+    }
+  },
+  {
+    "general": "陶謙",
+    "name": "救援",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 58,
+    "level10Second": 59.5,
+    "activationConditions": "発動時",
+    "target": "自軍単体",
+    "description": "2ターン応急を付与。被ダメージごとに50%の確率で知力に応じて兵力を回復する。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "回復率%": [
+        37.5,
+        75
+      ]
+    }
+  },
+  {
+    "general": "何進",
+    "name": "還撃",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 61.5,
+    "level10Second": 63,
+    "activationConditions": "発動時",
+    "target": "自身",
+    "description": "1ターン反撃状態になる。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "反撃ダメージ率%": [
+        30,
+        60
+      ]
+    }
+  },
+  {
+    "general": "丁原",
+    "name": "猛撃",
+    "rank": "B",
+    "type": "突撃",
+    "second": 64.5,
+    "level10Second": 66,
+    "activationConditions": "通常攻撃後",
+    "target": "自身",
+    "description": "2ターン会心率を上げる。会心時は兵刃ダメージが100%増える。",
+    "endpoints": {
+      "activationRatePercent": [
+        45,
+        45
+      ],
+      "会心率上昇%": [
+        7.5,
+        15
+      ]
+    }
+  },
+  {
+    "general": "王允",
+    "name": "採石精通",
+    "rank": "B",
+    "type": "内政",
+    "second": 68.5,
+    "level10Second": 70,
+    "activationConditions": "採石官に委任",
+    "target": "石材屯田",
+    "description": "屯田で得られる石材を増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "収益増加率%": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "general": "劉繇",
+    "name": "農耕精通",
+    "rank": "B",
+    "type": "内政",
+    "second": 73,
+    "level10Second": 74,
+    "activationConditions": "兵糧官に委任",
+    "target": "糧食屯田",
+    "description": "屯田で得られる糧食を増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "収益増加率%": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "general": "孔伷",
+    "name": "政運",
+    "rank": "B",
+    "type": "内政",
+    "second": 78,
+    "level10Second": 79,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "自身の政治と魅力を同じ値だけ高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "政治・魅力上昇": [
+        5,
+        10
+      ]
+    }
+  },
+  {
+    "general": "張邈",
+    "name": "智定",
+    "rank": "B",
+    "type": "パッシブ",
+    "second": 81.5,
+    "level10Second": 82.5,
+    "activationConditions": "常時",
+    "target": "自身",
+    "description": "自身の知力と統率を同じ値だけ高める。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "知力・統率上昇": [
+        10,
+        20
+      ]
+    }
+  },
+  {
+    "general": "張楊",
+    "name": "奮進",
+    "rank": "B",
+    "type": "アクティブ",
+    "second": 85,
+    "level10Second": 86,
+    "activationConditions": "発動時",
+    "target": "自身",
+    "description": "1ターン自身の与ダメージを増やす。",
+    "endpoints": {
+      "activationRatePercent": [
+        30,
+        30
+      ],
+      "与ダメージ上昇%": [
+        10,
+        20
+      ]
+    }
+  },
+  {
+    "general": "董承",
+    "name": "初級激昂",
+    "rank": "C",
+    "type": "アクティブ",
+    "second": 90,
+    "level10Second": 91.5,
+    "activationConditions": "発動時",
+    "target": "自軍単体",
+    "description": "自軍1人の速度を2ターン上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "速度上昇": [
+        10,
+        20
+      ]
+    }
+  },
+  {
+    "general": "魏攸",
+    "name": "初級制圧",
+    "rank": "C",
+    "type": "アクティブ",
+    "second": 94,
+    "level10Second": 95.5,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "敵1人の統率を2ターン下げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "統率低下": [
+        6,
+        12
+      ]
+    }
+  }
+]

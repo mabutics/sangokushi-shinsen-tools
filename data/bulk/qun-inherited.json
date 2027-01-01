@@ -1,0 +1,695 @@
+[
+  {
+    "name": "杯中蛇影",
+    "kana": "はいちゅうだえい",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略複数",
+    "activationConditions": "1ターン準備",
+    "target": "敵2人・自軍2人",
+    "description": "敵2人に計略攻撃を1回行い味方2人を回復。両方とも知力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "計略%": [
+        85,
+        170
+      ],
+      "回復率%": [
+        60,
+        120
+      ]
+    },
+    "captures": [
+      {
+        "general": "于吉",
+        "second": 10,
+        "level10Second": 11
+      },
+      {
+        "general": "左慈",
+        "second": 70,
+        "level10Second": 71
+      }
+    ]
+  },
+  {
+    "name": "一騎当千",
+    "kana": "いっきとうせん",
+    "rank": "S",
+    "type": "突撃",
+    "effectCategory": "兵刃複数",
+    "activationConditions": "通常攻撃後",
+    "target": "敵全体",
+    "description": "敵全員を兵刃攻撃。主将時は倍率が上がる。",
+    "endpoints": {
+      "activationRatePercent": [
+        30,
+        30
+      ],
+      "兵刃%": [
+        36,
+        72
+      ],
+      "主将兵刃%": [
+        54,
+        108
+      ]
+    },
+    "captures": [
+      {
+        "general": "呂布",
+        "second": 12,
+        "level10Second": 13
+      }
+    ]
+  },
+  {
+    "name": "疾風豪雨",
+    "kana": "しっぷうごうう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃単体",
+    "activationConditions": "発動時",
+    "target": "敵軍",
+    "description": "無作為に3～4回兵刃攻撃し、毎回倍率が6%増加。3回目以降は1ターンの回復禁止を追加。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "兵刃%": [
+        39,
+        78
+      ],
+      "毎回増加%": [
+        6,
+        6
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP張宝",
+        "second": 15.5,
+        "level10Second": 16.5
+      },
+      {
+        "general": "SP張梁",
+        "second": 46.5,
+        "level10Second": 47.5
+      }
+    ]
+  },
+  {
+    "name": "即断即決",
+    "kana": "そくだんそっけつ",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "制御",
+    "activationConditions": "発動時",
+    "target": "兵力最多の敵単体",
+    "description": "兵力最多の敵1人に自軍全体を挑発させ、その敵の被ダメージを20%増加。累積可能で2ターン持続。",
+    "endpoints": {
+      "activationRatePercent": [
+        25,
+        50
+      ],
+      "被ダメージ増加%": [
+        20,
+        20
+      ]
+    },
+    "captures": [
+      {
+        "general": "許攸",
+        "second": 20,
+        "level10Second": 21
+      }
+    ]
+  },
+  {
+    "name": "兵無常勢",
+    "kana": "へいむじょうせい",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "計略単体",
+    "activationConditions": "通常攻撃3回ごと",
+    "target": "通常攻撃対象・自身",
+    "description": "対象に計略攻撃し自身を回復。いずれも知力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "計略%": [
+        120,
+        240
+      ],
+      "回復率%": [
+        90,
+        180
+      ]
+    },
+    "captures": [
+      {
+        "general": "田豊",
+        "second": 31.5,
+        "level10Second": 32.5
+      },
+      {
+        "general": "祝融",
+        "second": 36.5,
+        "level10Second": 37.5
+      }
+    ]
+  },
+  {
+    "name": "黄天太平",
+    "kana": "こうてんたいへい",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "制御",
+    "activationConditions": "1ターン準備",
+    "target": "自身・敵2人",
+    "description": "自身が混乱し、敵2人に砕心を付与。2ターン持続。",
+    "endpoints": {
+      "activationRatePercent": [
+        25,
+        40
+      ]
+    },
+    "captures": [
+      {
+        "general": "張角",
+        "second": 44.5,
+        "level10Second": 45.5
+      }
+    ]
+  },
+  {
+    "name": "誘敵深入",
+    "kana": "ゆうてきしんにゅう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略複数",
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "砂嵐を付与し被兵刃ダメージを増加。ともに知力依存で2ターン持続。",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "砂嵐%": [
+        70,
+        140
+      ],
+      "被兵刃増加%": [
+        25,
+        25
+      ]
+    },
+    "captures": [
+      {
+        "general": "華雄",
+        "second": 66,
+        "level10Second": 66.5
+      },
+      {
+        "general": "司馬徽",
+        "second": 75.5,
+        "level10Second": 76
+      }
+    ]
+  },
+  {
+    "name": "万軍奪帥",
+    "endpoints": {
+      "activationRatePercent": [
+        60,
+        60
+      ],
+      "速度低下%": [
+        42.5,
+        85
+      ],
+      "各状態の付与率%": [
+        22.5,
+        45
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP馬超",
+        "second": 2.5,
+        "level10Second": 3.5
+      }
+    ]
+  },
+  {
+    "name": "箕形陣",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "主将低下%": [
+        20,
+        40
+      ],
+      "兵刃軽減%": [
+        10,
+        20
+      ],
+      "計略軽減%": [
+        10,
+        20
+      ]
+    },
+    "captures": [
+      {
+        "general": "SP袁紹",
+        "second": 5,
+        "level10Second": 6
+      }
+    ]
+  },
+  {
+    "name": "兵鋒",
+    "endpoints": {
+      "activationRatePercent": [
+        25,
+        40
+      ]
+    },
+    "captures": [
+      {
+        "general": "孟獲",
+        "second": 8,
+        "level10Second": 9
+      }
+    ]
+  },
+  {
+    "name": "先駆死士",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "判定確率%": [
+        30,
+        60
+      ],
+      "統率奪取": [
+        10.5,
+        21
+      ],
+      "発動率低下%": [
+        1.5,
+        3
+      ]
+    },
+    "captures": [
+      {
+        "general": "麹義",
+        "second": 18,
+        "level10Second": 19
+      }
+    ]
+  },
+  {
+    "name": "機変制勝",
+    "endpoints": {
+      "activationRatePercent": [
+        55,
+        55
+      ],
+      "中毒%": [
+        60,
+        120
+      ],
+      "代替状態%": [
+        60,
+        120
+      ]
+    },
+    "captures": [
+      {
+        "general": "朶思大王",
+        "second": 22.5,
+        "level10Second": 24
+      }
+    ]
+  },
+  {
+    "name": "威謀必至",
+    "endpoints": {
+      "activationRatePercent": [
+        25,
+        40
+      ],
+      "逃亡%": [
+        79,
+        158
+      ]
+    },
+    "captures": [
+      {
+        "general": "沮授",
+        "second": 25.5,
+        "level10Second": 26.5
+      }
+    ]
+  },
+  {
+    "name": "形機軍略",
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "兵刃%": [
+        105,
+        210
+      ],
+      "計略%": [
+        90,
+        180
+      ]
+    },
+    "captures": [
+      {
+        "general": "袁術",
+        "second": 29.5,
+        "level10Second": 30
+      }
+    ]
+  },
+  {
+    "name": "絶地反撃",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "武力上昇": [
+        3,
+        6
+      ],
+      "基本ダメージ率%": [
+        60,
+        120
+      ],
+      "1回ごとの加算%": [
+        7,
+        14
+      ]
+    },
+    "captures": [
+      {
+        "general": "呂玲綺",
+        "second": 34,
+        "level10Second": 35
+      }
+    ]
+  },
+  {
+    "name": "藤甲兵",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "軽減%": [
+        12,
+        24
+      ],
+      "追加被害%": [
+        300,
+        300
+      ],
+      "兀突骨時%": [
+        250,
+        250
+      ]
+    },
+    "captures": [
+      {
+        "general": "兀突骨",
+        "second": 39.5,
+        "level10Second": 40.5
+      }
+    ]
+  },
+  {
+    "name": "白馬義従",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "行軍速度%": [
+        25,
+        50
+      ],
+      "発動率上昇%": [
+        5,
+        10
+      ]
+    },
+    "captures": [
+      {
+        "general": "公孫瓚",
+        "second": 42,
+        "level10Second": 43
+      }
+    ]
+  },
+  {
+    "name": "乗勝長駆",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "与ダメージ増加%": [
+        5.5,
+        11
+      ]
+    },
+    "captures": [
+      {
+        "general": "高覧",
+        "second": 48.5,
+        "level10Second": 49.5
+      }
+    ]
+  },
+  {
+    "name": "象兵",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "繰延割合%": [
+        25,
+        50
+      ],
+      "繰延分軽減%": [
+        10,
+        20
+      ],
+      "異民族毎軽減%": [
+        5,
+        10
+      ]
+    },
+    "captures": [
+      {
+        "general": "木鹿大王",
+        "second": 51.5,
+        "level10Second": 53.5
+      }
+    ]
+  },
+  {
+    "name": "四面楚歌",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "中毒ダメージ率%": [
+        72,
+        144
+      ]
+    },
+    "captures": [
+      {
+        "general": "李儒",
+        "second": 55.5,
+        "level10Second": 56
+      }
+    ]
+  },
+  {
+    "name": "陥陣営",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "武力と統率": [
+        11,
+        22
+      ],
+      "回復確率%": [
+        40,
+        40
+      ],
+      "回復率%": [
+        30,
+        60
+      ]
+    },
+    "captures": [
+      {
+        "general": "高順",
+        "second": 57.5,
+        "level10Second": 59
+      }
+    ]
+  },
+  {
+    "name": "西涼鉄騎",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "会心率%": [
+        12.5,
+        25
+      ]
+    },
+    "captures": [
+      {
+        "general": "馬騰",
+        "second": 60.5,
+        "level10Second": 61.5
+      }
+    ]
+  },
+  {
+    "name": "破陣砕堅",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "戦闘属性低下": [
+        40,
+        80
+      ],
+      "兵刃%": [
+        79,
+        158
+      ]
+    },
+    "captures": [
+      {
+        "general": "文醜",
+        "second": 63,
+        "level10Second": 63.5
+      }
+    ]
+  },
+  {
+    "name": "意気衝天",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "封印率%": [
+        45,
+        90
+      ]
+    },
+    "captures": [
+      {
+        "general": "顔良",
+        "second": 68,
+        "level10Second": 69
+      }
+    ]
+  },
+  {
+    "name": "智計",
+    "endpoints": {
+      "activationRatePercent": [
+        55,
+        55
+      ],
+      "武力と知力低下": [
+        19,
+        38
+      ]
+    },
+    "captures": [
+      {
+        "general": "陳宮",
+        "second": 72,
+        "level10Second": 73
+      }
+    ]
+  },
+  {
+    "name": "一致百慮",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "計略ダメージ率%": [
+        72.5,
+        145
+      ],
+      "発動率上昇%": [
+        7.5,
+        15
+      ]
+    },
+    "captures": [
+      {
+        "general": "鄒氏",
+        "second": 77.5,
+        "level10Second": 78.5
+      }
+    ]
+  },
+  {
+    "name": "益其金鼓",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "治療率%": [
+        37.5,
+        75
+      ]
+    },
+    "captures": [
+      {
+        "general": "董白",
+        "second": 79.5,
+        "level10Second": 80.5
+      }
+    ]
+  }
+]

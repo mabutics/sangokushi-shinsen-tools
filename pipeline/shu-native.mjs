@@ -1,10 +1,10 @@
 export function applyNative({generals,tactics,sources},rows,faction='蜀'){
-  if(!['蜀','呉'].includes(faction))throw Error('対象外');
-  const sourceId=faction==='蜀'?'jp-shu-native-20270101':'jp-wu-native-20270101',checkedOn='2027-01-01';
+  if(!['蜀','呉','群'].includes(faction))throw Error('対象外');
+  const sourceId='jp-'+({蜀:'shu',呉:'wu',群:'qun'})[faction]+'-native-20270101',checkedOn='2027-01-01';
   const group=generals.filter(g=>g.faction===faction&&g.rarity===5&&g.dictionaryStatus==='detail');
   const seen=new Set();
   sources.push({id:sourceId,title:'日本版名鑑・'+faction+'★5固有戦法詳細',kind:'private-game',url:null,scope:'Lv.1・10の発動率と効果量',checkedOn});
-  for(const {general,second,level10Second,endpoints,...fields} of rows){
+  for(const {general,second,level10Second,endpoints,pending,...fields} of rows){
     const g=group.find(x=>x.name===general);
     const t=g&&tactics.find(x=>x.id===g.inherentTacticId);
     if(!t||seen.has(t.id)||['name','type','rank'].some(k=>fields[k]!==t[k]))throw Error('固有照合エラー '+general);
@@ -17,7 +17,7 @@ export function applyNative({generals,tactics,sources},rows,faction='蜀'){
       if(pair.length!==2||pair.some((v,i)=>!Number.isFinite(v)||v<0||(prev?.[i]!=null&&prev[i]!==v&&!corrected)))throw Error(t.name+' 数値差 '+key);
     }
     const rate=endpoints.activationRatePercent;
-    if(!rate||rate.some(x=>x>100)||!(second>=0&&level10Second>second&&level10Second<(faction==='呉'?90.652:126.634)))throw Error(t.name+' 発動率・位置不正');
+    if(!rate||rate.some(x=>x>100)||!(second>=0&&level10Second>second&&level10Second<({呉:90.652,蜀:126.634,群:104.545}[faction])))throw Error(t.name+' 発動率・位置不正');
     if(t.description){
       const {description,verification,levelEffects,activationRate,activationConditions,target,checkedOn}=t;
       t.previousDetail={description,verification,levelEffects,activationRate,activationConditions,target,checkedOn};
@@ -26,6 +26,11 @@ export function applyNative({generals,tactics,sources},rows,faction='蜀'){
     t.levelEffects={endpoints,intermediateLevels:null,interpolation:'linear'};
     t.detailCapture={sourceId,generalId:g.id,second,level:1,maximum:{sourceId,second:level10Second,level:10}};
     t.verification=faction+'★5固有（'+checkedOn+'）'+general+' Lv.1 '+second+'秒・Lv.10 '+level10Second+'秒';
+    if(pending){
+      t.detailCapture.pending=pending;
+      t.verification+='／末尾未確認：'+pending;
+    }
+    if(!t.kana)t.verification+='／読み未確認（画面に表示なし）';
     t.sources.push(sourceId);
   }
   if(seen.size!==group.length)throw Error(faction+'★5固有の照合漏れ');

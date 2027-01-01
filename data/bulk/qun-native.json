@@ -1,0 +1,928 @@
+[
+  {
+    "general": "SP馬超",
+    "second": 2.5,
+    "level10Second": 3.5,
+    "name": "威武併昭",
+    "kana": null,
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "activationConditions": "毎ターン・敵主将行動前",
+    "target": "自身・敵軍",
+    "description": "毎ターン速度依存の看破を1ターン獲得。敵主将の行動前に速度差に応じた確率で自身より遅い敵武将に通常攻撃を1回行う。主将時は発動ごとに速度差に応じ速度上昇（累積可）。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "看破%": [
+        16.5,
+        33
+      ],
+      "攻撃確率%": [
+        16.5,
+        33
+      ],
+      "主将速度": [
+        9,
+        9
+      ]
+    }
+  },
+  {
+    "general": "SP袁紹",
+    "second": 7,
+    "level10Second": 8,
+    "name": "高櫓連営",
+    "kana": "こうろれんえい",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "兵刃単体",
+    "activationConditions": "開戦時・毎ターン",
+    "target": "敵軍",
+    "description": "10発装填の櫓を設置。毎ターン無作為の敵1人に2回発射（対象は毎回抽選）、武力依存の確率で1発追加。確率で被ダメージ増加（最大2重）。初ターンの標的は2ターン封印し毎ターン通常攻撃不能を判定。残弾0で失効。主将時は毎ターン1発補充。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "兵刃%": [
+        41,
+        82
+      ],
+      "追加確率%": [
+        50,
+        50
+      ],
+      "増加確率%": [
+        50,
+        50
+      ],
+      "被ダメージ増加%": [
+        3,
+        6
+      ],
+      "通常攻撃不能%": [
+        37.5,
+        75
+      ]
+    }
+  },
+  {
+    "general": "孟獲",
+    "second": 11,
+    "level10Second": 12,
+    "name": "南蛮巨魁",
+    "kana": "なんばんきょかい",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "兵刃複数",
+    "activationConditions": "毎ターン行動時",
+    "target": "敵全体・自軍蛮族",
+    "description": "確率で全体に兵刃攻撃。不発時は確率が7%上昇。通常攻撃を7回受けると自身が1ターン恐慌。主将時は毎ターン15%（味方蛮族1人につき15%加算）で蛮族全員の与ダメージを1ターン強化（自身の損失兵力依存、最大80%）。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "攻撃確率%": [
+        24.5,
+        49
+      ],
+      "兵刃%": [
+        53,
+        106
+      ],
+      "不発時加算%": [
+        7,
+        7
+      ],
+      "蛮族強化基本%": [
+        15,
+        15
+      ]
+    }
+  },
+  {
+    "general": "于吉",
+    "second": 14.5,
+    "level10Second": 15.5,
+    "name": "雨乞之術",
+    "kana": "あまごいのじゅつ",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "計略複数",
+    "activationConditions": "自身の行動時・第2ターン",
+    "target": "自軍単体・敵全体",
+    "description": "敵の持続ダメージ状態の種類ごとに味方1人を治療。回避、戦闘属性、防御1回を各独立判定で1ターン付与。第2ターンに敵全員を5ターン水溺にする。治療・付与確率・水溺は知力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "治療率%": [
+        25,
+        50
+      ],
+      "付与確率%": [
+        25,
+        50
+      ],
+      "回避%": [
+        5,
+        10
+      ],
+      "戦闘属性%": [
+        5,
+        10
+      ],
+      "水溺%": [
+        36,
+        72
+      ]
+    }
+  },
+  {
+    "general": "呂布",
+    "second": 18.5,
+    "level10Second": 19.5,
+    "name": "天下無双",
+    "kana": "てんかむそう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃単体",
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "自身先手で双方が通常攻撃を交互に3回ずつ行う。一騎討ち中は双方とも封印・恐慌の影響を受けず範囲攻撃と突撃戦法が発動可能。主将なら開始前に武力依存の被ダメージ軽減を2ターン得る。",
+    "endpoints": {
+      "activationRatePercent": [
+        25,
+        35
+      ],
+      "duelAttacks": [
+        3,
+        3
+      ],
+      "leaderReductionPercent": [
+        3.5,
+        7
+      ],
+      "durationTurns": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "general": "SP張宝",
+    "second": 23,
+    "level10Second": 24,
+    "name": "飛沙走石",
+    "kana": "ひさそうせき",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略複数",
+    "activationConditions": "発動時",
+    "target": "敵軍",
+    "description": "奇数ターンは敵2人の知力を1ターン下げ水溺を2ターン付与。偶数ターンは無作為の敵1人の武力と知力を1ターン交換し砂嵐を2ターン付与。低下量とダメージは知力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "知力低下": [
+        18,
+        36
+      ],
+      "水溺%": [
+        29,
+        58
+      ],
+      "砂嵐%": [
+        54,
+        108
+      ]
+    }
+  },
+  {
+    "general": "麹義",
+    "second": 25.5,
+    "level10Second": 26.5,
+    "name": "先駆死士",
+    "kana": "せんくしし",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "activationConditions": "弓兵・被弾時",
+    "target": "自軍全体・攻撃者",
+    "description": "弓兵を先駆死士に変更し襲撃を無効化。被弾時に統率依存の確率で、兵力割合が攻撃者より低ければ統率を奪い（統率依存）、それ以外は相手のアクティブ発動率を下げる。2ターン、最大4重（麹義統率時5重）。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "判定確率%": [
+        30,
+        60
+      ],
+      "統率奪取": [
+        10.5,
+        21
+      ],
+      "発動率低下%": [
+        1.5,
+        3
+      ]
+    }
+  },
+  {
+    "general": "許攸",
+    "second": 29,
+    "level10Second": 30,
+    "name": "傲睨王侯",
+    "kana": "ごうげいおうこう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "デバフ",
+    "activationConditions": "敵が通常攻撃を受けた時",
+    "target": "敵軍",
+    "description": "敵全体に分散した間隙15個を通常攻撃ごとに1個暴露し、武力・知力・統率・速度を低下（累積可）。個人分が尽きると虚弱1ターンと被ダメージ増加2ターン。全て暴露すると敵2人の4属性を終戦まで低下。各変化量は知力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "属性低下%": [
+        1.5,
+        3
+      ],
+      "被ダメージ増加%": [
+        7.5,
+        15
+      ],
+      "全暴露低下%": [
+        10,
+        20
+      ]
+    }
+  },
+  {
+    "general": "朶思大王",
+    "second": 32.5,
+    "level10Second": 33.5,
+    "name": "毒泉拒蜀",
+    "kana": "どくせんきょしょく",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略複数",
+    "activationConditions": "発動後1ターン冷却",
+    "target": "敵単体・敵全体",
+    "description": "敵1人（80%で最高統率）に2ターン猛毒を付与。通常攻撃を受けるたび1層追加し、味方異民族の通常攻撃以外のダメージでも加算。3層到達か消滅（浄化含む）で層数に応じ敵全体に知力依存の計略攻撃を行い、自身の全戦法の冷却を解除。",
+    "endpoints": {
+      "activationRatePercent": [
+        60,
+        60
+      ],
+      "基本計略%": [
+        75,
+        150
+      ],
+      "層毎加算%": [
+        20,
+        40
+      ]
+    }
+  },
+  {
+    "general": "沮授",
+    "second": 37,
+    "level10Second": 38,
+    "name": "統監震軍",
+    "kana": "とうかんしんぐん",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "activationConditions": "友軍の弱体付与時・自身の通常攻撃後",
+    "target": "敵単体・自軍単体",
+    "description": "友軍の弱体を確率で1ターン延長（混乱・偽報を除く）。通常攻撃後、弱体最多の敵1人に計略攻撃し、肩替があれば強化。敵に弱体がなければ損失兵力最多の味方1人を回復。各値は知力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "延長確率%": [
+        20,
+        40
+      ],
+      "計略%": [
+        60,
+        120
+      ],
+      "肩替時%": [
+        128,
+        256
+      ],
+      "回復率%": [
+        60,
+        120
+      ]
+    }
+  },
+  {
+    "general": "袁術",
+    "second": 40.5,
+    "level10Second": 41.5,
+    "name": "符命自立",
+    "kana": "ふめいじりつ",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "activationConditions": "最初の2ターンのいずれか",
+    "target": "自身",
+    "description": "玉璽を得て会心・鬼謀率が上がる。主将ならアクティブ発動率も上昇（準備戦法は別倍率）。増加分は各ターン終了時に減り8ターン目に0となる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "会心と鬼謀%": [
+        50,
+        100
+      ],
+      "主将発動率%": [
+        12.5,
+        25
+      ],
+      "主将準備戦法%": [
+        17.5,
+        35
+      ]
+    }
+  },
+  {
+    "general": "田豊",
+    "second": 45,
+    "level10Second": 45.5,
+    "name": "権謀術策",
+    "kana": "けんぼうじゅっすう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "制御",
+    "activationConditions": "1ターン準備",
+    "target": "敵1～2人・味方1人",
+    "description": "敵の速度を知力依存で下げ混乱を付与（2ターン）。味方1人には1ターンの防御を1回付与。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        50
+      ],
+      "速度低下%": [
+        15,
+        15
+      ]
+    }
+  },
+  {
+    "general": "呂玲綺",
+    "second": 47,
+    "level10Second": 48,
+    "name": "獅子奮迅",
+    "kana": "ししふんじん",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃複数",
+    "activationConditions": "発動時",
+    "target": "敵2～3人・自身",
+    "description": "兵刃攻撃し自身のアクティブ発動率を2ターン上げる。50%で対象に逃亡を2ターン付与（武力と知力の高い方に依存、防御無視）。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃%": [
+        59,
+        118
+      ],
+      "発動率上昇%": [
+        7.5,
+        15
+      ],
+      "逃亡%": [
+        51,
+        102
+      ]
+    }
+  },
+  {
+    "general": "祝融",
+    "second": 51,
+    "level10Second": 51.5,
+    "name": "火神英風",
+    "kana": "かじんえいふう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "activationConditions": "第2ターン以降",
+    "target": "敵全体・自軍全体",
+    "description": "2～4ターン目は毎ターン確率で敵全体に兵刃攻撃し味方全体を回復。5ターン目から味方全体の武力上昇。確率・回復・武力上昇は武力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "発生確率%": [
+        25,
+        50
+      ],
+      "兵刃%": [
+        79,
+        158
+      ],
+      "回復率%": [
+        79,
+        158
+      ],
+      "武力": [
+        10,
+        20
+      ]
+    }
+  },
+  {
+    "general": "兀突骨",
+    "second": 53.5,
+    "level10Second": 54.5,
+    "name": "藤甲兵",
+    "kana": "とうこうへい",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "activationConditions": "盾兵",
+    "target": "自軍全体",
+    "description": "盾兵を藤甲兵に変更し統率依存で被兵刃ダメージを軽減。燃焼ダメージ時は追加被害が発生（兀突骨統率時は減少）。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "軽減%": [
+        12,
+        24
+      ],
+      "追加被害%": [
+        300,
+        300
+      ],
+      "兀突骨時%": [
+        250,
+        250
+      ]
+    }
+  },
+  {
+    "general": "公孫瓚",
+    "second": 55.5,
+    "level10Second": 56,
+    "name": "白馬義従",
+    "kana": "はくばぎじゅう",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "activationConditions": "弓兵",
+    "target": "自軍全体",
+    "description": "弓兵を白馬義従に変更し行軍速度上昇。開戦から2ターン先攻とアクティブ発動率上昇。公孫瓚統率時は発動率が速度に依存し効果が4ターンに延長。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "行軍速度%": [
+        25,
+        50
+      ],
+      "発動率上昇%": [
+        5,
+        10
+      ]
+    }
+  },
+  {
+    "general": "張角",
+    "second": 58,
+    "level10Second": 59,
+    "name": "五雷轟天",
+    "kana": "ごらいごうてん",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略複数",
+    "activationConditions": "1ターン準備",
+    "target": "敵軍",
+    "description": "無作為の敵1人に知力依存の計略攻撃と確率で恐慌1ターン。計5回、毎回対象を独立抽選。主将時は対象の水溺・砂嵐の各状態につき恐慌率が20%上昇。",
+    "endpoints": {
+      "activationRatePercent": [
+        45,
+        45
+      ],
+      "計略%": [
+        68,
+        136
+      ],
+      "恐慌確率%": [
+        30,
+        30
+      ]
+    }
+  },
+  {
+    "general": "SP張梁",
+    "second": 61,
+    "level10Second": 62,
+    "name": "集石成金",
+    "kana": "しゅうせきせいきん",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "強化",
+    "activationConditions": "発動時",
+    "target": "自軍全体・敵軍",
+    "description": "奇数ターンは自軍全体の統率を上げ、自軍主将より魅力の低い敵に回復禁止を付与。偶数ターンは自軍のアクティブ・突撃による被害を軽減。各2ターン。黄巾武将発動時は奇数が主将の魅力、偶数が統率に依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "統率": [
+        34,
+        68
+      ],
+      "軽減%": [
+        12,
+        24
+      ]
+    }
+  },
+  {
+    "general": "高覧",
+    "second": 66,
+    "level10Second": 66.5,
+    "name": "進軍撃営",
+    "kana": "しんぐんげきえい",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃単体",
+    "activationConditions": "発動時",
+    "target": "敵単体・弱体中の友軍単体",
+    "description": "敵1人を兵刃攻撃し3ターン回復無効にする。弱体中の友軍1人は1ターン固有戦法の発動率上昇。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃%": [
+        117.5,
+        235
+      ],
+      "発動率上昇%": [
+        5,
+        10
+      ]
+    }
+  },
+  {
+    "general": "木鹿大王",
+    "second": 68.5,
+    "level10Second": 69.5,
+    "name": "象兵",
+    "kana": "ぞうへい",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "activationConditions": "騎兵",
+    "target": "自軍全体",
+    "description": "騎兵を象兵に変更。基礎攻城値25%増、行軍速度50%減。被害の一部を軽減して次の3ターンに分け行動前に受ける。燃焼中は50%範囲攻撃と混乱を得る。異民族が統率すると異民族武将数に応じ繰延分をさらに軽減。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "繰延割合%": [
+        25,
+        50
+      ],
+      "繰延分軽減%": [
+        10,
+        20
+      ],
+      "異民族毎軽減%": [
+        5,
+        10
+      ]
+    }
+  },
+  {
+    "general": "李儒",
+    "second": 72,
+    "level10Second": 72.5,
+    "name": "鴆毒",
+    "kana": "ちんどく",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略単体",
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "武力を1ターン下げ、1ターン後に鴆毒で計略攻撃し統率も下げる。各値は知力依存で重ねがけ可能。",
+    "endpoints": {
+      "activationRatePercent": [
+        70,
+        70
+      ],
+      "武力低下%": [
+        30,
+        60
+      ],
+      "計略%": [
+        113,
+        226
+      ],
+      "統率低下": [
+        30,
+        60
+      ]
+    }
+  },
+  {
+    "general": "高順",
+    "second": 74.5,
+    "level10Second": 75.5,
+    "name": "陥陣営",
+    "kana": "かんじんえい",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "activationConditions": "盾兵",
+    "target": "自軍全体",
+    "description": "盾兵を陥陣営に変更し武力と統率を上げる。最初の3ターンは応急で被弾時に40%で自身を回復（知力依存）。高順統率時は回復判定と回復率が統率依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "武力と統率": [
+        11,
+        22
+      ],
+      "回復確率%": [
+        40,
+        40
+      ],
+      "回復率%": [
+        30,
+        60
+      ]
+    }
+  },
+  {
+    "general": "馬騰",
+    "second": 77.5,
+    "level10Second": 78.5,
+    "name": "西涼鉄騎",
+    "kana": "せいりょうてっき",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "activationConditions": "騎兵",
+    "target": "自軍全体",
+    "description": "騎兵を西涼鉄騎に変更し最初の3ターン会心率上昇。会心発生時は兵刃ダメージ100%増加。馬騰統率時は会心率が速度依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "会心率%": [
+        12.5,
+        25
+      ]
+    }
+  },
+  {
+    "general": "文醜",
+    "second": 81,
+    "level10Second": 81.5,
+    "name": "登鋒陥陣",
+    "kana": "とうほうかんじん",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃単体",
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "兵刃攻撃とともに封印を2ターン付与。",
+    "endpoints": {
+      "activationRatePercent": [
+        55,
+        55
+      ],
+      "兵刃%": [
+        104,
+        208
+      ]
+    }
+  },
+  {
+    "general": "華雄",
+    "second": 83,
+    "level10Second": 83.5,
+    "name": "搦戦群雄",
+    "kana": "じゃくせんぐんゆう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃複数",
+    "activationConditions": "発動後1ターン待機",
+    "target": "敵2人・自身",
+    "description": "敵2人を兵刃攻撃。自身の与兵刃ダメージを上げ、被兵刃ダメージを武力に応じて軽減。各2ターン。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃%": [
+        100,
+        200
+      ],
+      "与兵刃増加%": [
+        12.5,
+        25
+      ],
+      "被兵刃軽減%": [
+        12.5,
+        25
+      ]
+    }
+  },
+  {
+    "general": "顔良",
+    "second": 85.5,
+    "level10Second": 86,
+    "name": "勇冠三軍",
+    "kana": "ゆうかんさんぐん",
+    "rank": "S",
+    "type": "突撃",
+    "effectCategory": "制御",
+    "activationConditions": "通常攻撃後",
+    "target": "攻撃対象",
+    "description": "猛攻を追加し1ターン恐慌にする。",
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "猛攻%": [
+        90,
+        180
+      ]
+    }
+  },
+  {
+    "general": "左慈",
+    "second": 87.5,
+    "level10Second": 88,
+    "name": "金丹秘術",
+    "kana": "きんたんひじゅつ",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "治療",
+    "activationConditions": "開戦時・3ターン目以降",
+    "target": "自軍全体",
+    "description": "開始後2ターンは回避上昇。3ターン目から終戦まで知力依存の休養を付与。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "回避%": [
+        17.5,
+        35
+      ],
+      "治療率%": [
+        29,
+        58
+      ]
+    }
+  },
+  {
+    "general": "陳宮",
+    "second": 89.5,
+    "level10Second": 90,
+    "name": "百計多謀",
+    "kana": "ひゃっけいたぼう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "計略単体",
+    "activationConditions": "毎ターン",
+    "target": "敵単体・自軍単体",
+    "description": "確率で敵1人に防御無視の逃亡ダメージを与える。また確率で味方1人を回復。ダメージと回復量は知力依存。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "逃亡確率%": [
+        50,
+        75
+      ],
+      "逃亡%": [
+        70,
+        140
+      ],
+      "回復確率%": [
+        50,
+        75
+      ],
+      "回復率%": [
+        20,
+        40
+      ]
+    }
+  },
+  {
+    "general": "司馬徽",
+    "second": 93,
+    "level10Second": 94,
+    "name": "水鏡先生",
+    "kana": "すいきょうせんせい",
+    "rank": "S",
+    "type": "内政",
+    "effectCategory": "内政",
+    "activationConditions": "探訪使任命時",
+    "target": "自身",
+    "description": "上品・珍品の発見率を上げる。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "発見率%": [
+        4.5,
+        9
+      ]
+    }
+  },
+  {
+    "general": "鄒氏",
+    "second": 95.5,
+    "level10Second": 96.5,
+    "name": "妍姿艶質",
+    "kana": "けんしえんしつ",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "強化",
+    "activationConditions": "発動時",
+    "target": "敵男性1人・自身・友軍1人",
+    "description": "魅力に応じて敵男性から武力・知力・統率・魅力を奪い、自身と友軍1人に与える。2ターン持続し最大2重。",
+    "endpoints": {
+      "activationRatePercent": [
+        45,
+        45
+      ],
+      "各属性奪取": [
+        17.5,
+        35
+      ]
+    }
+  },
+  {
+    "general": "董白",
+    "second": 98,
+    "level10Second": 99,
+    "name": "雲聚影従",
+    "kana": "うんしゅうえいじゅう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "activationConditions": "通常攻撃を受ける直前",
+    "target": "自身・最高武力の友軍単体",
+    "description": "武力依存の確率で最高武力の友軍に反撃と応急を1ターン付与。被弾時は確率で自身の兵力を回復（治療率は武力依存）。その後の通常攻撃の扱いは末尾未確認。",
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "付与確率%": [
+        50,
+        50
+      ],
+      "反撃%": [
+        50,
+        100
+      ],
+      "回復確率%": [
+        15,
+        30
+      ],
+      "治療率%": [
+        50,
+        100
+      ]
+    },
+    "pending": "今回受ける通常攻撃の扱い（末尾が画面外）"
+  }
+]

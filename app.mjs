@@ -1,8 +1,8 @@
-import {inheritedFrom,tacticValue} from './core.mjs?v=1.18.0';
+import {inheritedFrom,tacticValue} from './core.mjs?v=1.19.0';
 import {factionStyle} from './factions.mjs';
 import './theme.mjs';
 import {approvedPortrait} from './portraits.mjs';
-import {STATS,TROOPS,ability,filterGenerals,ranking,validateData,coverageReport} from './core.mjs?v=1.18.0';
+import {STATS,TROOPS,ability,filterGenerals,ranking,validateData,coverageReport} from './core.mjs?v=1.19.0';
 const $=id=>document.getElementById(id);
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const effectLabels={extraAttack:'通常攻撃追加率（%）',leaderAttack:'主将時の追加率（%）',desertion:'逃亡ダメージ率（%）',repeatEvade:'再発動・回避率（%）',negate:'制御無効率（%）',duelChance:'力比べ確率（%）',resultChance:'強化・回復抽選率（%）',allUp:'全属性上昇率（%）',followChance:'連動率（%）',enemyDown:'敵の与ダメージ低下率（%）',defDown:'統率低下量',extend:'延長確率（%）',check:'行動前の判定確率（%）',counter:'反撃ダメージ率（%）',abdication:'禅譲確率（%）',gain:'能力獲得割合（%）',armyReduction:'自軍被ダメージ軽減（%）',strike:'1撃のダメージ率（%）',"activationRatePercent":"発動率（%）","strengthIncrease":"武力上昇値","speedReduction":"速度低下値","friendDamagePercent":"友軍の与ダメージ増加率（%）","selfReductionPercent":"自身の被ダメージ軽減率（%）","leaderRecoveryPercent":"主将時の回復換算率（%）","interruptPercent":"阻止確率（%）","baseDamagePercent":"基本ダメージ率（%）","leaderDamagePercent":"主将時基本ダメージ率（%）","duelAttacks":"決闘の通常攻撃回数","leaderReductionPercent":"主将時の軽減・低下率（%）","durationTurns":"持続ターン数","attributes":"戦闘属性上昇値","additionalChancePercent":"追加効果の抽選確率（%）","additionalAttributes":"追加戦闘属性上昇値","damageOrRecoveryPercent":"追加ダメージ・回復率（%）","normalAttackChancePercent":"通常攻撃後の抽選確率（%）","leaderInitialChancePercent":"主将初回行動前の抽選確率（%）","recoveryPercent":"回復率（%）","weaknessChancePercent":"虚弱の抽選確率（%）","leaderWeaknessChancePercent":"主将時の虚弱抽選確率（%）","damagePercent":"ダメージ率（%）","leadershipReductionPercent":"統率低下率（%）","leaderTurn6DamagePercent":"主将第6ターンのダメージ率（%）","yellowTurbanIncreasePercent":"黄巾軍への追加ダメージ率（%）","strategyReductionPercent":"計略与ダメージ低下率（%）"};

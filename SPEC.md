@@ -243,3 +243,10 @@ pipeline/extract.mjsで一覧を抽出し、pipeline/merge.mjsで項目統合。
 日本版名鑑の呉★5継承25人・24種類をLv.1と10で照合。15種類の詳細を追加し、既存9種類は確認位置を追記。風助火勢は周瑜と黄蓋が共有。戦法350件中、説明290件、レベル別数値289件。全武将の網羅性は未確定。
 
 入力は data/bulk/wu-inherited.json。pipeline/wei-inherited.mjs の共通処理 applyInherited で呉の継承ID・人数・数値を検証。既存戦法は説明を維持し、追加の確認位置を additionalCaptures に記録。Lv.2〜9は線形補間。
+
+
+## 1.19.0 ベータ（2027-01-01）
+
+日本版名鑑の群★5武将31人の固有31種類・継承27種類をLv.1と10で照合。両方に該当する兵種戦法6種類は同じIDを使用。戦法350件中、説明327件（一部確認1件を含む）、レベル別数値326件。SP馬超「威武併昭」は読みが画面に表示されず未登録。董白「雲聚影従」は通常攻撃の扱いに関する末尾が画面外のため保留。全武将の網羅性は未確定。
+
+入力は data/bulk/qun-native.json と data/bulk/qun-inherited.json。applyNative の後に applyInherited で群の継承ID・人数・数値を検証。動画秒数は固有と継承で別の出典。未確認の末尾は detailCapture.pending に記録。Lv.2〜9は線形補間。

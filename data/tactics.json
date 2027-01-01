@@ -274,11 +274,15 @@
     "rank": "S",
     "type": "アクティブ",
     "activationRate": 0.35,
-    "activationConditions": "アクティブ戦法発動時。",
-    "target": "敵軍単体・自身",
-    "description": "敵1人と交互に3回ずつ通常攻撃し、自身が先手となる。決闘中は封印・恐慌の影響を受けず、範囲攻撃と突撃戦法が発動可能。主将時は決闘前に武力依存の被ダメージ軽減3.5～7%を得て、2ターン持続する。",
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "自身先手で双方が通常攻撃を交互に3回ずつ行う。一騎討ち中は双方とも封印・恐慌の影響を受けず範囲攻撃と突撃戦法が発動可能。主将なら開始前に武力依存の被ダメージ軽減を2ターン得る。",
     "levelEffects": {
       "endpoints": {
+        "activationRatePercent": [
+          25,
+          35
+        ],
         "duelAttacks": [
           3,
           3
@@ -299,9 +303,10 @@
     "playerUsable": true,
     "sources": [
       "src-g-0003",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0003-a-r1",
     "applicability": {
       "region": "JP",
@@ -310,29 +315,86 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+    "verification": "群★5固有（2027-01-01）呂布 Lv.1 18.5秒・Lv.10 19.5秒",
     "sourceImages": [
       "https://sangokushi-shinsen.com/wp-content/uploads/2022/12/天下無双.jpg",
       "https://sangokushi-shinsen.com/wp-content/uploads/2022/12/image-30.png"
-    ]
+    ],
+    "previousDetail": {
+      "description": "敵1人と交互に3回ずつ通常攻撃し、自身が先手となる。決闘中は封印・恐慌の影響を受けず、範囲攻撃と突撃戦法が発動可能。主将時は決闘前に武力依存の被ダメージ軽減3.5～7%を得て、2ターン持続する。",
+      "verification": "公開記事内の画像・調整注記を確認。中間レベルと最新日本版の公式照合は未完了。",
+      "levelEffects": {
+        "endpoints": {
+          "duelAttacks": [
+            3,
+            3
+          ],
+          "leaderReductionPercent": [
+            3.5,
+            7
+          ],
+          "durationTurns": [
+            2,
+            2
+          ]
+        },
+        "intermediateLevels": null,
+        "interpolation": "linear"
+      },
+      "activationRate": 0.35,
+      "activationConditions": "アクティブ戦法発動時。",
+      "target": "敵軍単体・自身",
+      "checkedOn": "2026-12-31"
+    },
+    "kana": "てんかむそう",
+    "effectCategory": "兵刃単体",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-0003",
+      "second": 18.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 19.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-0003-b",
     "name": "一騎当千",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "突撃",
+    "activationRate": 0.3,
+    "activationConditions": "通常攻撃後",
+    "target": "敵全体",
+    "description": "敵全員を兵刃攻撃。主将時は倍率が上がる。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          30,
+          30
+        ],
+        "兵刃%": [
+          36,
+          72
+        ],
+        "主将兵刃%": [
+          54,
+          108
+        ]
+      }
+    },
     "structuredEffects": [],
     "playerUsable": true,
     "sources": [
       "src-g-0003",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-inherited-20270101"
     ],
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "revisionId": "t-0003-b-r1",
     "applicability": {
       "region": "JP",
@@ -341,7 +403,20 @@
       "validFrom": null,
       "validTo": null
     },
-    "verification": "名称と継承関係のみ確認"
+    "verification": "群★5継承（2027-01-01）呂布 Lv.1 12秒・Lv.10 13秒",
+    "kana": "いっきとうせん",
+    "effectCategory": "兵刃複数",
+    "detailCapture": {
+      "sourceId": "jp-qun-inherited-20270101",
+      "generalId": "g-0003",
+      "second": 12,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-inherited-20270101",
+        "level": 10,
+        "second": 13
+      }
+    }
   },
   {
     "id": "t-0004-a",
@@ -2892,76 +2967,236 @@
     "name": "威武併昭",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "毎ターン・敵主将行動前",
+    "target": "自身・敵軍",
+    "description": "毎ターン速度依存の看破を1ターン獲得。敵主将の行動前に速度差に応じた確率で自身より遅い敵武将に通常攻撃を1回行う。主将時は発動ごとに速度差に応じ速度上昇（累積可）。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "看破%": [
+          16.5,
+          33
+        ],
+        "攻撃確率%": [
+          16.5,
+          33
+        ],
+        "主将速度": [
+          9,
+          9
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）SP馬超 Lv.1 2.5秒・Lv.10 3.5秒／読み未確認（画面に表示なし）",
+    "introducedSeason": null,
+    "kana": null,
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-53-50-99ac-8d85",
+      "second": 2.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 3.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-8881-7d39",
     "name": "高櫓連営",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "開戦時・毎ターン",
+    "target": "敵軍",
+    "description": "10発装填の櫓を設置。毎ターン無作為の敵1人に2回発射（対象は毎回抽選）、武力依存の確率で1発追加。確率で被ダメージ増加（最大2重）。初ターンの標的は2ターン封印し毎ターン通常攻撃不能を判定。残弾0で失効。主将時は毎ターン1発補充。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "兵刃%": [
+          41,
+          82
+        ],
+        "追加確率%": [
+          50,
+          50
+        ],
+        "増加確率%": [
+          50,
+          50
+        ],
+        "被ダメージ増加%": [
+          3,
+          6
+        ],
+        "通常攻撃不能%": [
+          37.5,
+          75
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）SP袁紹 Lv.1 7秒・Lv.10 8秒",
+    "introducedSeason": null,
+    "kana": "こうろれんえい",
+    "effectCategory": "兵刃単体",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-53-50-8881-7d39",
+      "second": 7,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 8,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-5b5f-7372",
     "name": "南蛮巨魁",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "毎ターン行動時",
+    "target": "敵全体・自軍蛮族",
+    "description": "確率で全体に兵刃攻撃。不発時は確率が7%上昇。通常攻撃を7回受けると自身が1ターン恐慌。主将時は毎ターン15%（味方蛮族1人につき15%加算）で蛮族全員の与ダメージを1ターン強化（自身の損失兵力依存、最大80%）。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "攻撃確率%": [
+          24.5,
+          49
+        ],
+        "兵刃%": [
+          53,
+          106
+        ],
+        "不発時加算%": [
+          7,
+          7
+        ],
+        "蛮族強化基本%": [
+          15,
+          15
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）孟獲 Lv.1 11秒・Lv.10 12秒",
+    "introducedSeason": null,
+    "kana": "なんばんきょかい",
+    "effectCategory": "兵刃複数",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-5b5f-7372",
+      "second": 11,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 12,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-4e8e-5409",
     "name": "雨乞之術",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "自身の行動時・第2ターン",
+    "target": "自軍単体・敵全体",
+    "description": "敵の持続ダメージ状態の種類ごとに味方1人を治療。回避、戦闘属性、防御1回を各独立判定で1ターン付与。第2ターンに敵全員を5ターン水溺にする。治療・付与確率・水溺は知力依存。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "治療率%": [
+          25,
+          50
+        ],
+        "付与確率%": [
+          25,
+          50
+        ],
+        "回避%": [
+          5,
+          10
+        ],
+        "戦闘属性%": [
+          5,
+          10
+        ],
+        "水溺%": [
+          36,
+          72
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）于吉 Lv.1 14.5秒・Lv.10 15.5秒",
+    "introducedSeason": null,
+    "kana": "あまごいのじゅつ",
+    "effectCategory": "計略複数",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-4e8e-5409",
+      "second": 14.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 15.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-66f9-64cd",
@@ -5282,228 +5517,678 @@
     "name": "飛沙走石",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.5,
+    "activationConditions": "発動時",
+    "target": "敵軍",
+    "description": "奇数ターンは敵2人の知力を1ターン下げ水溺を2ターン付与。偶数ターンは無作為の敵1人の武力と知力を1ターン交換し砂嵐を2ターン付与。低下量とダメージは知力依存。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          50,
+          50
+        ],
+        "知力低下": [
+          18,
+          36
+        ],
+        "水溺%": [
+          29,
+          58
+        ],
+        "砂嵐%": [
+          54,
+          108
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）SP張宝 Lv.1 23秒・Lv.10 24秒",
+    "introducedSeason": null,
+    "kana": "ひさそうせき",
+    "effectCategory": "計略複数",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-53-50-5f35-5b9d",
+      "second": 23,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 24,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-9eb9-7fa9",
     "name": "先駆死士",
     "rank": "S",
     "type": "兵種",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "弓兵・被弾時",
+    "target": "自軍全体・攻撃者",
+    "description": "弓兵を先駆死士に変更し襲撃を無効化。被弾時に統率依存の確率で、兵力割合が攻撃者より低ければ統率を奪い（統率依存）、それ以外は相手のアクティブ発動率を下げる。2ターン、最大4重（麹義統率時5重）。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "判定確率%": [
+          30,
+          60
+        ],
+        "統率奪取": [
+          10.5,
+          21
+        ],
+        "発動率低下%": [
+          1.5,
+          3
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）麹義 Lv.1 25.5秒・Lv.10 26.5秒／群★5継承（2027-01-01）麹義 Lv.1 18秒・Lv.10 19秒",
+    "introducedSeason": null,
+    "kana": "せんくしし",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-9eb9-7fa9",
+      "second": 25.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 26.5,
+        "level": 10
+      }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-9eb9-7fa9",
+        "second": 18,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 19
+        }
+      }
+    ]
   },
   {
     "id": "t-native-g-jp-5-8a31-6538",
     "name": "傲睨王侯",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "敵が通常攻撃を受けた時",
+    "target": "敵軍",
+    "description": "敵全体に分散した間隙15個を通常攻撃ごとに1個暴露し、武力・知力・統率・速度を低下（累積可）。個人分が尽きると虚弱1ターンと被ダメージ増加2ターン。全て暴露すると敵2人の4属性を終戦まで低下。各変化量は知力依存。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "属性低下%": [
+          1.5,
+          3
+        ],
+        "被ダメージ増加%": [
+          7.5,
+          15
+        ],
+        "全暴露低下%": [
+          10,
+          20
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）許攸 Lv.1 29秒・Lv.10 30秒",
+    "introducedSeason": null,
+    "kana": "ごうげいおうこう",
+    "effectCategory": "デバフ",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-8a31-6538",
+      "second": 29,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 30,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-6736-601d-5927-738b",
     "name": "毒泉拒蜀",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.6,
+    "activationConditions": "発動後1ターン冷却",
+    "target": "敵単体・敵全体",
+    "description": "敵1人（80%で最高統率）に2ターン猛毒を付与。通常攻撃を受けるたび1層追加し、味方異民族の通常攻撃以外のダメージでも加算。3層到達か消滅（浄化含む）で層数に応じ敵全体に知力依存の計略攻撃を行い、自身の全戦法の冷却を解除。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          60,
+          60
+        ],
+        "基本計略%": [
+          75,
+          150
+        ],
+        "層毎加算%": [
+          20,
+          40
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）朶思大王 Lv.1 32.5秒・Lv.10 33.5秒",
+    "introducedSeason": null,
+    "kana": "どくせんきょしょく",
+    "effectCategory": "計略複数",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-6736-601d-5927-738b",
+      "second": 32.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 33.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-6cae-6388",
     "name": "統監震軍",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "友軍の弱体付与時・自身の通常攻撃後",
+    "target": "敵単体・自軍単体",
+    "description": "友軍の弱体を確率で1ターン延長（混乱・偽報を除く）。通常攻撃後、弱体最多の敵1人に計略攻撃し、肩替があれば強化。敵に弱体がなければ損失兵力最多の味方1人を回復。各値は知力依存。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "延長確率%": [
+          20,
+          40
+        ],
+        "計略%": [
+          60,
+          120
+        ],
+        "肩替時%": [
+          128,
+          256
+        ],
+        "回復率%": [
+          60,
+          120
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）沮授 Lv.1 37秒・Lv.10 38秒",
+    "introducedSeason": null,
+    "kana": "とうかんしんぐん",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-6cae-6388",
+      "second": 37,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 38,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-8881-8853",
     "name": "符命自立",
     "rank": "S",
     "type": "パッシブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "最初の2ターンのいずれか",
+    "target": "自身",
+    "description": "玉璽を得て会心・鬼謀率が上がる。主将ならアクティブ発動率も上昇（準備戦法は別倍率）。増加分は各ターン終了時に減り8ターン目に0となる。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "会心と鬼謀%": [
+          50,
+          100
+        ],
+        "主将発動率%": [
+          12.5,
+          25
+        ],
+        "主将準備戦法%": [
+          17.5,
+          35
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）袁術 Lv.1 40.5秒・Lv.10 41.5秒",
+    "introducedSeason": null,
+    "kana": "ふめいじりつ",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-8881-8853",
+      "second": 40.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 41.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-7530-8c4a",
     "name": "権謀術策",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.5,
+    "activationConditions": "1ターン準備",
+    "target": "敵1～2人・味方1人",
+    "description": "敵の速度を知力依存で下げ混乱を付与（2ターン）。味方1人には1ターンの防御を1回付与。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          50
+        ],
+        "速度低下%": [
+          15,
+          15
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）田豊 Lv.1 45秒・Lv.10 45.5秒",
+    "introducedSeason": null,
+    "kana": "けんぼうじゅっすう",
+    "effectCategory": "制御",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-7530-8c4a",
+      "second": 45,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 45.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-5442-73b2-7dba",
     "name": "獅子奮迅",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "発動時",
+    "target": "敵2～3人・自身",
+    "description": "兵刃攻撃し自身のアクティブ発動率を2ターン上げる。50%で対象に逃亡を2ターン付与（武力と知力の高い方に依存、防御無視）。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "兵刃%": [
+          59,
+          118
+        ],
+        "発動率上昇%": [
+          7.5,
+          15
+        ],
+        "逃亡%": [
+          51,
+          102
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）呂玲綺 Lv.1 47秒・Lv.10 48秒",
+    "introducedSeason": null,
+    "kana": "ししふんじん",
+    "effectCategory": "兵刃複数",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-5442-73b2-7dba",
+      "second": 47,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 48,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-795d-878d",
     "name": "火神英風",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "第2ターン以降",
+    "target": "敵全体・自軍全体",
+    "description": "2～4ターン目は毎ターン確率で敵全体に兵刃攻撃し味方全体を回復。5ターン目から味方全体の武力上昇。確率・回復・武力上昇は武力依存。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "発生確率%": [
+          25,
+          50
+        ],
+        "兵刃%": [
+          79,
+          158
+        ],
+        "回復率%": [
+          79,
+          158
+        ],
+        "武力": [
+          10,
+          20
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）祝融 Lv.1 51秒・Lv.10 51.5秒",
+    "introducedSeason": null,
+    "kana": "かじんえいふう",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-795d-878d",
+      "second": 51,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 51.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-5140-7a81-9aa8",
     "name": "藤甲兵",
     "rank": "S",
     "type": "兵種",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "盾兵",
+    "target": "自軍全体",
+    "description": "盾兵を藤甲兵に変更し統率依存で被兵刃ダメージを軽減。燃焼ダメージ時は追加被害が発生（兀突骨統率時は減少）。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "軽減%": [
+          12,
+          24
+        ],
+        "追加被害%": [
+          300,
+          300
+        ],
+        "兀突骨時%": [
+          250,
+          250
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）兀突骨 Lv.1 53.5秒・Lv.10 54.5秒／群★5継承（2027-01-01）兀突骨 Lv.1 39.5秒・Lv.10 40.5秒",
+    "introducedSeason": null,
+    "kana": "とうこうへい",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-5140-7a81-9aa8",
+      "second": 53.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 54.5,
+        "level": 10
+      }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-5140-7a81-9aa8",
+        "second": 39.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 40.5
+        }
+      }
+    ]
   },
   {
     "id": "t-native-g-jp-5-516c-5b6b-74da",
     "name": "白馬義従",
     "rank": "S",
     "type": "兵種",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "弓兵",
+    "target": "自軍全体",
+    "description": "弓兵を白馬義従に変更し行軍速度上昇。開戦から2ターン先攻とアクティブ発動率上昇。公孫瓚統率時は発動率が速度に依存し効果が4ターンに延長。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "行軍速度%": [
+          25,
+          50
+        ],
+        "発動率上昇%": [
+          5,
+          10
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）公孫瓚 Lv.1 55.5秒・Lv.10 56秒／群★5継承（2027-01-01）公孫瓚 Lv.1 42秒・Lv.10 43秒",
+    "introducedSeason": null,
+    "kana": "はくばぎじゅう",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-516c-5b6b-74da",
+      "second": 55.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 56,
+        "level": 10
+      }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-516c-5b6b-74da",
+        "second": 42,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 43
+        }
+      }
+    ]
   },
   {
     "id": "t-native-g-jp-5-5f35-89d2",
     "name": "五雷轟天",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.45,
+    "activationConditions": "1ターン準備",
+    "target": "敵軍",
+    "description": "無作為の敵1人に知力依存の計略攻撃と確率で恐慌1ターン。計5回、毎回対象を独立抽選。主将時は対象の水溺・砂嵐の各状態につき恐慌率が20%上昇。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          45,
+          45
+        ],
+        "計略%": [
+          68,
+          136
+        ],
+        "恐慌確率%": [
+          30,
+          30
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）張角 Lv.1 58秒・Lv.10 59秒",
+    "introducedSeason": null,
+    "kana": "ごらいごうてん",
+    "effectCategory": "計略複数",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-5f35-89d2",
+      "second": 58,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 59,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-53-50-76e7-690d",
@@ -6320,190 +7005,546 @@
     "name": "集石成金",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.5,
+    "activationConditions": "発動時",
+    "target": "自軍全体・敵軍",
+    "description": "奇数ターンは自軍全体の統率を上げ、自軍主将より魅力の低い敵に回復禁止を付与。偶数ターンは自軍のアクティブ・突撃による被害を軽減。各2ターン。黄巾武将発動時は奇数が主将の魅力、偶数が統率に依存。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          50,
+          50
+        ],
+        "統率": [
+          34,
+          68
+        ],
+        "軽減%": [
+          12,
+          24
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）SP張梁 Lv.1 61秒・Lv.10 62秒",
+    "introducedSeason": null,
+    "kana": "しゅうせきせいきん",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-53-50-5f35-6881",
+      "second": 61,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 62,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-9ad8-89a7",
     "name": "進軍撃営",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "発動時",
+    "target": "敵単体・弱体中の友軍単体",
+    "description": "敵1人を兵刃攻撃し3ターン回復無効にする。弱体中の友軍1人は1ターン固有戦法の発動率上昇。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "兵刃%": [
+          117.5,
+          235
+        ],
+        "発動率上昇%": [
+          5,
+          10
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）高覧 Lv.1 66秒・Lv.10 66.5秒",
+    "introducedSeason": null,
+    "kana": "しんぐんげきえい",
+    "effectCategory": "兵刃単体",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-9ad8-89a7",
+      "second": 66,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 66.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-6728-9e7f-5927-738b",
     "name": "象兵",
     "rank": "S",
     "type": "兵種",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "騎兵",
+    "target": "自軍全体",
+    "description": "騎兵を象兵に変更。基礎攻城値25%増、行軍速度50%減。被害の一部を軽減して次の3ターンに分け行動前に受ける。燃焼中は50%範囲攻撃と混乱を得る。異民族が統率すると異民族武将数に応じ繰延分をさらに軽減。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "繰延割合%": [
+          25,
+          50
+        ],
+        "繰延分軽減%": [
+          10,
+          20
+        ],
+        "異民族毎軽減%": [
+          5,
+          10
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）木鹿大王 Lv.1 68.5秒・Lv.10 69.5秒／群★5継承（2027-01-01）木鹿大王 Lv.1 51.5秒・Lv.10 53.5秒",
+    "introducedSeason": null,
+    "kana": "ぞうへい",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-6728-9e7f-5927-738b",
+      "second": 68.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 69.5,
+        "level": 10
+      }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-6728-9e7f-5927-738b",
+        "second": 51.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 53.5
+        }
+      }
+    ]
   },
   {
     "id": "t-native-g-jp-5-674e-5112",
     "name": "鴆毒",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.7,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "武力を1ターン下げ、1ターン後に鴆毒で計略攻撃し統率も下げる。各値は知力依存で重ねがけ可能。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          70,
+          70
+        ],
+        "武力低下%": [
+          30,
+          60
+        ],
+        "計略%": [
+          113,
+          226
+        ],
+        "統率低下": [
+          30,
+          60
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）李儒 Lv.1 72秒・Lv.10 72.5秒",
+    "introducedSeason": null,
+    "kana": "ちんどく",
+    "effectCategory": "計略単体",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-674e-5112",
+      "second": 72,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 72.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-9ad8-9806",
     "name": "陥陣営",
     "rank": "S",
     "type": "兵種",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "盾兵",
+    "target": "自軍全体",
+    "description": "盾兵を陥陣営に変更し武力と統率を上げる。最初の3ターンは応急で被弾時に40%で自身を回復（知力依存）。高順統率時は回復判定と回復率が統率依存。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "武力と統率": [
+          11,
+          22
+        ],
+        "回復確率%": [
+          40,
+          40
+        ],
+        "回復率%": [
+          30,
+          60
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）高順 Lv.1 74.5秒・Lv.10 75.5秒／群★5継承（2027-01-01）高順 Lv.1 57.5秒・Lv.10 59秒",
+    "introducedSeason": null,
+    "kana": "かんじんえい",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-9ad8-9806",
+      "second": 74.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 75.5,
+        "level": 10
+      }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-9ad8-9806",
+        "second": 57.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 59
+        }
+      }
+    ]
   },
   {
     "id": "t-native-g-jp-5-99ac-9a30",
     "name": "西涼鉄騎",
     "rank": "S",
     "type": "兵種",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "騎兵",
+    "target": "自軍全体",
+    "description": "騎兵を西涼鉄騎に変更し最初の3ターン会心率上昇。会心発生時は兵刃ダメージ100%増加。馬騰統率時は会心率が速度依存。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "会心率%": [
+          12.5,
+          25
+        ]
+      },
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）馬騰 Lv.1 77.5秒・Lv.10 78.5秒／群★5継承（2027-01-01）馬騰 Lv.1 60.5秒・Lv.10 61.5秒",
+    "introducedSeason": null,
+    "kana": "せいりょうてっき",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-99ac-9a30",
+      "second": 77.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 78.5,
+        "level": 10
+      }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-99ac-9a30",
+        "second": 60.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 61.5
+        }
+      }
+    ]
   },
   {
     "id": "t-native-g-jp-5-6587-919c",
     "name": "登鋒陥陣",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.55,
+    "activationConditions": "発動時",
+    "target": "敵単体",
+    "description": "兵刃攻撃とともに封印を2ターン付与。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          55,
+          55
+        ],
+        "兵刃%": [
+          104,
+          208
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）文醜 Lv.1 81秒・Lv.10 81.5秒",
+    "introducedSeason": null,
+    "kana": "とうほうかんじん",
+    "effectCategory": "兵刃単体",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-6587-919c",
+      "second": 81,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 81.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-83ef-96c4",
     "name": "搦戦群雄",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "発動後1ターン待機",
+    "target": "敵2人・自身",
+    "description": "敵2人を兵刃攻撃。自身の与兵刃ダメージを上げ、被兵刃ダメージを武力に応じて軽減。各2ターン。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "兵刃%": [
+          100,
+          200
+        ],
+        "与兵刃増加%": [
+          12.5,
+          25
+        ],
+        "被兵刃軽減%": [
+          12.5,
+          25
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）華雄 Lv.1 83秒・Lv.10 83.5秒",
+    "introducedSeason": null,
+    "kana": "じゃくせんぐんゆう",
+    "effectCategory": "兵刃複数",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-83ef-96c4",
+      "second": 83,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 83.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-9854-826f",
     "name": "勇冠三軍",
     "rank": "S",
     "type": "突撃",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.35,
+    "activationConditions": "通常攻撃後",
+    "target": "攻撃対象",
+    "description": "猛攻を追加し1ターン恐慌にする。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          35,
+          35
+        ],
+        "猛攻%": [
+          90,
+          180
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）顔良 Lv.1 85.5秒・Lv.10 86秒",
+    "introducedSeason": null,
+    "kana": "ゆうかんさんぐん",
+    "effectCategory": "制御",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-9854-826f",
+      "second": 85.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 86,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-5de6-6148",
     "name": "金丹秘術",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "開戦時・3ターン目以降",
+    "target": "自軍全体",
+    "description": "開始後2ターンは回避上昇。3ターン目から終戦まで知力依存の休養を付与。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "回避%": [
+          17.5,
+          35
+        ],
+        "治療率%": [
+          29,
+          58
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）左慈 Lv.1 87.5秒・Lv.10 88秒",
+    "introducedSeason": null,
+    "kana": "きんたんひじゅつ",
+    "effectCategory": "治療",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-5de6-6148",
+      "second": 87.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 88,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-5f35-8b72",
@@ -6914,38 +7955,104 @@
     "name": "百計多謀",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "毎ターン",
+    "target": "敵単体・自軍単体",
+    "description": "確率で敵1人に防御無視の逃亡ダメージを与える。また確率で味方1人を回復。ダメージと回復量は知力依存。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "逃亡確率%": [
+          50,
+          75
+        ],
+        "逃亡%": [
+          70,
+          140
+        ],
+        "回復確率%": [
+          50,
+          75
+        ],
+        "回復率%": [
+          20,
+          40
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）陳宮 Lv.1 89.5秒・Lv.10 90秒",
+    "introducedSeason": null,
+    "kana": "ひゃっけいたぼう",
+    "effectCategory": "計略単体",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-9673-5bae",
+      "second": 89.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 90,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-53f8-99ac-5fbd",
     "name": "水鏡先生",
     "rank": "S",
     "type": "内政",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "探訪使任命時",
+    "target": "自身",
+    "description": "上品・珍品の発見率を上げる。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "発見率%": [
+          4.5,
+          9
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）司馬徽 Lv.1 93秒・Lv.10 94秒",
+    "introducedSeason": null,
+    "kana": "すいきょうせんせい",
+    "effectCategory": "内政",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-53f8-99ac-5fbd",
+      "second": 93,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 94,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-4f55-6c0f",
@@ -7070,38 +8177,105 @@
     "name": "妍姿艶質",
     "rank": "S",
     "type": "アクティブ",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 0.45,
+    "activationConditions": "発動時",
+    "target": "敵男性1人・自身・友軍1人",
+    "description": "魅力に応じて敵男性から武力・知力・統率・魅力を奪い、自身と友軍1人に与える。2ターン持続し最大2重。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          45,
+          45
+        ],
+        "各属性奪取": [
+          17.5,
+          35
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）鄒氏 Lv.1 95.5秒・Lv.10 96.5秒",
+    "introducedSeason": null,
+    "kana": "けんしえんしつ",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-9112-6c0f",
+      "second": 95.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 96.5,
+        "level": 10
+      }
+    }
   },
   {
     "id": "t-native-g-jp-5-8463-767d",
     "name": "雲聚影従",
     "rank": "S",
     "type": "指揮",
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "activationRate": 1,
+    "activationConditions": "通常攻撃を受ける直前",
+    "target": "自身・最高武力の友軍単体",
+    "description": "武力依存の確率で最高武力の友軍に反撃と応急を1ターン付与。被弾時は確率で自身の兵力を回復（治療率は武力依存）。その後の通常攻撃の扱いは末尾未確認。",
+    "levelEffects": {
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "付与確率%": [
+          50,
+          50
+        ],
+        "反撃%": [
+          50,
+          100
+        ],
+        "回復確率%": [
+          15,
+          30
+        ],
+        "治療率%": [
+          50,
+          100
+        ]
+      },
+      "intermediateLevels": null,
+      "interpolation": "linear"
+    },
     "playerUsable": true,
     "sources": [
       "jp-game-20270101",
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-native-20270101"
     ],
     "checkedOn": "2027-01-01",
-    "verification": "transcribed",
-    "introducedSeason": null
+    "verification": "群★5固有（2027-01-01）董白 Lv.1 98秒・Lv.10 99秒／末尾未確認：今回受ける通常攻撃の扱い（末尾が画面外）",
+    "introducedSeason": null,
+    "kana": "うんしゅうえいじゅう",
+    "effectCategory": "強化",
+    "detailCapture": {
+      "sourceId": "jp-qun-native-20270101",
+      "generalId": "g-jp-5-8463-767d",
+      "second": 98,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-native-20270101",
+        "second": 99,
+        "level": 10
+      },
+      "pending": "今回受ける通常攻撃の扱い（末尾が画面外）"
+    }
   },
   {
     "id": "t-native-g-jp-5-8521-7430",
@@ -12424,11 +13598,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wu-inherited-20270101"
+      "jp-wu-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "呉★5継承（2027-01-01）SP呂蒙 Lv.1 7.5秒・Lv.10 8秒",
+    "verification": "呉★5継承（2027-01-01）SP呂蒙 Lv.1 7.5秒・Lv.10 8秒／群★5継承（2027-01-01）董白 Lv.1 79.5秒・Lv.10 80.5秒",
     "kana": "えきききんこ",
     "effectCategory": "制御",
     "detailCapture": {
@@ -12441,7 +13616,20 @@
         "level": 10,
         "second": 8
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-8463-767d",
+        "second": 79.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 80.5
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-7d50-76df",
@@ -12522,11 +13710,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wu-inherited-20270101"
+      "jp-wu-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "呉★5継承（2027-01-01）張紘 Lv.1 12.5秒・Lv.10 13秒",
+    "verification": "呉★5継承（2027-01-01）張紘 Lv.1 12.5秒・Lv.10 13秒／群★5継承（2027-01-01）陳宮 Lv.1 72秒・Lv.10 73秒",
     "kana": "ちけい",
     "effectCategory": "デバフ",
     "detailCapture": {
@@ -12539,7 +13728,20 @@
         "level": 10,
         "second": 13
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-9673-5bae",
+        "second": 72,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 73
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-5175-92d2",
@@ -12563,11 +13765,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wu-inherited-20270101"
+      "jp-wu-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "呉★5継承（2027-01-01）張昭 Lv.1 15秒・Lv.10 16秒",
+    "verification": "呉★5継承（2027-01-01）張昭 Lv.1 15秒・Lv.10 16秒／群★5継承（2027-01-01）孟獲 Lv.1 8秒・Lv.10 9秒",
     "kana": "へいほう",
     "effectCategory": "強化",
     "detailCapture": {
@@ -12580,7 +13783,20 @@
         "level": 10,
         "second": 16
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-5b5f-7372",
+        "second": 8,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 9
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-4e07-8ecd-596a-5e25",
@@ -12612,11 +13828,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wei-inherited-20270101"
+      "jp-wei-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "魏★5継承（2027-01-01）SP許褚 Lv.1 37.5秒・Lv.10 39秒",
+    "verification": "魏★5継承（2027-01-01）SP許褚 Lv.1 37.5秒・Lv.10 39秒／群★5継承（2027-01-01）SP馬超 Lv.1 2.5秒・Lv.10 3.5秒",
     "kana": "まんぐんだっすい",
     "effectCategory": "デバフ",
     "kanaSource": "ユーザー指定（2027-01-01）",
@@ -12630,7 +13847,20 @@
         "level": 10,
         "second": 39
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-53-50-99ac-8d85",
+        "second": 2.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 3.5
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-7b95-5f62-9663",
@@ -12666,11 +13896,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-shu-inherited-20270101"
+      "jp-shu-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "蜀★5継承（2027-01-01）関銀屏 Lv.1 58.5秒・Lv.10 59.5秒",
+    "verification": "蜀★5継承（2027-01-01）関銀屏 Lv.1 58.5秒・Lv.10 59.5秒／群★5継承（2027-01-01）SP袁紹 Lv.1 5秒・Lv.10 6秒",
     "kana": "きけいじん",
     "effectCategory": "強化",
     "detailCapture": {
@@ -12683,25 +13914,82 @@
         "level": 10,
         "second": 59.5
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-53-50-8881-7d39",
+        "second": 5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 6
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-676f-4e2d-86c7-5f71",
     "name": "杯中蛇影",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.5,
+    "activationConditions": "1ターン準備",
+    "target": "敵2人・自軍2人",
+    "description": "敵2人に計略攻撃を1回行い味方2人を回復。両方とも知力依存。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          50,
+          50
+        ],
+        "計略%": [
+          85,
+          170
+        ],
+        "回復率%": [
+          60,
+          120
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "群★5継承（2027-01-01）于吉 Lv.1 10秒・Lv.10 11秒／左慈 Lv.1 70秒・Lv.10 71秒",
+    "kana": "はいちゅうだえい",
+    "effectCategory": "計略複数",
+    "detailCapture": {
+      "sourceId": "jp-qun-inherited-20270101",
+      "generalId": "g-jp-5-4e8e-5409",
+      "second": 10,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-inherited-20270101",
+        "level": 10,
+        "second": 11
+      }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-5de6-6148",
+        "second": 70,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 71
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-96c4-56f3-5f85-6642",
@@ -12972,11 +14260,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wei-inherited-20270101"
+      "jp-wei-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "魏★5継承（2027-01-01）SP郭嘉 Lv.1 52.5秒・Lv.10 54秒",
+    "verification": "魏★5継承（2027-01-01）SP郭嘉 Lv.1 52.5秒・Lv.10 54秒／群★5継承（2027-01-01）鄒氏 Lv.1 77.5秒・Lv.10 78.5秒",
     "kana": "いっちひゃくりょ",
     "effectCategory": "計略単体",
     "detailCapture": {
@@ -12989,7 +14278,20 @@
         "level": 10,
         "second": 54
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-9112-6c0f",
+        "second": 77.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 78.5
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-8077-4eba-8da3-5411",
@@ -13396,11 +14698,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wei-inherited-20270101"
+      "jp-wei-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "魏★5継承（2027-01-01）荀彧 Lv.1 95.5秒・Lv.10 97秒",
+    "verification": "魏★5継承（2027-01-01）荀彧 Lv.1 95.5秒・Lv.10 97秒／群★5継承（2027-01-01）李儒 Lv.1 55.5秒・Lv.10 56秒",
     "kana": "しめんそか",
     "effectCategory": "計略複数",
     "detailCapture": {
@@ -13413,7 +14716,20 @@
         "level": 10,
         "second": 97
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-674e-5112",
+        "second": 55.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 56
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-5947-7b56-5999-8a08",
@@ -13552,11 +14868,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wei-inherited-20270101"
+      "jp-wei-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "魏★5継承（2027-01-01）夏侯惇 Lv.1 111秒・Lv.10 112.5秒",
+    "verification": "魏★5継承（2027-01-01）夏侯惇 Lv.1 111秒・Lv.10 112.5秒／群★5継承（2027-01-01）呂玲綺 Lv.1 34秒・Lv.10 35秒",
     "kana": "ぜっちはんげき",
     "effectCategory": "強化",
     "detailCapture": {
@@ -13569,7 +14886,20 @@
         "level": 10,
         "second": 112.5
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-5442-73b2-7dba",
+        "second": 34,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 35
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-6587-6b66-4e21-9053",
@@ -13796,11 +15126,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-shu-inherited-20270101"
+      "jp-shu-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "蜀★5継承（2027-01-01）伊籍 Lv.1 41.5秒・Lv.10 43.5秒",
+    "verification": "蜀★5継承（2027-01-01）伊籍 Lv.1 41.5秒・Lv.10 43.5秒／群★5継承（2027-01-01）朶思大王 Lv.1 22.5秒・Lv.10 24秒",
     "kana": "きへんせいしょう",
     "effectCategory": "計略複数",
     "detailCapture": {
@@ -13813,7 +15144,20 @@
         "level": 10,
         "second": 43.5
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-6736-601d-5927-738b",
+        "second": 22.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 24
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-596e-6226-529b-95d8",
@@ -14023,11 +15367,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-shu-inherited-20270101"
+      "jp-shu-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "蜀★5継承（2027-01-01）姜維 Lv.1 68秒・Lv.10 68.5秒",
+    "verification": "蜀★5継承（2027-01-01）姜維 Lv.1 68秒・Lv.10 68.5秒／群★5継承（2027-01-01）袁術 Lv.1 29.5秒・Lv.10 30秒",
     "kana": "けいきぐんりゃく",
     "effectCategory": "兵刃単体",
     "detailCapture": {
@@ -14040,7 +15385,20 @@
         "level": 10,
         "second": 68.5
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-8881-8853",
+        "second": 29.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 30
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-5a01-8b00-5fc5-81f3",
@@ -14068,11 +15426,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-shu-inherited-20270101"
+      "jp-shu-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "蜀★5継承（2027-01-01）魏延 Lv.1 70.5秒・Lv.10 72秒",
+    "verification": "蜀★5継承（2027-01-01）魏延 Lv.1 70.5秒・Lv.10 72秒／群★5継承（2027-01-01）沮授 Lv.1 25.5秒・Lv.10 26.5秒",
     "kana": "いぼうひっし",
     "effectCategory": "制御",
     "detailCapture": {
@@ -14085,7 +15444,20 @@
         "level": 10,
         "second": 72
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-6cae-6388",
+        "second": 25.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 26.5
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-6df1-8a08-9060-7565",
@@ -14380,11 +15752,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wu-inherited-20270101"
+      "jp-wu-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "呉★5継承（2027-01-01）陸抗 Lv.1 51秒・Lv.10 51.5秒",
+    "verification": "呉★5継承（2027-01-01）陸抗 Lv.1 51秒・Lv.10 51.5秒／群★5継承（2027-01-01）高覧 Lv.1 48.5秒・Lv.10 49.5秒",
     "kana": "じょうしょうちょうく",
     "effectCategory": "強化",
     "detailCapture": {
@@ -14397,79 +15770,230 @@
         "level": 10,
         "second": 51.5
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-9ad8-89a7",
+        "second": 48.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 49.5
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-75be-98a8-8c6a-96e8",
     "name": "疾風豪雨",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.4,
+    "activationConditions": "発動時",
+    "target": "敵軍",
+    "description": "無作為に3～4回兵刃攻撃し、毎回倍率が6%増加。3回目以降は1ターンの回復禁止を追加。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          40
+        ],
+        "兵刃%": [
+          39,
+          78
+        ],
+        "毎回増加%": [
+          6,
+          6
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "群★5継承（2027-01-01）SP張宝 Lv.1 15.5秒・Lv.10 16.5秒／SP張梁 Lv.1 46.5秒・Lv.10 47.5秒",
+    "kana": "しっぷうごうう",
+    "effectCategory": "兵刃単体",
+    "detailCapture": {
+      "sourceId": "jp-qun-inherited-20270101",
+      "generalId": "g-jp-5-53-50-5f35-5b9d",
+      "second": 15.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-inherited-20270101",
+        "level": 10,
+        "second": 16.5
+      }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-53-50-5f35-6881",
+        "second": 46.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 47.5
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-5373-65ad-5373-6c7a",
     "name": "即断即決",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.5,
+    "activationConditions": "発動時",
+    "target": "兵力最多の敵単体",
+    "description": "兵力最多の敵1人に自軍全体を挑発させ、その敵の被ダメージを20%増加。累積可能で2ターン持続。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          25,
+          50
+        ],
+        "被ダメージ増加%": [
+          20,
+          20
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "群★5継承（2027-01-01）許攸 Lv.1 20秒・Lv.10 21秒",
+    "kana": "そくだんそっけつ",
+    "effectCategory": "制御",
+    "detailCapture": {
+      "sourceId": "jp-qun-inherited-20270101",
+      "generalId": "g-jp-5-8a31-6538",
+      "second": 20,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-inherited-20270101",
+        "level": 10,
+        "second": 21
+      }
+    }
   },
   {
     "id": "t-jp-5175-7121-5e38-52e2",
     "name": "兵無常勢",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "パッシブ",
+    "activationRate": 1,
+    "activationConditions": "通常攻撃3回ごと",
+    "target": "通常攻撃対象・自身",
+    "description": "対象に計略攻撃し自身を回復。いずれも知力依存。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          100,
+          100
+        ],
+        "計略%": [
+          120,
+          240
+        ],
+        "回復率%": [
+          90,
+          180
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "群★5継承（2027-01-01）田豊 Lv.1 31.5秒・Lv.10 32.5秒／祝融 Lv.1 36.5秒・Lv.10 37.5秒",
+    "kana": "へいむじょうせい",
+    "effectCategory": "計略単体",
+    "detailCapture": {
+      "sourceId": "jp-qun-inherited-20270101",
+      "generalId": "g-jp-5-7530-8c4a",
+      "second": 31.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-inherited-20270101",
+        "level": 10,
+        "second": 32.5
+      }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-795d-878d",
+        "second": 36.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 37.5
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-9ec4-5929-592a-5e73",
     "name": "黄天太平",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.4,
+    "activationConditions": "1ターン準備",
+    "target": "自身・敵2人",
+    "description": "自身が混乱し、敵2人に砕心を付与。2ターン持続。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          25,
+          40
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "群★5継承（2027-01-01）張角 Lv.1 44.5秒・Lv.10 45.5秒",
+    "kana": "こうてんたいへい",
+    "effectCategory": "制御",
+    "detailCapture": {
+      "sourceId": "jp-qun-inherited-20270101",
+      "generalId": "g-jp-5-5f35-89d2",
+      "second": 44.5,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-inherited-20270101",
+        "level": 10,
+        "second": 45.5
+      }
+    }
   },
   {
     "id": "t-jp-96c1-884c-9663",
@@ -14905,11 +16429,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wu-inherited-20270101"
+      "jp-wu-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "呉★5継承（2027-01-01）孫策 Lv.1 60.5秒・Lv.10 61.5秒",
+    "verification": "呉★5継承（2027-01-01）孫策 Lv.1 60.5秒・Lv.10 61.5秒／群★5継承（2027-01-01）文醜 Lv.1 63秒・Lv.10 63.5秒",
     "kana": "はじんさいけん",
     "effectCategory": "兵刃複数",
     "detailCapture": {
@@ -14922,25 +16447,82 @@
         "level": 10,
         "second": 61.5
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-6587-919c",
+        "second": 63,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 63.5
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-8a98-6575-6df1-5165",
     "name": "誘敵深入",
-    "rank": null,
-    "type": null,
-    "activationRate": null,
-    "activationConditions": null,
-    "target": null,
-    "description": null,
-    "levelEffects": null,
+    "rank": "S",
+    "type": "アクティブ",
+    "activationRate": 0.4,
+    "activationConditions": "1ターン準備",
+    "target": "敵2人",
+    "description": "砂嵐を付与し被兵刃ダメージを増加。ともに知力依存で2ターン持続。",
+    "levelEffects": {
+      "intermediateLevels": null,
+      "interpolation": "linear",
+      "endpoints": {
+        "activationRatePercent": [
+          40,
+          40
+        ],
+        "砂嵐%": [
+          70,
+          140
+        ],
+        "被兵刃増加%": [
+          25,
+          25
+        ]
+      }
+    },
     "playerUsable": true,
     "sources": [
-      "jp-tactics-20270101"
+      "jp-tactics-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "名鑑で継承関係を確認。効果未確認"
+    "verification": "群★5継承（2027-01-01）華雄 Lv.1 66秒・Lv.10 66.5秒／司馬徽 Lv.1 75.5秒・Lv.10 76秒",
+    "kana": "ゆうてきしんにゅう",
+    "effectCategory": "計略複数",
+    "detailCapture": {
+      "sourceId": "jp-qun-inherited-20270101",
+      "generalId": "g-jp-5-83ef-96c4",
+      "second": 66,
+      "level": 1,
+      "maximum": {
+        "sourceId": "jp-qun-inherited-20270101",
+        "level": 10,
+        "second": 66.5
+      }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-53f8-99ac-5fbd",
+        "second": 75.5,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 76
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-610f-6c17-885d-5929",
@@ -14968,11 +16550,12 @@
     "playerUsable": true,
     "sources": [
       "jp-tactics-20270101",
-      "jp-wei-inherited-20270101"
+      "jp-wei-inherited-20270101",
+      "jp-qun-inherited-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "魏★5継承（2027-01-01）曹丕 Lv.1 157.5秒・Lv.10 158.5秒",
+    "verification": "魏★5継承（2027-01-01）曹丕 Lv.1 157.5秒・Lv.10 158.5秒／群★5継承（2027-01-01）顔良 Lv.1 68秒・Lv.10 69秒",
     "kana": "いきしょうてん",
     "effectCategory": "制御",
     "detailCapture": {
@@ -14985,7 +16568,20 @@
         "level": 10,
         "second": 158.5
       }
-    }
+    },
+    "additionalCaptures": [
+      {
+        "sourceId": "jp-qun-inherited-20270101",
+        "generalId": "g-jp-5-9854-826f",
+        "second": 68,
+        "level": 1,
+        "maximum": {
+          "sourceId": "jp-qun-inherited-20270101",
+          "level": 10,
+          "second": 69
+        }
+      }
+    ]
   },
   {
     "id": "t-jp-7aed-529b-4f50-8b00",

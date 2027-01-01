@@ -1,6 +1,6 @@
 export function applyInherited({generals,tactics,sources},rows,faction='魏'){
-  if(!['魏','蜀','呉'].includes(faction))throw Error('対象外');
-  const sourceId='jp-'+({魏:'wei',蜀:'shu',呉:'wu'})[faction]+'-inherited-20270101',checkedOn='2027-01-01';
+  if(!['魏','蜀','呉','群'].includes(faction))throw Error('対象外');
+  const sourceId='jp-'+({魏:'wei',蜀:'shu',呉:'wu',群:'qun'})[faction]+'-inherited-20270101',checkedOn='2027-01-01';
   const group=generals.filter(g=>g.faction===faction&&g.rarity===5&&g.inheritedTacticId);
   const seen=new Set(),ids=new Set();
   sources.push({id:sourceId,title:'日本版名鑑・'+faction+'★5継承戦法詳細',kind:'private-game',url:null,scope:'Lv.1・10の発動率と効果量',checkedOn});

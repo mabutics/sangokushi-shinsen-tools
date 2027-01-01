@@ -13546,7 +13546,7 @@
   {
     "name": "天威嘯陣",
     "type": "アクティブ",
-    "rank": null,
+    "rank": "S",
     "activationRate": 0.55,
     "activationConditions": "発動後、そのターンの通常攻撃の回数で追加効果を判定。",
     "target": "自身・敵2～3人",
@@ -13573,19 +13573,20 @@
       "intermediateLevels": null,
       "interpolation": "linear"
     },
-    "verification": "兵演春秋。9月2日の発表値（発動50%、逃亡64～136%）を9月8日の正式サーバー向け告知で更新。以降の変更は未確認。",
+    "verification": "兵演春秋。9月2日の発表値（発動50%、逃亡64～136%）を9月8日の正式サーバー向け告知で更新。以降の変更は未確認。 固有戦法の品質はS（ユーザー確認）。",
     "id": "t-native-g-jp-5-34-30-59-5442-5e03",
     "checkedOn": "2027-01-01",
     "sources": [
       "jp-x-40y-balance",
-      "jp-x-40y"
+      "jp-x-40y",
+      "jp-special-rank-20270101"
     ],
     "playerUsable": true,
     "introducedSeason": null
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-66f9-4e15",
-    "rank": null,
+    "rank": "S",
     "activationRate": 1,
     "levelEffects": {
       "endpoints": {
@@ -13616,11 +13617,12 @@
     "playerUsable": true,
     "sources": [
       "jp-x-musou-20270101-g-jp-5-7121-53cc-66f9-4e15",
-      "jp-musou-caopi-20270101"
+      "jp-musou-caopi-20270101",
+      "jp-special-rank-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "公式X提供画像の要約。適用時期未確認。 提供表で発動率100%・強化・目標「自身」・全兵種適用を確認。禅譲確率24～48%は別判定。称帝後の禅譲停止は提供文による。",
+    "verification": "公式X提供画像の要約。適用時期未確認。 提供表で発動率100%・強化・目標「自身」・全兵種適用を確認。禅譲確率24～48%は別判定。称帝後の禅譲停止は提供文による。 固有戦法の品質はS（ユーザー確認）。",
     "name": "受禅称帝",
     "type": "指揮",
     "activationConditions": "称帝前に友軍2人のいずれかがアクティブ戦法を発動すると禅譲の抽選。3回で称帝。",
@@ -13638,7 +13640,7 @@
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-6731-7136",
-    "rank": null,
+    "rank": "S",
     "activationRate": 1,
     "levelEffects": {
       "endpoints": {
@@ -13658,11 +13660,12 @@
     "sources": [
       "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136-correction",
-      "jp-musou-zhuran-20270101"
+      "jp-musou-zhuran-20270101",
+      "jp-special-rank-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "公式Xの訂正後の戦法名を採用。効果は提供画像のLv.10を要約。 Lv.1係数25%は提供文の参考値（ゲーム内未照合）。発動率・対象・適用兵種は提供表。Lv.2〜9は参考値からの線形補間。",
+    "verification": "公式Xの訂正後の戦法名を採用。効果は提供画像のLv.10を要約。 Lv.1係数25%は提供文の参考値（ゲーム内未照合）。発動率・対象・適用兵種は提供表。Lv.2〜9は参考値からの線形補間。 固有戦法の品質はS（ユーザー確認）。",
     "name": "坐釣鯨鰲",
     "type": "パッシブ",
     "activationConditions": "毎ターンの行動時と、自身の防御効果が消費された時。",
@@ -13691,7 +13694,7 @@
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-95a2-5e73",
-    "rank": null,
+    "rank": "S",
     "activationRate": 1,
     "levelEffects": {
       "endpoints": {
@@ -13710,11 +13713,12 @@
     "playerUsable": true,
     "sources": [
       "jp-x-musou-20270101-g-jp-5-7121-53cc-95a2-5e73",
-      "wiki-detail-g-jp-5-7121-53cc-95a2-5e73"
+      "wiki-detail-g-jp-5-7121-53cc-95a2-5e73",
+      "jp-special-rank-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "解説記事と個別Wikiを照合。最新の適用時期は未確認。",
+    "verification": "解説記事と個別Wikiを照合。最新の適用時期は未確認。 固有戦法の品質はS（ユーザー確認）。",
     "name": "軍神の子",
     "activationConditions": "第1ターン開始時。自身の行動順には依存しない。",
     "target": "敵の武力首位と統率首位",
@@ -13723,7 +13727,7 @@
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-5442-73b2-7dba",
-    "rank": null,
+    "rank": "S",
     "activationRate": 1,
     "levelEffects": {
       "endpoints": {
@@ -13750,11 +13754,12 @@
     "playerUsable": true,
     "sources": [
       "jp-x-musou-20270101-g-jp-5-7121-53cc-5442-73b2-7dba",
-      "wiki-detail-g-jp-5-7121-53cc-5442-73b2-7dba"
+      "wiki-detail-g-jp-5-7121-53cc-5442-73b2-7dba",
+      "jp-special-rank-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "解説記事と個別Wikiを照合。最新の適用時期は未確認。",
+    "verification": "解説記事と個別Wikiを照合。最新の適用時期は未確認。 固有戦法の品質はS（ユーザー確認）。",
     "name": "鬼神の娘",
     "activationConditions": "毎ターン自身の行動前に武力依存の確率で判定。",
     "target": "敵2～3人、または自身と武力首位の友軍",
@@ -13763,7 +13768,7 @@
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-7504-59eb",
-    "rank": null,
+    "rank": "S",
     "activationRate": 1,
     "levelEffects": {
       "endpoints": {
@@ -13779,11 +13784,12 @@
     "sources": [
       "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
       "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
-      "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb"
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb",
+      "jp-special-rank-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。",
+    "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。 固有戦法の品質はS（ユーザー確認）。",
     "name": "玉肌花貌",
     "type": "パッシブ",
     "activationConditions": "ターンの奇偶で切替",
@@ -13792,7 +13798,7 @@
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-661f-5f69",
-    "rank": null,
+    "rank": "S",
     "activationRate": 0.5,
     "levelEffects": {
       "endpoints": {
@@ -13812,11 +13818,12 @@
     "sources": [
       "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
       "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
-      "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69"
+      "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69",
+      "jp-special-rank-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。",
+    "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。 固有戦法の品質はS（ユーザー確認）。",
     "name": "伏盾反撃",
     "type": "アクティブ",
     "activationConditions": "発動時と次ターンの行動前",
@@ -13825,7 +13832,7 @@
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-5927-55ac",
-    "rank": null,
+    "rank": "S",
     "activationRate": 1,
     "levelEffects": {
       "endpoints": {
@@ -13852,11 +13859,12 @@
     "playerUsable": true,
     "sources": [
       "jp-x-musou-20270101-g-jp-5-7121-53cc-5927-55ac",
-      "wiki-detail-g-jp-5-7121-53cc-5927-55ac"
+      "wiki-detail-g-jp-5-7121-53cc-5927-55ac",
+      "jp-special-rank-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。",
+    "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。 固有戦法の品質はS（ユーザー確認）。",
     "name": "儚くも強き花",
     "type": "指揮",
     "activationConditions": "通常攻撃を受ける直前",
@@ -13865,7 +13873,7 @@
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-5c0f-55ac",
-    "rank": null,
+    "rank": "S",
     "activationRate": 1,
     "levelEffects": {
       "endpoints": {
@@ -13892,11 +13900,12 @@
     "playerUsable": true,
     "sources": [
       "jp-x-musou-20270101-g-jp-5-7121-53cc-5c0f-55ac",
-      "wiki-detail-g-jp-5-7121-53cc-5c0f-55ac"
+      "wiki-detail-g-jp-5-7121-53cc-5c0f-55ac",
+      "jp-special-rank-20270101"
     ],
     "checkedOn": "2027-01-01",
     "introducedSeason": null,
-    "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。",
+    "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。 固有戦法の品質はS（ユーザー確認）。",
     "name": "無垢なる花",
     "type": "指揮",
     "activationConditions": "最高コストの味方がアクティブか突撃を発動（自身を含み同値は配置順）",

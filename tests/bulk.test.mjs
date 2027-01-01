@@ -156,3 +156,12 @@ test('無双曹丕の指揮戦法と禅譲の確率は別管理',()=>{
  assert.equal(t.displayTarget,'自身');
  assert.equal(t.applicableTroops.length,5);
 });
+
+test('無双8人と40Y呂布の固有だけに品質Sの確認記録を付与',()=>{
+ const ids=gs.filter(g=>/^(無双|40Y呂布)/.test(g.name)).map(g=>g.inherentTacticId);
+ const confirmed=ts.filter(t=>t.sources.includes('jp-special-rank-20270101'));
+ assert.equal(ids.length,9);
+ assert.deepEqual(confirmed.map(t=>t.id).sort(),ids.sort());
+ assert.ok(confirmed.every(t=>t.rank==='S'));
+ assert.ok(ts.every(t=>t.rank&&t.activationRate!=null));
+});

@@ -800,5 +800,12 @@
     "url": null,
     "scope": "Lv.1・10の発動率と効果量",
     "checkedOn": "2027-01-01"
+  },
+  {
+    "id": "jp-special-rank-20270101",
+    "kind": "provided-reference",
+    "title": "ユーザー確認・無双8人と40Y呂布の固有戦法品質",
+    "checkedOn": "2027-01-01",
+    "url": null
   }
 ]

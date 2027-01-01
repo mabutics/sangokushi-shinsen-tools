@@ -1,7 +1,7 @@
 name: Dictionary data validation
 on:
   push:
-    branches: [main, data/bulk-ingestion]
+    branches: [main, data/bulk-ingestion, "maintenance/**"]
   pull_request:
   workflow_dispatch:
     inputs:
@@ -28,7 +28,7 @@ jobs:
       - run: node scripts/validate.mjs
       - run: node --test
       - run: node --check app.mjs
-      - run: git diff --exit-code -- data/generals.json data/tactics.json data/sources.json data/roster.json data/meta.json data/portraits.json data/coverage.json data/conflicts.json data/validation-report.json
+      - run: git diff --exit-code -- data/generals.json data/tactics.json data/sources.json data/roster.json data/meta.json data/portraits.json data/coverage.json data/conflicts.json data/validation-report.json data/history.json data/tactics-audit.json data/dictionary.json
       - if: github.event_name == 'workflow_dispatch' && inputs.fetch_sources
         env:
           CHECKED_ON: ${{ inputs.checked_on }}

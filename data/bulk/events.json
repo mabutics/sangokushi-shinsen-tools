@@ -1,0 +1,1828 @@
+[
+  {
+    "id": "t-event-001",
+    "name": "太平道法",
+    "kana": "たいへいどうほう",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "戦闘中",
+    "description": "鬼謀（計略ダメージ倍増）の発生率と固有アクティブの発動率を上げる。後者は知力依存で準備戦法なら増加量が大きい。黄巾軍の主将なら黄巾軍の副将にも固有発動率の上昇を適用。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "鬼謀%": [
+        14,
+        28
+      ],
+      "固有発動率加算%": [
+        3,
+        6
+      ],
+      "準備時加算%": [
+        6,
+        12
+      ]
+    },
+    "second": 2.5,
+    "level10Second": 4
+  },
+  {
+    "id": "t-event-002",
+    "name": "桃園結義",
+    "kana": "とうえんけつぎ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-02・画面に読みなし）",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "target": "自軍3人",
+    "activationConditions": "毎ターン",
+    "description": "統率依存の確率で独立判定。魅力最高の味方が自軍1人を回復（知力依存）、統率最高の味方が知力最低の敵に計略攻撃（統率依存）、武力最高の味方が統率最低の敵に兵刃攻撃。ダメージ率は自軍の余剰回復累計にも依存し、発動後に累計をリセット。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "各判定%": [
+        20,
+        40
+      ],
+      "回復率%": [
+        18,
+        36
+      ],
+      "計略%": [
+        23,
+        46
+      ],
+      "兵刃%": [
+        23,
+        46
+      ]
+    },
+    "second": 8,
+    "level10Second": 9.5
+  },
+  {
+    "id": "t-event-003",
+    "name": "整装雌伏",
+    "kana": "せいそうしふく",
+    "rank": "A",
+    "type": "指揮",
+    "effectCategory": "治療",
+    "target": "自軍2人",
+    "activationConditions": "偶数ターン",
+    "description": "知力に応じて味方2人の兵力を回復。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "回復率%": [
+        44,
+        88
+      ]
+    },
+    "second": 15,
+    "level10Second": 16
+  },
+  {
+    "id": "t-event-004",
+    "name": "錦帆軍",
+    "kana": "きんぱんぐん",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "target": "自軍3人",
+    "activationConditions": "通常攻撃時",
+    "description": "弓兵を錦帆軍に変更。確率で対象を2ターン潰走させる（武力依存）。既に潰走中なら兵刃攻撃し、与えた量の一部を回復。甘寧が首領なら判定が最高属性に依存し、友軍の会心も上がる。",
+    "applicableTroops": [
+      "弓兵"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "判定%": [
+        45,
+        45
+      ],
+      "潰走%": [
+        32,
+        64
+      ],
+      "兵刃%": [
+        55,
+        110
+      ],
+      "回復割合%": [
+        30,
+        30
+      ],
+      "会心%": [
+        3,
+        6
+      ]
+    },
+    "second": 19,
+    "level10Second": 20.5
+  },
+  {
+    "id": "t-event-005",
+    "name": "丹陽兵",
+    "kana": "たんようへい",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "target": "自軍3人",
+    "activationConditions": "毎ターン開始前",
+    "description": "盾兵を丹陽兵に変更し全体の統率を上げる。前ターンの味方の総兵刃ダメージに応じ丹陽兵を累積。計略被弾時に消費して抵抗し、残数は毎ターン10%減る。陶謙が率いると抵抗率上昇。",
+    "applicableTroops": [
+      "盾兵"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "統率": [
+        18,
+        36
+      ],
+      "計略抵抗%": [
+        18,
+        36
+      ],
+      "陶謙統率時%": [
+        20,
+        40
+      ]
+    },
+    "second": 25.5,
+    "level10Second": 26.5
+  },
+  {
+    "id": "t-event-006",
+    "name": "挟勢弄権",
+    "kana": "きょうせいろうけん",
+    "rank": "A",
+    "type": "アクティブ",
+    "effectCategory": "計略単体",
+    "target": "敵単体",
+    "activationConditions": "発動時",
+    "description": "敵1人に知力依存の計略攻撃を行い、1ターン混乱させる。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "計略%": [
+        93,
+        186
+      ]
+    },
+    "second": 32,
+    "level10Second": 33
+  },
+  {
+    "id": "t-event-007",
+    "name": "伝檄宣威",
+    "kana": "でんげきせんい",
+    "rank": "A",
+    "type": "アクティブ",
+    "effectCategory": "計略単体",
+    "target": "敵単体",
+    "activationConditions": "発動時",
+    "description": "敵1人に知力依存の計略攻撃を行い、2ターン封印する。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "計略%": [
+        82.5,
+        165
+      ]
+    },
+    "second": 37,
+    "level10Second": 38
+  },
+  {
+    "id": "t-event-008",
+    "name": "三勢陣",
+    "kana": "さんせいじん",
+    "rank": "S",
+    "type": "陣法",
+    "effectCategory": "強化",
+    "target": "自軍3人",
+    "activationConditions": "3陣営かつ主将固有がアクティブまたは突撃",
+    "description": "最初の5ターンは主将固有の発動率を上げる。毎ターン行動前、兵力損失が多い副将の被害を軽減し、もう1人の与ダメージを上げる。持続1ターン。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "主将発動率加算%": [
+        8,
+        16
+      ],
+      "副将軽減%": [
+        15,
+        30
+      ],
+      "副将与ダメージ増加%": [
+        12.5,
+        25
+      ]
+    },
+    "second": 41.5,
+    "level10Second": 42.5
+  },
+  {
+    "id": "t-event-009",
+    "name": "気凌三軍",
+    "kana": "きりょうさんぐん",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "兵刃単体",
+    "target": "敵単体",
+    "activationConditions": "通常攻撃を受けた時",
+    "description": "攻撃者に反撃する。副将なら倍率上昇。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "反撃%": [
+        26,
+        52
+      ],
+      "副将反撃%": [
+        37,
+        74
+      ]
+    },
+    "second": 47,
+    "level10Second": 48
+  },
+  {
+    "id": "t-event-010",
+    "name": "鬼神霆威",
+    "kana": "きしんていい",
+    "rank": "S",
+    "type": "突撃",
+    "effectCategory": "兵刃単体",
+    "target": "敵単体",
+    "activationConditions": "通常攻撃後",
+    "description": "対象に兵刃攻撃。主将で対象の兵力が50%未満なら損失兵力に応じダメージが増える。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃%": [
+        102,
+        204
+      ],
+      "最大増加%": [
+        25,
+        50
+      ]
+    },
+    "second": 51,
+    "level10Second": 52
+  },
+  {
+    "id": "t-event-011",
+    "name": "火熾原燎",
+    "kana": "かしげんりょう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略複数",
+    "target": "敵2～3人",
+    "activationConditions": "発動時",
+    "description": "敵を2ターン燃焼させる（知力依存）。既に燃焼中の対象には兵刃攻撃。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "燃焼%": [
+        28,
+        56
+      ],
+      "兵刃%": [
+        59,
+        118
+      ]
+    },
+    "second": 54.5,
+    "level10Second": 55
+  },
+  {
+    "id": "t-event-012",
+    "name": "形一陣",
+    "kana": "けいいちじん",
+    "rank": "S",
+    "type": "陣法",
+    "effectCategory": "強化",
+    "target": "自軍3人",
+    "activationConditions": "全員の固有戦法種別が同じ",
+    "description": "自身の最高属性が上がり、他の味方2人は与えるダメージと受けるダメージが低下。軽減は毎ターン弱まり3ターンで終了。その後は両方が毎ターン累積上昇。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "最高属性": [
+        30,
+        60
+      ],
+      "与被ダメージ軽減%": [
+        15,
+        30
+      ],
+      "毎ターン減衰%": [
+        5,
+        10
+      ],
+      "与ダメージ増加%": [
+        8,
+        16
+      ],
+      "被ダメージ増加%": [
+        1,
+        1
+      ]
+    },
+    "second": 59,
+    "level10Second": 60
+  },
+  {
+    "id": "t-event-013",
+    "name": "独行赴闘",
+    "kana": "どっこうふとう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "制御",
+    "target": "敵3人",
+    "activationConditions": "発動時",
+    "description": "敵全体を挑発し自身の統率を強化。既に挑発中の敵に対しては確率で自身が敵戦法の優先対象になる。2ターン持続。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "統率%": [
+        20,
+        40
+      ],
+      "優先対象確率%": [
+        60,
+        60
+      ]
+    },
+    "second": 63.5,
+    "level10Second": 64.5
+  },
+  {
+    "id": "t-event-014",
+    "name": "投擲画戟",
+    "kana": "とうてきがげき",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃単体",
+    "target": "敵単体",
+    "activationConditions": "発動時",
+    "description": "敵主将の被兵刃ダメージを増やし、敵の最高武力副将の知力を下げる（使用者が女性なら魅力依存）。1ターン持続。2ターン目以降は両者が互いに1回ずつ兵刃攻撃。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "兵刃被害増加%": [
+        7.5,
+        15
+      ],
+      "知力低下": [
+        50,
+        100
+      ],
+      "兵刃%": [
+        77.5,
+        155
+      ]
+    },
+    "second": 67,
+    "level10Second": 68
+  },
+  {
+    "id": "t-event-015",
+    "name": "斂衆而撃",
+    "kana": "れんしゅうじげき",
+    "rank": "A",
+    "type": "アクティブ",
+    "effectCategory": "兵刃複数",
+    "target": "敵1～2人",
+    "activationConditions": "発動時",
+    "description": "敵に兵刃攻撃し、確率で自身を回復（武力依存）。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃%": [
+        82,
+        164
+      ],
+      "回復確率%": [
+        45,
+        45
+      ],
+      "回復率%": [
+        44,
+        88
+      ]
+    },
+    "second": 70.5,
+    "level10Second": 71.5
+  },
+  {
+    "id": "t-event-016",
+    "name": "青州兵",
+    "kana": "せいしゅうへい",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "target": "自軍3人",
+    "activationConditions": "戦闘開始時",
+    "description": "槍兵を青州兵に変更。最初の2ターンは味方2人が通常攻撃を受けるたび1回反撃。3ターン目に低兵力の味方から順に回復（武力・敵からの被害依存）。曹操が率いる場合は統率も影響。",
+    "applicableTroops": [
+      "槍兵"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "反撃%": [
+        36,
+        72
+      ],
+      "総回復上限%": [
+        90,
+        180
+      ]
+    },
+    "second": 74.5,
+    "level10Second": 75
+  },
+  {
+    "id": "t-event-017",
+    "name": "飛熊軍",
+    "kana": "ひゆうぐん",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "target": "自軍3人",
+    "activationConditions": "自軍主将の行動時",
+    "description": "騎兵を飛熊軍に変更し全員の被治療率を上げる。確率で敵2人に味方の累計治療量に応じた計略攻撃。発動後に累計をリセット。董卓が率いると被治療率がさらに上昇。",
+    "applicableTroops": [
+      "騎兵"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "治療率増加%": [
+        8,
+        16
+      ],
+      "判定%": [
+        60,
+        60
+      ],
+      "計略%": [
+        32,
+        64
+      ],
+      "董卓時治療率増加%": [
+        10,
+        20
+      ]
+    },
+    "second": 79,
+    "level10Second": 80
+  },
+  {
+    "id": "t-event-018",
+    "name": "慰撫軍民",
+    "kana": "いぶぐんみん",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "target": "自軍2人",
+    "activationConditions": "開始後4ターン",
+    "description": "最初の3ターンは味方2人の与ダメージと被ダメージを下げる（統率依存）。4ターン目に兵力を回復（知力依存）。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "与ダメージ低下%": [
+        12,
+        24
+      ],
+      "被害軽減%": [
+        12,
+        24
+      ],
+      "回復率%": [
+        63,
+        126
+      ]
+    },
+    "second": 83,
+    "level10Second": 84.5
+  },
+  {
+    "id": "t-event-019",
+    "name": "霊機一動",
+    "kana": "れいきいちどう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "強化",
+    "target": "自軍2～3人",
+    "activationConditions": "発動時",
+    "description": "知力に応じ味方の知力・統率・魅力を上げる。2～3ターン持続し重複可。",
+    "applicableTroops": [
+      "騎兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        30,
+        55
+      ],
+      "能力増加": [
+        7.5,
+        15
+      ]
+    },
+    "second": 86.5,
+    "level10Second": 87.5
+  },
+  {
+    "id": "t-event-020",
+    "name": "剛勇無比",
+    "kana": "ごうゆうむひ",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "兵刃被弾の次ターン行動時",
+    "description": "会心（兵刃ダメージ倍増）の確率と次の攻撃のダメージを1ターン増加。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "会心%": [
+        10,
+        20
+      ],
+      "次撃増加%": [
+        32.5,
+        65
+      ]
+    },
+    "second": 90.5,
+    "level10Second": 91
+  },
+  {
+    "id": "t-event-021",
+    "name": "血刃争奪",
+    "kana": "けつじんそうだつ",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "通常攻撃時",
+    "description": "通常攻撃を強化し、毎ターン最大1回対象に酣戦を付与。既に3回分あれば全消費し、回数に応じ通常攻撃を戦闘終了まで追加強化（重複不可）。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "通常攻撃増加%": [
+        37.5,
+        75
+      ],
+      "酣戦ごとの増加%": [
+        5.5,
+        11
+      ]
+    },
+    "second": 94,
+    "level10Second": 95
+  },
+  {
+    "id": "t-event-022",
+    "name": "勠力同心",
+    "kana": "りくりょくどうしん",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "治療",
+    "target": "自軍単体",
+    "activationConditions": "発動時",
+    "description": "1～4回無作為に味方1人を回復し、統率も2ターン上げる。いずれも知力依存で強化は重複可。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "回復率%": [
+        51,
+        102
+      ],
+      "統率": [
+        8,
+        16
+      ]
+    },
+    "second": 98,
+    "level10Second": 99
+  },
+  {
+    "id": "t-event-023",
+    "name": "虎踞鷹揚",
+    "kana": "こきょようよう",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "通常攻撃後",
+    "description": "封印耐性を獲得。通常攻撃のたび兵刃与ダメージが最大4重まで増え、4重になると1ターン範囲攻撃を獲得。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "兵刃増加%": [
+        3.5,
+        7
+      ],
+      "範囲攻撃%": [
+        15,
+        30
+      ]
+    },
+    "second": 101.5,
+    "level10Second": 102
+  },
+  {
+    "id": "t-event-024",
+    "name": "倉廩豊実",
+    "kana": "そうりんほうじつ",
+    "rank": "A",
+    "type": "内政",
+    "effectCategory": "内政",
+    "target": "自身",
+    "activationConditions": "兵糧官に委任",
+    "description": "糧食の産出量を増加。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "糧食産出%": [
+        1,
+        2
+      ]
+    },
+    "second": 105,
+    "level10Second": 105.5
+  },
+  {
+    "id": "t-event-025",
+    "name": "虎衛軍",
+    "kana": "こえいぐん",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "target": "自軍3人",
+    "activationConditions": "主将が通常攻撃を受ける直前",
+    "description": "盾兵を虎衛軍に変更。毎ターン最大1回、副将の武力を最大5重まで上げ、副将各自が兵力損失に応じて攻撃者に兵刃攻撃。典韋または許褚が率いると自身の統率上昇。",
+    "applicableTroops": [
+      "盾兵"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "副将武力": [
+        6,
+        12
+      ],
+      "基本兵刃%": [
+        36,
+        72
+      ],
+      "最大加算%": [
+        20,
+        40
+      ],
+      "統率": [
+        25,
+        50
+      ]
+    },
+    "second": 108.5,
+    "level10Second": 110
+  },
+  {
+    "id": "t-event-026",
+    "name": "衆妙奇計",
+    "kana": "しゅうみょうきけい",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "target": "敵単体",
+    "activationConditions": "通常攻撃を受けた時",
+    "description": "確率で攻撃者に兵刃ダメージを与え、次に与えるダメージを減らす。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "判定%": [
+        45,
+        45
+      ],
+      "兵刃%": [
+        70,
+        140
+      ],
+      "次撃軽減%": [
+        20,
+        40
+      ]
+    },
+    "second": 113.5,
+    "level10Second": 114.5
+  },
+  {
+    "id": "t-event-027",
+    "name": "軍陣結集",
+    "kana": "ぐんじんけっしゅう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "固有がアクティブ",
+    "description": "最初の4ターンは自身のアクティブ発動率を上げる（準備戦法は武力と統率の合計にも依存）。5ターン目の行動前、ランダムな敵1人への兵刃攻撃か兵力最低の味方の回復を繰り返す。回数は全味方の武力・統率合計、威力は5ターン目までの自軍の兵刃ダメージまたは回復の累計に依存。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "発動率加算%": [
+        3.3,
+        6
+      ],
+      "準備時加算%": [
+        6.6,
+        12
+      ],
+      "回数": [
+        3,
+        6
+      ],
+      "兵刃%": [
+        59.4,
+        108
+      ],
+      "回復率%": [
+        59.4,
+        108
+      ]
+    },
+    "second": 116.5,
+    "level10Second": 118
+  },
+  {
+    "id": "t-event-028",
+    "name": "決水潰城",
+    "kana": "けっすいかいじょう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略複数",
+    "target": "敵軍2～3人",
+    "activationConditions": "準備1ターン（初回ターン発動時は不要）",
+    "description": "敵を2ターン破壊と水溺にする。水溺は知力依存。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        45,
+        45
+      ],
+      "水溺%": [
+        56,
+        112
+      ]
+    },
+    "second": 126,
+    "level10Second": 127
+  },
+  {
+    "id": "t-event-029",
+    "name": "潜龍陣",
+    "kana": "せんりゅうじん",
+    "rank": "S",
+    "type": "陣法",
+    "effectCategory": "強化",
+    "target": "自軍3人",
+    "activationConditions": "全員別陣営",
+    "description": "主将の武力・知力・速度・統率が上がり与ダメージは15%減。副将は与ダメージ増・被ダメージ減に加えて主将効果を発動可能。主将自身の戦法に主将効果があれば失い、属性上昇幅も小さくなる。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "主将属性%": [
+        7.5,
+        15
+      ],
+      "副将与増被減%": [
+        7.5,
+        15
+      ],
+      "主将効果所持時属性%": [
+        2.5,
+        5
+      ]
+    },
+    "second": 129.5,
+    "level10Second": 130.5
+  },
+  {
+    "id": "t-event-030",
+    "name": "摧鋒断刃",
+    "kana": "さいほうだんじん",
+    "rank": "S",
+    "type": "突撃",
+    "effectCategory": "兵刃単体",
+    "target": "敵軍単体",
+    "activationConditions": "通常攻撃後",
+    "description": "毎回敵1人を選び直して計3回兵刃攻撃。相手の武力が自身より低ければ1ターン与ダメージを下げる（武力依存）。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        45,
+        45
+      ],
+      "兵刃%": [
+        33,
+        66
+      ],
+      "与ダメージ低下%": [
+        10,
+        20
+      ]
+    },
+    "second": 134.5,
+    "level10Second": 135.5
+  },
+  {
+    "id": "t-event-031",
+    "name": "衆望所帰",
+    "kana": "しゅうぼうしょき",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "治療",
+    "target": "自軍2人",
+    "activationConditions": "発動時",
+    "description": "統率に応じて味方2人を回復。自軍の最高武力者が兵刃、最高知力者が計略で敵単体を各1回攻撃。両者が同一なら両攻撃の倍率が低下。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "回復率%": [
+        36,
+        72
+      ],
+      "各攻撃%": [
+        43,
+        86
+      ],
+      "同一武将時%": [
+        36,
+        72
+      ]
+    },
+    "second": 137.5,
+    "level10Second": 139
+  },
+  {
+    "id": "t-event-032",
+    "name": "剣鋒破砕",
+    "kana": "けんぽうはさい",
+    "rank": "S",
+    "type": "突撃",
+    "effectCategory": "計略単体",
+    "target": "敵軍単体",
+    "activationConditions": "通常攻撃後",
+    "description": "攻撃対象に知力依存の計略ダメージを与え、1ターン偽報を付与。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "計略%": [
+        91,
+        182
+      ]
+    },
+    "second": 143,
+    "level10Second": 144
+  },
+  {
+    "id": "t-event-033",
+    "name": "引弦力戦",
+    "kana": "いんげんりきせん",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "通常攻撃後",
+    "description": "45%で範囲攻撃を獲得。既に範囲攻撃状態なら武力が上がる。3ターン持続し最大6回累積。",
+    "applicableTroops": [
+      "弓兵"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "範囲攻撃%": [
+        26,
+        52
+      ],
+      "武力": [
+        8,
+        16
+      ]
+    },
+    "second": 146,
+    "level10Second": 147
+  },
+  {
+    "id": "t-event-034",
+    "name": "武鋒陣",
+    "kana": "ぶほうじん",
+    "rank": "S",
+    "type": "陣法",
+    "effectCategory": "強化",
+    "target": "自軍3人",
+    "activationConditions": "全員の兵種適性が異なる",
+    "description": "最初の5ターンは80%で主将を敵戦法の優先対象にし、その被害を主将の統率に応じて軽減。奇数ターンに適性の低い副将が味方1人を回復し、偶数ターンには適性の高い副将の与ダメージが累積上昇。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "軽減%": [
+        15,
+        30
+      ],
+      "回復率%": [
+        92,
+        184
+      ],
+      "与ダメージ増%": [
+        7.5,
+        15
+      ]
+    },
+    "second": 149,
+    "level10Second": 150
+  },
+  {
+    "id": "t-event-035",
+    "name": "単騎千里",
+    "kana": "たんきせんり",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "固有準備戦法の発動前",
+    "description": "武力依存の確率で2ターン洞察を得て武力が上がる。その間は通常攻撃を受けると攻撃者に反撃する。毎ターン最大1回。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "判定%": [
+        35,
+        70
+      ],
+      "武力": [
+        25,
+        50
+      ],
+      "反撃%": [
+        119,
+        238
+      ]
+    },
+    "second": 153.5,
+    "level10Second": 154.5
+  },
+  {
+    "id": "t-event-036",
+    "name": "焚輜営塁",
+    "kana": "ふんしえいるい",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "計略複数",
+    "target": "敵軍2人",
+    "activationConditions": "発動時",
+    "description": "知力依存の計略攻撃と1ターンの回復無効を敵2人に付与。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "計略%": [
+        73,
+        146
+      ]
+    },
+    "second": 156.5,
+    "level10Second": 157.5
+  },
+  {
+    "id": "t-event-037",
+    "name": "籠城自守",
+    "kana": "ろうじょうじしゅ",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "治療",
+    "target": "自軍2人",
+    "activationConditions": "発動時",
+    "description": "味方2人を知力に応じて回復し、1ターン休養を付与。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "治療率%": [
+        46,
+        92
+      ],
+      "休養%": [
+        31,
+        62
+      ]
+    },
+    "second": 160,
+    "level10Second": 160.5
+  },
+  {
+    "id": "t-event-038",
+    "name": "据水断橋",
+    "kana": "きょすいだんきょう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃複数",
+    "target": "敵軍2～3人",
+    "activationConditions": "発動後冷却1ターン",
+    "description": "2ターン敵に潰走（武力依存）と与ダメージ減少（武力差依存）を付与し、自身は離反を得る。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "潰走%": [
+        39,
+        78
+      ],
+      "与ダメージ低下%": [
+        4,
+        8
+      ],
+      "離反%": [
+        8,
+        16
+      ]
+    },
+    "second": 163,
+    "level10Second": 164.5
+  },
+  {
+    "id": "t-event-039",
+    "name": "草船借箭",
+    "kana": "そうせんしゃくせん",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "治療",
+    "target": "自軍2人",
+    "activationConditions": "発動後冷却1ターン",
+    "description": "味方2～3人の弱体を解除し、味方2人に2ターン応急を付与。被害のたびに確率で被害量の一部を回復（統率依存）。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        65,
+        65
+      ],
+      "応急確率%": [
+        35,
+        70
+      ],
+      "被害回復割合%": [
+        14,
+        28
+      ]
+    },
+    "second": 167.5,
+    "level10Second": 168
+  },
+  {
+    "id": "t-event-040",
+    "name": "玄虚深蔵",
+    "kana": "げんきょしんぞう",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "毎ターン",
+    "description": "自身を回復し、確率で1ターン被ダメージを軽減する。回復率・判定・軽減は知力依存。発動時に制御状態なら軽減の基礎値が上がる。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "回数": [
+        1,
+        3
+      ],
+      "回復率%": [
+        19.5,
+        39
+      ],
+      "判定%": [
+        17.5,
+        35
+      ],
+      "軽減%": [
+        10,
+        20
+      ],
+      "制御時基礎値%": [
+        17.5,
+        35
+      ]
+    },
+    "second": 170.5,
+    "level10Second": 171.5
+  },
+  {
+    "id": "t-event-041",
+    "name": "掣刀斫敵",
+    "kana": "せいとうしゃくてき",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃単体",
+    "target": "敵軍単体",
+    "activationConditions": "発動時",
+    "description": "対象の兵刃被ダメージを増やした後、兵刃攻撃と恐慌を付与。持続は1ターン。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        35,
+        35
+      ],
+      "兵刃被害増加%": [
+        7.5,
+        15
+      ],
+      "兵刃%": [
+        104,
+        208
+      ]
+    },
+    "second": 174,
+    "level10Second": 175
+  },
+  {
+    "id": "t-event-042",
+    "name": "志操堅固",
+    "kana": "しそうけんご",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-02・画面に読みなし）",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "target": "自軍単体",
+    "activationConditions": "自軍の通常攻撃計2回ごと",
+    "description": "速度依存の確率で味方1人を回復（武力・知力の高い方に依存）。さらに兵力最低の味方の計略被害を1ターン軽減（速度依存、重複可）。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "判定%": [
+        25,
+        50
+      ],
+      "回復率%": [
+        42.5,
+        85
+      ],
+      "計略軽減%": [
+        6,
+        12
+      ]
+    },
+    "second": 177.5,
+    "level10Second": 178.5
+  },
+  {
+    "id": "t-event-043",
+    "name": "鉄騎駆馳",
+    "kana": "てっきくち",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "デバフ",
+    "target": "敵軍3人",
+    "activationConditions": "戦闘開始後",
+    "description": "最初の2ターン敵全体を襲撃状態にする。味方のアクティブ・突撃発動時、無作為な敵1人の兵力が自軍主将より低ければ統率を3ターン下げる。累積可能。",
+    "applicableTroops": [
+      "騎兵"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "統率低下%": [
+        7.5,
+        15
+      ]
+    },
+    "second": 180.5,
+    "level10Second": 181.5
+  },
+  {
+    "id": "t-event-044",
+    "name": "裸衣血戦",
+    "kana": "らいけっせん",
+    "rank": "S",
+    "type": "パッシブ",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "戦闘開始後",
+    "description": "アクティブが発動不能になる。最初の3ターンは連撃と離反を得て、自身と敵1人の統率が40%下がる。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "連撃%": [
+        45,
+        90
+      ],
+      "離反%": [
+        5,
+        10
+      ]
+    },
+    "second": 184.5,
+    "level10Second": 185.5
+  },
+  {
+    "id": "t-event-045",
+    "name": "撃其惰帰",
+    "kana": "げききだき",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "次ターンの行動前まで",
+    "description": "最大兵力の20%を超す被害を受ければ即座に自身を回復し、1ターン計略被害を軽減（ともに統率依存）。それ以外は次の行動前に敵全体を兵刃攻撃。",
+    "applicableTroops": [
+      "盾兵"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        40,
+        40
+      ],
+      "回復率%": [
+        148,
+        296
+      ],
+      "計略軽減%": [
+        12.5,
+        25
+      ],
+      "兵刃%": [
+        77,
+        154
+      ]
+    },
+    "second": 188,
+    "level10Second": 189.5
+  },
+  {
+    "id": "t-event-046",
+    "name": "伏機即動",
+    "kana": "ふっきそくどう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "target": "自軍単体",
+    "activationConditions": "戦闘中",
+    "description": "自身の知力・統率が上がり先攻を得るが、ダメージを与えられない。毎ターン確率で味方1～2人に1ターン回避を付与。判定と回避は知力依存。",
+    "applicableTroops": [
+      "盾兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "知力統率%": [
+        10,
+        20
+      ],
+      "判定%": [
+        17.5,
+        35
+      ],
+      "回避%": [
+        10,
+        20
+      ]
+    },
+    "second": 192.5,
+    "level10Second": 194
+  },
+  {
+    "id": "t-event-047",
+    "name": "非攻制勝",
+    "kana": "ひこうせいしょう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "target": "自軍単体",
+    "activationConditions": "3ターン目以降",
+    "description": "自軍の最高武力者が兵刃ダメージを与えるたび、与えた量と攻撃者の武力に応じて兵力最低の味方を回復。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "回復割合%": [
+        10,
+        20
+      ]
+    },
+    "second": 196.5,
+    "level10Second": 197
+  },
+  {
+    "id": "t-event-048",
+    "name": "解煩兵",
+    "kana": "かいはんへい",
+    "rank": "S",
+    "type": "兵種",
+    "effectCategory": "強化",
+    "target": "自軍3人",
+    "activationConditions": "槍兵を転換",
+    "description": "味方全員の速度を上げ、最速の武将の通常攻撃後に30%で敵1人に攻撃（速度の40%分を加算、韓当統率時は倍率上昇）。不発なら味方1人を回復。攻撃・回復は武力と知力の高い方に依存。",
+    "applicableTroops": [
+      "槍兵"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "速度": [
+        18,
+        36
+      ],
+      "ダメージ%": [
+        18,
+        36
+      ],
+      "治療率%": [
+        36,
+        72
+      ],
+      "韓当時ダメージ%": [
+        36,
+        72
+      ]
+    },
+    "second": 199.5,
+    "level10Second": 200.5
+  },
+  {
+    "id": "t-event-049",
+    "name": "衆志成城",
+    "kana": "しゅうしせいじょう",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "治療",
+    "target": "自軍単体",
+    "activationConditions": "毎ターン",
+    "description": "自軍の知力合計に応じた確率で、兵力最低の味方を回復し、無作為な敵1人を計略攻撃。両効果は知力依存。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "判定%": [
+        18,
+        36
+      ],
+      "回復率%": [
+        48,
+        96
+      ],
+      "計略%": [
+        48,
+        96
+      ]
+    },
+    "second": 204.5,
+    "level10Second": 205
+  },
+  {
+    "id": "t-event-050",
+    "name": "水路断截",
+    "kana": "すいろだんせつ",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "兵刃複数",
+    "target": "敵軍2～3人",
+    "activationConditions": "準備1ターン",
+    "description": "敵2～3人に兵刃攻撃を1回行い、1ターン回復無効を付与。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        50,
+        50
+      ],
+      "兵刃%": [
+        81,
+        162
+      ]
+    },
+    "second": 207.5,
+    "level10Second": 208
+  },
+  {
+    "id": "t-event-051",
+    "name": "戦況見極",
+    "kana": "せんきょうみきわめ",
+    "rank": "S",
+    "type": "指揮",
+    "effectCategory": "強化",
+    "target": "自軍3人",
+    "activationConditions": "戦闘開始後",
+    "description": "初ターンは敵味方全体の与ダメージ低下（知力依存）。2ターン目以降は毎ターン魅力依存の確率で味方全体の与ダメージを増加（最高属性依存）。戦闘終了まで累積する。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        100,
+        100
+      ],
+      "与ダメージ低下%": [
+        25,
+        45
+      ],
+      "判定%": [
+        25,
+        45
+      ],
+      "与ダメージ増加%": [
+        3,
+        6
+      ]
+    },
+    "second": 210.5,
+    "level10Second": 211.5
+  },
+  {
+    "id": "t-event-052",
+    "name": "臨鋒決闘",
+    "kana": "りんほうけっとう",
+    "rank": "S",
+    "type": "アクティブ",
+    "effectCategory": "強化",
+    "target": "自身",
+    "activationConditions": "発動時",
+    "description": "自身が1ターン連撃と耐性封印を得る。",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "endpoints": {
+      "activationRatePercent": [
+        30,
+        55
+      ]
+    },
+    "second": 214,
+    "level10Second": 215
+  }
+]

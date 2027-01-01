@@ -8,7 +8,7 @@ test('既登録193件の読み維持と補完157件の区別',()=>{
  const old=read('./original-kana');
  assert.equal(Object.keys(old).length,193);
  for(const [id,kana] of Object.entries(old))assert.equal(ts.find(t=>t.id===id)?.kana,kana);
- assert.equal(ts.filter(t=>['editorial','review','user-confirmed'].includes(t.kanaStatus)).length,157);
+ assert.equal(ts.filter(t=>t.acquisition!=='event'&&['editorial','review','user-confirmed'].includes(t.kanaStatus)).length,157);
  for(const kana of [undefined,null,'','カナ','漢字']){
   const bad=[{...ts[0],kana},...ts.slice(1)];
   assert.ok(validateData(gs,bad,sources).some(e=>e.startsWith('戦法読み不正')));
@@ -35,6 +35,6 @@ test('2027-01-02 読み修正5件と確認済みの検索',()=>{
   assert.ok(searchTactics(ts,kana).includes(t));
  }
  assert.equal(ts.filter(t=>t.kanaStatus==='user-confirmed').length,29);
- assert.equal(ts.filter(t=>t.kanaStatus==='editorial').length,128);
+ assert.equal(ts.filter(t=>t.acquisition!=='event'&&t.kanaStatus==='editorial').length,128);
  assert.deepEqual(read('../data/tactics-audit').kanaReview,[]);
 });

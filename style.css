@@ -24,3 +24,5 @@ html[data-theme=dark] #level-error{color:#ffb8aa}
 html[data-theme=dark] .radar text{fill:#d0dce3}
 html[data-theme=dark] .radar :is(line,polygon[fill=none]){stroke:#647984}
 @media(prefers-color-scheme:dark){html:not([data-theme]){color-scheme:dark}html:not([data-theme]) body{background:#101a20;color:#e5edf1}}
+
+nav{flex-wrap:wrap}#event-results{display:grid;gap:.65rem;margin-top:1rem}#event-results summary{cursor:pointer;font-weight:700;line-height:1.8}#events label{display:inline-grid;max-width:100%;margin-right:.6rem}#events input{min-width:0;width:100%}#event-results details{min-width:0;overflow-wrap:anywhere}

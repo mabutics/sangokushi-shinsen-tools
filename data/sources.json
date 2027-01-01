@@ -807,5 +807,13 @@
     "title": "ユーザー確認・無双8人と40Y呂布の固有戦法品質",
     "checkedOn": "2027-01-01",
     "url": null
+  },
+  {
+    "id": "jp-events-20270102",
+    "title": "日本版・事件戦法詳細（提供動画）",
+    "kind": "private-game",
+    "url": null,
+    "checkedOn": "2027-01-02",
+    "scope": "事件戦法のLv.1・10。交換条件・登場時期は未確認。"
   }
 ]

@@ -66,17 +66,23 @@ applyLowDetails(merged,JSON.parse(await readFile(new URL('bulk/han-low.json',roo
   {id:'jp-han-low-20270101',faction:'漢',checkedOn:'2027-01-01'});
 const sourceId='jp-inherited-low-20270101';
 merged.sources.push({id:sourceId,checkedOn:'2027-01-01',title:'日本版名鑑・継承戦法詳細画面',kind:'private-game',url:null,scope:'星4以下の継承10種・Lv.1のみ'});
-for(const {general,level1,...fields} of JSON.parse(await readFile(new URL('bulk/inherited-low.json',root),'utf8'))){
+const maximumId='jp-inherited-low-max-20270101';
+merged.sources.push({id:maximumId,checkedOn:'2027-01-01',title:'日本版名鑑・継承戦法最大レベル表示',kind:'private-game',url:null,scope:'星4以下の継承10種・Lv.10'});
+for(const {general,level1,level10,...fields} of JSON.parse(await readFile(new URL('bulk/inherited-low.json',root),'utf8'))){
   const g=merged.generals.find(g=>g.name===general&&g.rarity<5);
   const t=merged.tactics.find(t=>t.id===g?.inheritedTacticId);
   if(!t||t.name!==fields.name||t.description||t.levelEffects||t.activationRate!=null||
     Object.entries(fields).some(([k,v])=>t[k]!=null&&t[k]!==v))throw Error('継承戦法の照合失敗 '+general);
   if(!Object.values(level1).every(Number.isFinite)||!(level1.activationRatePercent>0&&level1.activationRatePercent<=100))throw Error('数値異常 '+general);
-  const endpoints=Object.fromEntries(Object.entries(level1).map(([key,n])=>[key,[n,null]]));
+  if(Object.keys(level10).length!==Object.keys(level1).length||
+    !Object.keys(level1).every(k=>Number.isFinite(level10[k])&&level10[k]>=0)||
+    !(level10.activationRatePercent>0&&level10.activationRatePercent<=100))throw Error('最大値異常 '+general);
+  const endpoints=Object.fromEntries(Object.entries(level1).map(([key,n])=>[key,[n,level10[key]]]));
+  t.activationRate=level10.activationRatePercent/100;
   Object.assign(t,fields,{checkedOn:'2027-01-01',levelEffects:{endpoints,intermediateLevels:null},
-    detailCapture:{generalId:g.id,sourceId,level:1,maximum:null,pending:'Lv.10'},
-    verification:'日本版名鑑・継承戦法詳細（2027-01-01）Lv.1確認済み、Lv.10未確認'});
-  t.sources.push(sourceId);
+    detailCapture:{generalId:g.id,sourceId,level:1,maximum:{sourceId:maximumId,level:10}},
+    verification:'日本版名鑑・継承戦法詳細（2027-01-01）Lv.1・Lv.10確認済み'});
+  t.sources.push(sourceId,maximumId);
 }
 for(const t of merged.tactics)if(t.levelEffects)t.levelEffects.interpolation='linear';
 audit.described=merged.tactics.filter(t=>t.description).length;
@@ -84,7 +90,7 @@ audit.reviewedDetails=merged.tactics.filter(t=>t.detailCapture?.review).map(t=>(
 audit.partialDetails=merged.tactics.filter(t=>t.detailCapture?.pending).map(t=>({name:t.name,...t.detailCapture}));
 await writeFile(new URL('tactics-audit.json',root),JSON.stringify(audit,null,2)+'\n');
 generals.splice(0,generals.length,...merged.generals);tactics.splice(0,tactics.length,...merged.tactics);sources.splice(0,sources.length,...merged.sources);candidates.splice(0,candidates.length,...merged.roster);
-meta.checkedOn=snapshots.at(-1).checkedOn;meta.version='1.12.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
+meta.checkedOn=snapshots.at(-1).checkedOn;meta.version='1.13.0';meta.schemaVersion='1.1.0';meta.portraitPolicy='hold';meta.coverageMetrics=merged.coverage;
 meta.formula.status+=' 初期値または成長値が欠損する能力は、Lv.50に限り資料掲載値を表示する。他Lvへの逆算・補間は行わない。';
 await writeFile(new URL('coverage.json',root),JSON.stringify(merged.coverage,null,2)+'\n');
 await writeFile(new URL('conflicts.json',root),JSON.stringify(merged.conflicts,null,2)+'\n');

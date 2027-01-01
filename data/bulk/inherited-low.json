@@ -12,6 +12,10 @@
     "level1": {
       "activationRatePercent": 25,
       "durationTurns": 2
+    },
+    "level10": {
+      "activationRatePercent": 40,
+      "durationTurns": 2
     }
   },
   {
@@ -30,6 +34,13 @@
       "計略ダメージ率%": 85,
       "計略被ダメージ増加%": 9,
       "durationTurns": 2
+    },
+    "level10": {
+      "activationRatePercent": 50,
+      "友軍を対象にする確率%": 5,
+      "計略ダメージ率%": 170,
+      "計略被ダメージ増加%": 18,
+      "durationTurns": 2
     }
   },
   {
@@ -46,6 +57,11 @@
       "activationRatePercent": 30,
       "知力上昇": 14,
       "durationTurns": 3
+    },
+    "level10": {
+      "activationRatePercent": 45,
+      "知力上昇": 28,
+      "durationTurns": 3
     }
   },
   {
@@ -61,6 +77,10 @@
     "level1": {
       "activationRatePercent": 100,
       "各能力上昇": 18
+    },
+    "level10": {
+      "activationRatePercent": 100,
+      "各能力上昇": 36
     }
   },
   {
@@ -76,6 +96,11 @@
     "level1": {
       "activationRatePercent": 30,
       "各能力上昇": 12,
+      "durationTurns": 2
+    },
+    "level10": {
+      "activationRatePercent": 45,
+      "各能力上昇": 24,
       "durationTurns": 2
     }
   },
@@ -94,6 +119,12 @@
       "計略ダメージ率%": 87.5,
       "速度低下": 15,
       "durationTurns": 2
+    },
+    "level10": {
+      "activationRatePercent": 40,
+      "計略ダメージ率%": 175,
+      "速度低下": 30,
+      "durationTurns": 2
     }
   },
   {
@@ -108,6 +139,10 @@
     "description": "自身に連撃を付与する。",
     "level1": {
       "activationRatePercent": 25,
+      "durationTurns": 1
+    },
+    "level10": {
+      "activationRatePercent": 45,
       "durationTurns": 1
     }
   },
@@ -126,6 +161,12 @@
       "計略ダメージ率%": 52.5,
       "砂嵐ダメージ率%": 60,
       "砂嵐持続ターン数": 1
+    },
+    "level10": {
+      "activationRatePercent": 45,
+      "計略ダメージ率%": 105,
+      "砂嵐ダメージ率%": 120,
+      "砂嵐持続ターン数": 1
     }
   },
   {
@@ -143,6 +184,12 @@
       "与計略ダメージ増加%": 12.5,
       "強化持続ターン数": 1,
       "計略ダメージ率%": 105
+    },
+    "level10": {
+      "activationRatePercent": 40,
+      "与計略ダメージ増加%": 25,
+      "強化持続ターン数": 1,
+      "計略ダメージ率%": 210
     }
   },
   {
@@ -157,6 +204,10 @@
     "description": "敵2人に砕心か封印を付与する。持続は1〜2ターン。",
     "level1": {
       "activationRatePercent": 20,
+      "2ターン持続する確率%": 30
+    },
+    "level10": {
+      "activationRatePercent": 35,
       "2ターン持続する確率%": 30
     }
   }

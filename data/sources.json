@@ -697,5 +697,13 @@
     "kind": "private-game",
     "url": null,
     "scope": "星4以下の継承10種・Lv.1のみ"
+  },
+  {
+    "id": "jp-inherited-low-max-20270101",
+    "checkedOn": "2027-01-01",
+    "title": "日本版名鑑・継承戦法最大レベル表示",
+    "kind": "private-game",
+    "url": null,
+    "scope": "星4以下の継承10種・Lv.10"
   }
 ]

@@ -37,6 +37,6 @@ test('再収録の出典・主将分岐・通常攻撃・偶数ターン',()=>{
  assert.deepEqual(get('経天緯地')['主将時心攻%'],[10,20]);
  assert.deepEqual(get('弱能制強')['計略率%'],[53,106]);
  assert.deepEqual(get('垂心万物')['回復率%'],[43,86]);
- assert.deepEqual(read('tactics-audit').partialDetails.map(t=>t.name).sort(),read('bulk/inherited-low').map(t=>t.name).sort());
+ assert.deepEqual(read('tactics-audit').partialDetails.map(t=>t.name).sort(),[]);
 });
 

@@ -8,6 +8,7 @@ export function replay(db,journal){
   assert.deepEqual(snapshot(generals,tactics,sources,conflicts),read('../tests/baseline'),'1.25.0 原本または計算結果が変化');
   const history=[];
   for(const revision of journal){
+    assert(revision.id&&revision.changes.length>0);
     assert(!history.some(h=>h.revision===revision.id));
     const source=revision.source;
     assert(!sources.some(s=>s.id===source.id));
@@ -18,6 +19,10 @@ export function replay(db,journal){
         effectiveOn:revision.effectiveOn,region:revision.region,reason:revision.reason,...change,before});
     }
   }
+  Object.assign(db.coverage,{registered:generals.length,knownRoster:db.roster.length,
+    playerUsable:generals.filter(g=>g.playerUsable===true).length,
+    inherentLinked:generals.filter(g=>g.inherentTacticId).length,
+    inheritedLinked:generals.filter(g=>g.inheritedTacticId).length});
   return {history,checksum:digest(history)};
 }
 const writable={
@@ -29,6 +34,20 @@ export function applyChange(db,revision,change){
   const {collection,id,field,from,to}=change;
   assert(region==='JP'&&reason?.trim()&&/^\d{4}-\d{2}-\d{2}$/.test(source.checkedOn));
   assert(effectiveOn===null||(/^\d{4}-\d{2}-\d{2}$/.test(effectiveOn)&&effectiveOn<=source.checkedOn),'予告は適用不可');
+  if(change.operation==='add'){
+    assert(['generals','tactics'].includes(collection)&&from===null&&id===to.id);
+    assert(/^[gt]-[a-z0-9-]+$/.test(id)&&id.startsWith(collection==='generals'?'g-':'t-'));
+    assert(![...db.generals,...db.tactics].some(x=>x.id===id),'既存IDの再利用');
+    assert(!db[collection].some(x=>x.name===to.name),'既存名との重複');
+    assert(source.kind==='official'&&effectiveOn||['game-screen','user-confirmed'].includes(status),'新規追加の根拠不足');
+    assert(to.sources.includes(source.id)&&to.checkedOn===source.checkedOn);
+    db[collection].push(structuredClone(to));
+    if(collection==='generals'){
+      db.roster.push({id:'r-'+id,name:to.name,rarity:to.rarity,source:source.id,checkedOn:source.checkedOn,playerUsable:to.playerUsable});
+    }
+    return null;
+  }
+  assert(!change.operation||change.operation==='update');
   assert(writable[collection]?.includes(field)&&to!=null&&to!=='','削除・ID変更・未知項目は保留');
   const row=db[collection].find(x=>x.id===id);
   assert(row&&db.sources.some(s=>s.id===source.id));
@@ -50,7 +69,12 @@ export function applyChange(db,revision,change){
   if(field==='levelEffects')for(const [key,p] of Object.entries(from?.endpoints??{})){
     assert(p.every((v,i)=>v==null||Number.isFinite(to.endpoints?.[key]?.[i])),'効果欠落');
   }
-  row[field]=to;
+  if(field==='name'&&collection==='generals'){
+    const item=db.roster.find(x=>x.name===from&&x.rarity===row.rarity);
+    assert(item);
+    item.name=to;
+  }
+  row[field]=structuredClone(to);
   if(!row.sources.includes(source.id))row.sources.push(source.id);
   row.checkedOn=source.checkedOn;
   if(collection==='generals'){

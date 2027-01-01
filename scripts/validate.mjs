@@ -14,6 +14,20 @@ const checked=decisions({generals,sources,conflicts});
 if(checked.some((c,i)=>c.resolution!==conflicts[i].resolution||c.reason!==conflicts[i].reason)||
    coverage.pending!==checked.filter(c=>c.resolution==='pending').length||
    coverage.pending+coverage.resolved!==conflicts.length)errors.push('資料差の集計・採用根拠不整合');
+const allIds=new Set([...generals,...tactics].map(x=>x.id));
+const eventIds=new Set(tactics.filter(t=>t.acquisition==='event').map(t=>t.id));
+const linked=new Set();
+for(const g of generals){
+ if(!['none','linked','unknown'].includes(g.inheritanceStatus)||(g.inheritanceStatus==='linked')!==(g.inheritedTacticId!=null))errors.push('継承状態不整合 '+g.id);
+ for(const id of [g.inherentTacticId,g.inheritedTacticId].filter(Boolean)){
+   linked.add(id);
+   if(eventIds.has(id))errors.push('事件戦法を武将に直接紐付け '+id);
+ }
+}
+for(const t of tactics)if(!linked.has(t.id)&&!eventIds.has(t.id))errors.push('取得関係なし '+t.id);
+for(const h of (await read('history')).history){
+ if(!allIds.has(h.id)||!sources.some(s=>s.id===h.sourceId))errors.push('履歴参照不正 '+h.id);
+}
 const portraits=await read('portraits');
 for(const g of generals){const p=portraits[g.id];if(!p||p.generalId!==g.id)errors.push(`画像参照不正: ${g.id}`);else if(p.path!==null&&(!approvedPortrait(p)||meta.portraitPolicy==='hold'))errors.push(`画像登録の許諾・保留条件違反: ${g.id}`);}
 for(const id of Object.keys(portraits))if(!generals.some(g=>g.id===id))errors.push(`画像の武将参照不正: ${id}`);

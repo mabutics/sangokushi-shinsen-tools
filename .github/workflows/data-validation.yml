@@ -21,9 +21,13 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - if: github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000'
+        run: node scripts/check-revisions.mjs "${{ github.event.before }}"
       - run: node scripts/build-data.mjs
       - run: node scripts/validate.mjs
       - run: node --test

@@ -22,7 +22,11 @@ function matches(g,q){
  }
  return terms.some(t=>t.includes(q));
 }
-export function filterGenerals(generals,{q='',faction='',rarity='',troop='',grade=''}={}){const n=normalize(q);return generals.filter(g=>g.playerUsable!==false&&matches(g,n)&&(!faction||g.faction===faction)&&(!rarity||g.rarity===Number(rarity))&&(!troop||!grade||g.aptitudes[troop]===grade));}
+export function searchTactics(tactics,q){
+ const n=normalize(q);
+ return n?tactics.filter(t=>normalize(t.name).includes(n)||normalize(t.kana).includes(n)):[];
+}
+export function filterGenerals(generals,{q='',faction='',rarity='',troop='',grade=''}={},tactics=[]){const n=normalize(q);const ids=new Set(searchTactics(tactics,n).map(t=>t.id));return generals.filter(g=>g.playerUsable!==false&&(matches(g,n)||ids.has(g.inherentTacticId)||ids.has(g.inheritedTacticId))&&(!faction||g.faction===faction)&&(!rarity||g.rarity===Number(rarity))&&(!troop||!grade||g.aptitudes[troop]===grade));}
 // 標準競技順位。1,1,3。表示小数2桁の同値は同順位。
 export function ranking(generals,key,level,mode='ability'){checkLevel(level);return generals.filter(g=>g.playerUsable===true).map(g=>({general:g,value:value(g,key,level,mode)})).filter(r=>r.value!==null&&Number.isFinite(r.value)).sort((a,b)=>b.value-a.value||a.general.id.localeCompare(b.general.id)).map((r,i,rows)=>({...r,rank:rows.findIndex(p=>Math.round(p.value*100)===Math.round(r.value*100))+1}));}
 export function validateData(generals,tactics,sources){
@@ -40,6 +44,7 @@ export function validateData(generals,tactics,sources){
   for(const s of sources){add((['private-game','provided-reference'].includes(s.kind)&&s.url===null)||/^https:\/\//.test(s.url),`出典URL不正: ${s.id}`);}
   for(const row of [...generals,...tactics]){add(typeof row.id==='string'&&row.id.length>0&&!ids.has(row.id),`ID重複/不正: ${row.id}`);ids.add(row.id);add(typeof row.name==='string'&&row.name.length>0,`名前欠損: ${row.id}`);add((typeof row.playerUsable==='boolean'||row.playerUsable===null),`使用可否不正: ${row.id}`);add(/^\d{4}-\d{2}-\d{2}$/.test(row.checkedOn),`確認日欠損: ${row.id}`);add(Array.isArray(row.sources)&&row.sources.length>0&&row.sources.every(s=>sids.has(s)),`出典参照不正: ${row.id}`);}
   for(const g of generals){add(g.faction===null||['魏','蜀','呉','群','漢'].includes(g.faction),'勢力不正: '+g.id);for(const key of Object.keys(STATS)){add(nullableNumber(g.base?.[key],0,300),`初期値不正: ${g.id}/${key}`);add(nullableNumber(g.growth?.[key],0,10),`成長値不正: ${g.id}/${key}`);}for(const key of Object.keys(TROOPS))add(g.aptitudes?.[key]===null||['S','A','B','C'].includes(g.aptitudes?.[key]),`適性不正: ${g.id}/${key}`);add(g.inherentTacticId===null||tids.has(g.inherentTacticId),`固有戦法参照不正: ${g.id}`);add(g.inheritedTacticId===null||tids.has(g.inheritedTacticId),`継承戦法参照不正: ${g.id}`);add(nullableNumber(g.cost,1,10),`コスト不正: ${g.id}`);add(nullableNumber(g.rarity,1,5)&&Number.isInteger(g.rarity),`レアリティ不正: ${g.id}`);}
+  for(const t of tactics)add(typeof t.kana==="string"&&/^[ぁ-んー]+$/.test(t.kana),"戦法読み不正: "+t.name);
   for(const t of tactics)add(nullableNumber(t.activationRate,0,1),`発動率不正: ${t.id}`);
   return errors;
 }

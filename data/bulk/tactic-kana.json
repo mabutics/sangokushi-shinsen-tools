@@ -1,0 +1,787 @@
+[
+  {
+    "name": "乱世の奸雄",
+    "kana": "らんせのかんゆう",
+    "review": false
+  },
+  {
+    "name": "黄巾平定",
+    "kana": "こうきんへいてい",
+    "review": false
+  },
+  {
+    "name": "疾風二連",
+    "kana": "しっぷうにれん",
+    "review": false
+  },
+  {
+    "name": "遼来遼来",
+    "kana": "りょうらいりょうらい",
+    "review": false
+  },
+  {
+    "name": "鷹視狼顧",
+    "kana": "ようしろうこ",
+    "review": false
+  },
+  {
+    "name": "神機莫測",
+    "kana": "しんきばくそく",
+    "review": true
+  },
+  {
+    "name": "壮胆",
+    "kana": "そうたん",
+    "review": false
+  },
+  {
+    "name": "初級鼓舞",
+    "kana": "しょきゅうこぶ",
+    "review": false
+  },
+  {
+    "name": "初級応急",
+    "kana": "しょきゅうおうきゅう",
+    "review": false
+  },
+  {
+    "name": "初級撹乱",
+    "kana": "しょきゅうかくらん",
+    "review": false
+  },
+  {
+    "name": "機転先決",
+    "kana": "きてんせんけつ",
+    "review": false
+  },
+  {
+    "name": "先鋒共闘",
+    "kana": "せんぽうきょうとう",
+    "review": false
+  },
+  {
+    "name": "献身守護",
+    "kana": "けんしんしゅご",
+    "review": false
+  },
+  {
+    "name": "虎侯",
+    "kana": "ここう",
+    "review": false
+  },
+  {
+    "name": "淵然難測",
+    "kana": "えんぜんなんそく",
+    "review": true
+  },
+  {
+    "name": "計定謀決",
+    "kana": "けいていぼうけつ",
+    "review": false
+  },
+  {
+    "name": "死戦不退",
+    "kana": "しせんふたい",
+    "review": false
+  },
+  {
+    "name": "経天緯地",
+    "kana": "けいてんいち",
+    "review": false
+  },
+  {
+    "name": "妙技巧匠",
+    "kana": "みょうぎこうしょう",
+    "review": false
+  },
+  {
+    "name": "弱能制強",
+    "kana": "じゃくのうせいきょう",
+    "review": true
+  },
+  {
+    "name": "清流雅望",
+    "kana": "せいりゅうがぼう",
+    "review": false
+  },
+  {
+    "name": "七歩成詩",
+    "kana": "しちほせいし",
+    "review": false
+  },
+  {
+    "name": "虎痴",
+    "kana": "こち",
+    "review": false
+  },
+  {
+    "name": "湯池鉄城",
+    "kana": "とうちてつじょう",
+    "review": false
+  },
+  {
+    "name": "金城湯池",
+    "kana": "きんじょうとうち",
+    "review": false
+  },
+  {
+    "name": "花容月貌",
+    "kana": "かようげつぼう",
+    "review": false
+  },
+  {
+    "name": "十面埋伏",
+    "kana": "じゅうめんまいふく",
+    "review": false
+  },
+  {
+    "name": "王佐之才",
+    "kana": "おうさのさい",
+    "review": false
+  },
+  {
+    "name": "十二奇策",
+    "kana": "じゅうにきさく",
+    "review": false
+  },
+  {
+    "name": "古の悪来",
+    "kana": "いにしえのあくらい",
+    "review": false
+  },
+  {
+    "name": "長駆直入",
+    "kana": "ちょうくちょくにゅう",
+    "review": false
+  },
+  {
+    "name": "剛毅不屈",
+    "kana": "ごうきふくつ",
+    "review": false
+  },
+  {
+    "name": "精練策数",
+    "kana": "せいれんさくすう",
+    "review": true
+  },
+  {
+    "name": "鎮扼防拒",
+    "kana": "ちんやくぼうきょ",
+    "review": true
+  },
+  {
+    "name": "四境震駭",
+    "kana": "しきょうしんがい",
+    "review": false
+  },
+  {
+    "name": "垂心万物",
+    "kana": "すいしんばんぶつ",
+    "review": false
+  },
+  {
+    "name": "確乎不抜",
+    "kana": "かっこふばつ",
+    "review": false
+  },
+  {
+    "name": "臨戦先駆",
+    "kana": "りんせんせんく",
+    "review": false
+  },
+  {
+    "name": "暗渡陳倉",
+    "kana": "あんとちんそう",
+    "review": false
+  },
+  {
+    "name": "掲棺決戦",
+    "kana": "けいかんけっせん",
+    "review": false
+  },
+  {
+    "name": "十勝十敗",
+    "kana": "じっしょうじっぱい",
+    "review": true
+  },
+  {
+    "name": "戮力上国",
+    "kana": "りくりょくじょうこく",
+    "review": false
+  },
+  {
+    "name": "機知頓才",
+    "kana": "きちとんさい",
+    "review": false
+  },
+  {
+    "name": "料事如神",
+    "kana": "りょうじじょしん",
+    "review": true
+  },
+  {
+    "name": "機略縦横",
+    "kana": "きりゃくじゅうおう",
+    "review": false
+  },
+  {
+    "name": "随機応変",
+    "kana": "ずいきおうへん",
+    "review": false
+  },
+  {
+    "name": "取磨寸鉄",
+    "kana": "しゅますんてつ",
+    "review": true
+  },
+  {
+    "name": "廬江上甲",
+    "kana": "ろこうじょうこう",
+    "review": false
+  },
+  {
+    "name": "千里馳援",
+    "kana": "せんりちえん",
+    "review": false
+  },
+  {
+    "name": "左右開弓",
+    "kana": "さゆうかいきゅう",
+    "review": false
+  },
+  {
+    "name": "細致入微",
+    "kana": "さいちにゅうび",
+    "review": false
+  },
+  {
+    "name": "驍健神脚",
+    "kana": "ぎょうけんしんきゃく",
+    "review": true
+  },
+  {
+    "name": "腹背受敵",
+    "kana": "ふくはいじゅてき",
+    "review": false
+  },
+  {
+    "name": "威武堂々",
+    "kana": "いぶどうどう",
+    "review": false
+  },
+  {
+    "name": "暗中飛躍",
+    "kana": "あんちゅうひやく",
+    "review": false
+  },
+  {
+    "name": "手起刀落",
+    "kana": "しゅきとうらく",
+    "review": false
+  },
+  {
+    "name": "挫志怒襲",
+    "kana": "ざしどしゅう",
+    "review": false
+  },
+  {
+    "name": "驍勇善戦",
+    "kana": "ぎょうゆうぜんせん",
+    "review": true
+  },
+  {
+    "name": "頑鉄生輝",
+    "kana": "がんてつせいき",
+    "review": false
+  },
+  {
+    "name": "虎豹上将",
+    "kana": "こひょうじょうしょう",
+    "review": false
+  },
+  {
+    "name": "矢志不移",
+    "kana": "ししふい",
+    "review": false
+  },
+  {
+    "name": "騎虎之勢",
+    "kana": "きこのいきおい",
+    "review": true
+  },
+  {
+    "name": "奮突",
+    "kana": "ふんとつ",
+    "review": false
+  },
+  {
+    "name": "着眼大局",
+    "kana": "ちゃくがんたいきょく",
+    "review": false
+  },
+  {
+    "name": "妙書銘石",
+    "kana": "みょうしょめいせき",
+    "review": false
+  },
+  {
+    "name": "才器過人",
+    "kana": "さいきかじん",
+    "review": false
+  },
+  {
+    "name": "詐降",
+    "kana": "さこう",
+    "review": false
+  },
+  {
+    "name": "自癒",
+    "kana": "じゆ",
+    "review": false
+  },
+  {
+    "name": "天降火雨",
+    "kana": "てんこうかう",
+    "review": false
+  },
+  {
+    "name": "短兵相見",
+    "kana": "たんぺいそうけん",
+    "review": true
+  },
+  {
+    "name": "枯木逢春",
+    "kana": "こぼくほうしゅん",
+    "review": false
+  },
+  {
+    "name": "明察秋毫",
+    "kana": "めいさつしゅうごう",
+    "review": false
+  },
+  {
+    "name": "不辱使命",
+    "kana": "ふじょくしめい",
+    "review": true
+  },
+  {
+    "name": "専横略奪",
+    "kana": "せんおうりゃくだつ",
+    "review": false
+  },
+  {
+    "name": "養馬有道",
+    "kana": "ようばゆうどう",
+    "review": false
+  },
+  {
+    "name": "暗蔵玄機",
+    "kana": "あんぞうげんき",
+    "review": false
+  },
+  {
+    "name": "勇壮飛燕",
+    "kana": "ゆうそうひえん",
+    "review": false
+  },
+  {
+    "name": "神上使",
+    "kana": "しんじょうし",
+    "review": true
+  },
+  {
+    "name": "暴政劫掠",
+    "kana": "ぼうせいごうりゃく",
+    "review": false
+  },
+  {
+    "name": "座守孤城",
+    "kana": "ざしゅこじょう",
+    "review": false
+  },
+  {
+    "name": "一挙殲滅",
+    "kana": "いっきょせんめつ",
+    "review": false
+  },
+  {
+    "name": "相馬眼",
+    "kana": "そうばがん",
+    "review": false
+  },
+  {
+    "name": "定軍安民",
+    "kana": "ていぐんあんみん",
+    "review": false
+  },
+  {
+    "name": "烏巣遺恨",
+    "kana": "うそういこん",
+    "review": false
+  },
+  {
+    "name": "識主先知",
+    "kana": "しきしゅせんち",
+    "review": false
+  },
+  {
+    "name": "謙譲",
+    "kana": "けんじょう",
+    "review": false
+  },
+  {
+    "name": "後発制人",
+    "kana": "こうはつせいじん",
+    "review": false
+  },
+  {
+    "name": "落鳳",
+    "kana": "らくほう",
+    "review": false
+  },
+  {
+    "name": "五穀豊穣",
+    "kana": "ごこくほうじょう",
+    "review": false
+  },
+  {
+    "name": "豊作日和",
+    "kana": "ほうさくびより",
+    "review": false
+  },
+  {
+    "name": "唇槍舌戦",
+    "kana": "しんそうぜっせん",
+    "review": false
+  },
+  {
+    "name": "避実撃虚",
+    "kana": "ひじつげききょ",
+    "review": false
+  },
+  {
+    "name": "御敵屏障",
+    "kana": "ぎょてきへいしょう",
+    "review": true
+  },
+  {
+    "name": "白眉",
+    "kana": "はくび",
+    "review": false
+  },
+  {
+    "name": "射石飲羽",
+    "kana": "しゃせきいんう",
+    "review": true
+  },
+  {
+    "name": "枝葉扶蘇",
+    "kana": "しようふそ",
+    "review": false
+  },
+  {
+    "name": "有備無患",
+    "kana": "ゆうびむかん",
+    "review": false
+  },
+  {
+    "name": "偽城計",
+    "kana": "ぎじょうけい",
+    "review": false
+  },
+  {
+    "name": "進言",
+    "kana": "しんげん",
+    "review": false
+  },
+  {
+    "name": "天下大吉",
+    "kana": "てんかだいきち",
+    "review": false
+  },
+  {
+    "name": "飲恨遺仇",
+    "kana": "いんこんいきゅう",
+    "review": false
+  },
+  {
+    "name": "恩徳衆心",
+    "kana": "おんとくしゅうしん",
+    "review": false
+  },
+  {
+    "name": "守正出鋒",
+    "kana": "しゅせいしゅっぽう",
+    "review": true
+  },
+  {
+    "name": "長者之風",
+    "kana": "ちょうじゃのふう",
+    "review": false
+  },
+  {
+    "name": "妖術",
+    "kana": "ようじゅつ",
+    "review": false
+  },
+  {
+    "name": "閉境自安",
+    "kana": "へいきょうじあん",
+    "review": false
+  },
+  {
+    "name": "争分奪秒",
+    "kana": "そうふんだつびょう",
+    "review": false
+  },
+  {
+    "name": "重撃",
+    "kana": "じゅうげき",
+    "review": false
+  },
+  {
+    "name": "挑発",
+    "kana": "ちょうはつ",
+    "review": false
+  },
+  {
+    "name": "両断",
+    "kana": "りょうだん",
+    "review": false
+  },
+  {
+    "name": "談心",
+    "kana": "だんしん",
+    "review": false
+  },
+  {
+    "name": "刺傷",
+    "kana": "ししょう",
+    "review": false
+  },
+  {
+    "name": "護衛",
+    "kana": "ごえい",
+    "review": false
+  },
+  {
+    "name": "毒気",
+    "kana": "どっき",
+    "review": true
+  },
+  {
+    "name": "践踏",
+    "kana": "せんとう",
+    "review": false
+  },
+  {
+    "name": "救援",
+    "kana": "きゅうえん",
+    "review": false
+  },
+  {
+    "name": "制圧",
+    "kana": "せいあつ",
+    "review": false
+  },
+  {
+    "name": "破甲",
+    "kana": "はこう",
+    "review": false
+  },
+  {
+    "name": "簡政",
+    "kana": "かんせい",
+    "review": false
+  },
+  {
+    "name": "巧匠",
+    "kana": "こうしょう",
+    "review": false
+  },
+  {
+    "name": "伐採",
+    "kana": "ばっさい",
+    "review": false
+  },
+  {
+    "name": "急調馬",
+    "kana": "きゅうちょうば",
+    "review": true
+  },
+  {
+    "name": "天運",
+    "kana": "てんうん",
+    "review": false
+  },
+  {
+    "name": "採掘",
+    "kana": "さいくつ",
+    "review": false
+  },
+  {
+    "name": "博聞",
+    "kana": "はくぶん",
+    "review": false
+  },
+  {
+    "name": "鋳匠",
+    "kana": "ちゅうしょう",
+    "review": false
+  },
+  {
+    "name": "火計",
+    "kana": "かけい",
+    "review": false
+  },
+  {
+    "name": "識破",
+    "kana": "しきは",
+    "review": false
+  },
+  {
+    "name": "殿後",
+    "kana": "でんご",
+    "review": true
+  },
+  {
+    "name": "奮発",
+    "kana": "ふんぱつ",
+    "review": false
+  },
+  {
+    "name": "放火",
+    "kana": "ほうか",
+    "review": false
+  },
+  {
+    "name": "伐採精通",
+    "kana": "ばっさいせいつう",
+    "review": false
+  },
+  {
+    "name": "採掘精通",
+    "kana": "さいくつせいつう",
+    "review": false
+  },
+  {
+    "name": "巻添",
+    "kana": "まきぞえ",
+    "review": false
+  },
+  {
+    "name": "大斧上将",
+    "kana": "たいふじょうしょう",
+    "review": true
+  },
+  {
+    "name": "還撃",
+    "kana": "かんげき",
+    "review": false
+  },
+  {
+    "name": "猛撃",
+    "kana": "もうげき",
+    "review": false
+  },
+  {
+    "name": "採石精通",
+    "kana": "さいせきせいつう",
+    "review": false
+  },
+  {
+    "name": "農耕精通",
+    "kana": "のうこうせいつう",
+    "review": false
+  },
+  {
+    "name": "政運",
+    "kana": "せいうん",
+    "review": false
+  },
+  {
+    "name": "智定",
+    "kana": "ちてい",
+    "review": false
+  },
+  {
+    "name": "奮進",
+    "kana": "ふんしん",
+    "review": false
+  },
+  {
+    "name": "初級激昂",
+    "kana": "しょきゅうげきこう",
+    "review": true
+  },
+  {
+    "name": "初級制圧",
+    "kana": "しょきゅうせいあつ",
+    "review": false
+  },
+  {
+    "name": "勇武",
+    "kana": "ゆうぶ",
+    "review": false
+  },
+  {
+    "name": "固陣",
+    "kana": "こじん",
+    "review": false
+  },
+  {
+    "name": "迅速",
+    "kana": "じんそく",
+    "review": false
+  },
+  {
+    "name": "有智高才",
+    "kana": "ゆうちこうさい",
+    "review": false
+  },
+  {
+    "name": "天威嘯陣",
+    "kana": "てんいしょうじん",
+    "review": true
+  },
+  {
+    "name": "受禅称帝",
+    "kana": "じゅぜんしょうてい",
+    "review": true
+  },
+  {
+    "name": "坐釣鯨鰲",
+    "kana": "ざちょうげいごう",
+    "review": true
+  },
+  {
+    "name": "軍神の子",
+    "kana": "ぐんしんのこ",
+    "review": false
+  },
+  {
+    "name": "鬼神の娘",
+    "kana": "きしんのむすめ",
+    "review": true
+  },
+  {
+    "name": "玉肌花貌",
+    "kana": "ぎょっきかぼう",
+    "review": true
+  },
+  {
+    "name": "伏盾反撃",
+    "kana": "ふくじゅんはんげき",
+    "review": true
+  },
+  {
+    "name": "儚くも強き花",
+    "kana": "はかなくもつよきはな",
+    "review": false
+  },
+  {
+    "name": "無垢なる花",
+    "kana": "むくなるはな",
+    "review": false
+  }
+]

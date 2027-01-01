@@ -51,7 +51,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 22,
       "pending": null
-    }
+    },
+    "kana": "らんせのかんゆう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-0001-b",
@@ -1102,7 +1105,10 @@
         "second": 5.5,
         "level": 10
       }
-    }
+    },
+    "kana": "こうきんへいてい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-0008-b",
@@ -1858,7 +1864,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 216,
       "pending": null
-    }
+    },
+    "kana": "しっぷうにれん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-0014-b",
@@ -1995,7 +2004,10 @@
         "second": 43,
         "reason": "追加の発動率上昇（Lv.1は1.5%、Lv.10は画面外）"
       }
-    }
+    },
+    "kana": "りょうらいりょうらい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-0015-b",
@@ -2114,7 +2126,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 17.5,
       "pending": null
-    }
+    },
+    "kana": "ようしろうこ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-0016-b",
@@ -2237,7 +2252,10 @@
         "second": 17.5,
         "reason": "主将効果の続き"
       }
-    }
+    },
+    "kana": "しんきばくそく",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-0017-b",
@@ -2360,7 +2378,10 @@
           "level": 10
         }
       }
-    ]
+    ],
+    "kana": "そうたん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-low-inspire",
@@ -2413,7 +2434,10 @@
         "second": 71,
         "level": 10
       }
-    }
+    },
+    "kana": "しょきゅうこぶ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-low-aid",
@@ -2466,7 +2490,10 @@
         "second": 74.5,
         "level": 10
       }
-    }
+    },
+    "kana": "しょきゅうおうきゅう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-low-disrupt",
@@ -2534,7 +2561,10 @@
           "level": 10
         }
       }
-    ]
+    ],
+    "kana": "しょきゅうかくらん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-53-50-8340-5f67",
@@ -2582,7 +2612,10 @@
         "second": 4,
         "reason": "軽減の後続条件"
       }
-    }
+    },
+    "kana": "きてんせんけつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-53-50-95a2-7fbd",
@@ -3419,7 +3452,10 @@
         "second": 55,
         "reason": "自身の速度上昇（Lv.1は10%、Lv.10は画面外）"
       }
-    }
+    },
+    "kana": "せんぽうきょうとう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-53-50-5178-97cb",
@@ -3461,7 +3497,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 38.5,
       "pending": null
-    }
+    },
+    "kana": "けんしんしゅご",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-53-50-8a31-891a",
@@ -3503,7 +3542,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 44,
       "pending": null
-    }
+    },
+    "kana": "ここう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-53-50-66f9-771f",
@@ -3551,7 +3593,10 @@
         "second": 80.5,
         "reason": "その他の分岐"
       }
-    }
+    },
+    "kana": "えんぜんなんそく",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-53-50-5289-66c4",
@@ -3599,7 +3644,10 @@
         "second": 89.5,
         "reason": "回復率"
       }
-    }
+    },
+    "kana": "けいていぼうけつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-53-50-9f90-5fb3",
@@ -3639,7 +3687,10 @@
         "second": 99.5,
         "reason": "発動成功後の処理"
       }
-    }
+    },
+    "kana": "しせんふたい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-53-50-90ed-5609",
@@ -3691,7 +3742,10 @@
         "second": 113.5,
         "reason": "心攻に続く条件"
       }
-    }
+    },
+    "kana": "けいてんいち",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-99ac-921e",
@@ -3725,7 +3779,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 72,
       "pending": null
-    }
+    },
+    "kana": "みょうぎこうしょう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-738b-7570",
@@ -3781,7 +3838,10 @@
         "second": 125.5,
         "reason": "通常攻撃に連動する計略攻撃を追加"
       }
-    }
+    },
+    "kana": "じゃくのうせいきょう",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-9673-7fa3",
@@ -3815,7 +3875,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 83,
       "pending": null
-    }
+    },
+    "kana": "せいりゅうがぼう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-66f9-690d",
@@ -3849,7 +3912,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 88.5,
       "pending": null
-    }
+    },
+    "kana": "しちほせいし",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-8a31-891a",
@@ -3883,7 +3949,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 95.5,
       "pending": null
-    }
+    },
+    "kana": "こち",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-5f35-90c3",
@@ -3987,7 +4056,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 108.5,
       "pending": null
-    }
+    },
+    "kana": "とうちてつじょう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-66f9-4ec1",
@@ -4025,7 +4097,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 114,
       "pending": null
-    }
+    },
+    "kana": "きんじょうとうち",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-7504-6c0f",
@@ -4059,7 +4134,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 121.5,
       "pending": null
-    }
+    },
+    "kana": "かようげつぼう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-7a0b-6631",
@@ -4097,7 +4175,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 126,
       "pending": null
-    }
+    },
+    "kana": "じゅうめんまいふく",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-8340-5f67",
@@ -4131,7 +4212,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 133,
       "pending": null
-    }
+    },
+    "kana": "おうさのさい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-8340-6538",
@@ -4169,7 +4253,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 142,
       "pending": null
-    }
+    },
+    "kana": "じゅうにきさく",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-5178-97cb",
@@ -4207,7 +4294,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 147.5,
       "pending": null
-    }
+    },
+    "kana": "いにしえのあくらい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-5f90-6643",
@@ -4245,7 +4335,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 153,
       "pending": null
-    }
+    },
+    "kana": "ちょうくちょくにゅう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-590f-4faf-60c7",
@@ -4283,7 +4376,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 158.5,
       "pending": null
-    }
+    },
+    "kana": "ごうきふくつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-937e-4f1a",
@@ -4317,7 +4413,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 164.5,
       "pending": null
-    }
+    },
+    "kana": "せいれんさくすう",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-53-50-9ec4-5fe0",
@@ -6701,7 +6800,10 @@
         "second": 166.5,
         "reason": "強化解除の続き"
       }
-    }
+    },
+    "kana": "ちんやくぼうきょ",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-738b-53cc",
@@ -6739,7 +6841,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 177.5,
       "pending": null
-    }
+    },
+    "kana": "しきょうしんがい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-738b-5143-59eb",
@@ -6795,7 +6900,10 @@
         "second": 177,
         "reason": "連撃時の分岐"
       }
-    }
+    },
+    "kana": "すいしんばんぶつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-66f9-7d14",
@@ -6891,7 +6999,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 196,
       "pending": null
-    }
+    },
+    "kana": "かっこふばつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-697d-9032",
@@ -6925,7 +7036,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 204,
       "pending": null
-    }
+    },
+    "kana": "りんせんせんく",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-9127-827e",
@@ -6963,7 +7077,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 210,
       "pending": null
-    }
+    },
+    "kana": "あんとちんそう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-9f90-5fb3",
@@ -6997,7 +7114,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 222.5,
       "pending": null
-    }
+    },
+    "kana": "けいかんけっせん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-90ed-5609",
@@ -7035,7 +7155,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 227,
       "pending": null
-    }
+    },
+    "kana": "じっしょうじっぱい",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-848b-742c",
@@ -8041,7 +8164,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 235,
       "pending": null
-    }
+    },
+    "kana": "りくりょくじょうこく",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-53-50-9ec4-6708-82f1",
@@ -8611,7 +8737,10 @@
       "sourceId": "jp-wei-skills-20270101",
       "second": 242,
       "pending": null
-    }
+    },
+    "kana": "きちとんさい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-5c0f-55ac",
@@ -8870,7 +8999,10 @@
         "second": 12.5,
         "level": 10
       }
-    }
+    },
+    "kana": "りょうじじょしん",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-9ec4-6a29",
@@ -8914,7 +9046,10 @@
         "second": 3.5,
         "level": 10
       }
-    }
+    },
+    "kana": "きりゃくじゅうおう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-7cdc-7afa",
@@ -8958,7 +9093,10 @@
         "second": 10,
         "level": 10
       }
-    }
+    },
+    "kana": "ずいきおうへん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-8463-5141",
@@ -9002,7 +9140,10 @@
         "second": 14.5,
         "level": 10
       }
-    }
+    },
+    "kana": "しゅますんてつ",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-9673-6b66",
@@ -9050,7 +9191,10 @@
         "second": 3,
         "level": 10
       }
-    }
+    },
+    "kana": "ろこうじょうこう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-6731-6853",
@@ -9094,7 +9238,10 @@
         "second": 7,
         "level": 10
       }
-    }
+    },
+    "kana": "せんりちえん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-97d3-5f53",
@@ -9146,7 +9293,10 @@
         "second": 10.5,
         "level": 10
       }
-    }
+    },
+    "kana": "さゆうかいきゅう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-6b69-7df4-5e2b",
@@ -9190,7 +9340,10 @@
         "second": 13.5,
         "level": 10
       }
-    }
+    },
+    "kana": "さいちにゅうび",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-80e1-8eca-5150",
@@ -9234,7 +9387,10 @@
         "second": 4,
         "level": 10
       }
-    }
+    },
+    "kana": "ぎょうけんしんきゃく",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-9022-7d00",
@@ -9278,7 +9434,10 @@
         "second": 8.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ふくはいじゅてき",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-7d00-970a",
@@ -9322,7 +9481,10 @@
         "second": 11.5,
         "level": 10
       }
-    }
+    },
+    "kana": "いぶどうどう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5f35-7e4d",
@@ -9366,7 +9528,10 @@
         "second": 14.5,
         "level": 10
       }
-    }
+    },
+    "kana": "あんちゅうひやく",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-6587-8058",
@@ -9410,7 +9575,10 @@
         "second": 16,
         "level": 10
       }
-    }
+    },
+    "kana": "しゅきとうらく",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-66f9-5f70",
@@ -9454,7 +9622,10 @@
         "second": 20,
         "level": 10
       }
-    }
+    },
+    "kana": "ざしどしゅう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-66f9-6d2a",
@@ -9502,7 +9673,10 @@
         "second": 24,
         "level": 10
       }
-    }
+    },
+    "kana": "ぎょうゆうぜんせん",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-937e-7e47",
@@ -9546,7 +9720,10 @@
         "second": 28.5,
         "level": 10
       }
-    }
+    },
+    "kana": "がんてつせいき",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-66f9-771f",
@@ -9594,7 +9771,10 @@
         "second": 33,
         "level": 10
       }
-    }
+    },
+    "kana": "こひょうじょうしょう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5468-5009",
@@ -9642,7 +9822,10 @@
         "second": 18.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ししふい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5289-5c01",
@@ -9690,7 +9873,10 @@
         "second": 23,
         "level": 10
       }
-    }
+    },
+    "kana": "きこのいきおい",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-95a2-5e73",
@@ -9734,7 +9920,10 @@
         "second": 27.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ふんとつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-8cbb-7995",
@@ -9778,7 +9967,10 @@
         "second": 31.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ちゃくがんたいきょく",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-7c21-96cd",
@@ -9822,7 +10014,10 @@
         "second": 35.5,
         "level": 10
       }
-    }
+    },
+    "kana": "みょうしょめいせき",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-99ac-8b16",
@@ -9866,7 +10061,10 @@
         "second": 39,
         "level": 10
       }
-    }
+    },
+    "kana": "さいきかじん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5ed6-5316",
@@ -9910,7 +10108,10 @@
         "second": 42.5,
         "level": 10
       }
-    }
+    },
+    "kana": "さこう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-8463-8972",
@@ -9954,7 +10155,10 @@
         "second": 16.5,
         "level": 10
       }
-    }
+    },
+    "kana": "じゆ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-848b-6b3d",
@@ -10002,7 +10206,10 @@
         "second": 20.5,
         "level": 10
       }
-    }
+    },
+    "kana": "てんこうかう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-4e01-5949",
@@ -10050,7 +10257,10 @@
         "second": 24,
         "level": 10
       }
-    }
+    },
+    "kana": "たんぺいそうけん",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-9867-96cd",
@@ -10094,7 +10304,10 @@
         "second": 27,
         "level": 10
       }
-    }
+    },
+    "kana": "こぼくほうしゅん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5442-7bc4",
@@ -10138,7 +10351,10 @@
         "second": 30,
         "level": 10
       }
-    }
+    },
+    "kana": "めいさつしゅうごう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-6f58-748b",
@@ -10186,7 +10402,10 @@
         "second": 33,
         "level": 10
       }
-    }
+    },
+    "kana": "ふじょくしめい",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-90ed-6c5c",
@@ -10230,7 +10449,10 @@
         "second": 17,
         "level": 10
       }
-    }
+    },
+    "kana": "せんおうりゃくだつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5f35-9b6f",
@@ -10274,7 +10496,10 @@
         "second": 21,
         "level": 10
       }
-    }
+    },
+    "kana": "ようばゆうどう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-97d3-9042",
@@ -10322,7 +10547,10 @@
         "second": 24,
         "level": 10
       }
-    }
+    },
+    "kana": "あんぞうげんき",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5f35-71d5",
@@ -10366,7 +10594,10 @@
         "second": 26.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ゆうそうひえん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5f35-66fc-6210",
@@ -10410,7 +10641,10 @@
         "second": 29.5,
         "level": 10
       }
-    }
+    },
+    "kana": "しんじょうし",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-674e-5095",
@@ -10454,7 +10688,10 @@
         "second": 32,
         "level": 10
       }
-    }
+    },
+    "kana": "ぼうせいごうりゃく",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5be9-914d",
@@ -10498,7 +10735,10 @@
         "second": 36,
         "level": 10
       }
-    }
+    },
+    "kana": "ざしゅこじょう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5f35-6881",
@@ -10542,7 +10782,10 @@
         "second": 38.5,
         "level": 10
       }
-    }
+    },
+    "kana": "いっきょせんめつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-99ac-9244",
@@ -10586,7 +10829,10 @@
         "second": 41.5,
         "level": 10
       }
-    }
+    },
+    "kana": "そうばがん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5f35-5141",
@@ -10630,7 +10876,10 @@
         "second": 9,
         "level": 10
       }
-    }
+    },
+    "kana": "ていぐんあんみん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-6df3-4e8e-74ca",
@@ -10674,7 +10923,10 @@
         "second": 12.5,
         "level": 10
       }
-    }
+    },
+    "kana": "うそういこん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-9b91-4fe1",
@@ -10722,7 +10974,10 @@
         "second": 16,
         "level": 10
       }
-    }
+    },
+    "kana": "しきしゅせんち",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5b54-878d",
@@ -10766,7 +11021,10 @@
         "second": 20,
         "level": 10
       }
-    }
+    },
+    "kana": "けんじょう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-7687-752b-5d69",
@@ -10810,7 +11068,10 @@
         "second": 23.5,
         "level": 10
       }
-    }
+    },
+    "kana": "こうはつせいじん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5f35-4efb",
@@ -10854,7 +11115,10 @@
         "second": 26.5,
         "level": 10
       }
-    }
+    },
+    "kana": "らくほう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-76e7-690d",
@@ -10898,7 +11162,10 @@
         "second": 29.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ごこくほうじょう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-9673-7433",
@@ -10942,7 +11209,10 @@
         "second": 32.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ほうさくびより",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-738b-6717",
@@ -10986,7 +11256,10 @@
         "second": 36,
         "level": 10
       }
-    }
+    },
+    "kana": "しんそうぜっせん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-81e7-8987",
@@ -11030,7 +11303,10 @@
         "second": 40,
         "level": 10
       }
-    }
+    },
+    "kana": "ひじつげききょ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-90ed-6dee",
@@ -11074,7 +11350,10 @@
         "second": 43.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ぎょてきへいしょう",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-99ac-826f",
@@ -11118,7 +11397,10 @@
         "second": 47.5,
         "level": 10
       }
-    }
+    },
+    "kana": "はくび",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-6c99-6469-67ef",
@@ -11162,7 +11444,10 @@
         "second": 51,
         "level": 10
       }
-    }
+    },
+    "kana": "しゃせきいんう",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-674e-53b3",
@@ -11206,7 +11491,10 @@
         "second": 55.5,
         "level": 10
       }
-    }
+    },
+    "kana": "しようふそ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-8af8-845b-747e",
@@ -11250,7 +11538,10 @@
         "second": 37.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ゆうびむかん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5f90-76db",
@@ -11294,7 +11585,10 @@
         "second": 41,
         "level": 10
       }
-    }
+    },
+    "kana": "ぎじょうけい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-90ed-56f3",
@@ -11342,7 +11636,10 @@
         "second": 44,
         "level": 10
       }
-    }
+    },
+    "kana": "しんげん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-7ba1-4ea5",
@@ -11386,7 +11683,10 @@
         "second": 47,
         "level": 10
       }
-    }
+    },
+    "kana": "てんかだいきち",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-8a31-8ca2",
@@ -11430,7 +11730,10 @@
         "second": 37.5,
         "level": 10
       }
-    }
+    },
+    "kana": "いんこんいきゅう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5289-865e",
@@ -11474,7 +11777,10 @@
         "second": 42.5,
         "level": 10
       }
-    }
+    },
+    "kana": "おんとくしゅうしん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5289-5cb1",
@@ -11518,7 +11824,10 @@
         "second": 46,
         "level": 10
       }
-    }
+    },
+    "kana": "しゅせいしゅっぽう",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-674e-5178",
@@ -11566,7 +11875,10 @@
         "second": 48,
         "level": 10
       }
-    }
+    },
+    "kana": "ちょうじゃのふう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5f35-5b9d",
@@ -11610,7 +11922,10 @@
         "second": 51,
         "level": 10
       }
-    }
+    },
+    "kana": "ようじゅつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5289-748b",
@@ -11654,7 +11969,10 @@
         "second": 49.5,
         "level": 10
       }
-    }
+    },
+    "kana": "へいきょうじあん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-5289-8868",
@@ -11698,7 +12016,10 @@
         "second": 54,
         "level": 10
       }
-    }
+    },
+    "kana": "そうふんだつびょう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-8eca-5191",
@@ -11742,7 +12063,10 @@
         "second": 51,
         "level": 10
       }
-    }
+    },
+    "kana": "じゅうげき",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-590f-4faf-6069",
@@ -11782,7 +12106,10 @@
         "second": 54.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ちょうはつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-66f9-4f11",
@@ -11826,7 +12153,10 @@
         "second": 57.5,
         "level": 10
       }
-    }
+    },
+    "kana": "りょうだん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5411-5bf5",
@@ -11866,7 +12196,10 @@
         "second": 60,
         "level": 10
       }
-    }
+    },
+    "kana": "だんしん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5449-61ff",
@@ -11910,7 +12243,10 @@
         "second": 63,
         "level": 10
       }
-    }
+    },
+    "kana": "ししょう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5085-58eb-4ec1",
@@ -11954,7 +12290,10 @@
         "second": 66.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ごえい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-6731-7136",
@@ -12002,7 +12341,10 @@
         "second": 43.5,
         "level": 10
       }
-    }
+    },
+    "kana": "どっき",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5b8b-61b2",
@@ -12046,7 +12388,10 @@
         "second": 54,
         "level": 10
       }
-    }
+    },
+    "kana": "せんとう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-9676-8b19",
@@ -12090,7 +12435,10 @@
         "second": 59.5,
         "level": 10
       }
-    }
+    },
+    "kana": "きゅうえん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-535e-559c",
@@ -12134,7 +12482,10 @@
         "second": 61,
         "level": 10
       }
-    }
+    },
+    "kana": "せいあつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5442-8654",
@@ -12178,7 +12529,10 @@
         "second": 65.5,
         "level": 10
       }
-    }
+    },
+    "kana": "はこう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-83ef-6b46",
@@ -12222,7 +12576,10 @@
         "second": 68.5,
         "level": 10
       }
-    }
+    },
+    "kana": "かんせい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-6bdb-73a0",
@@ -12266,7 +12623,10 @@
         "second": 72,
         "level": 10
       }
-    }
+    },
+    "kana": "こうしょう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-8463-662d",
@@ -12310,7 +12670,10 @@
         "second": 75,
         "level": 10
       }
-    }
+    },
+    "kana": "ばっさい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-8cbb-8a69",
@@ -12354,7 +12717,10 @@
         "second": 70,
         "level": 10
       }
-    }
+    },
+    "kana": "きゅうちょうば",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5289-7985",
@@ -12398,7 +12764,10 @@
         "second": 75,
         "level": 10
       }
-    }
+    },
+    "kana": "てんうん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5289-5df4",
@@ -12442,7 +12811,10 @@
         "second": 78.5,
         "level": 10
       }
-    }
+    },
+    "kana": "さいくつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-9127-829d",
@@ -12486,7 +12858,10 @@
         "second": 82,
         "level": 10
       }
-    }
+    },
+    "kana": "はくぶん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-8af8-845b-77bb",
@@ -12530,7 +12905,10 @@
         "second": 85.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ちゅうしょう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5b6b-4e7e",
@@ -12574,7 +12952,10 @@
         "second": 89,
         "level": 10
       }
-    }
+    },
+    "kana": "かけい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-7cdc-82b3",
@@ -12618,7 +12999,10 @@
         "second": 93.5,
         "level": 10
       }
-    }
+    },
+    "kana": "しきは",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-865e-7ffb",
@@ -12666,7 +13050,10 @@
         "second": 47,
         "level": 10
       }
-    }
+    },
+    "kana": "でんご",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5168-742e",
@@ -12710,7 +13097,10 @@
         "second": 51,
         "level": 10
       }
-    }
+    },
+    "kana": "ふんぱつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-95de-6ca2",
@@ -12754,7 +13144,10 @@
         "second": 54,
         "level": 10
       }
-    }
+    },
+    "kana": "ほうか",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-6f58-6fec",
@@ -12798,7 +13191,10 @@
         "second": 56.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ばっさいせいつう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-6b69-9a2d",
@@ -12842,7 +13238,10 @@
         "second": 60.5,
         "level": 10
       }
-    }
+    },
+    "kana": "さいくつせいつう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5b6b-7693",
@@ -12886,7 +13285,10 @@
         "second": 63.5,
         "level": 10
       }
-    }
+    },
+    "kana": "まきぞえ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-6f58-9cf3",
@@ -12930,7 +13332,10 @@
         "second": 56.5,
         "level": 10
       }
-    }
+    },
+    "kana": "たいふじょうしょう",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-4f55-9032",
@@ -12974,7 +13379,10 @@
         "second": 63,
         "level": 10
       }
-    }
+    },
+    "kana": "かんげき",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-4e01-539f",
@@ -13018,7 +13426,10 @@
         "second": 66,
         "level": 10
       }
-    }
+    },
+    "kana": "もうげき",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-738b-5141",
@@ -13062,7 +13473,10 @@
         "second": 70,
         "level": 10
       }
-    }
+    },
+    "kana": "さいせきせいつう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5289-7e47",
@@ -13106,7 +13520,10 @@
         "second": 74,
         "level": 10
       }
-    }
+    },
+    "kana": "のうこうせいつう",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5b54-4f37",
@@ -13150,7 +13567,10 @@
         "second": 79,
         "level": 10
       }
-    }
+    },
+    "kana": "せいうん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5f35-9088",
@@ -13194,7 +13614,10 @@
         "second": 82.5,
         "level": 10
       }
-    }
+    },
+    "kana": "ちてい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-3-5f35-694a",
@@ -13238,7 +13661,10 @@
         "second": 86,
         "level": 10
       }
-    }
+    },
+    "kana": "ふんしん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-2-8463-627f",
@@ -13282,7 +13708,10 @@
         "second": 91.5,
         "level": 10
       }
-    }
+    },
+    "kana": "しょきゅうげきこう",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-2-5411-6717",
@@ -13351,7 +13780,10 @@
           "level": 10
         }
       }
-    ]
+    ],
+    "kana": "しょきゅうせいあつ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-1-6b7b-58eb",
@@ -13408,7 +13840,10 @@
           "level": 10
         }
       }
-    ]
+    ],
+    "kana": "ゆうぶ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-1-885b-5175",
@@ -13452,7 +13887,10 @@
         "second": 62.5,
         "level": 10
       }
-    }
+    },
+    "kana": "こじん",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-1-904a-9a0e-5175",
@@ -13496,7 +13934,10 @@
         "second": 66.5,
         "level": 10
       }
-    }
+    },
+    "kana": "じんそく",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-4-694a-8129",
@@ -13541,7 +13982,10 @@
         "second": 1,
         "level": 10
       }
-    }
+    },
+    "kana": "ゆうちこうさい",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "name": "天威嘯陣",
@@ -13582,7 +14026,10 @@
       "jp-special-rank-20270101"
     ],
     "playerUsable": true,
-    "introducedSeason": null
+    "introducedSeason": null,
+    "kana": "てんいしょうじん",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-66f9-4e15",
@@ -13636,7 +14083,10 @@
       "槍兵",
       "兵器"
     ],
-    "displayTarget": "自身"
+    "displayTarget": "自身",
+    "kana": "じゅぜんしょうてい",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-6731-7136",
@@ -13690,7 +14140,10 @@
         "sourceId": "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136-correction",
         "status": "corrected"
       }
-    ]
+    ],
+    "kana": "ざちょうげいごう",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-95a2-5e73",
@@ -13723,7 +14176,10 @@
     "activationConditions": "第1ターン開始時。自身の行動順には依存しない。",
     "target": "敵の武力首位と統率首位",
     "description": "武力首位の敵の通常攻撃を封じ、統率首位の敵は統率を下げる（武力依存）。通常は1ターンで、確率でさらに1～3ターン延長。関羽が主将なら基本2ターンで延長は1～2ターン。",
-    "type": "指揮"
+    "type": "指揮",
+    "kana": "ぐんしんのこ",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-5442-73b2-7dba",
@@ -13764,7 +14220,10 @@
     "activationConditions": "毎ターン自身の行動前に武力依存の確率で判定。",
     "target": "敵2～3人、または自身と武力首位の友軍",
     "description": "自身の武力が部隊最高なら、武力に応じた兵刃攻撃を行う。それ以外は戦闘終了まで自身の武力が上がり、武力首位の友軍に1ターンの反撃と固有アクティブ戦法の発動率上昇（8%、自身が主将なら15%）を付与。",
-    "type": "指揮"
+    "type": "指揮",
+    "kana": "きしんのむすめ",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-7504-59eb",
@@ -13794,7 +14253,10 @@
     "type": "パッシブ",
     "activationConditions": "ターンの奇偶で切替",
     "target": "自身",
-    "description": "奇数ターンはアクティブ戦法を使うと再発動を抽選。偶数ターンは回避を得る。どちらの確率も魅力に依存。"
+    "description": "奇数ターンはアクティブ戦法を使うと再発動を抽選。偶数ターンは回避を得る。どちらの確率も魅力に依存。",
+    "kana": "ぎょっきかぼう",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-661f-5f69",
@@ -13828,7 +14290,10 @@
     "type": "アクティブ",
     "activationConditions": "発動時と次ターンの行動前",
     "target": "自身・主将・敵2人",
-    "description": "自身と主将に兵力の10%を基準とするシールドを1ターン付与し、残っている間は制御を確率で無効化。吸収量と無効化率は統率に依存。次ターンの行動前に自身の盾が残れば敵2人に兵刃攻撃。"
+    "description": "自身と主将に兵力の10%を基準とするシールドを1ターン付与し、残っている間は制御を確率で無効化。吸収量と無効化率は統率に依存。次ターンの行動前に自身の盾が残れば敵2人に兵刃攻撃。",
+    "kana": "ふくじゅんはんげき",
+    "kanaStatus": "review",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-5927-55ac",
@@ -13869,7 +14334,10 @@
     "type": "指揮",
     "activationConditions": "通常攻撃を受ける直前",
     "target": "武力最高の味方と攻撃者",
-    "description": "統率依存の抽選に成功すると味方の与ダメージを1ターン増やし、味方先攻で通常攻撃を1回ずつ交換。同ターン中は発動ごとに確率が20%低下。与ダメージで勝ると統率依存の確率で連撃・破陣・反撃・先攻・必中から2～3種を1ターン獲得。劣ると知力依存の確率で回復。"
+    "description": "統率依存の抽選に成功すると味方の与ダメージを1ターン増やし、味方先攻で通常攻撃を1回ずつ交換。同ターン中は発動ごとに確率が20%低下。与ダメージで勝ると統率依存の確率で連撃・破陣・反撃・先攻・必中から2～3種を1ターン獲得。劣ると知力依存の確率で回復。",
+    "kana": "はかなくもつよきはな",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-5c0f-55ac",
@@ -13910,7 +14378,10 @@
     "type": "指揮",
     "activationConditions": "最高コストの味方がアクティブか突撃を発動（自身を含み同値は配置順）",
     "target": "自身と混乱・砕心・燃焼のいずれかの敵",
-    "description": "他の味方が戦場にいて自身の兵種適性が最低なら、通常攻撃の対象から外れ全属性が上昇。戦法に連動して対象の敵に確率で兵刃攻撃し、1ターン与ダメージを下げる。連動確率と攻撃・低下の効果量は武力依存。"
+    "description": "他の味方が戦場にいて自身の兵種適性が最低なら、通常攻撃の対象から外れ全属性が上昇。戦法に連動して対象の敵に確率で兵刃攻撃し、1ターン与ダメージを下げる。連動確率と攻撃・低下の効果量は武力依存。",
+    "kana": "むくなるはな",
+    "kanaStatus": "editorial",
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
   },
   {
     "id": "t-jp-5fe0-52c7-7fa9-70c8",

@@ -1,0 +1,27 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {validateData,searchTactics,filterGenerals} from '../core.mjs';
+const read=p=>JSON.parse(readFileSync(new URL(p+'.json',import.meta.url)));
+const ts=read('../data/tactics'),gs=read('../data/generals'),sources=read('../data/sources');
+test('既登録193件の読み維持と補完157件の区別',()=>{
+ const old=read('./original-kana');
+ assert.equal(Object.keys(old).length,193);
+ for(const [id,kana] of Object.entries(old))assert.equal(ts.find(t=>t.id===id)?.kana,kana);
+ assert.equal(ts.filter(t=>['editorial','review'].includes(t.kanaStatus)).length,157);
+ for(const kana of [undefined,null,'','カナ','漢字']){
+  const bad=[{...ts[0],kana},...ts.slice(1)];
+  assert.ok(validateData(gs,bad,sources).some(e=>e.startsWith('戦法読み不正')));
+ }
+});
+test('全戦法の漢字・ひらがな・カタカナ検索と固有・継承の逆引き',()=>{
+ for(const t of ts){
+  const katakana=t.kana.replace(/[ぁ-ん]/g,c=>String.fromCharCode(c.charCodeAt(0)+96));
+  for(const q of [t.name,t.kana,katakana])assert.ok(searchTactics(ts,q).includes(t),q);
+  const rows=filterGenerals(gs,{q:katakana},ts);
+  for(const g of gs.filter(g=>[g.inherentTacticId,g.inheritedTacticId].includes(t.id)))assert.ok(rows.includes(g),g.name);
+ }
+ assert.equal(searchTactics(ts,' ﾗﾝｾﾉ ')[0].name,'乱世の奸雄');
+ assert.equal(filterGenerals(gs,{q:'らんせのかんゆう',faction:'蜀'},ts).length,0);
+ assert.deepEqual(searchTactics(ts,'存在しない戦法'),[]);
+});

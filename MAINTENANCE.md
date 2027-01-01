@@ -1,5 +1,9 @@
 # 武将辞典の保守手順
 
+## 1.24.0 ベータ（2027-01-01）
+
+収録350戦法に読みを登録。既存193件を維持し、一般読み129件と[要確認28件](TACTIC_KANA_REVIEW.md)を追加。補完157件はゲーム内表記未確認。武将辞典で戦法名や読みを入力すると、該当する固有・継承元の武将を検索できます。
+
 ## 1.23.0 ベータ（2027-01-01）
 
 無双8人と40Y呂布の固有戦法9件の品質Sをユーザー確認により登録。data/bulk/special-ranks.json の武将名・固有戦法名と既存IDを照合。登録済み350戦法の品質・発動率に欠損なし。読み157件は未確認。
@@ -220,3 +224,5 @@ data/bulk/tactics-video.json の各行に版別ID、表示名、秒位置、固�
 入力は data/bulk/qun-native.json と data/bulk/musou.json。provided-reference はURLのない提供資料としてリンクを生成しない。ゲーム内確認後は係数と参考値の注記を同時に更新する。
 
 漢は data/bulk/han-native.json と han-inherited.json を同一動画の秒数で管理。雲聚影従の末尾は qun-native.json の tailSource から別出典を追加。共有戦法は既存の数値と照合して確認位置を追記する。
+
+補完用入力は data/bulk/tactic-kana.json。ゲーム画面から読みを確定する際は対象を補完用入力から外し、元の戦法入力に読みと根拠を記録。ビルド後に data/tactics-audit.json の kanaReview と確認表を照合し、テストの件数を更新する。

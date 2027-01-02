@@ -1,0 +1,49 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {ordered,explain} from '../presentation.mjs';
+import {ability,ranking,STATS,tacticValue} from '../core.mjs';
+import {unit} from '../effects.mjs';
+import {FACTIONS,TYPES,GRADES} from '../factions.mjs';
+const {generals:g,tactics:t}=JSON.parse(readFileSync(new URL('../data/dictionary.json',import.meta.url)));
+test('五十音・完全一致・同音と版の順序',()=>{
+ const a=ordered(g,'');
+ assert.deepEqual(a,ordered([...g].reverse(),''));
+ assert.equal(ordered(g,'ソウソウ')[0].name,'曹操');
+ for(const x of g)assert.equal(ordered(g,x.name)[0].name,x.name);
+});
+test('全レベルの能力と同順位',()=>{
+ for(const k of Object.keys(STATS))for(let lv=1;lv<=50;lv++){
+  const rows=ranking(g,k,lv);
+  let prev=Infinity,rank;
+  for(const [i,{general:x,value:v,rank:r}] of rows.entries()){
+   assert.equal(v,ability(x,k,lv));
+   if(x.base[k]!=null&&x.growth[k]!=null)assert.ok(Math.abs(v-x.base[k]-x.growth[k]*(lv-1))<1e-8);
+   assert.ok(v<=prev);
+   if(prev!==v)rank=i+1;
+   assert.equal(rank,r);prev=v;
+  }
+ }
+});
+test('全戦法の説明に変化量を表示し中間値を照合',()=>{
+ for(const x of t){
+  const {body,notes}=explain(x);
+  for(const [key,p] of Object.entries(x.levelEffects.endpoints)){
+   const s=unit(key)==='percent'?'%':'';
+   if(p[0]!==p[1])assert.ok([body,...notes].join('').includes(p.join(s+'→')+s),x.name);
+   for(let i=1;i<=10;i++)assert.ok(Math.abs(tacticValue(p,i)-(p[0]*(10-i)+p[1]*(i-1))/9)<1e-9);
+  }
+ }
+ assert.match(explain(t.find(x=>x.name==='臨戦先駆')).body,/兵刃ダメージ（兵刃率 75%→150%）.*1ターン/);
+});
+test('共通色の網羅とコントラスト',()=>{
+ const lum=c=>c.slice(1).match(/../g).reduce((n,z,i)=>{
+  const v=parseInt(z,16)/255;
+  return n+[.2126,.7152,.0722][i]*(v<=.04045?v/12.92:((v+.055)/1.055)**2.4);
+ },.05);
+ for(const x of g){assert.ok(FACTIONS[x.faction]);for(const k of Object.values(x.aptitudes))assert.ok(GRADES[k]);}
+ for(const x of t)assert.ok(TYPES[x.type]);
+ for(const p of [FACTIONS,GRADES,TYPES])for(const item of Object.values(p))for(const mode of ['light','dark']){
+  const [a,b]=item[mode].map(lum);assert.ok(Math.max(a/b,b/a)>=4.5);
+ }
+});

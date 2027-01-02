@@ -1,17 +1,31 @@
-import {compareStats} from './comparison.mjs?v=1.29.0';
-import {loadDictionary,globalRank} from './repository.mjs?v=1.29.0';
-import {tacticValue} from './core.mjs?v=1.29.0';
-import {factionStyle} from './factions.mjs';
+import {compareStats} from './comparison.mjs?v=1.30.0';
+import {loadDictionary,globalRank} from './repository.mjs?v=1.30.0';
+import {tacticValue} from './core.mjs?v=1.30.0';
+import {factionStyle,TYPES,GRADES} from './factions.mjs?v=1.30.0';
+import {explain,ordered} from './presentation.mjs?v=1.30.0';
+function tag(value,palette=TYPES){
+ const n=el('span',value??'未確認','game-tag'),p=palette[value];
+ if(p)for(const mode of ['light','dark']){
+  n.style.setProperty('--'+mode+'-ink',p[mode][0]);
+  n.style.setProperty('--'+mode+'-paper',p[mode][1]);
+ }
+ return n;
+}
+function audit(...items){
+ const box=el('details',undefined,'audit');
+ box.append(el('summary','出典・データ確認'),...items);
+ return box;
+}
 import './theme.mjs';
-import {STATS,TROOPS,searchTactics,ability,filterGenerals,ranking,coverageReport} from './core.mjs?v=1.29.0';
+import {STATS,TROOPS,searchTactics,ability,filterGenerals,ranking,coverageReport} from './core.mjs?v=1.30.0';
 const $=id=>document.getElementById(id);
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
-import {displayLabel} from './effects.mjs?v=1.29.0';
+import {displayLabel} from './effects.mjs?v=1.30.0';
 const fmt=x=>x===null||x===undefined?'未確認':x.toFixed(2);
 const sourceLink=s=>{if(['private-game','provided-reference'].includes(s.kind))return el('span',s.title);const a=el('a',s.title);const url=new URL(s.url);if(url.protocol!=='https:')throw new Error('出典URL不正');a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';return a;};
 function badge(name){const n=el('span',name??'勢力未確認','faction-badge');n.setAttribute('style',factionStyle(name));return n;}
 function portrait(g){const n=el('span','将','portrait');n.setAttribute('role','img');n.setAttribute('aria-label',g.name+'：画像未登録');return n;}
-let data,level=50,selected='g-0001',view='dictionary';
+let data,level=50,selected=null,view='dictionary';
 function filters(){return Object.fromEntries(['faction','rarity','troop','grade'].map(id=>[id,$(id).value]).concat([['q',$('query').value]]));}
 function pool(){return filterGenerals(data.generals,filters(),data.tactics);}
 function rankOf(g,key,at=level){return globalRank(data.generals,key,at,g.id);}
@@ -25,7 +39,7 @@ function radar(gs,levels){const ns='http://www.w3.org/2000/svg',svg=document.cre
 }
 function charts(gs,levels=gs.map(()=>level)){const area=el('div');if(gs.length>1){const legend=el('div',undefined,'legend');gs.forEach((g,i)=>legend.append(el('span',(i?'B 破線 ':'A 実線 ')+g.name+' Lv.'+levels[i])));area.append(legend);}const layout=el('div',undefined,'chart-layout');const r=el('div');r.append(radar(gs,levels),el('p',`全武将・全レベル共通の尺度：0～${data.meta.chartMaximum}`, 'chart-note'));layout.append(r);const bars=el('div',undefined,'bars');for(const [key,label]of Object.entries(STATS)){const group=el('div');group.append(el('p',label,'muted'));gs.forEach((g,index)=>{const val=ability(g,key,levels[index]);const title=el('div',undefined,'bar-title');title.append(el('span',gs.length>1?'AB'[index]+' '+g.name:rankOf(g,key,levels[index])),el('strong',fmt(val)));const track=el('div',undefined,'track'),fill=el('div',undefined,index?'fill secondary':'fill');fill.style.width=`${val===null?0:Math.min(val/data.meta.chartMaximum*100,100)}%`;track.append(fill);group.append(title,track);if(val!==null&&val>data.meta.chartMaximum)group.append(el('p','尺度上限を超えています。数値を参照。','muted'));});bars.append(group);}layout.append(bars);area.append(layout);return area;}
 function statTable(gs,level=sharedLevel()){const wrap=el('div',undefined,'table-wrap');const table=el('table');table.append(el('caption',`Lv.${level} / 順位は収録済み使用可能武将全体が母集団。能力合計は6項目すべてが確認済みの場合のみ。`));const head=el('thead'),tr=el('tr');tr.append(el('th','能力'));gs.forEach(g=>{for(const s of ['能力値','成長値','順位'])tr.append(el('th',`${gs.length>1?g.name+' ':''}${s}`));});head.append(tr);table.append(head);const tbody=el('tbody');for(const[key,label]of Object.entries(STATS)){const row=el('tr'),th=el('th',label);th.scope='row';row.append(th);gs.forEach(g=>row.append(el('td',fmt(ability(g,key,level))),el('td',g.growth[key]===null?'未確認':`+${fmt(g.growth[key])}`),el('td',rankOf(g,key,level))));tbody.append(row);}if(gs.length>1){const row=el('tr');row.append(el('th','コスト'));gs.forEach(g=>{row.append(el('td',g.cost??'未確認'),el('td','—'),el('td','—'));});tbody.append(row);}table.append(tbody);wrap.append(table);return wrap;}
-function aptitudes(g){const wrap=el('div',undefined,'aptitudes');for(const[key,label]of Object.entries(TROOPS)){const item=el('div',undefined,'aptitude');item.append(el('span',label),el('strong',g.aptitudes[key]??'未確認'));wrap.append(item);}return wrap;}
+function aptitudes(g){const wrap=el('div',undefined,'aptitudes');for(const[key,label]of Object.entries(TROOPS)){const item=el('div',undefined,'aptitude');item.append(el('span',label),tag(g.aptitudes[key],GRADES));wrap.append(item);}return wrap;}
 function effectPanel(t){
   const panel=el('details'),select=el('select'),list=el('ul');
   panel.className='level-effects';panel.append(el('summary','レベル別の効果量（Lv.1～10）'));
@@ -51,7 +65,7 @@ function effectPanel(t){
   };
   select.addEventListener('change',render);
   render();
-  panel.append(label,list,el('p','［Lv.1 → Lv.10］。両端の値がある項目のみLv.2～9を線形補間し、小数第2位まで表示します。ゲーム内の端数処理は未確認です。','muted'));
+  panel.append(label,list);
   return panel;
 }
 function activationLabel(t){
@@ -60,7 +74,7 @@ function activationLabel(t){
   if(!pair)return t.activationRate===null?'未確認':Number((t.activationRate*100).toFixed(4))+'%';
   return pair.map((v,i)=>'Lv.'+(i?10:1)+' '+(v==null?'未確認':v+'%')).join(' → ');
 }
-import {catalog,selectTactics} from './catalog.mjs?v=1.29.0';
+import {catalog,selectTactics} from './catalog.mjs?v=1.30.0';
 let book;
 function action(label,fn){
   const b=el('button',label,'reference');
@@ -222,7 +236,8 @@ function renderSkills(){
       b.className='skill-row';
       const top=el('span',undefined,'skill-top');
       top.append(el('span',t.rank,'chip'),el('strong',t.name),el('span',t.kana,'muted'));
-      b.append(top,el('span',methods.join('・')+' ｜ '+t.type+' ｜ '+(rate==null?'未確認':rate+'%')),
+      const meta=el('span',methods.join('・')+' ｜ ');meta.append(tag(t.type),' ｜ '+(rate==null?'未確認':rate+'%'));
+      b.append(top,meta,
         el('span',categories.join('・')+' ｜ '+t.applicableTroops.join('・'),'muted'),
         el('span',t.description,'excerpt'));
       return b;
@@ -264,12 +279,16 @@ function exchange(box,e){
     line.append(' '+c.count+'枚');
     list.append(line);
   }
-  box.append(list,sourceList([e.sourceId]));
+  box.append(list,audit(sourceList([e.sourceId])));
 }
-function tactic(id,kind,status,full=false){const t=data.tacticsById.get(id);const box=el('section',undefined,'tactic');if(!t){box.append(el('h3',`${kind}：${status==='none'?'なし':'未確認'}`));return box;}box.append(el('p',kind,'eyebrow'),el('h3',t.name),el('p',`${t.rank??'ランク未確認'} / ${t.type??'種別未確認'}`,'muted'),el('p',t.description??'名称を収録しています。効果説明は未収録です。'));if(!full)box.children[1].after(action(t.name+'の戦法詳細',()=>openEntry('skill',id)));const dl=el('dl');if(t.kana)dl.append(el('dt','読み'),el('dd',t.kana+(t.kanaStatus==='user-confirmed'?'（ユーザー確認）':t.kanaStatus==='review'?'（要確認）':t.kanaStatus==='editorial'?'（一般読み）':'')));if(full||t.acquisition!=='event')dl.append(el('dt','適用兵種'),el('dd',t.applicableTroops?.join('・')??'未確認'));dl.append(el('dt','効果分類'),el('dd',book.entries.get(id).categories.join('・')||'未確認'));for(const[k,v]of [['発動率',activationLabel(t)],['発動条件',t.activationConditions??'詳細未確認'],['効果対象',t.target??'詳細未確認'],['レベル別効果',t.levelEffects?'両端が確認済みの項目のみLv.2～9を線形補間':'未確認']])dl.append(el('dt',k),el('dd',v));const row=book.entries.get(id);if(full)references(dl,'固有戦法の保有武将',row.owners);if(full)references(dl,'継承元',row.teachers);else if(row.teachers.length)dl.append(el('dt','継承元'),el('dd',row.teachers.map(g=>g.name).join('、')));box.append(dl);if(t.acquisition==='event')exchange(box,data.eventByTactic.get(id));if(t.levelEffects)box.append(effectPanel(t));if(t.publicNote)box.append(el('p',t.publicNote,'muted'));box.append(sourceList(t.sources));box.append(el('p','確認 '+t.checkedOn,'muted'));return box;}
+function tactic(id,kind,status,full=false){const t=data.tacticsById.get(id);const box=el('section',undefined,'tactic');if(!t){box.append(el('h3',`${kind}：${status==='none'?'なし':'未確認'}`));return box;}box.append(el('p',kind,'eyebrow'),el('h3',t.name),el('span',t.rank,'chip'),tag(t.type));
+const info=explain(t);
+const description=el('p',info.body,'effect-text');
+if(info.notes.length)description.append(el('span','Lv.1 → Lv.10　'+info.notes.join(' ／ '),'effect-ranges'));
+box.append(description);if(!full)box.children[1].after(action(t.name+'の戦法詳細',()=>openEntry('skill',id)));const dl=el('dl');if(t.kana)dl.append(el('dt','読み'),el('dd',t.kana));if(full||t.acquisition!=='event')dl.append(el('dt','適用兵種'),el('dd',t.applicableTroops?.join('・')??'未確認'));dl.append(el('dt','効果分類'),el('dd',book.entries.get(id).categories.join('・')||'未確認'));for(const[k,v]of [['発動率',activationLabel(t)],['発動条件',t.activationConditions??'詳細未確認'],['効果対象',t.target??'詳細未確認']])dl.append(el('dt',k),el('dd',v));const row=book.entries.get(id);if(full)references(dl,'固有戦法の保有武将',row.owners);if(full)references(dl,'継承元',row.teachers);else if(row.teachers.length)dl.append(el('dt','継承元'),el('dd',row.teachers.map(g=>g.name).join('、')));box.append(dl);if(t.acquisition==='event')exchange(box,data.eventByTactic.get(id));if(t.levelEffects)box.append(effectPanel(t));const record=audit(sourceList(t.sources),el('p','確認 '+t.checkedOn,'muted'));if(t.publicNote)record.append(el('p',t.publicNote,'muted'));box.append(record);return box;}
 function sharedLevel(){return level;}
-function detail(g,container=$('detail'),level=sharedLevel()){container.replaceChildren();if(!g){container.append(el('div','条件に一致する武将がいません。絞り込みを変更してください。','panel empty'));return;}const panel=el('section',undefined,'panel');const head=el('div',undefined,'detail-head'),name=el('div');name.append(el('p',g.kana+'（'+g.kanaStatus+'）','kana'),el('h2',g.name));const chips=el('div',undefined,'chips');for(const c of [g.faction,`星${g.rarity}`,g.introducedSeason??'登場期未確認',`Lv.${level}`])chips.append(c===g.faction?badge(c):el('span',c,'chip'));name.append(chips);const cost=el('div','コスト','cost');cost.append(el('strong',g.cost??'未確認'));head.append(portrait(g),name,cost);panel.append(head,el('p','能力値は初期値と成長値から計算しています。装備・進級・Pt配分は含みません。','muted'),charts([g],[level]),statTable([g],level));container.append(panel);const apt=el('section',undefined,'panel');apt.append(el('h2','兵種適性'),aptitudes(g));container.append(apt);const ts=el('section',undefined,'panel');ts.append(el('h2','戦法'),tactic(g.inherentTacticId,'固有戦法'),tactic(g.inheritedTacticId,'継承戦法',g.inheritanceStatus));container.append(ts);materialLinks(g,container);const provenance=el('section',undefined,'panel');provenance.append(el('h2','出典・データ確認'),el('p',`日本版 / 最終確認 ${g.checkedOn} / 最新適用仕様の公式照合未完了`,'muted'));for(const n of g.publicNotes)provenance.append(el('p',n));provenance.append(evidencePanel(g),sourceList(g.sources));const compare=el('button','この武将を比較する');compare.type='button';compare.addEventListener('click',()=>{putGeneral('a',g);});if(container===$('detail'))provenance.append(compare);container.append(provenance);}
-function renderDictionary(){const rows=pool();
+function detail(g,container=$('detail'),level=sharedLevel()){container.replaceChildren();if(!g){container.append(el('div','条件に一致する武将がいません。絞り込みを変更してください。','panel empty'));return;}const panel=el('section',undefined,'panel');const head=el('div',undefined,'detail-head'),name=el('div');name.append(el('p',g.kana,'kana'),el('h2',g.name));const chips=el('div',undefined,'chips');for(const c of [g.faction,`星${g.rarity}`,g.introducedSeason??'登場期未確認',`Lv.${level}`])chips.append(c===g.faction?badge(c):el('span',c,'chip'));name.append(chips);const cost=el('div','コスト','cost');cost.append(el('strong',g.cost??'未確認'));head.append(portrait(g),name,cost);panel.append(head,el('p','能力値は初期値と成長値から計算しています。装備・進級・Pt配分は含みません。','muted'),charts([g],[level]),statTable([g],level));container.append(panel);const apt=el('section',undefined,'panel');apt.append(el('h2','兵種適性'),aptitudes(g));container.append(apt);const ts=el('section',undefined,'panel');ts.append(el('h2','戦法'),tactic(g.inherentTacticId,'固有戦法'),tactic(g.inheritedTacticId,'継承戦法',g.inheritanceStatus));container.append(ts);materialLinks(g,container);const provenance=audit();provenance.classList.add('panel');provenance.append(el('p',`日本版 / 最終確認 ${g.checkedOn} / 最新適用仕様の公式照合未完了`,'muted'));for(const n of g.publicNotes)provenance.append(el('p',n));provenance.append(evidencePanel(g),sourceList(g.sources));const compare=el('button','この武将を比較する');compare.type='button';compare.addEventListener('click',()=>{putGeneral('a',g);});if(container===$('detail'))head.after(compare);container.append(provenance);}
+function renderDictionary(){const rows=ordered(pool(),$('query').value);
  const linked=new Set(rows.flatMap(g=>[g.inherentTacticId,g.inheritedTacticId]));
  const hits=searchTactics(data.tactics,$('query').value).filter(t=>linked.has(t.id));
  const byId=new Map(hits.map(t=>[t.id,t.name]));
@@ -277,11 +296,17 @@ function renderDictionary(){const rows=pool();
  if(!rows.some(g=>g.id===selected))selected=rows[0]?.id??null;const list=$('general-list');list.replaceChildren();$('result-count').textContent=`${rows.length}人`;if(!rows.length)list.append(el('p','検索結果なし','empty'));for(const g of rows){const button=el('button',undefined,'general-card');button.type='button';button.setAttribute('aria-pressed',String(g.id===selected));const text=el('span');text.append(el('span',g.name,'name'),el('small',`星${g.rarity} · コスト ${g.cost??'未確認'}`));for(const [label,id] of [['固有',g.inherentTacticId],['継承',g.inheritedTacticId]]){
    if(byId.has(id))text.append(el('small',label+'・'+byId.get(id)));
   }
-  button.append(badge(g.faction),text,el('span','›','arrow'));button.addEventListener('click',()=>{selected=g.id;renderDictionary();savePage();});list.append(button);}detail(rows.find(g=>g.id===selected));}
+  const grades=el('span',undefined,'mini-grades');
+  for(const [key,label] of Object.entries(TROOPS)){
+    const n=tag(g.aptitudes[key],GRADES);
+    n.prepend(label[0]);grades.append(n);
+  }
+  text.append(grades);
+  button.append(badge(g.faction),text,el('span','›','arrow'));button.addEventListener('click',()=>{selected=g.id;for(const b of list.children)b.setAttribute('aria-pressed',String(b===button));detail(g);savePage();});list.append(button);}detail(rows.find(g=>g.id===selected));}
 function candidateList(side,wanted){
   const picker=$('compare-'+side);
   const q=$('find-'+side).value.trim();
-  const matches=filterGenerals(data.generals,{q}).filter(g=>g.playerUsable===true);
+  const matches=ordered(filterGenerals(data.generals,{q}).filter(g=>g.playerUsable===true),q);
   const id=wanted??picker.value;
   picker.replaceChildren(...matches.map(g=>{
     const o=el('option',g.name+' / '+g.faction+' 星'+g.rarity);
@@ -355,24 +380,27 @@ function renderComparison(){
     compareRow(group,'全体順位',row.ranks.map(r=>r.replace(' / ','/')),null);
     table.append(group);
   }
-  summary.append(table);
-  const profile=pairTable('基本情報・兵種適性・戦法',pair,levels,false),body=el('tbody');
+  
+  const profile=pairTable('基本情報',pair,levels,false),body=el('tbody');
   compareRow(body,'詳細',pair.map((g,i)=>person(g,levels[i])));
   compareRow(body,'陣営',pair.map(g=>badge(g.faction)));
   compareRow(body,'品質',pair.map(g=>'星'+g.rarity));
   compareRow(body,'コスト',pair.map(g=>g.cost));
-  for(const [key,label] of Object.entries(TROOPS))compareRow(body,label,pair.map(g=>g.aptitudes[key]));
+  profile.append(body);summary.append(profile);
+  const extras=pairTable('兵種適性・戦法',pair,levels,false),more=el('tbody');
+  for(const [key,label] of Object.entries(TROOPS))compareRow(more,label,pair.map(g=>tag(g.aptitudes[key],GRADES)));
   for(const [key,label] of [['inherentTacticId','固有'],['inheritedTacticId','継承']]){
-    compareRow(body,label,pair.map(g=>{
+    compareRow(more,label,pair.map(g=>{
       const t=data.tacticsById.get(g[key]);
-      return t?action(t.name,()=>openEntry('skill',t.id)):g.inheritanceStatus==='none'?'なし':'未確認';
+      if(t){const wrap=el('div');wrap.append(action(t.name,()=>openEntry('skill',t.id)),tag(t.type));return wrap;}
+      return g.inheritanceStatus==='none'?'なし':'未確認';
     }));
   }
-  profile.append(body);
-  summary.append(profile);
+  extras.append(more);
   const chart=el('section',undefined,'panel');
   chart.append(el('h2','6能力の比較'),charts(pair,levels));
-  box.append(summary,chart);
+  const stats=el('section',undefined,'panel pair-panel');stats.append(table,extras);
+  box.append(summary,chart,stats);
 }
 for(const s of ['a','b']){
   $('find-'+s).addEventListener('input',()=>{candidateList(s);renderComparison();});
@@ -412,9 +440,9 @@ function renderQuality(){
  const summary=el('section',undefined,'panel');
  summary.append(el('h2','網羅性と項目の充足状況'),el('p','ゲーム内名鑑の詳細画面を照合 '+data.generals.filter(g=>g.inGallery).length+'件。コラボ武将と周年呂布は名鑑対象外です。'),el('p','名簿収録 '+report.generals+'人 / 戦法 '+report.tactics+'件 / 最新確認日 '+data.meta.checkedOn),el('p','統合した参考名簿 '+report.candidateRoster+'候補中、未収録 '+report.missingCandidates.length+'人。参考名簿内の収録と、日本版全武将の網羅確認は別です。'),el('p','日本版の全武将数は未確定です。資料の全項目がそろう前でも、取得済み項目を公開しています。','muted'),el('p','初期6能力・成長6能力が全てある武将 '+report.statsComplete+'人 / Lv.50の6能力を表示できる武将 '+report.lv50Complete+'人 / コスト・勢力・5適性がある武将 '+report.metadataComplete+'人。'),el('p','全項目の最新公式照合完了 '+report.fullyVerified+'人 / 解決済み '+report.resolved+'件 / 要確認 '+report.conflictCount+'件 / 武将使用可否未確認 '+report.unknownPlayerUsability+'人。'));
  const details=el('details');details.append(el('summary','参考名簿の未収録（'+report.missingCandidates.length+'人）'));report.missingCandidates.forEach(g=>details.append(el('p','星'+g.rarity+' '+g.name)));summary.append(details);box.append(summary);
- const calculation=el('section',undefined,'panel');calculation.append(el('h2','レベル計算と順位'),el('p',data.meta.formula.expression),el('p',data.meta.formula.status),el('p',data.meta.formula.rounding),el('p','初期値・成長値がある能力は暫定式で計算します。不足する能力はLv.50に限り一覧の掲載値を表示し、他レベルには逆算・補間しません。資料間の差異は武将詳細の項目別出典に表示します。'),el('p','標準競技順位（1・1・3）。順位の母集団は収録済み使用可能武将。未確認のカード・該当能力欠損を除外します。'),sourceList(data.meta.formula.sources));box.append(calculation);
+ const calculation=el('section',undefined,'panel');calculation.append(el('h2','レベル計算と順位'),el('p',data.meta.formula.expression),el('p',data.meta.formula.status),el('p',data.meta.formula.rounding),el('p','初期値・成長値がある能力は暫定式で計算します。不足する能力はLv.50に限り一覧の掲載値を表示し、他レベルには逆算・補間しません。資料間の差異は武将詳細の項目別出典に表示します。'),el('p','標準競技順位（1・1・3）。順位の母集団は収録済み使用可能武将。未確認のカード・該当能力欠損を除外します。'),audit(sourceList(data.meta.formula.sources)));box.append(calculation);
  const missing=el('section',undefined,'panel');missing.append(el('h2','未確認項目'),el('p','初期値または成長値の欠損 '+report.missingStats.length+'項目。戦法詳細の未確認 '+report.incompleteTactics.length+'件。'),el('p','戦法説明 '+report.described+'件 / 両端値 '+report.paired+'件 / 補間可能 '+report.interpolable+'件 / 中間実測登録 '+report.measuredIntermediate+'件。事件戦法 '+report.eventCount+'件。戦法使用可否未確認 '+report.unknownTacticUsability+'件。'),el('p','漢陣営は日本版実装済みとして対象に含めます。個別武将の所属・適用日・海外版との差異は項目ごとに確認中です。'));box.append(missing);
- const legal=el('section',undefined,'panel');legal.append(el('h2','一括取得と更新'),el('p','真戦ナビとWikiの公開一覧から名称・数値・分類等の事実を抽出し、項目別に統合しています。記事本文・画像・ランキング評価文は保存・配信しません。三略庫は参照用途の指定を確認し、一括取り込みを保留しています。'),el('p','取得 → 正規化 → 差分 → 統合 → 検証を再実行できるスクリプトと保守手順を用意しています。根拠・適用時期・整合性と画面を検証し、未解決の矛盾や削除は確認後に反映します。'),sourceList(data.sources.map(s=>s.id)));box.append(legal);
+ const legal=el('section',undefined,'panel');legal.append(el('h2','一括取得と更新'),el('p','真戦ナビとWikiの公開一覧から名称・数値・分類等の事実を抽出し、項目別に統合しています。記事本文・画像・ランキング評価文は保存・配信しません。三略庫は参照用途の指定を確認し、一括取り込みを保留しています。'),el('p','取得 → 正規化 → 差分 → 統合 → 検証を再実行できるスクリプトと保守手順を用意しています。根拠・適用時期・整合性と画面を検証し、未解決の矛盾や削除は確認後に反映します。'),audit(sourceList(data.sources.map(s=>s.id))));box.append(legal);
 }
 function resetFilters(){for(const id of ['query','faction','rarity','troop','grade'])$(id).value='';}
 function showView(next,restoring=false){const push=!restoring&&next!==view;if(push)savePage();view=next;for(const id of ['dictionary','skills','compare','ranking','events','quality'])$(id).hidden=id!==view;$('general-toolbar').hidden=['skills','events'].includes(view);$('filters').hidden=view==='skills'||view==='events'||view==='compare'||view==='quality';document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));if(data)render();if(push){$('workspace').scrollIntoView({block:'start'});savePage(true);}}
@@ -427,7 +455,7 @@ function renderEvents(){
   list.replaceChildren();
   for(const t of rows){
     const card=el('details',undefined,'panel');
-    card.append(el('summary',t.name+'　'+t.kana+'　'+t.rank+' / '+t.type));
+    const title=el('summary',t.name+'　'+t.kana+'　'+t.rank+' ');title.append(tag(t.type));card.append(title);
     card.addEventListener('toggle',()=>{
       if(card.open&&card.children.length===1)card.append(tactic(t.id,'適用兵種　'+t.applicableTroops.join('・')));
     });

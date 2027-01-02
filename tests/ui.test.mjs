@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 class Node {
-  constructor(tag){this.tagName=tag;this.children=[];this.attributes={};this.dataset={};this.style={};this.events={};this.hidden=false;this.classList={add:()=>{}};this._text='';}
+  constructor(tag){this.tagName=tag;this.children=[];this.attributes={};this.dataset={};this.style={setProperty(){}};this.events={};this.hidden=false;this.classList={add:()=>{}};this._text='';}
   set textContent(v){this._text=String(v);this.children=[];}
   get textContent(){return this._text+this.children.map(c=>c.textContent).join('');}
   set value(v){this._value=v;}
@@ -14,6 +14,7 @@ class Node {
   getAttribute(k){return this.attributes[k]??null;}
   removeAttribute(k){delete this.attributes[k];}
   addEventListener(k,fn){this.events[k]=fn;}
+  prepend(...nodes){this.children.unshift(...nodes)}
   after(){}
   scrollIntoView(){}
 }
@@ -30,7 +31,7 @@ test('画面ロジック：読込、検索ゼロ、比較、レベル、ラン�
   const settle=async()=>{for(let i=0;i<100;i++){await new Promise(r=>setTimeout(r,1));if(!nodes.workspace.hidden||!nodes.error.hidden)return;}throw new Error('load did not finish');};
   try{
     await import('../app.mjs');await settle();
-    assert.equal(nodes.workspace.hidden,false);assert.match(nodes.detail.textContent,/曹操/);assert.equal(nodes['general-list'].children.length,people);
+    assert.equal(nodes.workspace.hidden,false);assert.ok(nodes.detail.textContent.includes(nodes['general-list'].children[0].children[1].children[0].textContent));assert.equal(nodes['general-list'].children.length,people);
     nodes.query.value='不存在';nodes.query.events.input();assert.match(nodes.detail.textContent,/一致する武将がいません/);
     nodes.reset.events.click();assert.equal(nodes['general-list'].children.length,people);
     buttons[1].events.click();assert.equal(nodes.compare.hidden,false);assert.match(nodes.comparison.textContent,/曹操 × 諸葛亮/);

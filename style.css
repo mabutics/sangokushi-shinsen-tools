@@ -105,3 +105,18 @@ body:has(#entry-dialog[open]){overflow:hidden}
 
 .mobile-star{display:none}
 @media(max-width:650px){.mobile-star{display:block;color:var(--muted)}}
+.game-tag,.aptitude .game-tag{display:inline-block;vertical-align:middle;font-size:.875rem;font-weight:700;line-height:1.6;border-radius:.35rem;padding:.06em .45em;color:var(--light-ink);background:var(--light-paper)}
+html[data-theme=dark] .game-tag{color:var(--dark-ink);background:var(--dark-paper)}
+.aptitude .game-tag{font-size:1.15rem}
+.mini-grades{display:flex;gap:3px;flex-wrap:wrap;margin-top:.4rem}
+.mini-grades .game-tag{font-size:.78rem;padding:0 .22em}
+.general-card small{font-size:.8rem}
+.general-card{flex-wrap:wrap;gap:6px}
+.general-card>span:nth-child(2){flex:1;min-width:0}
+.audit{margin-top:1rem}
+.audit summary{cursor:pointer;font-weight:600;padding:.5rem 0}
+.detail-head+button{margin:.8rem 0;min-height:44px}
+.effect-ranges{display:block;margin-top:.55rem;border-inline-start:3px solid var(--accent);padding-inline-start:.7rem;font-size:.92rem}
+.pair-table .game-tag{margin:.3rem auto;font-size:.8rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:800px){.general-card{width:214px;min-width:214px}.aptitude{padding:6px 2px}}

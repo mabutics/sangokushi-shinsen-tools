@@ -1,0 +1,38 @@
+[
+  {
+    "name": "儚くも強き花",
+    "tacticId": "t-native-g-jp-5-7121-53cc-5927-55ac",
+    "level": 2,
+    "key": "duelChance",
+    "start": 20,
+    "value": 22,
+    "unit": "%",
+    "source": "日本版・儚くも強き花 戦法強化画面（提供画像）",
+    "status": "game-screen",
+    "checkedOn": "2027-01-02"
+  },
+  {
+    "name": "儚くも強き花",
+    "tacticId": "t-native-g-jp-5-7121-53cc-5927-55ac",
+    "level": 2,
+    "key": "friendDamagePercent",
+    "start": 7.8,
+    "value": 9,
+    "unit": "%",
+    "source": "日本版・儚くも強き花 戦法強化画面（提供画像）",
+    "status": "game-screen",
+    "checkedOn": "2027-01-02"
+  },
+  {
+    "name": "無垢なる花",
+    "tacticId": "t-native-g-jp-5-7121-53cc-5c0f-55ac",
+    "level": 2,
+    "key": "allUp",
+    "start": 10,
+    "value": 10.5,
+    "unit": "%",
+    "source": "日本版・無垢なる花 戦法強化画面（提供画像）",
+    "status": "game-screen",
+    "checkedOn": "2027-01-02"
+  }
+]

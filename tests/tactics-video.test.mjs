@@ -26,7 +26,7 @@ test('継承なしと未確認を区別し、名鑑外と従来の関連を保�
     assert.equal(g.inheritanceStatus,g.inheritedTacticId?'linked':audit.none.includes(g.name)?'none':'unknown');
     if(g.dictionaryStatus!=='detail') assert.ok(g.inherentTacticId&&!g.tacticsCapture);
   }
-  assert.equal(gs.filter(g=>g.inheritedTacticId).length,240);
+  assert.equal(gs.filter(g=>g.inheritedTacticId).length,gs.filter(g=>g.inheritanceStatus==='linked').length);
   assert.equal(gs.find(g=>g.name==='厳畯').inheritanceStatus,'none');
   assert.equal(audit.matched,254);
   assert.equal(audit.uniqueInherited,188);

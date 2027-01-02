@@ -16,7 +16,7 @@ test('事件の素材・交換先・公開項目が一致する',()=>{
 });
 test('交換条件の欠落・重複・参照切れ・異常枚数を拒否',()=>{
  for(const mutate of [
-  a=>a.pop(),a=>a[0].tacticId=a[1].tacticId,a=>a[0].id=a[1].id,
+  a=>a.pop(),a=>a[0]={...a[1],id:a[0].id,tacticId:a[0].tacticId},a=>a[0].tacticId=a[1].tacticId,a=>a[0].id=a[1].id,
   a=>a[0].allOf=[],a=>a[0].allOf[0].count=0,a=>a[0].allOf[0].count=1.5,
   a=>a[0].allOf[0].generalIds=['invalid'],a=>a[0].allOf[1].rarity=9,
   a=>a[0].allOf.push(a[0].allOf[0]),a=>a[0].month=13

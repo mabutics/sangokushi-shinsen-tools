@@ -21,20 +21,21 @@ test('画面ロジック：読込、検索ゼロ、比較、レベル、ラン�
   for(const m of html.matchAll(/<([a-z]+)[^>]*\bid="([^"]+)"[^>]*>/g)){nodes[m[2]]=new Node(m[1]);const value=m[0].match(/value="([^"]*)"/);if(value)nodes[m[2]].value=value[1];if(m[0].includes(' hidden'))nodes[m[2]].hidden=true;}
   const buttons=['dictionary','compare','ranking','quality'].map(view=>{const n=new Node('button');n.dataset.view=view;return n;});
   const document={getElementById:id=>nodes[id],createElement:tag=>new Node(tag),createElementNS:(_,tag)=>new Node(tag),createTextNode:text=>{const n=new Node('text');n.textContent=text;return n;},querySelectorAll:()=>buttons};
+  const people=JSON.parse(await readFile(new URL('../data/generals.json',import.meta.url),'utf8')).filter(g=>g.playerUsable).length;
   let fail=false;
   globalThis.document=document;
   globalThis.fetch=async url=>{if(fail)throw new Error('test network failure');return {ok:true,json:async()=>JSON.parse(await readFile(url,'utf8'))};};
   const settle=async()=>{for(let i=0;i<100;i++){await new Promise(r=>setTimeout(r,1));if(!nodes.workspace.hidden||!nodes.error.hidden)return;}throw new Error('load did not finish');};
   try{
     await import('../app.mjs');await settle();
-    assert.equal(nodes.workspace.hidden,false);assert.match(nodes.detail.textContent,/曹操/);assert.equal(nodes['general-list'].children.length,263);
+    assert.equal(nodes.workspace.hidden,false);assert.match(nodes.detail.textContent,/曹操/);assert.equal(nodes['general-list'].children.length,people);
     nodes.query.value='不存在';nodes.query.events.input();assert.match(nodes.detail.textContent,/一致する武将がいません/);
-    nodes.reset.events.click();assert.equal(nodes['general-list'].children.length,263);
+    nodes.reset.events.click();assert.equal(nodes['general-list'].children.length,people);
     buttons[1].events.click();assert.equal(nodes.compare.hidden,false);assert.match(nodes.comparison.textContent,/曹操 × 諸葛亮/);
     nodes.level.value='1';nodes.level.events.input();assert.match(nodes.comparison.textContent,/72.00/);
     nodes.level.value='51';nodes.level.events.input();assert.equal(nodes.level.attributes['aria-invalid'],'true');assert.match(nodes['level-error'].textContent,/1～50/);
     nodes.level.value='50';nodes.level.events.input();assert.equal(nodes.level.attributes['aria-invalid'],undefined);
-    buttons[2].events.click();assert.equal(nodes['ranking-body'].children.length,263);assert.match(nodes['ranking-body'].children[0].textContent,/呂布/);
+    buttons[2].events.click();assert.equal(nodes['ranking-body'].children.length,people);assert.match(nodes['ranking-body'].children[0].textContent,/呂布/);
     nodes['ranking-key'].value='growth:intelligence';nodes['ranking-key'].events.change();assert.match(nodes['ranking-body'].children[0].textContent,/諸葛亮/);
     nodes.faction.value='魏';nodes.faction.events.change();assert.ok(nodes['ranking-body'].children.length>7);
     nodes['ranking-body'].children[0].children[1].children[0].events.click();assert.equal(nodes.dictionary.hidden,false);assert.match(nodes.detail.textContent,/司馬懿/);assert.equal(nodes.faction.value,'');

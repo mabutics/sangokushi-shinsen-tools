@@ -14,7 +14,7 @@ test('配信の全ID・順位・効果・検索・参照が正本と一致',()=>
    assert.deepEqual(ids(filterGenerals(g,{q},t)),ids(filterGenerals(d.generals,{q},d.tactics)));
    assert.deepEqual(ids(searchTactics(t,q)),ids(searchTactics(d.tactics,q)));
  }
- for(const level of [1,50,1])assert.match(globalRank(d.generals,'strength',level,g[0].id),/位 \/ 263人/);
+ for(const level of [1,50,1])assert.ok(globalRank(d.generals,'strength',level,g[0].id).endsWith('位 / '+g.filter(x=>x.playerUsable).length+'人'));
 });
 test('公開項目に監査用フィールドを含めない',()=>{
  assert.doesNotMatch(JSON.stringify(d),/"(fieldEvidence|observations|previousDetail|detailCapture|revisionId|imageReference|capture|additionalCaptures|verification|priorSummary|sourceImages)":/);

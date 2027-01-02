@@ -7,9 +7,9 @@ import {robotsAllowed} from '../pipeline/robots.mjs';
 import {ability,filterGenerals,ranking,coverageReport} from '../core.mjs';
 const read=async path=>JSON.parse(await readFile(new URL('../'+path,import.meta.url),'utf8'));
 const [gs,ts,ss,rs,snapshots,coverage,conflicts]=await Promise.all(['data/generals.json','data/tactics.json','data/sources.json','data/roster.json','data/bulk/snapshots.json','data/coverage.json','data/conflicts.json'].map(read));
-test('5一覧と名鑑を名寄せし、263件を部分収録する',()=>{
- assert.deepEqual(snapshots.map(s=>s.rows.length),[59,135,146,59,45]);assert.equal(gs.length,263);assert.equal(new Set(gs.map(g=>g.id)).size,263);assert.equal(rs.length,263);assert.equal(coverage.knownRosterMissing,0);assert.equal(coverage.globalCoverage,null);assert.equal(coverage.fullyVerified,0);
- assert.equal(coverage.statsComplete,263);assert.equal(coverage.metadataComplete,263);assert.equal(coverage.conflicts,63);
+test('5一覧と名鑑を名寄せし、収録分を照合する',()=>{
+ assert.deepEqual(snapshots.map(s=>s.rows.length),[59,135,146,59,45]);assert.equal(new Set(gs.map(g=>g.id)).size,gs.length);assert.equal(rs.length,gs.length);assert.equal(coverage.knownRosterMissing,0);assert.equal(coverage.globalCoverage,null);assert.equal(coverage.fullyVerified,0);
+ assert.equal(coverage.statsComplete,gs.length);assert.equal(coverage.metadataComplete,gs.length);assert.equal(coverage.conflicts,63);
  assert.ok(gs.some(g=>g.name==='死士'));assert.ok(gs.filter(g=>g.faction==='漢').length>=10);
 });
 test('Lv.50だけの情報から初期値・成長を逆算しない',()=>{
@@ -29,7 +29,7 @@ test('指定の星1武将は検索とランキングの対象',()=>{
   assert.ok(ranking(gs,'strength',50).some(r=>r.general.id===g.id));
  }
  assert.equal(coverageReport(gs,ts,rs).unknownPlayerUsability,0);
- assert.equal(ranking(gs,'total',50).length,263);
+ assert.equal(ranking(gs,'total',50).length,gs.filter(g=>g.playerUsable).length);
 });
 test('指定10件の確定読みを保持し検索できる',()=>{
  for(const [name,kana] of Object.entries({"関銀屏":"かんぎんぺい","馬雲騄":"ばうんりょく","木鹿大王":"ぼくろくだいおう","麹義":"きくぎ","朶思大王":"だしだいおう","無双甄姫":"しんき","鍾繇":"しょうよう","甄氏":"しんし","孔伷":"こうちゅう","魏攸":"ぎゆう"})){
@@ -112,7 +112,7 @@ test('朱然の公式訂正を原画像より優先し、魅力と出典を検�
  const g=gs.find(g=>g.name==='無双朱然'),t=ts.find(t=>t.id===g.inherentTacticId);
  assert.equal(t.nameHistory.at(-1).name,'坐釣鯨鰲');assert.equal(g.reportedLevels['50'].charm,123.51);
  assert.ok(ss.some(s=>t.sources.includes(s.id)&&s.url?.endsWith('/1770410002240737679')));
- assert.equal(coverage.inherentLinked,263);
+ assert.equal(coverage.inherentLinked,gs.length);
 });
 
 test('周年呂布の公式適性と正式サーバー調整、無双の部分確認',()=>{

@@ -5,6 +5,7 @@ export function validateEvents(events,{generals,tactics,sources}){
   const rewards=tactics.filter(t=>t.acquisition==='event').map(t=>t.id);
   assert.deepEqual(events.map(e=>e.tacticId).sort(),rewards.sort(),'事件と戦法の対応');
   assert.equal(new Set(events.map(e=>e.id)).size,events.length);
+  assert.equal(new Set(events.map(e=>JSON.stringify([e.name,e.year,e.month]))).size,events.length);
   const ids=new Set(generals.map(g=>g.id));
   for(const e of events){
     assert(/^jp-event-\d+$/.test(e.id)&&e.name.trim()&&Number.isInteger(e.year)&&e.year>0);

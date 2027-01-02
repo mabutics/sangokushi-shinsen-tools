@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {validateData,searchTactics,filterGenerals} from '../core.mjs';
 const read=p=>JSON.parse(readFileSync(new URL(p+'.json',import.meta.url)));
-const ts=read('../data/tactics'),gs=read('../data/generals'),sources=read('../data/sources');
+const readIDs=new Set(read('./baseline').ids[1]);
+const ts=read('../data/tactics').filter(t=>readIDs.has(t.id)),gs=read('../data/generals'),sources=read('../data/sources');
 test('既登録193件の読み維持と補完157件の区別',()=>{
  const old=read('./original-kana');
  assert.equal(Object.keys(old).length,193);

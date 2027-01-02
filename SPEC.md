@@ -86,3 +86,9 @@ CとDは独立したモジュール。将来Cの評価関数からDの戦闘エ�
 applicableTroops は騎兵・盾兵・弓兵・槍兵・兵器の順で重複なし。左詰めの図柄を識別する。effectCategory はゲームの効果欄の表記で、シミュレーター用分類とは独立。未登録は未確認として扱い、空配列で対象外を推定しない。
 
 scripts/card-review.py は既存の非公開2fpsキャッシュ専用。天下無双の5図柄と既読の効果欄をテンプレートに輝度の相関を取る。候補は目視で戦法名、欠けた図柄や薄い表示を確認後、欠損分だけ改訂に追記。captureSource と second は元の detailCapture に対応し静止画では秒数を null とする。画像は公開しない。
+
+## 1.27.0 事件交換と監査
+
+master/events.json が交換条件の唯一の正本。事件IDは永続で再採番しない。年代は物語上の西暦、月は表示時のみ。tacticId で報酬戦法を参照する。allOf は全枠必須。各枠は generalIds の候補群から count 枚、または faction と rarity の両方を満たす count 枚。単独IDの複数枚も表現可能。候補間の同名重複可否やSP代替は推定しない。consumes は消費の有無。未観測の特殊条件や選択操作は対象外。秒位置と確認状態は管理側に保持。戦法に残る旧 exchangeRequirements と確認文は取得当時の記録。現在は dictionary.events のみを参照する。
+
+master/level-observations.json は中間レベルの画面値を記録し、線形補間と区別する。正本変更時は過去の根拠とGit履歴を維持。生成後に node scripts/final-audit.mjs --write を実行し、明細・差分・採用理由も確認。node --test は報告書の一致を検査。名簿数は比較基準であり追加の上限ではない。

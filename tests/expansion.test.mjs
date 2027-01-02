@@ -14,8 +14,9 @@ test('勢力文字色と背景色は両テーマで4.5:1以上',()=>{
  const luminance=hex=>{const c=hex.slice(1).match(/../g).map(n=>parseInt(n,16)/255).map(n=>n<=.04045?n/12.92:((n+.055)/1.055)**2.4);return c[0]*.2126+c[1]*.7152+c[2]*.0722;};
  for(const[name,colors]of Object.entries(FACTIONS))for(const mode of ['light','dark']){const [a,b]=colors[mode].map(luminance);assert.ok((Math.max(a,b)+.05)/(Math.min(a,b)+.05)>=4.5,name+'/'+mode);}
 });
-test('画像は全件未登録。将来の画像は許諾・安全なローカルパスを必須とする',()=>{
- assert.equal(Object.keys(portraits).length,gs.length);for(const g of gs){assert.equal(portraits[g.id].generalId,g.id);assert.equal(approvedPortrait(portraits[g.id]),false);assert.equal(portraits[g.id].path,null);}
+test('画像は許諾・安全なローカルパスを必須とする',()=>{
+ assert.equal(Object.keys(portraits).length,gs.length);for(const g of gs){assert.equal(portraits[g.id].generalId,g.id);if(portraits[g.id].path==null)assert.equal(approvedPortrait(portraits[g.id]),false);
+ else {assert.ok(approvedPortrait(portraits[g.id]));assert.equal(portraits[g.id].path,'assets/portraits/'+g.id+'.webp');}}
  const valid={status:'approved',path:'assets/portraits/g-0001.webp',rights:{status:'approved',sourceUrl:'https://example.org/permission',permission:'明示的許諾記録',checkedOn:'2026-12-31'}};assert.equal(approvedPortrait(valid),true);
  for(const path of ['https://example.org/image.jpg','assets/portraits/../secret.png','javascript:alert(1)','assets/portraits/a.svg'])assert.equal(approvedPortrait({...valid,path}),false);
  assert.equal(approvedPortrait({...valid,rights:{...valid.rights,permission:null}}),false);

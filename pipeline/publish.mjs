@@ -1,3 +1,5 @@
+import {portraitReviews} from '../data/portrait-reviews.mjs';
+import {approvedPortrait} from '../portraits.mjs';
 import assert from 'node:assert/strict';
 import {validateData} from '../core.mjs';
 import {calculated} from '../scripts/baseline.mjs';
@@ -23,7 +25,11 @@ function tactic(t){
 export function project({generals,tactics,sources,meta,roster,events}){
   const data={
     events:events.map(e=>pick(e,'id name year month tacticId consumes allOf sourceId checkedOn')),
-    generals:generals.map(general),tactics:tactics.map(tactic),
+    generals:generals.map(g=>{
+      const row=general(g),portrait=portraitReviews[g.id];
+      if(approvedPortrait(portrait)&&portrait.generalId===g.id)row.portrait=portrait.path;
+      return row;
+    }),tactics:tactics.map(tactic),
     sources:sources.map(s=>pick(s,'id kind title url checkedOn publishedOrUpdatedOn')),
     roster:roster.map(r=>pick(r,'name rarity')),
     meta:pick(meta,'version checkedOn chartMaximum region status')

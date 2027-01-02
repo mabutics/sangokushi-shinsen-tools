@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {ordered,explain} from '../presentation.mjs';
+import {ordered,explain,endpoint} from '../presentation.mjs';
 import {ability,ranking,STATS,tacticValue} from '../core.mjs';
 import {unit} from '../effects.mjs';
 import {FACTIONS,TYPES,GRADES} from '../factions.mjs';
@@ -46,4 +46,22 @@ test('共通色の網羅とコントラスト',()=>{
  for(const p of [FACTIONS,GRADES,TYPES])for(const item of Object.values(p))for(const mode of ['light','dark']){
   const [a,b]=item[mode].map(lum);assert.ok(Math.max(a/b,b/a)>=4.5);
  }
+});
+
+test('辞典の両端要約・通常曹操のみの画像試験',()=>{
+ for(const x of t)for(const lv of [1,10]){
+  const {body}=endpoint(x,lv);
+  assert.doesNotMatch(body,/undefined|NaN|[{}]|Lv\.2〜9/);
+  for(const [key,p] of Object.entries(x.levelEffects.endpoints)){
+   if(p[0]!==p[1]&&!['発動率%','activationRatePercent'].includes(key))
+    assert.ok(body.includes(String(p[lv===1?0:1])),x.name+key);
+  }
+ }
+ const cao=g.find(x=>x.name==='曹操');
+ assert.equal(cao.portrait,'assets/portraits/'+cao.id+'.webp');
+ assert.ok(!g.find(x=>x.name==='SP曹操').portrait);
+ const bytes=readFileSync(new URL('../'+cao.portrait,import.meta.url));
+ assert.equal(bytes.toString('ascii',8,16),'WEBPVP8L');
+ const bits=bytes.readUInt32LE(21);
+ assert.deepEqual([(bits&16383)+1,((bits>>>14)&16383)+1],[512,512]);
 });

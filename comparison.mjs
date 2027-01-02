@@ -1,5 +1,5 @@
-import {STATS,ability} from './core.mjs?v=1.30.0';
-import {globalRank} from './repository.mjs?v=1.30.0';
+import {STATS,ability} from './core.mjs?v=1.31.0';
+import {globalRank} from './repository.mjs?v=1.31.0';
 
 export function difference(a,b){
   if(!Number.isFinite(a)||!Number.isFinite(b))return null;

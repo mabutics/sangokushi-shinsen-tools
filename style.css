@@ -120,3 +120,30 @@ html[data-theme=dark] .game-tag{color:var(--dark-ink);background:var(--dark-pape
 .pair-table .game-tag{margin:.3rem auto;font-size:.8rem}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media(max-width:800px){.general-card{width:214px;min-width:214px}.aptitude{padding:6px 2px}}
+
+@media(min-width:1001px){.dictionary-layout{grid-template-columns:clamp(310px,26vw,350px) minmax(0,1fr)}}
+@media(min-width:801px) and (max-width:1000px){.dictionary-layout{grid-template-columns:282px minmax(0,1fr)}}
+.stars{display:inline-block;color:#905300;letter-spacing:.02em;font-size:.92rem;white-space:nowrap}
+html[data-theme=dark] .stars{color:#ffd174}
+.general-card .name{margin-right:8px}
+.general-card .stars{font-size:.79rem}
+.pair-table .stars{font-size:clamp(.72rem,3.1vw,.95rem)}
+img.portrait.registered{width:clamp(130px,13vw,172px);height:auto;aspect-ratio:1;object-fit:contain;image-rendering:pixelated}
+.detail-head{align-items:center}
+.endpoint-controls{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:12px}
+.endpoint-controls .reference{padding:7px 12px;min-height:42px}
+.endpoint-controls .rate{font-size:.88rem;font-weight:600}
+nav button[aria-pressed=true],.endpoint-controls button[aria-pressed=true]{background:#1c5a50;color:white;font-weight:800;box-shadow:inset 0 -4px #e7b754}
+html[data-theme=dark] nav button[aria-pressed=true],html[data-theme=dark] .endpoint-controls button[aria-pressed=true]{background:#afe5d6;color:#102e2c;box-shadow:inset 0 -4px #d79222}
+.entry-tools button[hidden]{display:none}
+.entry-tools strong{overflow-wrap:anywhere}
+.tactic h3{line-height:1.45;overflow-wrap:anywhere}
+@media(max-width:650px){
+ img.portrait.registered{width:clamp(82px,25vw,116px)}
+ .detail-head h2{font-size:1.35rem}
+ .detail-head .stars{font-size:.8rem}
+ .entry-tools{gap:5px}
+ .entry-tools button{padding:6px;font-size:.8rem}
+ .tactic h3{font-size:1rem}
+ .general-card .stars{display:block}
+}

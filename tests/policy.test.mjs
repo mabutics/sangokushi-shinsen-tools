@@ -14,10 +14,17 @@ test('過去の差異を維持し未解決のみを集計',()=>{
  assert.equal(conflicts.length,63);
  assert.equal(new Set(conflicts.map(c=>c.generalId)).size,47);
  assert.deepEqual(conflicts.filter(c=>c.resolution==='pending').map(c=>c.name+c.field).sort(),
- ['無双朱然reportedLevels.50.charm'].sort());
+ []);
+ const z=conflicts.find(c=>c.name==='無双朱然'&&c.field==='reportedLevels.50.charm');
+ assert.equal(z.adoption.status,'user-adopted');
+ assert.equal(z.basis[0].rank,3);
+ assert.ok(z.observations.some(o=>o.value===113.51));
+ const changed=structuredClone(generals.find(g=>g.id===z.generalId));
+ changed.growth.charm=1;
+ assert.equal(decisions({generals:[changed],sources,conflicts:[z]})[0].resolution,'pending');
  assert.equal(conflicts.filter(c=>c.resolution==='resolved'&&c.field.startsWith('level50.')).length,22);
  assert.deepEqual(decisions({generals,sources,conflicts:conflicts.map(c=>({...c,resolution:c.previousResolution}))}),conflicts);
- assert.equal(read('validation-report').conflictCount,1);
+ assert.equal(read('validation-report').conflictCount,0);
 });
 test('使用可と継承は独立。保護対象の変更を拒否',()=>{
  const [r]=read('../master/revisions');

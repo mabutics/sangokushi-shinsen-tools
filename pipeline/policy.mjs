@@ -1,5 +1,8 @@
 import {ability} from '../core.mjs';
 
+import {readFileSync} from 'node:fs';
+const adoptions=JSON.parse(readFileSync(new URL('../master/adoptions.json',import.meta.url),'utf8'));
+
 // 同じ日本版・適用期間の観測に限って比較する。
 export function priority(o,sources){
   if(['game-screen','screenshot-reviewed','video-reviewed'].includes(o.status))return 1;
@@ -31,9 +34,18 @@ export function decisions({generals,sources,conflicts}){
     const current=calc?ability(g,key,50):c.field.split('.').reduce((v,k)=>v[k],g);
     if(current!==c.selected)throw Error('差異記録を再確認 '+g.name+c.field);
     const rank=Math.max(...proof.map(o=>o?.rank??5));
+    const adoption=adoptions.find(a=>a.generalId===c.generalId && a.field===c.field);
+    if(adoption && rank===3 && adoption.selected===current && adoption.selectedSource===c.selectedSource &&
+       proof[0].sourceId===adoption.selectedSource && proof[0].status==='official-image' &&
+       proof[0].checkedOn<=adoption.approvedOn && ability(g,c.field.split('.').at(-1),50)===current){
+      return {...c,previousResolution:c.resolution,resolution:'resolved',reason:adoption.reason,
+        adoption:{status:adoption.status,approvedOn:adoption.approvedOn},
+        basis:[{sourceId:proof[0].sourceId,checkedOn:proof[0].checkedOn,rank}]};
+    }
     const resolved=rank<=2&&(!calc||priority({sourceId:c.sourceId},sources)>rank);
     const reason=resolved?(calc?'初期値と成長値の根拠を優先しLv.50を計算。式は別途検証。':'下位資料より優先。')+(rank===1?'ゲーム画面確認済み':'ユーザー確認済み'):'画面・ユーザーの確定根拠不足または同順位の矛盾';
-    return {...c,previousResolution:c.resolution,resolution:resolved?'resolved':'pending',reason,
+    const {adoption:oldAdoption,...record}=c;
+    return {...record,previousResolution:c.resolution,resolution:resolved?'resolved':'pending',reason,
       basis:proof.map(o=>o?{sourceId:o.sourceId,checkedOn:o.checkedOn,rank:o.rank}:null)};
   });
 }

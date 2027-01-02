@@ -632,10 +632,14 @@
         "sourceName": "無双朱然"
       }
     ],
-    "resolution": "pending",
+    "resolution": "resolved",
     "originalSelectedSource": "jp-x-musou-20270101-g-jp-5-7121-53cc-6731-7136",
     "previousResolution": "pending",
-    "reason": "画面・ユーザーの確定根拠不足または同順位の矛盾",
+    "reason": "公式X掲載値と計算値が一致し、ユーザー採用承認済み。ゲーム内実測なし。",
+    "adoption": {
+      "status": "user-adopted",
+      "approvedOn": "2027-01-02"
+    },
     "basis": [
       {
         "sourceId": "jp-zhuran-x-20270102",

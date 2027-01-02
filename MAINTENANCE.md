@@ -48,3 +48,5 @@ scripts/card-review.py は既存の非公開2fpsキャッシュ専用。天下�
 master/events.json が交換条件の唯一の正本。事件IDは永続で再採番しない。年代は物語上の西暦、月は表示時のみ。tacticId で報酬戦法を参照する。allOf は全枠必須。各枠は generalIds の候補群から count 枚、または faction と rarity の両方を満たす count 枚。単独IDの複数枚も表現可能。候補間の同名重複可否やSP代替は推定しない。consumes は消費の有無。未観測の特殊条件や選択操作は対象外。秒位置と確認状態は管理側に保持。戦法に残る旧 exchangeRequirements と確認文は取得当時の記録。現在は dictionary.events のみを参照する。
 
 master/level-observations.json は中間レベルの画面値を記録し、線形補間と区別する。正本変更時は過去の根拠とGit履歴を維持。生成後に node scripts/final-audit.mjs --write を実行し、明細・差分・採用理由も確認。node --test は報告書の一致を検査。名簿数は比較基準であり追加の上限ではない。
+
+公式値への明示的な採用承認は master/adoptions.json に対象ID・項目・値・出典・日付・理由を記録する。無双朱然のLv.50魅力は公式画像と計算値が一致し、承認対象と一致する場合に解決とする。観測の優先度は変更しない。新しい根拠や計算変更時は再判定する。

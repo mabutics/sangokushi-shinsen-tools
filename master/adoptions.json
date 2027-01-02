@@ -1,0 +1,11 @@
+[
+  {
+    "generalId": "g-jp-5-7121-53cc-6731-7136",
+    "field": "reportedLevels.50.charm",
+    "selected": 123.51,
+    "selectedSource": "jp-zhuran-x-20270102",
+    "approvedOn": "2027-01-02",
+    "status": "user-adopted",
+    "reason": "公式X掲載値と計算値が一致し、ユーザー採用承認済み。ゲーム内実測なし。"
+  }
+]

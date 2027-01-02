@@ -141,6 +141,7 @@ Lv.50掲載値${comp}項目中${comp-diffs.length}一致。Lv.50の比較資料�
 ${diffs.map(r=>'|'+r.join('|')+'|').join('\n')}
 
 資料差${unique(conflicts.map(c=>c.generalId))}人${conflicts.length}件中、解決${conflicts.length-pending.length}件。上表は既に画面の初期値・成長を優先したもの。再調査対象に戻さない。
+${conflicts.filter(c=>c.adoption).map(c=>c.name+' '+c.field+' 採用 '+c.selected+'（'+sources.find(s=>s.id===c.selectedSource)?.url+'）。旧Wiki '+c.observations[0].value+'。'+c.reason+' '+c.adoption.approvedOn).join('\n')}
 ${pending.map(c=>c.name+' '+c.field+' 採用 '+c.selected+'（'+sources.find(s=>s.id===c.selectedSource)?.url+'）。旧Wiki '+c.observations[0].value+'。画面またはユーザーの独立した確定に至らず保留。').join('\n')}
 
 ## 戦法の端点と中間表示
@@ -163,7 +164,7 @@ ${rows.join('\n')}
 
 ## 残件
 
-無双朱然の補正なしLv.50魅力の独立確認、補正なし育成前後の端数検証、無垢なる花の同一版Lv.1・2・10、必要なら候補選択画面の確認。正式版前に最新日本版の名簿・適用仕様・再利用条件を確認する。初回シーズン、期間別条件、シミュレーション向け効果・戦闘処理、NPC・土地、画像、所持・編成は対象外。
+初期マスター完成承認済み。能力値の内部精度と無垢なる花の補間は現行維持。交換候補の重複・SP代替は手持ち管理時に検証。正式版前に最新日本版の名簿・適用仕様・再利用条件を確認する。初回シーズン、期間別条件、シミュレーション向け効果・戦闘処理、NPC・土地、画像、所持・編成は対象外。
 `;
 if(process.argv.includes('--write'))writeFileSync(path('FINAL_DATA_AUDIT.md'),report);
 else assert.equal(readFileSync(path('FINAL_DATA_AUDIT.md'),'utf8').replaceAll('\r\n','\n'),report);

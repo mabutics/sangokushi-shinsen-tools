@@ -1,7 +1,7 @@
-import {compareStats} from './comparison.mjs?v=1.33.0';
-import {loadDictionary,globalRank} from './repository.mjs?v=1.33.0';
-import {factionStyle,TYPES,GRADES} from './factions.mjs?v=1.33.0';
-import {summaryParts,ordered} from './presentation.mjs?v=1.33.0';
+import {compareStats} from './comparison.mjs?v=1.34.0';
+import {loadDictionary,globalRank} from './repository.mjs?v=1.34.0';
+import {factionStyle,TYPES,GRADES} from './factions.mjs?v=1.34.0';
+import {summaryParts,ordered} from './presentation.mjs?v=1.34.0';
 function tag(value,palette=TYPES){
  const n=el('span',value??'未確認','game-tag'),p=palette[value];
  if(p)for(const mode of ['light','dark']){
@@ -16,7 +16,7 @@ function audit(...items){
  return box;
 }
 import './theme.mjs';
-import {STATS,TROOPS,searchTactics,ability,filterGenerals,ranking,coverageReport} from './core.mjs?v=1.33.0';
+import {STATS,TROOPS,searchTactics,ability,filterGenerals,ranking,coverageReport} from './core.mjs?v=1.34.0';
 const $=id=>document.getElementById(id);
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const fmt=x=>x===null||x===undefined?'未確認':x.toFixed(2);
@@ -68,7 +68,7 @@ function descriptionPanel(t){
  controls.append(el('span','要約','muted'),...buttons,info);
  panel.append(controls,body);show(10);return panel;
 }
-import {catalog,selectTactics} from './catalog.mjs?v=1.33.0';
+import {catalog,selectTactics} from './catalog.mjs?v=1.34.0';
 let book;
 function action(label,fn){
   const b=el('button',label,'reference');

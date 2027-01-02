@@ -24,6 +24,17 @@ export function effectErrors(t){
    if(valid&&id==='activationRatePercent'&&(pair.some(v=>v<0||v>100)||t.activationRate==null||Math.abs(pair[1]-100*t.activationRate)>1e-8))
      errors.push('発動率不整合 '+t.id);
  }
+ for(const [key,r] of Object.entries(effects.fixedRanges??{})){
+   if(keys.has(canonicalKey(key))||unit(key)!=='count'||!Number.isSafeInteger(r?.min)||!Number.isSafeInteger(r.max)||r.min<1||r.max<=r.min||r.selection!==null)
+     errors.push('固定範囲不正 '+t.id+'/'+key);
+ }
  if(!keys.size)errors.push('効果なし '+t.id);
  return errors;
+}
+
+export function effectKind(e,key){
+ if(Object.hasOwn(e.fixedRanges??{},key))return 'fixedRange';
+ if(!Object.hasOwn(e.endpoints,key))return null;
+ const [a,b]=e.endpoints[key];
+ return a===b?'fixed':'levelDependent';
 }

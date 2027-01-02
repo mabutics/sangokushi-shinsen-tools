@@ -5,6 +5,15 @@ test('1.25.0 全ID・履歴込み原本・Lv1～50順位と全効果10段階',()
   const [allG,allT,s,c]=['generals','tactics','sources','conflicts'].map(read);
   const baseline=read('../tests/baseline');
   const [g,t]=[allG,allT].map((rows,i)=>rows.filter(r=>baseline.ids[i].includes(r.id)));
+  // Restore only the historical representation for the frozen 1.25 digest.
+  for(const x of t)if(x.levelEffects.fixedRanges){
+    const e=x.levelEffects, entries=Object.entries(e.endpoints);
+    for(const [k,r] of Object.entries(e.fixedRanges)){
+      entries.splice({'t-jp-96c1-884c-9663':2,'t-event-027':3,'t-event-040':1}[x.id],0,[k,[r.min,r.max]]);
+    }
+    e.endpoints=Object.fromEntries(entries);
+    delete e.fixedRanges;
+  }
   const result=snapshot(g,t,s,c);
   assert.deepEqual(result.ids,baseline.ids);
   assert.equal(result.ranks,baseline.ranks);

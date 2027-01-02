@@ -122,6 +122,17 @@ const events=JSON.parse(await readFile(new URL('bulk/events.json',root),'utf8'))
 applyEvents(merged,events);
 const journal=JSON.parse(await readFile(new URL('../master/revisions.json',root),'utf8'));
 const ledger=replay(merged,journal);
+// Preserve historical observations. Apply reviewed semantics after journal replay.
+const ranges=JSON.parse(await readFile(new URL('../master/effect-ranges.json',root),'utf8'));
+for(const {id,key,min,max,selection,sourceId} of ranges){
+ const t=merged.tactics.find(t=>t.id===id);
+ const e=t.levelEffects;
+ if(!t.sources.includes(sourceId)||JSON.stringify(e.endpoints[key])!==JSON.stringify([min,max])||
+    ![min,max].every(Number.isSafeInteger)||min<1||min>=max||selection!==null||e.fixedRanges?.[key])
+   throw Error('固定範囲の根拠を再確認 '+id+'/'+key);
+ (e.fixedRanges??={})[key]={min,max,selection};
+ delete e.endpoints[key];
+}
 classify(merged);
 attachEvents(merged);
 await writeFile(new URL('history.json',root),JSON.stringify(ledger,null,2)+'\n');

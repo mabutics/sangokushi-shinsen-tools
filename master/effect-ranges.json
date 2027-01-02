@@ -1,0 +1,43 @@
+[
+  {
+    "id": "t-jp-96c1-884c-9663",
+    "key": "デバフ数",
+    "min": 1,
+    "max": 2,
+    "selection": null,
+    "seconds": [
+      27.5
+    ],
+    "sourceId": "jp-han-inherited-20270101",
+    "checkedOn": "2027-01-02",
+    "reason": "画面と利用者確認でレベル共通の範囲と確定"
+  },
+  {
+    "id": "t-event-027",
+    "key": "回数",
+    "min": 3,
+    "max": 6,
+    "selection": null,
+    "seconds": [
+      116.5,
+      118
+    ],
+    "sourceId": "jp-events-20270102",
+    "checkedOn": "2027-01-02",
+    "reason": "画面と利用者確認でレベル共通の範囲と確定"
+  },
+  {
+    "id": "t-event-040",
+    "key": "回数",
+    "min": 1,
+    "max": 3,
+    "selection": null,
+    "seconds": [
+      170.5,
+      171.5
+    ],
+    "sourceId": "jp-events-20270102",
+    "checkedOn": "2027-01-02",
+    "reason": "画面と利用者確認でレベル共通の範囲と確定"
+  }
+]

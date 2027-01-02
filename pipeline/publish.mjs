@@ -19,7 +19,7 @@ function general(g){
 function tactic(t){
   const item=pick(t,'id name kana kanaStatus type rank target activationRate activationConditions effectCategory description applicableTroops acquisition sources checkedOn playerUsable');
   if(!t.detailCapture)item.publicNote=t.verification;
-  item.levelEffects=pick(t.levelEffects,'endpoints interpolation');
+  item.levelEffects=pick(t.levelEffects,'endpoints interpolation fixedRanges');
   return item;
 }
 export function project({generals,tactics,sources,meta,roster,events}){

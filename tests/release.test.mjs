@@ -71,6 +71,11 @@ test('全戦法の両端でキー別に変動値のみ強調し、本文を維�
  for(const x of t)for(const lv of [1,10]){
   const {parts,rate}=summaryParts(x,lv);
   assert.equal(parts.map(p=>p.text).join(''),endpoint(x,lv).body);
+  assert.ok(x.target&&x.activationConditions&&parts.some(p=>p.text.trim()),x.name);
+  assert.doesNotMatch(parts.map(p=>p.text).join(''),/。。|、、|%%|%％|をを|がが|にに/);
+  const refs=[...parts,rate].map(p=>p.key);
+  for(const k of Object.keys({...x.levelEffects.endpoints,...x.levelEffects.fixedRanges}))
+    assert.ok(refs.includes(k),x.name+'/'+k);
   const marked=[...parts,rate].filter(p=>p.changed);
   const expected=Object.entries(x.levelEffects.endpoints).filter(([k,[a,b]])=>a!==b);
   assert.deepEqual(marked.map(p=>p.key).sort(),expected.map(([k])=>k).sort(),x.name);

@@ -1,0 +1,1332 @@
+[
+  {
+    "id": "jp-event-001",
+    "name": "黄巾の乱",
+    "year": 184,
+    "month": 2,
+    "tacticId": "t-event-001",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-5f35-89d2"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 4,
+        "count": 2
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 1,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-002",
+    "name": "桃園結義",
+    "year": 184,
+    "month": 3,
+    "tacticId": "t-event-002",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0006"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "蜀",
+        "rarity": 5,
+        "count": 2
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 7,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-003",
+    "name": "黄巾平定",
+    "year": 184,
+    "month": 8,
+    "tacticId": "t-event-003",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-4-7687-752b-5d69"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 4,
+        "count": 2
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 13.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-004",
+    "name": "錦帆集結",
+    "year": 185,
+    "month": null,
+    "tacticId": "t-event-004",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-7518-5be7"
+        ],
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 18.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-005",
+    "name": "丹陽の精兵",
+    "year": 188,
+    "month": 10,
+    "tacticId": "t-event-005",
+    "consumes": true,
+    "allOf": [
+      {
+        "faction": "群",
+        "rarity": 5,
+        "count": 3
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 24,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-006",
+    "name": "漢帝廃立",
+    "year": 189,
+    "month": 9,
+    "tacticId": "t-event-006",
+    "consumes": true,
+    "allOf": [
+      {
+        "faction": "群",
+        "rarity": 4,
+        "count": 10
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 30.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-007",
+    "name": "群雄鳴動",
+    "year": 189,
+    "month": 9,
+    "tacticId": "t-event-007",
+    "consumes": true,
+    "allOf": [
+      {
+        "faction": "魏",
+        "rarity": 4,
+        "count": 10
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 36,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-008",
+    "name": "反董卓軍",
+    "year": 190,
+    "month": null,
+    "tacticId": "t-event-008",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-8881-7d39",
+          "g-jp-5-5b6b-5805",
+          "g-jp-5-99ac-9a30",
+          "g-jp-5-516c-5b6b-74da",
+          "g-0001",
+          "g-0006"
+        ],
+        "count": 4
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 40.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-009",
+    "name": "汜水関の戦い",
+    "year": 190,
+    "month": null,
+    "tacticId": "t-event-009",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-83ef-96c4"
+        ],
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 46,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-010",
+    "name": "虎牢関の戦い",
+    "year": 190,
+    "month": null,
+    "tacticId": "t-event-010",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0003"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 5,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 50,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-011",
+    "name": "洛陽大火",
+    "year": 190,
+    "month": 2,
+    "tacticId": "t-event-011",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-8463-5353"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 5,
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 4,
+        "count": 2
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 54,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-012",
+    "name": "界橋の戦い",
+    "year": 191,
+    "month": null,
+    "tacticId": "t-event-012",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-516c-5b6b-74da",
+          "g-jp-5-8881-7d39",
+          "g-jp-5-7530-8c4a",
+          "g-jp-5-9854-826f",
+          "g-jp-5-6587-919c",
+          "g-0004"
+        ],
+        "count": 4
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 58,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-013",
+    "name": "猛虎墜つ",
+    "year": 191,
+    "month": null,
+    "tacticId": "t-event-013",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-5b6b-5805"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "呉",
+        "rarity": 5,
+        "count": 2
+      },
+      {
+        "faction": "呉",
+        "rarity": 4,
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 4,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 62.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-014",
+    "name": "鳳儀亭",
+    "year": 191,
+    "month": null,
+    "tacticId": "t-event-014",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0003"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 5,
+        "count": 2
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 66.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-015",
+    "name": "長安混迷",
+    "year": 192,
+    "month": 5,
+    "tacticId": "t-event-015",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-4-674e-5095"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 4,
+        "count": 9
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 70,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-016",
+    "name": "魏武強兵",
+    "year": 192,
+    "month": null,
+    "tacticId": "t-event-016",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0001",
+          "g-jp-5-8340-5f67"
+        ],
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 74,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-017",
+    "name": "長安奪還",
+    "year": 192,
+    "month": null,
+    "tacticId": "t-event-017",
+    "consumes": true,
+    "allOf": [
+      {
+        "faction": "群",
+        "rarity": 5,
+        "count": 3
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 78,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-018",
+    "name": "三度、徐州を譲る",
+    "year": 193,
+    "month": null,
+    "tacticId": "t-event-018",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0006"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "蜀",
+        "rarity": 4,
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 4,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 82.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-019",
+    "name": "詐計脱厄",
+    "year": 194,
+    "month": null,
+    "tacticId": "t-event-019",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0001",
+          "g-0003",
+          "g-jp-5-5178-97cb"
+        ],
+        "count": 3
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 86,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-020",
+    "name": "抜矢啖睛",
+    "year": 194,
+    "month": null,
+    "tacticId": "t-event-020",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-590f-4faf-60c7"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 5,
+        "count": 1
+      },
+      {
+        "faction": "魏",
+        "rarity": 5,
+        "count": 1
+      },
+      {
+        "faction": "魏",
+        "rarity": 4,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 89.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-021",
+    "name": "神亭激戦",
+    "year": 195,
+    "month": null,
+    "tacticId": "t-event-021",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0013"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "呉",
+        "rarity": 5,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 93.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-022",
+    "name": "天子を挟みて諸侯に令す",
+    "year": 196,
+    "month": null,
+    "tacticId": "t-event-022",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0001"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "魏",
+        "rarity": 5,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 97.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-023",
+    "name": "江東平定",
+    "year": 196,
+    "month": null,
+    "tacticId": "t-event-023",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-5b6b-7b56"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "呉",
+        "rarity": 5,
+        "count": 2
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 101,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-024",
+    "name": "屯田設置",
+    "year": 196,
+    "month": null,
+    "tacticId": "t-event-024",
+    "consumes": true,
+    "allOf": [
+      {
+        "faction": "群",
+        "rarity": 4,
+        "count": 10
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 104.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-025",
+    "name": "宛城の戦い",
+    "year": 197,
+    "month": null,
+    "tacticId": "t-event-025",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-5178-97cb"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 4,
+        "count": 2
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 108,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-026",
+    "name": "自称天子",
+    "year": 197,
+    "month": 2,
+    "tacticId": "t-event-026",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-8881-8853"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "呉",
+        "rarity": 5,
+        "count": 2
+      },
+      {
+        "faction": "群",
+        "rarity": 4,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 113,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-027",
+    "name": "軍陣結集",
+    "year": 198,
+    "month": null,
+    "tacticId": "t-event-027",
+    "consumes": true,
+    "allOf": [
+      {
+        "faction": "群",
+        "rarity": 5,
+        "count": 3
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 116,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-028",
+    "name": "下邳水没",
+    "year": 199,
+    "month": null,
+    "tacticId": "t-event-028",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-8340-6538"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "魏",
+        "rarity": 5,
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 5,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 125,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-029",
+    "name": "煮酒論英雄",
+    "year": 199,
+    "month": null,
+    "tacticId": "t-event-029",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0001",
+          "g-0006",
+          "g-jp-5-8881-8853",
+          "g-jp-5-8881-7d39",
+          "g-jp-5-5b6b-7b56"
+        ],
+        "count": 4
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 129,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-030",
+    "name": "孫策、凶刃に倒れる",
+    "year": 200,
+    "month": null,
+    "tacticId": "t-event-030",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-5b6b-7b56"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "呉",
+        "rarity": 5,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 134,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-031",
+    "name": "于吉乞雨",
+    "year": 200,
+    "month": null,
+    "tacticId": "t-event-031",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-4e8e-5409"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "呉",
+        "rarity": 5,
+        "count": 2
+      },
+      {
+        "faction": "呉",
+        "rarity": 4,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 137,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-032",
+    "name": "白馬の戦い",
+    "year": 200,
+    "month": 2,
+    "tacticId": "t-event-032",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-9854-826f"
+        ],
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 142,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-033",
+    "name": "延津の戦い",
+    "year": 200,
+    "month": 5,
+    "tacticId": "t-event-033",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-5f90-6643"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 5,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 145.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-034",
+    "name": "官渡の戦い",
+    "year": 200,
+    "month": 10,
+    "tacticId": "t-event-034",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-8881-7d39",
+          "g-0001",
+          "g-jp-5-9ad8-89a7",
+          "g-jp-5-5f35-90c3",
+          "g-jp-5-8a31-891a",
+          "g-jp-5-5f90-6643"
+        ],
+        "count": 4
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 148.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-035",
+    "name": "単騎千里",
+    "year": 200,
+    "month": null,
+    "tacticId": "t-event-035",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0010"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 5,
+        "count": 2
+      },
+      {
+        "faction": "蜀",
+        "rarity": 4,
+        "count": 2
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 153,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-036",
+    "name": "烏巣燃ゆ",
+    "year": 200,
+    "month": 10,
+    "tacticId": "t-event-036",
+    "consumes": true,
+    "allOf": [
+      {
+        "faction": "魏",
+        "rarity": 5,
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 5,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 156,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-037",
+    "name": "鄴城の戦い",
+    "year": 204,
+    "month": 8,
+    "tacticId": "t-event-037",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0001"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "魏",
+        "rarity": 5,
+        "count": 1
+      },
+      {
+        "faction": "魏",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "faction": "群",
+        "rarity": 4,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 159,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-038",
+    "name": "当陽橋",
+    "year": 208,
+    "month": null,
+    "tacticId": "t-event-038",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0007"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "魏",
+        "rarity": 5,
+        "count": 2
+      },
+      {
+        "faction": "魏",
+        "rarity": 4,
+        "count": 2
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 162.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-039",
+    "name": "草船借箭",
+    "year": 208,
+    "month": 11,
+    "tacticId": "t-event-039",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0002"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "呉",
+        "rarity": 5,
+        "count": 1
+      },
+      {
+        "faction": "魏",
+        "rarity": 5,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 166.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-040",
+    "name": "南郡の戦い",
+    "year": 208,
+    "month": null,
+    "tacticId": "t-event-040",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0011",
+          "g-jp-5-7518-5be7",
+          "g-jp-5-66f9-4ec1",
+          "g-jp-5-5468-6cf0",
+          "g-jp-5-7a0b-666e"
+        ],
+        "count": 4
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 170,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-041",
+    "name": "刑場突入",
+    "year": 209,
+    "month": null,
+    "tacticId": "t-event-041",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-9b4f-5ef6"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "蜀",
+        "rarity": 5,
+        "count": 3
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 173.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-042",
+    "name": "割鬚棄袍",
+    "year": 211,
+    "month": null,
+    "tacticId": "t-event-042",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0001"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 5,
+        "count": 1
+      },
+      {
+        "faction": "魏",
+        "rarity": 4,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 176.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-043",
+    "name": "報讐雪恨",
+    "year": 211,
+    "month": null,
+    "tacticId": "t-event-043",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-99ac-8d85"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 5,
+        "count": 1
+      },
+      {
+        "faction": "魏",
+        "rarity": 5,
+        "count": 1
+      },
+      {
+        "faction": "群",
+        "rarity": 4,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 180,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-044",
+    "name": "裸衣決闘",
+    "year": 211,
+    "month": null,
+    "tacticId": "t-event-044",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-8a31-891a"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "蜀",
+        "rarity": 5,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 183.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-045",
+    "name": "定軍山の戦い",
+    "year": 219,
+    "month": 2,
+    "tacticId": "t-event-045",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0014"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "蜀",
+        "rarity": 5,
+        "count": 2
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 187.5,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-046",
+    "name": "定軍計淵",
+    "year": 219,
+    "month": 2,
+    "tacticId": "t-event-046",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-9ec4-5fe0",
+          "g-jp-5-6cd5-6b63",
+          "g-0014"
+        ],
+        "count": 3
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 192,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-047",
+    "name": "樊城水攻",
+    "year": 219,
+    "month": 7,
+    "tacticId": "t-event-047",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0010"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "魏",
+        "rarity": 5,
+        "count": 3
+      },
+      {
+        "faction": "蜀",
+        "rarity": 4,
+        "count": 2
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 196,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-048",
+    "name": "解煩兵",
+    "year": 221,
+    "month": null,
+    "tacticId": "t-event-048",
+    "consumes": true,
+    "allOf": [
+      {
+        "faction": "呉",
+        "rarity": 5,
+        "count": 3
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 199,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-049",
+    "name": "八陣図",
+    "year": 222,
+    "month": null,
+    "tacticId": "t-event-049",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-0012",
+          "g-0002"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "呉",
+        "rarity": 5,
+        "count": 2
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 204,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-050",
+    "name": "街亭の戦い",
+    "year": 228,
+    "month": null,
+    "tacticId": "t-event-050",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-5f35-90c3"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "蜀",
+        "rarity": 5,
+        "count": 1
+      },
+      {
+        "faction": "蜀",
+        "rarity": 4,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 207,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-051",
+    "name": "天下三分",
+    "year": 229,
+    "month": null,
+    "tacticId": "t-event-051",
+    "consumes": true,
+    "allOf": [
+      {
+        "faction": "魏",
+        "rarity": 5,
+        "count": 1
+      },
+      {
+        "faction": "呉",
+        "rarity": 5,
+        "count": 1
+      },
+      {
+        "faction": "蜀",
+        "rarity": 5,
+        "count": 1
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 210,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  },
+  {
+    "id": "jp-event-052",
+    "name": "一計害三賢",
+    "year": 264,
+    "month": null,
+    "tacticId": "t-event-052",
+    "consumes": true,
+    "allOf": [
+      {
+        "generalIds": [
+          "g-jp-5-59dc-7dad"
+        ],
+        "count": 1
+      },
+      {
+        "faction": "魏",
+        "rarity": 5,
+        "count": 2
+      }
+    ],
+    "sourceId": "jp-event-map-20270102",
+    "second": 213,
+    "checkedOn": "2027-01-02",
+    "status": "game-screen"
+  }
+]

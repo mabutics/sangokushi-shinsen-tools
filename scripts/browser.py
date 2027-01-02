@@ -12,6 +12,7 @@ with sync_playwright() as p:
   a.click('#event-results summary')
   a.click('#event-results .tactic summary')
   a.select_option('#event-results select','5')
+  assert '一計害三賢' in a.inner_text('#event-results') and '蜀・姜維' in a.inner_text('#event-results')
   assert '41.11' in a.inner_text('#event-results')
   assert a.evaluate('document.body.scrollWidth<=innerWidth')
   a.select_option('#event-type','兵種')

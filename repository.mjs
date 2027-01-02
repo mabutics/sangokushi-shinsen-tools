@@ -1,16 +1,17 @@
-import {validateData,ranking} from './core.mjs?v=1.26.3';
+import {validateData,ranking} from './core.mjs?v=1.27.0';
 export async function loadDictionary(){
   const url=new URL('./data/dictionary.json',import.meta.url);
   url.search=new URL(import.meta.url).search;
   const response=await fetch(url);
   if(!response.ok)throw Error('辞典 HTTP '+response.status);
   const data=await response.json();
-  if(data.meta.version!=='1.26.3'||data.meta.region!=='JP')throw Error('辞典の版または地域が一致しません');
+  if(data.meta.version!=='1.27.0'||data.meta.region!=='JP')throw Error('辞典の版または地域が一致しません');
   const errors=validateData(data.generals,data.tactics,data.sources);
   if(errors.length)throw Error('データ整合性エラー：'+errors[0]);
   for(const group of ['sources','generals','tactics']){
     data[group+'ById']=new Map(data[group].map(item=>[item.id,item]));
   }
+  data.eventByTactic=new Map(data.events.map(e=>[e.tacticId,e]));
   return data;
 }
 // 詳細・比較の順位は常に全武将。絞り込みランキングとは共有しない。

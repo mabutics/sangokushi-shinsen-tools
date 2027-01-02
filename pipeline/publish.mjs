@@ -20,8 +20,9 @@ function tactic(t){
   item.levelEffects=pick(t.levelEffects,'endpoints interpolation');
   return item;
 }
-export function project({generals,tactics,sources,meta,roster}){
+export function project({generals,tactics,sources,meta,roster,events}){
   const data={
+    events:events.map(e=>pick(e,'id name year month tacticId consumes allOf sourceId checkedOn')),
     generals:generals.map(general),tactics:tactics.map(tactic),
     sources:sources.map(s=>pick(s,'id kind title url checkedOn publishedOrUpdatedOn')),
     roster:roster.map(r=>pick(r,'name rarity')),

@@ -6491,5 +6491,175 @@
         "second": null
       }
     ]
+  },
+  {
+    "id": "jp-special-card-20270102",
+    "region": "JP",
+    "effectiveOn": null,
+    "status": "game-screen",
+    "reason": "名鑑外7戦法の適用アイコンと効果欄を提供画像で確認。",
+    "source": {
+      "id": "jp-special-card-20270102",
+      "title": "日本版・40Y呂布と無双武将6人の戦法カード（提供画像）",
+      "kind": "private-game",
+      "url": null,
+      "checkedOn": "2027-01-02"
+    },
+    "changes": [
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-7121-53cc-95a2-5e73",
+        "field": "applicableTroops",
+        "from": null,
+        "to": [
+          "騎兵",
+          "盾兵",
+          "弓兵",
+          "槍兵",
+          "兵器"
+        ],
+        "cardName": "軍神の子"
+      },
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-7121-53cc-95a2-5e73",
+        "field": "effectCategory",
+        "from": null,
+        "to": "制御",
+        "cardName": "軍神の子"
+      },
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-34-30-59-5442-5e03",
+        "field": "applicableTroops",
+        "from": null,
+        "to": [
+          "騎兵",
+          "盾兵",
+          "弓兵",
+          "槍兵",
+          "兵器"
+        ],
+        "cardName": "天威嘯陣"
+      },
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-34-30-59-5442-5e03",
+        "field": "effectCategory",
+        "from": null,
+        "to": "兵刃単体",
+        "cardName": "天威嘯陣"
+      },
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-7121-53cc-5442-73b2-7dba",
+        "field": "applicableTroops",
+        "from": null,
+        "to": [
+          "騎兵",
+          "盾兵",
+          "弓兵",
+          "槍兵",
+          "兵器"
+        ],
+        "cardName": "鬼神の娘"
+      },
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-7121-53cc-5442-73b2-7dba",
+        "field": "effectCategory",
+        "from": null,
+        "to": "兵刃複数",
+        "cardName": "鬼神の娘"
+      },
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-7121-53cc-7504-59eb",
+        "field": "applicableTroops",
+        "from": null,
+        "to": [
+          "騎兵",
+          "盾兵",
+          "弓兵",
+          "槍兵",
+          "兵器"
+        ],
+        "cardName": "玉肌花貌"
+      },
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-7121-53cc-7504-59eb",
+        "field": "effectCategory",
+        "from": null,
+        "to": "強化",
+        "cardName": "玉肌花貌"
+      },
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-7121-53cc-661f-5f69",
+        "field": "applicableTroops",
+        "from": null,
+        "to": [
+          "騎兵",
+          "盾兵",
+          "弓兵",
+          "槍兵",
+          "兵器"
+        ],
+        "cardName": "伏盾反撃"
+      },
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-7121-53cc-661f-5f69",
+        "field": "effectCategory",
+        "from": null,
+        "to": "強化",
+        "cardName": "伏盾反撃"
+      },
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-7121-53cc-5927-55ac",
+        "field": "applicableTroops",
+        "from": null,
+        "to": [
+          "騎兵",
+          "盾兵",
+          "弓兵",
+          "槍兵",
+          "兵器"
+        ],
+        "cardName": "儚くも強き花"
+      },
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-7121-53cc-5927-55ac",
+        "field": "effectCategory",
+        "from": null,
+        "to": "強化",
+        "cardName": "儚くも強き花"
+      },
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-7121-53cc-5c0f-55ac",
+        "field": "applicableTroops",
+        "from": null,
+        "to": [
+          "騎兵",
+          "盾兵",
+          "弓兵",
+          "槍兵",
+          "兵器"
+        ],
+        "cardName": "無垢なる花"
+      },
+      {
+        "collection": "tactics",
+        "id": "t-native-g-jp-5-7121-53cc-5c0f-55ac",
+        "field": "effectCategory",
+        "from": null,
+        "to": "強化",
+        "cardName": "無垢なる花"
+      }
+    ]
   }
 ]

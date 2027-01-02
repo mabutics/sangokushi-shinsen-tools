@@ -28,7 +28,7 @@ test('使用可と継承は独立。保護対象の変更を拒否',()=>{
    for(const change of [c,{...c,from:true,to:null},{...c,from:true,to:false},{...c,field:'id'}])
      assert.throws(()=>applyChange({tactics,sources},r,change));
  }
- assert.equal(read('history').history.length,495);
+ assert.equal(read('history').history.length,509);
 });
 
 test('再確認は値を変えず、旧資料と新しい根拠を保持',()=>{

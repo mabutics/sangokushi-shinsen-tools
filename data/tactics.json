@@ -16241,17 +16241,26 @@
     },
     "verification": "兵演春秋。9月2日の発表値（発動50%、逃亡64～136%）を9月8日の正式サーバー向け告知で更新。以降の変更は未確認。 固有戦法の品質はS（ユーザー確認）。",
     "id": "t-native-g-jp-5-34-30-59-5442-5e03",
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "sources": [
       "jp-x-40y-balance",
       "jp-x-40y",
-      "jp-special-rank-20270101"
+      "jp-special-rank-20270101",
+      "jp-special-card-20270102"
     ],
     "playerUsable": true,
     "introducedSeason": null,
     "kana": "てんいしょうじん",
     "kanaStatus": "user-confirmed",
-    "kanaSource": "ユーザー確認（2027-01-02）"
+    "kanaSource": "ユーザー確認（2027-01-02）",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "effectCategory": "兵刃単体"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-66f9-4e15",
@@ -16389,9 +16398,10 @@
     "sources": [
       "jp-x-musou-20270101-g-jp-5-7121-53cc-95a2-5e73",
       "wiki-detail-g-jp-5-7121-53cc-95a2-5e73",
-      "jp-special-rank-20270101"
+      "jp-special-rank-20270101",
+      "jp-special-card-20270102"
     ],
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "introducedSeason": null,
     "verification": "解説記事と個別Wikiを照合。最新の適用時期は未確認。 固有戦法の品質はS（ユーザー確認）。",
     "name": "軍神の子",
@@ -16401,7 +16411,15 @@
     "type": "指揮",
     "kana": "ぐんしんのこ",
     "kanaStatus": "editorial",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "effectCategory": "制御"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-5442-73b2-7dba",
@@ -16433,9 +16451,10 @@
     "sources": [
       "jp-x-musou-20270101-g-jp-5-7121-53cc-5442-73b2-7dba",
       "wiki-detail-g-jp-5-7121-53cc-5442-73b2-7dba",
-      "jp-special-rank-20270101"
+      "jp-special-rank-20270101",
+      "jp-special-card-20270102"
     ],
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "introducedSeason": null,
     "verification": "解説記事と個別Wikiを照合。最新の適用時期は未確認。 固有戦法の品質はS（ユーザー確認）。",
     "name": "鬼神の娘",
@@ -16445,7 +16464,15 @@
     "type": "指揮",
     "kana": "きしんのむすめ",
     "kanaStatus": "user-confirmed",
-    "kanaSource": "ユーザー確認（2027-01-02）"
+    "kanaSource": "ユーザー確認（2027-01-02）",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "effectCategory": "兵刃複数"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-7504-59eb",
@@ -16466,9 +16493,10 @@
       "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb-detail",
       "wiki-detail-g-jp-5-7121-53cc-7504-59eb",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-7504-59eb",
-      "jp-special-rank-20270101"
+      "jp-special-rank-20270101",
+      "jp-special-card-20270102"
     ],
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "introducedSeason": null,
     "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。 固有戦法の品質はS（ユーザー確認）。",
     "name": "玉肌花貌",
@@ -16478,7 +16506,15 @@
     "description": "奇数ターンはアクティブ戦法を使うと再発動を抽選。偶数ターンは回避を得る。どちらの確率も魅力に依存。",
     "kana": "ぎょくきかぼう",
     "kanaStatus": "user-confirmed",
-    "kanaSource": "ユーザー確認（2027-01-02）"
+    "kanaSource": "ユーザー確認（2027-01-02）",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "effectCategory": "強化"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-661f-5f69",
@@ -16503,9 +16539,10 @@
       "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69-detail",
       "wiki-detail-g-jp-5-7121-53cc-661f-5f69",
       "jp-x-musou-20270101-g-jp-5-7121-53cc-661f-5f69",
-      "jp-special-rank-20270101"
+      "jp-special-rank-20270101",
+      "jp-special-card-20270102"
     ],
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "introducedSeason": null,
     "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。 固有戦法の品質はS（ユーザー確認）。",
     "name": "伏盾反撃",
@@ -16515,7 +16552,15 @@
     "description": "自身と主将に兵力の10%を基準とするシールドを1ターン付与し、残っている間は制御を確率で無効化。吸収量と無効化率は統率に依存。次ターンの行動前に自身の盾が残れば敵2人に兵刃攻撃。",
     "kana": "ふくじゅんはんげき",
     "kanaStatus": "user-confirmed",
-    "kanaSource": "ユーザー確認（2027-01-02）"
+    "kanaSource": "ユーザー確認（2027-01-02）",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "effectCategory": "強化"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-5927-55ac",
@@ -16547,9 +16592,10 @@
     "sources": [
       "jp-x-musou-20270101-g-jp-5-7121-53cc-5927-55ac",
       "wiki-detail-g-jp-5-7121-53cc-5927-55ac",
-      "jp-special-rank-20270101"
+      "jp-special-rank-20270101",
+      "jp-special-card-20270102"
     ],
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "introducedSeason": null,
     "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。 固有戦法の品質はS（ユーザー確認）。",
     "name": "儚くも強き花",
@@ -16559,7 +16605,15 @@
     "description": "統率依存の抽選に成功すると味方の与ダメージを1ターン増やし、味方先攻で通常攻撃を1回ずつ交換。同ターン中は発動ごとに確率が20%低下。与ダメージで勝ると統率依存の確率で連撃・破陣・反撃・先攻・必中から2～3種を1ターン獲得。劣ると知力依存の確率で回復。",
     "kana": "はかなくもつよきはな",
     "kanaStatus": "editorial",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "effectCategory": "強化"
   },
   {
     "id": "t-native-g-jp-5-7121-53cc-5c0f-55ac",
@@ -16591,9 +16645,10 @@
     "sources": [
       "jp-x-musou-20270101-g-jp-5-7121-53cc-5c0f-55ac",
       "wiki-detail-g-jp-5-7121-53cc-5c0f-55ac",
-      "jp-special-rank-20270101"
+      "jp-special-rank-20270101",
+      "jp-special-card-20270102"
     ],
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "introducedSeason": null,
     "verification": "公式X参照。戦法詳細は個別Wikiの要約。適用時期未確認。 固有戦法の品質はS（ユーザー確認）。",
     "name": "無垢なる花",
@@ -16603,7 +16658,15 @@
     "description": "他の味方が戦場にいて自身の兵種適性が最低なら、通常攻撃の対象から外れ全属性が上昇。戦法に連動して対象の敵に確率で兵刃攻撃し、1ターン与ダメージを下げる。連動確率と攻撃・低下の効果量は武力依存。",
     "kana": "むくなるはな",
     "kanaStatus": "editorial",
-    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）"
+    "kanaSource": "一般読み（2027-01-01・ゲーム内未確認）",
+    "applicableTroops": [
+      "騎兵",
+      "盾兵",
+      "弓兵",
+      "槍兵",
+      "兵器"
+    ],
+    "effectCategory": "強化"
   },
   {
     "id": "t-jp-5fe0-52c7-7fa9-70c8",

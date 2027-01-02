@@ -12,7 +12,7 @@ test('1.25.0 全ID・履歴込み原本・Lv1～50順位と全効果10段階',()
   const journal=read('../master/revisions');
   for(const x of t){
     const id=x.sources.at(-1);
-    if(!['jp-card-video-20270102','jp-card-image-20270102'].includes(id))continue;
+    if(!['jp-card-video-20270102','jp-card-image-20270102','jp-special-card-20270102'].includes(id))continue;
     x.sources.pop();
     x.checkedOn=x.sources.includes('jp-use-20270102')?'2027-01-02':'2027-01-01';
     for(const h of journal.find(r=>r.id===id).changes.filter(c=>c.id===x.id)){

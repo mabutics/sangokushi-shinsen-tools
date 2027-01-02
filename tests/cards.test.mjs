@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {read} from '../scripts/baseline.mjs';
 const rows=read('tactics');
 test('カードの形と左詰め・未確認の区別',()=>{
- const missing=['天威嘯陣','軍神の子','鬼神の娘','玉肌花貌','伏盾反撃','儚くも強き花','無垢なる花'].sort();
+ const missing=[];
  for(const field of ['applicableTroops','effectCategory']){
    assert.deepEqual(rows.filter(t=>t[field]==null).map(t=>t.name).sort(),missing);
  }
@@ -29,5 +29,15 @@ test('カード補完の対象・元資料・再生位置',()=>{
   assert.equal(h.second,t.detailCapture.second??null);
   assert.ok(t.sources.includes(h.sourceId));
   assert.deepEqual(t[h.field],h.to);
+ }
+});
+
+test('名鑑外7戦法はすべて5兵種、効果分類はカードの表記',()=>{
+ const categories={軍神の子:'制御',天威嘯陣:'兵刃単体',鬼神の娘:'兵刃複数',玉肌花貌:'強化',伏盾反撃:'強化',儚くも強き花:'強化',無垢なる花:'強化'};
+ for(const [name,category] of Object.entries(categories)){
+  const t=rows.find(x=>x.name===name);
+  assert.deepEqual(t.applicableTroops,['騎兵','盾兵','弓兵','槍兵','兵器']);
+  assert.equal(t.effectCategory,category);
+  assert.ok(t.sources.includes('jp-special-card-20270102'));
  }
 });

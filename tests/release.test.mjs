@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {ordered,explain,endpoint} from '../presentation.mjs';
+import {ordered,explain,endpoint,summaryParts} from '../presentation.mjs';
 import {ability,ranking,STATS,tacticValue} from '../core.mjs';
 import {unit} from '../effects.mjs';
 import {FACTIONS,TYPES,GRADES} from '../factions.mjs';
@@ -64,4 +64,18 @@ test('辞典の両端要約・通常曹操のみの画像試験',()=>{
  assert.equal(bytes.toString('ascii',8,16),'WEBPVP8L');
  const bits=bytes.readUInt32LE(21);
  assert.deepEqual([(bits&16383)+1,((bits>>>14)&16383)+1],[512,512]);
+});
+
+test('全戦法の両端でキー別に変動値のみ強調し、本文を維持する',()=>{
+ for(const x of t)for(const lv of [1,10]){
+  const {parts,rate}=summaryParts(x,lv);
+  assert.equal(parts.map(p=>p.text).join(''),endpoint(x,lv).body);
+  const marked=[...parts,rate].filter(p=>p.changed);
+  const expected=Object.entries(x.levelEffects.endpoints).filter(([, [a,b]])=>a!==b);
+  assert.deepEqual(marked.map(p=>p.key).sort(),expected.map(([k])=>k).sort(),x.name);
+  for(const [key,pair] of expected){
+   assert.equal(parseFloat(marked.find(p=>p.key===key).text),pair[lv===1?0:1]);
+  }
+  if(x.name==='乱世の奸雄')assert.deepEqual(marked.map(p=>p.text),lv===1?['8%','9%']:['16%','18%']);
+ }
 });

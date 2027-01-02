@@ -20,7 +20,7 @@ html[data-theme=dark] :is(.notice strong,.eyebrow,.aptitude strong,.text-button)
 html[data-theme=dark] :is(.missing-names span,.edition b){background:#2c3b42;color:#e5edf1}
 html[data-theme=dark] .general-card[aria-pressed=true]{background:#28463e;border-color:#9cdac7}
 html[data-theme=dark] #level-error{color:#ffb8aa}
-@media(max-width:650px){.detail-head{gap:10px;flex-wrap:wrap}.detail-head .cost{margin-left:auto}.portrait{width:44px;height:64px;font-size:25px}.chips{gap:4px}.detail-head .faction-badge{font-size:.75rem}}
+@media(max-width:650px){.detail-head{gap:10px;flex-wrap:nowrap}.detail-head .cost{margin-left:auto}.portrait{width:44px;height:64px;font-size:25px}.chips{gap:4px}.detail-head .faction-badge{font-size:.75rem}}
 html[data-theme=dark] .radar text{fill:#d0dce3}
 html[data-theme=dark] .radar :is(line,polygon[fill=none]){stroke:#647984}
 @media(prefers-color-scheme:dark){html:not([data-theme]){color-scheme:dark}html:not([data-theme]) body{background:#101a20;color:#e5edf1}}
@@ -115,7 +115,7 @@ html[data-theme=dark] .game-tag{color:var(--dark-ink);background:var(--dark-pape
 .general-card>span:nth-child(2){flex:1;min-width:0}
 .audit{margin-top:1rem}
 .audit summary{cursor:pointer;font-weight:600;padding:.5rem 0}
-.detail-head+button{margin:.8rem 0;min-height:44px}
+.detail-head button{margin-top:12px;min-height:44px;max-width:100%;white-space:normal}
 .effect-ranges{display:block;margin-top:.55rem;border-inline-start:3px solid var(--accent);padding-inline-start:.7rem;font-size:.92rem}
 .pair-table .game-tag{margin:.3rem auto;font-size:.8rem}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -128,7 +128,7 @@ html[data-theme=dark] .stars{color:#ffd174}
 .general-card .name{margin-right:8px}
 .general-card .stars{font-size:.79rem}
 .pair-table .stars{font-size:clamp(.72rem,3.1vw,.95rem)}
-img.portrait.registered{width:clamp(130px,13vw,172px);height:auto;aspect-ratio:1;object-fit:contain;image-rendering:pixelated}
+img.portrait.registered{width:min(256px,46%);height:auto;aspect-ratio:1;object-fit:contain;image-rendering:pixelated}
 .detail-head{align-items:center}
 .endpoint-controls{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:12px}
 .endpoint-controls .reference{padding:7px 12px;min-height:42px}
@@ -139,11 +139,22 @@ html[data-theme=dark] nav button[aria-pressed=true],html[data-theme=dark] .endpo
 .entry-tools strong{overflow-wrap:anywhere}
 .tactic h3{line-height:1.45;overflow-wrap:anywhere}
 @media(max-width:650px){
- img.portrait.registered{width:clamp(82px,25vw,116px)}
+ img.portrait.registered{width:min(40%,164px)}
  .detail-head h2{font-size:1.35rem}
  .detail-head .stars{font-size:.8rem}
  .entry-tools{gap:5px}
  .entry-tools button{padding:6px;font-size:.8rem}
  .tactic h3{font-size:1rem}
  .general-card .stars{display:block}
+}
+
+.detail-head .chips{align-items:center}
+.detail-head .chip{white-space:nowrap}
+.detail-head h2,.detail-head .kana{overflow-wrap:anywhere}
+.detail-head span.portrait{width:min(30%,128px);height:auto;aspect-ratio:1}
+.variable-value{color:#006354;font-weight:800;text-decoration:underline;text-underline-offset:.16em}
+html[data-theme=dark] .variable-value{color:#76efd1}
+@media(max-width:480px){
+ .detail-head button{padding:6px;font-size:.82rem;margin-top:8px}
+ .detail-head .chip{padding:3px 5px}
 }

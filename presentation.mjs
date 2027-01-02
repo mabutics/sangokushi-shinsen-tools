@@ -1,5 +1,5 @@
-import {normalize} from './core.mjs?v=1.31.0';
-import {displayLabel,canonicalKey,unit} from './effects.mjs?v=1.31.0';
+import {normalize} from './core.mjs?v=1.32.0';
+import {displayLabel,canonicalKey,unit} from './effects.mjs?v=1.32.0';
 const ja=new Intl.Collator('ja');
 export function ordered(rows,query){
  const q=normalize(query);
@@ -27,7 +27,8 @@ const anchors={
  followChance:/戦法に連動して対象の敵に確率/g,enemyDown:/与ダメージを下げる/g,
  leaderReductionPercent:/主将なら開始前に武力依存の被ダメージ軽減/g
 };
-export function explain(t,level){
+const plain=(_,text)=>text;
+export function explain(t,level,format=plain){
  let body=t.description;
  const notes=[],pending=[],single=[];
  const oneSentence=body.split('。').filter(Boolean).length===1;
@@ -41,7 +42,7 @@ export function explain(t,level){
    continue;
   }
   const suffix=unit(key)==='percent'?'%':'';
-  const text=displayLabel(key).replace(/（%）$/,'')+' '+(level ? (level===1?lo:hi)+suffix : lo+suffix+'→'+hi+suffix);
+  const text=displayLabel(key).replace(/（%）$/,'')+' '+(level ? format(key,(level===1?lo:hi)+suffix) : lo+suffix+'→'+hi+suffix);
   if(level && canonicalKey(key)==='activationRatePercent')continue;
   const anchor=Object.hasOwn(anchors,key)?anchors[key]:null;
   if(anchor && body.match(anchor)?.length===1 && !/[%％]/.test(t.description)){
@@ -76,7 +77,7 @@ const templates={
  風声鶴唳:'敵2人に計略ダメージ（{計略ダメージ率%}）を与え、{砂嵐持続ターン数}ターンの砂嵐（ダメージ率{砂嵐ダメージ率%}）を付与。どちらも知力依存。',
  偃旗息鼓:'味方2人の与計略ダメージを{強化持続ターン数}ターン{与計略ダメージ増加%}増やし、敵1人に計略ダメージ（{計略ダメージ率%}、知力依存）を与える。'
 };
-export function endpoint(t,level){
+export function endpoint(t,level,format=plain){
  if(![1,10].includes(level))throw RangeError('Lv.1 / Lv.10');
  const pairs=t.levelEffects.endpoints;
  const pattern=templates[t.name];
@@ -84,10 +85,28 @@ export function endpoint(t,level){
   const body=pattern.replace(/\{([^}]+)\}/g,(_,key)=>{
    const n=pairs[key]?.[level===1?0:1];
    if(!Number.isFinite(n))throw Error(t.id+' '+key);
-   return n+(unit(key)==='percent'?'%':'');
+   return format(key,n+(unit(key)==='percent'?'%':''));
   });
   return {body:body+(t.name==='坐釣鯨鰲'&&level===1?'（係数は参考値）':''),pending:[]};
  }
- const {body,notes,pending}=explain(t,level);
+ const {body,notes,pending}=explain(t,level,format);
  return {body:notes.length?body.replace(/。?$/,'')+'（'+notes.join('、')+'）。':body,pending};
+}
+
+// 端点挿入時のキーを保持し、本文の数字は検索しない。
+export function summaryParts(t,level){
+ const pairs=t.levelEffects.endpoints;
+ function part(key,text){
+  const [a,b]=pairs[key]??[];
+  return {key,text,changed:Number.isFinite(a)&&Number.isFinite(b)&&a!==b};
+ }
+ const values=[];
+ const {body}=endpoint(t,level,(key,text)=>{
+  values.push(part(key,text));
+  return '\u0000'+(values.length-1)+'\u0000';
+ });
+ const parts=body.split('\u0000').map((text,i)=>i%2?values[Number(text)]:{text,changed:false});
+ const key=pairs['発動率%']?'発動率%':'activationRatePercent';
+ const rate=pairs[key]?.[level===1?0:1]??(t.activationRate==null?null:Number((t.activationRate*100).toFixed(4)));
+ return {parts,rate:part(key,rate==null?'未確認':rate+'%')};
 }

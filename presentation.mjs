@@ -1,3 +1,4 @@
+import {summaries,ranges} from './summaries.mjs?v=1.33.0';
 import {normalize} from './core.mjs?v=1.32.0';
 import {displayLabel,canonicalKey,unit} from './effects.mjs?v=1.32.0';
 const ja=new Intl.Collator('ja');
@@ -80,9 +81,10 @@ const templates={
 export function endpoint(t,level,format=plain){
  if(![1,10].includes(level))throw RangeError('Lv.1 / Lv.10');
  const pairs=t.levelEffects.endpoints;
- const pattern=templates[t.name];
+ const pattern=summaries[t.id]??templates[t.name];
  if(pattern){
   const body=pattern.replace(/\{([^}]+)\}/g,(_,key)=>{
+   if(ranges[t.id]===key)return format(key,pairs[key].join('～'));
    const n=pairs[key]?.[level===1?0:1];
    if(!Number.isFinite(n))throw Error(t.id+' '+key);
    return format(key,n+(unit(key)==='percent'?'%':''));
@@ -98,7 +100,7 @@ export function summaryParts(t,level){
  const pairs=t.levelEffects.endpoints;
  function part(key,text){
   const [a,b]=pairs[key]??[];
-  return {key,text,changed:Number.isFinite(a)&&Number.isFinite(b)&&a!==b};
+  return {key,text,changed:ranges[t.id]!==key&&Number.isFinite(a)&&Number.isFinite(b)&&a!==b};
  }
  const values=[];
  const {body}=endpoint(t,level,(key,text)=>{

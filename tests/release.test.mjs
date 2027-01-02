@@ -1,3 +1,4 @@
+import {summaries,ranges} from '../summaries.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -71,11 +72,43 @@ test('全戦法の両端でキー別に変動値のみ強調し、本文を維�
   const {parts,rate}=summaryParts(x,lv);
   assert.equal(parts.map(p=>p.text).join(''),endpoint(x,lv).body);
   const marked=[...parts,rate].filter(p=>p.changed);
-  const expected=Object.entries(x.levelEffects.endpoints).filter(([, [a,b]])=>a!==b);
+  const expected=Object.entries(x.levelEffects.endpoints).filter(([k,[a,b]])=>a!==b&&ranges[x.id]!==k);
   assert.deepEqual(marked.map(p=>p.key).sort(),expected.map(([k])=>k).sort(),x.name);
   for(const [key,pair] of expected){
    assert.equal(parseFloat(marked.find(p=>p.key===key).text),pair[lv===1?0:1]);
   }
   if(x.name==='乱世の奸雄')assert.deepEqual(marked.map(p=>p.text),lv===1?['8%','9%']:['16%','18%']);
  }
+});
+
+test('文中の参照は有効な端点と対応し、旧保留項目を取りこぼさない',()=>{
+ for(const [id,pattern] of Object.entries(summaries)){
+  const x=t.find(row=>row.id===id);
+  assert.ok(x,id);
+  const keys=[...pattern.matchAll(/\{([^}]+)\}/g)].map(m=>m[1]);
+  assert.deepEqual(keys.sort(),Object.keys(x.levelEffects.endpoints).filter(k=>!['発動率%','activationRatePercent'].includes(k)).sort(),x.name);
+  assert.doesNotMatch(pattern,/、、|[~@]|別値|加算分|回復前|次軽減/);
+ }
+ for(const x of t)for(const level of [1,10]){
+  assert.deepEqual(endpoint(x,level).pending,[],x.name);
+  for(const p of summaryParts(x,level).parts.filter(p=>p.key)){
+   const pair=x.levelEffects.endpoints[p.key];
+   if(ranges[x.id]===p.key){
+    assert.equal(p.changed,false);
+    assert.equal(p.text,pair.join('～'));
+   }else assert.equal(p.text,String(pair[level===1?0:1])+(unit(p.key)==='percent'?'%':''));
+  }
+ }
+});
+test('回数の範囲・発動条件・複数効果の順序を保持',()=>{
+ const body=(name,lv)=>endpoint(t.find(x=>x.name===name),lv).body;
+ for(const lv of [1,10]){
+  assert.match(body('軍陣結集',lv),/3～6回/);
+  assert.match(body('玄虚深蔵',lv),/1～3回/);
+  assert.match(body('雁行陣',lv),/1～2個/);
+ }
+ assert.match(body('以逸待労',10),/初回は50%、2回目は37.5%、3回目は25%/);
+ assert.match(body('天威嘯陣',10),/7回以上.*逃亡（ダメージ率178%）/);
+ assert.match(body('受禅称帝',1),/24%.*8%.*6%.*3回.*104%/);
+ assert.match(body('撃其惰帰',10),/計略被害を25%軽減/);
 });

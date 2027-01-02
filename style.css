@@ -59,3 +59,49 @@ body:has(#entry-dialog[open]){overflow:hidden}
  .entry-tools button{padding:6px 9px}
  nav{flex-wrap:wrap}
 }
+
+
+/* 比較・順位 */
+.compare-pickers>div,.compare-pickers input,.compare-pickers select{min-width:0;width:100%}
+.compare-pickers label{margin:8px 0 4px}
+.personal-toggle,#personal-levels:not([hidden]),.pair-tray{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.personal-toggle{cursor:pointer;margin:12px 0 0}
+#individual{width:20px;height:20px;min-height:20px;accent-color:var(--accent)}
+#personal-levels input{width:5em;margin-left:6px}
+.level-notice,.higher{background:color-mix(in srgb,var(--accent) 10%,var(--white));color:var(--accent);font-weight:700}
+.level-notice{padding:10px}
+.pair-table{table-layout:fixed;font-size:.92rem;margin-top:20px}
+.pair-table caption{font-size:.85rem;text-align:left;white-space:normal;padding-bottom:10px}
+.pair-table :is(th,td){white-space:normal;overflow-wrap:anywhere;padding:9px 6px;border-color:var(--line)}
+.pair-table thead th{font-size:.88rem;color:var(--ink)}
+.pair-table :is(th,td):first-child{width:18%}
+.pair-table tbody+tbody{border-top:2px solid var(--line)}
+.pair-table tbody tr:nth-child(3):last-child{font-size:.8rem;color:var(--muted)}
+.advantage{font-size:.72em}
+.pair-table button{max-width:100%;white-space:normal;overflow-wrap:anywhere;padding:6px}
+.legend span+span:before{border-radius:0}
+.track .secondary{background:repeating-linear-gradient(115deg,var(--b) 0 6px,transparent 6px 8px)}
+.pair-tray{position:sticky;top:0;z-index:2;justify-content:space-between;background:var(--white);padding:8px 12px;border:1px solid var(--line);border-radius:10px}
+#ranking-body .reference{min-width:44px;padding:6px}
+#ranking-body .text-button{min-height:44px}
+#ranking-body td:last-child{width:112px}
+#ranking-caption{white-space:normal}
+@media(max-width:650px){
+ .compare-pickers{grid-template-columns:1fr 1fr;gap:8px}
+ #swap{grid-row:2;grid-column:1/-1}
+ .compare-pickers :is(input,select){font-size:16px;padding:5px}
+ .compare-pickers label{font-size:.8rem}
+ .pair-panel,#ranking .table-wrap{padding:8px}
+ .pair-table,.pair-table thead th{font-size:.8rem}
+ .pair-table :is(td,th){padding:8px 2px}
+ .pair-table tbody tr:nth-child(3):last-child{font-size:.72rem}
+ .pair-tray{font-size:.8rem;padding:6px;gap:6px}
+ .pair-tray span{flex:1}
+ #ranking :is(th,td){padding:4px 2px;font-size:.76rem;white-space:normal}
+ #ranking tbody td:last-child{width:92px;white-space:nowrap}
+ #ranking .text-button{padding:2px;white-space:normal;overflow-wrap:anywhere}
+ #ranking :is(td,th):nth-child(4){display:none}
+}
+
+.mobile-star{display:none}
+@media(max-width:650px){.mobile-star{display:block;color:var(--muted)}}

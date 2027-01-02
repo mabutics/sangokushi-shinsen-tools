@@ -40,7 +40,7 @@ test('画面ロジック：読込、検索ゼロ、比較、レベル、ラン�
     buttons[2].events.click();assert.equal(nodes['ranking-body'].children.length,people);assert.match(nodes['ranking-body'].children[0].textContent,/呂布/);
     nodes['ranking-key'].value='growth:intelligence';nodes['ranking-key'].events.change();assert.match(nodes['ranking-body'].children[0].textContent,/諸葛亮/);
     nodes.faction.value='魏';nodes.faction.events.change();assert.ok(nodes['ranking-body'].children.length>7);
-    nodes['ranking-body'].children[0].children[1].children[0].events.click();assert.equal(nodes.dictionary.hidden,false);assert.match(nodes.detail.textContent,/司馬懿/);assert.equal(nodes.faction.value,'');
+    nodes['ranking-body'].children[0].children[5].children[0].events.click();assert.match(nodes['pair-label'].textContent,/司馬懿/);assert.equal(nodes.faction.value,'魏');
     buttons[3].events.click();assert.equal(nodes.quality.hidden,false);assert.match(nodes['quality-content'].textContent,/未収録 0人/);
     fail=true;await nodes.retry.events.click();assert.equal(nodes.error.hidden,false);assert.match(nodes['error-text'].textContent,/test network failure/);
     fail=false;await nodes.retry.events.click();assert.equal(nodes.error.hidden,true);assert.equal(nodes.workspace.hidden,false);

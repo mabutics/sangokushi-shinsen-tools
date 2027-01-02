@@ -1,4 +1,4 @@
-import {normalize} from './core.mjs?v=1.28.0';
+import {normalize} from './core.mjs?v=1.29.0';
 
 const values=x=>[...new Set([x].flat().filter(Boolean))];
 const byKana=new Intl.Collator('ja');

@@ -3,7 +3,7 @@
 共通方針: https://github.com/mabutics/mabutics.github.io/blob/main/AGENTS.md と DEVELOPMENT.md に従う。
 
 - 作業前に本書、SPEC.md、README.md、CHANGELOG.md、DATA_SOURCES.md、STATUS.md、Git状態を確認する。
-- このリポジトリの対象は日本版「三國志 真戦」の非公式武将辞典（A1）。画像・音楽・ゲーム本文は同梱しない。武将イラストの収集・登録は利用方針決定まで保留。
+- このリポジトリの対象は日本版「三國志 真戦」の非公式武将辞典（A1）。公式画像・音楽・ゲーム本文は同梱しない。ユーザーが公開指定したオリジナル肖像だけをIMAGE_POLICY.mdに従い登録する。
 - 1.27.0ベータは名簿263件の部分収録。名簿収録・項目充足・公式検証を分け、263件を全武将と呼ばない。MAINTENANCE.mdとCOLLECTION_REPORT.mdも作業前に読む。
 - 数値を推測しない。未確認はnull。NPCとプレイヤー使用可能武将を区別する。
 - 事件条件はmaster/events.json、中間画面値はmaster/level-observations.jsonで別管理する。凍結入力を保持し、変更は master/revisions.json へ追記する。生成JSONの直接編集は禁止。SPEC.md と MAINTENANCE.md の採用順、適用日、確認区分に従う。

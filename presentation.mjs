@@ -59,7 +59,7 @@ export function explain(t,level){
 
 // 確認済みの文脈のみ。数値は端点から取得し、説明文は独自要約。
 const templates={
- 乱世の奸雄:'友軍の与ダメージを{friendDamagePercent}増やし、自身の被ダメージを{selfReductionPercent}軽減する。どちらも知力に依存。主将時は副将が与えたダメージの{leaderRecoveryPercent}分を回復する。',
+ 乱世の奸雄:'友軍2人の与ダメージを{friendDamagePercent}増やし、自身の被ダメージを{selfReductionPercent}軽減する。どちらも知力に依存。主将時は副将がダメージを与えるたびに、その{leaderRecoveryPercent}分の兵力を自身が回復する。',
  黄巾平定:'第2ターンに味方全体に砂嵐耐性を与え、敵全体を{durationTurns}ターンの逃亡状態にする。毎ターン防御を無視したダメージ（{damagePercent}、武力と知力の高い方に依存）を与える。黄巾軍にはダメージ率が{yellowTurbanIncreasePercent}増す。',
  初級鼓舞:'味方1人の武力を2ターン、{strengthIncrease}上げる。',
  初級応急:'味方1人に2ターンの応急を付与。被ダメージ時に50%の確率で回復する（回復率{recoveryPercent}、知力依存）。',

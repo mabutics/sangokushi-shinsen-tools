@@ -12,9 +12,9 @@ with sync_playwright() as p:
   a.wait_for_function("document.querySelector('#detail img')?.naturalWidth===512")
   assert a.locator('#detail .stars').first.get_attribute('aria-label')=='星5'
   assert '進級' not in a.inner_text('body')
-  assert '友軍の与ダメージを16%' in a.inner_text('#detail')
+  assert '友軍2人の与ダメージを16%' in a.inner_text('#detail')
   a.locator('#detail .endpoint-controls button').first.click()
-  assert '友軍の与ダメージを8%' in a.inner_text('#detail')
+  assert '友軍2人の与ダメージを8%' in a.inner_text('#detail')
   a.fill('#query','')
   print(w,a.inner_text('#result-count'));a.select_option('#faction',value='漢');print(a.inner_text('#result-count'));a.click('#general-list button');a.click('#theme-toggle');a.click('#reset')
   for v in ['compare','ranking','quality']:

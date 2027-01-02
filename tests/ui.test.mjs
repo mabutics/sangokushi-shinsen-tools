@@ -14,11 +14,13 @@ class Node {
   getAttribute(k){return this.attributes[k]??null;}
   removeAttribute(k){delete this.attributes[k];}
   addEventListener(k,fn){this.events[k]=fn;}
+  after(){}
   scrollIntoView(){}
 }
 test('画面ロジック：読込、検索ゼロ、比較、レベル、ランキング遷移、再試行',async()=>{
   const html=await readFile(new URL('../index.html',import.meta.url),'utf8'),nodes={};
   for(const m of html.matchAll(/<([a-z]+)[^>]*\bid="([^"]+)"[^>]*>/g)){nodes[m[2]]=new Node(m[1]);const value=m[0].match(/value="([^"]*)"/);if(value)nodes[m[2]].value=value[1];if(m[0].includes(' hidden'))nodes[m[2]].hidden=true;}
+  nodes['skill-filters'].elements={namedItem:()=>new Node('select')};
   const buttons=['dictionary','compare','ranking','quality'].map(view=>{const n=new Node('button');n.dataset.view=view;return n;});
   const document={getElementById:id=>nodes[id],createElement:tag=>new Node(tag),createElementNS:(_,tag)=>new Node(tag),createTextNode:text=>{const n=new Node('text');n.textContent=text;return n;},querySelectorAll:()=>buttons};
   const people=JSON.parse(await readFile(new URL('../data/generals.json',import.meta.url),'utf8')).filter(g=>g.playerUsable).length;

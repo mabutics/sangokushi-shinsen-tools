@@ -26,3 +26,36 @@ html[data-theme=dark] .radar :is(line,polygon[fill=none]){stroke:#647984}
 @media(prefers-color-scheme:dark){html:not([data-theme]){color-scheme:dark}html:not([data-theme]) body{background:#101a20;color:#e5edf1}}
 
 nav{flex-wrap:wrap}#event-results{display:grid;gap:.65rem;margin-top:1rem}#event-results summary{cursor:pointer;font-weight:700;line-height:1.8}#events label{display:inline-grid;max-width:100%;margin-right:.6rem}#events input{min-width:0;width:100%}#event-results details{min-width:0;overflow-wrap:anywhere}
+
+
+/* 戦法辞典・相互参照 */
+#skill-filters,#skill-results{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(158px,100%),1fr));align-items:end}
+#skill-filters label{min-width:0;display:grid;gap:6px;font-size:.875rem}
+#skill-filters :is(input,select,button),.entry-tools button,.reference{min-height:44px;min-width:0}
+#skill-filters :is(input,select){width:100%}
+#skill-results{grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr));align-items:stretch}
+.skill-row,.reference,.entry-tools button,#skill-filters button{border:1px solid var(--line);background:var(--white);color:var(--accent);border-radius:8px;padding:9px 12px;font-weight:600;cursor:pointer}
+.skill-row{display:flex;flex-direction:column;gap:9px;padding:18px;text-align:left;color:var(--ink);font-size:.875rem;font-weight:400;line-height:1.55;white-space:normal}
+.skill-row:hover,.reference:hover{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.skill-top,.ref-list,.entry-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.skill-top strong{font-size:1.18rem;color:var(--accent)}
+.excerpt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#skill-results>.reference{grid-column:1/-1}
+.ref-list{margin:6px 0}
+#entry-dialog{color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:14px;width:min(820px,96vw);max-height:92dvh;padding:0;overscroll-behavior:contain;overflow-wrap:anywhere}
+#entry-dialog::backdrop{background:#071e27aa}
+body:has(#entry-dialog[open]){overflow:hidden}
+.entry-tools{position:sticky;top:0;z-index:3;justify-content:space-between;flex-wrap:nowrap;padding:10px;background:var(--white);border-bottom:1px solid var(--line)}
+.entry-tools button{flex-shrink:0}
+#entry-body{padding:16px}
+#entry-body>.panel,#entry-body>div>.tactic{background:var(--white);padding:18px;border-radius:10px}
+#entry-body .tactic dd{min-width:0}
+@media(max-width:600px){
+ #skill-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px}
+ #skill-filters label:nth-child(2),#skill-filters label:first-child{grid-column:1/-1}
+ #skill-filters :is(input,select){font-size:16px}
+ #entry-body{padding:6px}
+ #entry-body>div>.tactic{padding:12px}
+ .entry-tools button{padding:6px 9px}
+ nav{flex-wrap:wrap}
+}

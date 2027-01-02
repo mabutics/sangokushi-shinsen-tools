@@ -1,3 +1,8 @@
+import json
+from pathlib import Path
+conflicts=json.loads((Path(__file__).resolve().parents[1]/'data/conflicts.json').read_text(encoding='utf-8'))
+resolved=sum(c['resolution']=='resolved' for c in conflicts)
+pending=sum(c['resolution']=='pending' for c in conflicts)
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
@@ -19,5 +24,5 @@ with sync_playwright() as p:
   assert a.locator('#event-results details').count()==0
   a.click('[data-view=quality]')
   assert '戦法詳細の未確認 0件' in a.inner_text('#quality')
-  assert '解決済み 62件 / 要確認 1件' in a.inner_text('#quality')
+  assert f'解決済み {resolved}件 / 要確認 {pending}件' in a.inner_text('#quality')
   assert not errors, errors
